@@ -113,6 +113,35 @@ test('gift views keep one grandparent side', () => {
   assert.ok(jerry.ids.length < Object.keys(PEOPLE).length);
 });
 
+test('gift trees open centered on the couple at the main-tree zoom', () => {
+  const layoutOpts = { slot: 160, row: 240, gap: 34 };
+  const frameFor = (key, mobile) => {
+    const view = F.GIFT_VIEWS[key];
+    const side = F.sideOf(PEOPLE, COUPLES, view.filterRoots);
+    const L = F.layout(side.people, side.couples, { ...layoutOpts, root: view.root });
+    return { view, L, frame: F.openingFrame(view, L.pos, { mobile, row: L.ROW }) };
+  };
+  for (const key of ['honey', 'jerry', 'gigi-jerry']) {
+    for (const mobile of [false, true]) {
+      const { view, L, frame } = frameFor(key, mobile);
+      const ids = view.filterRoots;
+      const midX = ids.reduce((s, id) => s + L.pos[id].x, 0) / ids.length;
+      const midY = ids.reduce((s, id) => s + L.pos[id].y, 0) / ids.length;
+      assert.ok(Math.abs(frame.x - midX) < 0.01, `${key} x`);
+      assert.ok(Math.abs(frame.y - midY) < 0.01, `${key} y`);
+      assert.strictEqual(frame.k, mobile ? 0.62 : 0.8);
+      const xs = Object.values(L.pos).map(p => p.x);
+      const width = Math.max(...xs) - Math.min(...xs);
+      assert.ok(frame.k > (1400 / width) * 2, `${key} stays zoomed in past a full-tree fit`);
+    }
+  }
+  const main = F.layout(PEOPLE, COUPLES, { ...layoutOpts, root: 'max' });
+  const home = F.openingFrame(null, main.pos, { person: 'max', row: main.ROW });
+  assert.strictEqual(home.k, 0.8);
+  assert.ok(Math.abs(home.x - main.pos.max.x) < 0.01);
+  assert.ok(Math.abs(home.y - (main.pos.max.y - main.ROW * 0.45)) < 0.01);
+});
+
 test('connectors meet the circles and drop straight to a square bar', () => {
   const G = F.buildGraph(PEOPLE, COUPLES);
   const L = F.layout(PEOPLE, COUPLES, { slot: 160, row: 240, gap: 34 });
