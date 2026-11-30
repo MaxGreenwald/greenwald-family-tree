@@ -90,3 +90,16 @@ Names and links below replace the earlier 23andMe readings where Max has now sai
 - Eric's mother is an explicit unnamed partner of Murray, not Unknown Creamer.
 - Hugh has two unnamed partners: one the mother of Emma and Greta, the other the mother of Isabella.
 - Herschel's note Hans Ruth is now Hoch-Roch.
+
+## Further readings from Max, Nov 30 2026
+
+These replace the spellings in the section above where they differ. Person ids are unchanged.
+
+- Chaim Tish is Chaim Tzvi. Chaim Furer is unchanged.
+- Maminta Rondereva (was Mamceia Rushenson) is male. Soszia Kazdan replaces Sossia Kazdan and Sonya Kaplan. She stays Gedalyah Weinhaus's wife, and Maminta stays paired with Israel Weinhaus as Gedalyah's parent. Max called Soszia Maminta's wife; that couple was not rewired, because David Weinhaus's obituary names Gdalia and Sosia as the parents.
+- Morris is Morris (Moine) Greenwald (Grinwald). His wife is Bertha Kantor (was Belle Erlich). Their children are still Kay and Bertha Siegal. Nathan Kantor is unchanged.
+- Dorothy Levison and Marian Kling stay spelled that way. Not Levinson, not Marion King. The data had Leitman and King; those are now Levison and Kling.
+- Kay Sandweiss (was Kay Sandeles).
+- The family is Siegal, not Siegel or Seigel. Donald Siegal and Bertha Siegal (was Betty Seigel). Their children are Judith Lynn Siegal, Connie Siegal (was Connie Siegel), Bryan Keith Siegal, and Lori Siegal.
+- David Mosenkis (not Monasch, and not Mosenskis) is married to Judith Lynn Siegal. Their children are Sarah Mosenkis (was Sara Monasch) and Eitan Noach Mosenkis (was Elan Noah Monasch).
+- Mary Syzumio (was Mary Squires), still David Farkas's wife.

@@ -475,16 +475,15 @@
       "gender": "M"
     },
     "morris_gw": {
-      "name": "Morris (Moishe) Greenwald",
+      "name": "Morris (Moine) Greenwald (Grinwald)",
       "initials": "MG",
       "rel": "2ND GREAT UNCLE",
       "branch": "greenwald",
-      "gender": "M",
-      "notes": "Grinwald"
+      "gender": "M"
     },
     "belle_erlich": {
-      "name": "Belle Erlich",
-      "initials": "BE",
+      "name": "Bertha Kantor",
+      "initials": "BK",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "F"
@@ -799,7 +798,7 @@
       ]
     },
     "sonya_k": {
-      "name": "Sossia Kazdan",
+      "name": "Soszia Kazdan",
       "initials": "SK",
       "rel": "2ND GREAT-GRANDPARENT",
       "branch": "weinhaus",
@@ -956,7 +955,7 @@
       "gender": "M"
     },
     "chaim_tish": {
-      "name": "Chaim Tish",
+      "name": "Chaim Tzvi",
       "initials": "CT",
       "rel": "3RD GREAT-GRANDFATHER",
       "branch": "greenwald",
@@ -977,11 +976,12 @@
       "gender": "M"
     },
     "mamceia_r": {
-      "name": "Mamceia Rushenson",
+      "name": "Maminta Rondereva",
       "initials": "MR",
-      "rel": "3RD GREAT-GRANDMOTHER",
+      "rel": "3RD GREAT-GRANDFATHER",
       "branch": "weinhaus",
-      "gender": "F"
+      "gender": "M",
+      "notes": "Max reads him as male. He stays the parent of Gedalyah with Israel Weinhaus. Soszia Kazdan stays Gedalyah's wife, matching the Weinhaus obituary."
     },
     "abraham_k": {
       "name": "Abraham Kapstein",
@@ -1406,35 +1406,35 @@
       "gender": "M"
     },
     "dorothy_leitman": {
-      "name": "Dorothy Leitman",
+      "name": "Dorothy Levison",
       "initials": "DL",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "F"
     },
     "marian_king": {
-      "name": "Marian King",
+      "name": "Marian Kling",
       "initials": "MK",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "F"
     },
     "kay_sandeles": {
-      "name": "Kay Sandeles",
+      "name": "Kay Sandweiss",
       "initials": "KS",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "F"
     },
     "donald_siegel": {
-      "name": "Donald Siegel",
+      "name": "Donald Siegal",
       "initials": "DS",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "M"
     },
     "betty_seigel": {
-      "name": "Betty Seigel",
+      "name": "Bertha Siegal",
       "initials": "BS",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
@@ -1470,14 +1470,14 @@
       "gender": "F"
     },
     "david_monasch": {
-      "name": "David Monasch",
+      "name": "David Mosenkis",
       "initials": "DM",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "M"
     },
     "judith_siegel": {
-      "name": "Judith Lynn Siegel",
+      "name": "Judith Lynn Siegal",
       "initials": "JS",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
@@ -1491,21 +1491,21 @@
       "gender": "M"
     },
     "connie_singer": {
-      "name": "Connie Siegel",
+      "name": "Connie Siegal",
       "initials": "CS",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "F"
     },
     "bryan_seigel": {
-      "name": "Bryan Keith Seigel",
+      "name": "Bryan Keith Siegal",
       "initials": "BS",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "M"
     },
     "lori_seigel": {
-      "name": "Lori Seigel",
+      "name": "Lori Siegal",
       "initials": "LS",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
@@ -1526,14 +1526,14 @@
       "gender": "F"
     },
     "sara_monasch": {
-      "name": "Sara Monasch",
+      "name": "Sarah Mosenkis",
       "initials": "SM",
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "F"
     },
     "elan_monasch": {
-      "name": "Elan Noah Monasch",
+      "name": "Eitan Noach Mosenkis",
       "initials": "EM",
       "rel": "3RD COUSIN",
       "branch": "greenwald",
@@ -1631,7 +1631,7 @@
       "gender": "F"
     },
     "mary_squires": {
-      "name": "Mary Squires",
+      "name": "Mary Syzumio",
       "initials": "MS",
       "rel": "RELATIVE",
       "branch": "greenwald",
