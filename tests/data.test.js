@@ -156,6 +156,17 @@ test('links are {label,url} with https URLs, and photos exist on disk', () => {
   assert.match(PEOPLE.murray.photoCredit, /CC BY-SA 4\.0/);
 });
 
+test('story markers cover clippings and obituaries', () => {
+  const story = new Set(CLIPPINGS.map(c => c.person_id));
+  Object.entries(PEOPLE).forEach(([id, p]) => {
+    if ((p.links || []).some(l => /obituar/i.test(l.label || ''))) story.add(id);
+  });
+  assert.ok(story.has('benjamin_t'));
+  assert.ok(story.has('murray'));
+  assert.ok(story.has('walter_c'));
+  assert.ok(!story.has('max'));
+});
+
 test('newspaper clippings point at real people', () => {
   const fs = require('node:fs'); const path = require('node:path');
   assert.ok(CLIPPINGS.length >= 20);

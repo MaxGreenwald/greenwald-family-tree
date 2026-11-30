@@ -121,6 +121,9 @@
     famEls[r.i] = parts;
   });
 
+  const clipIds = new Set((typeof CLIPPINGS === 'undefined' ? [] : CLIPPINGS).map(c => c.person_id));
+  const hasObit = p => (p && p.links || []).some(l => /obituar/i.test(l.label || ''));
+  const hasStory = id => clipIds.has(id) || hasObit(FAM[id]);
   // nodes
   const nodesG = $('#nodes');
   const nodeEl = {};
@@ -128,20 +131,27 @@
   const wrap = (s, n) => { if (s.length <= n) return [s]; const w = s.split(' '); const out = ['']; w.forEach(x => { if ((out[out.length - 1] + ' ' + x).trim().length > n && out[out.length - 1]) out.push(x); else out[out.length - 1] = (out[out.length - 1] + ' ' + x).trim(); }); return out.slice(0, 2).map((l, i, arr) => (i === 1 && out.length > 2) ? l + '…' : l); };
   ids.forEach(id => {
     const p = FAM[id], { x, y } = pos[id];
-    const g = el('g', { class: 'node' + (isYou(id) ? ' me' : ''), transform: `translate(${x},${y})`, tabindex: 0, role: 'button', 'aria-label': `${displayName(id)}, ${titleCase(relOf(id))}`, 'data-id': id }, nodesG);
+    const story = hasStory(id);
+    const photo = photoSrc(p);
+    const g = el('g', { class: 'node' + (isYou(id) ? ' me' : '') + (story ? ' has-story' : ''), transform: `translate(${x},${y})`, tabindex: 0, role: 'button', 'aria-label': `${displayName(id)}, ${titleCase(relOf(id))}${story ? ', has clippings' : ''}`, 'data-id': id }, nodesG);
     el('rect', { class: 'hit', x: -75, y: -36, width: 150, height: 120 }, g);
     const r = nodeR(id);
-    const halo = el('g', { class: 'node', transform: `translate(${x},${y})` }, halos);
+    const halo = el('g', { class: 'node' + (story && photo ? ' story-photo' : ''), transform: `translate(${x},${y})` }, halos);
     el('circle', { class: 'ring', r: r + 5 }, halo);
     haloEl[id] = halo;
     el('circle', { class: 'disc', r, fill: color(id) }, g);
-    if (p.photo) {
+    if (photo) {
       const cid = 'ph-' + id;
       const cp = el('clipPath', { id: cid }, defs);
       el('circle', { r }, cp);
-      el('image', { href: photoSrc(p), x: -r, y: -r, width: r * 2, height: r * 2, 'clip-path': 'url(#' + cid + ')', preserveAspectRatio: 'xMidYMid slice' }, g);
+      el('image', { href: photo, x: -r, y: -r, width: r * 2, height: r * 2, 'clip-path': 'url(#' + cid + ')', preserveAspectRatio: 'xMidYMid slice' }, g);
     } else {
       el('text', { class: 'ini', y: 1 }, g).textContent = p.initials;
+    }
+    if (story) {
+      const badge = el('g', { class: 'paper-badge', transform: `translate(${Math.round(r * 0.68)},${Math.round(-r * 0.68)})` }, g);
+      el('circle', { class: 'badge-bg', r: 8 }, badge);
+      el('path', { class: 'badge-ico', d: 'M-4.4 -3.4h6.4a1 1 0 0 1 1 1V3.2a1 1 0 0 1-1 1H-4.2a1 1 0 0 1-1-1V-2.4a1 1 0 0 1 .8-.9zM-2.6-1.4h4.4M-2.6.4h4.4M-2.6 2.1h2.4' }, badge);
     }
     const lines = wrap(displayName(id), 18);
     lines.forEach((l, i) => { el('text', { class: 'nm', y: r + 22 + i * 17 }, g).textContent = l; });
@@ -282,14 +292,23 @@
     const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
     return `${months[+m[2] - 1]} ${+m[3]}, ${m[1]}`;
   };
-  function clippingsSection(id) {
-    const rows = (typeof CLIPPINGS === 'undefined' ? [] : CLIPPINGS).filter(c => c.person_id === id);
-    if (!rows.length) return '';
-    return `<h3>Newspaper clippings</h3><div class="clippings">${rows.map(c => {
-      const thumb = c.image_file ? `<img class="clip-thumb" src="${esc(assetSrc(c.image_file))}" alt="Newspaper clipping from ${esc(c.publication || 'a newspaper')}">` : '';
-      const src = safeUrl(c.source_url) ? `<a href="${esc(c.source_url)}" target="_blank" rel="noopener noreferrer">Read the source</a>` : '';
-      return `<article class="clip">${thumb}<p class="clip-pub">${esc(c.publication || '')}</p><p class="clip-date">${esc(clipDate(c.date))}</p><blockquote>${esc(c.text_excerpt || '')}</blockquote>${src}</article>`;
-    }).join('')}</div>`;
+  function storiesSection(id, p) {
+    const clips = (typeof CLIPPINGS === 'undefined' ? [] : CLIPPINGS).filter(c => c.person_id === id);
+    const obits = (p.links || []).filter(l => l && /obituar/i.test(l.label || '') && safeUrl(l.url));
+    if (!clips.length && !obits.length) return '';
+    const cut = (href, kicker, title, extra, thumb) => {
+      const open = href ? `<a class="cut" href="${esc(href)}" target="_blank" rel="noopener noreferrer">` : '<div class="cut">';
+      const close = href ? '</a>' : '</div>';
+      return `${open}${thumb || ''}<span class="cut-kicker">${esc(kicker)}</span><span class="cut-title">${esc(title)}</span>${extra || ''}<span class="cut-cta">Read the article</span>${close}`;
+    };
+    const bits = [];
+    obits.forEach(l => bits.push(cut(l.url, 'Obituary', l.label, '')));
+    clips.forEach(c => {
+      const thumb = c.image_file ? `<img class="clip-thumb" src="${esc(assetSrc(c.image_file))}" alt="">` : '';
+      const quote = c.text_excerpt ? `<span class="cut-quote">${esc(c.text_excerpt)}</span>` : '';
+      bits.push(cut(safeUrl(c.source_url), c.publication || 'Clipping', clipDate(c.date), quote, thumb));
+    });
+    return `<h3>Newspaper clippings</h3><div class="clippings">${bits.join('')}</div>`;
   }
   const focusName = () => displayName(ME);
   function viewAs(id) {
@@ -315,9 +334,9 @@
       <div class="hero"><div class="avatar" style="background:${color(id)}">${photo ? `<img src="${esc(photo)}" alt="">` : esc(p.initials)}</div>
       <div><h2>${esc(p.name)}</h2><span class="tag rel-label">${esc(isYou(id) ? 'YOU' : titleCase(label))}</span></div></div>
       ${photoCreditHtml(p)}
+      ${storiesSection(id, p)}
       ${p.notes ? `<div class="note">${esc(p.notes)}</div>` : ''}
       <dl class="facts">${facts.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
-      ${clippingsSection(id)}
       ${group('Parents', G.parents[id])}${group(G.spouses[id].length > 1 ? 'Partners' : 'Partner', G.spouses[id])}
       ${group('Siblings', G.siblings[id])}${group('Children', G.children[id])}
       ${linksSection(p)}
@@ -461,6 +480,42 @@
   $('#mHelp').onclick = () => { toggleMenu(false); $('#helpDialog').showModal(); };
   $('#mPrint').onclick = () => { toggleMenu(false); window.print(); };
   const labelBtn = $('#labelBtn');
+  if (labelBtn && !$('#storyBtn')) {
+    const storyBtn = document.createElement('button');
+    storyBtn.id = 'storyBtn';
+    storyBtn.className = 'btn';
+    storyBtn.type = 'button';
+    storyBtn.title = 'Highlight people with clippings or obituaries';
+    storyBtn.setAttribute('aria-pressed', 'false');
+    storyBtn.innerHTML = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 1-1.7z"/><path d="M8 8h7M8 12h7M8 16h4"/></svg><span>Stories</span>';
+    labelBtn.after(storyBtn);
+  }
+  const legend = document.createElement('p');
+  legend.className = 'story-legend';
+  legend.innerHTML = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 1-1.7z"/><path d="M8 8h7M8 12h7M8 16h4"/></svg><span>Newspaper icon: has clippings, tap to read</span>';
+  document.body.appendChild(legend);
+  const placeLegend = () => { legend.style.top = ($('.topbar').getBoundingClientRect().height + 8) + 'px'; };
+  placeLegend();
+  addEventListener('resize', placeLegend);
+  const storyBtn = $('#storyBtn');
+  const showStories = on => {
+    document.body.classList.toggle('stories-on', on);
+    if (storyBtn) { storyBtn.setAttribute('aria-pressed', String(on)); storyBtn.classList.toggle('on', on); }
+    const item = $('#mStories');
+    if (item) item.textContent = on ? 'Show everyone' : 'Highlight clippings';
+    localStorage.setItem('ft-stories', on ? '1' : '0');
+  };
+  if (storyBtn) storyBtn.onclick = () => showStories(!document.body.classList.contains('stories-on'));
+  if (menu && !$('#mStories')) {
+    const item = document.createElement('button');
+    item.id = 'mStories';
+    item.type = 'button';
+    item.setAttribute('role', 'menuitem');
+    item.textContent = 'Highlight clippings';
+    menu.prepend(item);
+    item.onclick = () => { toggleMenu(false); showStories(!document.body.classList.contains('stories-on')); };
+  }
+  showStories(params.get('stories') === '1' || (params.get('stories') !== '0' && localStorage.getItem('ft-stories') === '1'));
   const showLabels = on => {
     document.body.classList.toggle('hide-labels', !on);
     if (labelBtn) { labelBtn.setAttribute('aria-pressed', String(on)); labelBtn.classList.toggle('on', on); }
