@@ -9,6 +9,6 @@ A static site, no build step. Open `index.html` in a browser.
 - `app.js`, `styles.css`: the interface.
 - `npm test`: checks the data is intact and the layout has no overlaps.
 
-Relationship labels are calculated from whoever is in focus. The home page starts at Max. `?root=` followed by a person id focuses someone else. `/honey/` is Eleanor Reeves's side (Grandma Honey). `/gigi-jerry/` is Gerald and Glenda's side. Both can be printed or saved as a PDF from the browser.
+Relationship labels are calculated from whoever is in focus. The home page starts at Max. `?root=` followed by a person id focuses someone else. `?tree=honey` is Eleanor Reeves and Murray Hoffman’s side. `?tree=jerry` is Gerald Greenwald and Gigi Gerstein’s side. `/honey/` and `/gigi-jerry/` open those same trees. Both can be printed or saved as a PDF from the browser.
 
 Optional fields you can add to any person in `data.js` and the card will show them: `born`, `died`, `photo` (an image URL or a path like `photos/gerald.jpg`), `sources` (a list of source names, such as `MyHeritage family site`).

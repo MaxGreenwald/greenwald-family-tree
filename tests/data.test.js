@@ -92,13 +92,25 @@ test('relationship labels follow the focused person', () => {
 
 test('gift views keep one grandparent side', () => {
   const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
-  const gigi = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS['gigi-jerry'].filterRoots);
-  assert.ok(honey.people.eleanor && honey.people.max && honey.people.charles_r);
-  assert.ok(!honey.people.gerrie && !honey.people.gerald && !honey.people.bendet_tok);
-  assert.ok(gigi.people.gerald && gigi.people.gerrie && gigi.people.frank_gw && gigi.people.sidney_g && gigi.people.max);
-  assert.ok(!gigi.people.eleanor && !gigi.people.murray && !gigi.people.charles_r);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const connected = (side, root) => {
+    const g = F.buildGraph(side.people, side.couples);
+    side.ids.forEach(id => assert.ok(F.findPath(g, root, id), `${id} not connected to ${root}`));
+  };
+  assert.strictEqual(F.GIFT_VIEWS.jerry, F.GIFT_VIEWS['gigi-jerry']);
+  assert.ok(honey.people.eleanor && honey.people.murray && honey.people.max && honey.people.charles_r);
+  assert.ok(honey.people.bradley && honey.people.mother && honey.people.rose_t && honey.people.herschel_h);
+  assert.ok(!honey.people.gerrie && !honey.people.gerald && !honey.people.frank_gw && !honey.people.sidney_g && !honey.people.boruch_gw);
+  assert.ok(!G.parents.bradley.some(id => honey.people[id]), 'Honey includes Brad only as Rachel’s spouse');
+  assert.ok(jerry.people.gerald && jerry.people.gerrie && jerry.people.frank_gw && jerry.people.sidney_g && jerry.people.max);
+  assert.ok(jerry.people.bradley && jerry.people.mother);
+  assert.ok(!jerry.people.eleanor && !jerry.people.murray && !jerry.people.charles_r && !jerry.people.rose_t && !jerry.people.herschel_h && !jerry.people.hugh_h);
+  assert.ok(!G.parents.mother.some(id => jerry.people[id]), 'Jerry includes Rachel only as Brad’s spouse');
+  connected(honey, 'eleanor');
+  connected(jerry, 'gerald');
   assert.ok(honey.ids.length < Object.keys(PEOPLE).length);
-  assert.ok(gigi.ids.length < Object.keys(PEOPLE).length);
+  assert.ok(jerry.ids.length < Object.keys(PEOPLE).length);
 });
 
 test('connectors meet the circles and drop straight to a square bar', () => {

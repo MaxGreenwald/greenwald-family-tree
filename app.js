@@ -4,9 +4,12 @@
   const $ = s => document.querySelector(s);
   const NS = 'http://www.w3.org/2000/svg';
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  // Gift pages set window.TREE_VIEW to a GIFT_VIEWS key. ?root=<id> focuses labels on that person.
-  const FOCUS = window.TREE_VIEW ? Family.GIFT_VIEWS[window.TREE_VIEW] : null;
+  // Gift pages set window.TREE_VIEW, or the address uses ?tree=honey or ?tree=jerry.
+  // ?root=<id> focuses labels on that person.
   const params = new URLSearchParams(location.search);
+  const treeParam = params.get('tree');
+  const treeKey = window.TREE_VIEW || (treeParam === 'gigi' || treeParam === 'gigi-jerry' ? 'jerry' : treeParam);
+  const FOCUS = treeKey && Family.GIFT_VIEWS[treeKey] ? Family.GIFT_VIEWS[treeKey] : null;
   const SIDE = FOCUS ? Family.sideOf(PEOPLE, COUPLES, FOCUS.filterRoots) : null;
   const FAM = SIDE ? SIDE.people : PEOPLE;
   const LINKS = SIDE ? SIDE.couples : COUPLES;
@@ -31,11 +34,13 @@
   }
   const GEN_NAMES = genNames();
   // Living people born after about 1940 keep the main site's privacy rule.
+  const livingYoung = p => {
+    const year = p.born && /(?:19|20)\d{2}/.exec(p.born);
+    return !!(year && +year[0] > 1940 && !p.died);
+  };
   const bornText = p => {
     if (!p.born) return null;
-    if (!FOCUS) return p.born;
-    const year = /(?:19|20)\d{2}/.exec(p.born);
-    if (year && +year[0] > 1940 && !p.died) return null;
+    if (FOCUS && livingYoung(p)) return null;
     return p.born;
   };
   const assetSrc = path => {
@@ -44,7 +49,7 @@
     if (!FOCUS) return path;
     return '../' + path.replace(/^\//, '');
   };
-  const photoSrc = p => assetSrc(p.photo);
+  const photoSrc = p => (p.photo && !(FOCUS && livingYoung(p))) ? assetSrc(p.photo) : '';
   if (FOCUS) {
     document.title = FOCUS.title;
     const h1 = document.querySelector('h1');
@@ -445,7 +450,9 @@
   document.addEventListener('click', e => { if (!menu.hidden && !menu.contains(e.target)) toggleMenu(false); });
   const toast = msg => { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 2200); };
   async function share(id) {
-    const url = location.origin + location.pathname + (id ? '#p=' + id : '');
+    const u = new URL(location.href);
+    if (id) u.hash = 'p=' + id;
+    const url = u.origin + u.pathname + u.search + u.hash;
     const title = id ? `${FAM[id].name} · ${FOCUS ? FOCUS.title : 'Greenwald Family Tree'}` : (FOCUS ? FOCUS.title : 'Greenwald Family Tree');
     try { if (navigator.share) { await navigator.share({ title, url }); return; } await navigator.clipboard.writeText(url); toast('Link copied'); }
     catch (_) { prompt('Copy this link:', url); }

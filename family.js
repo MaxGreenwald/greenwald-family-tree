@@ -399,24 +399,28 @@
 
   // Gift pages are a root plus a side filter. Honey is not stored as a name:
   // Eleanor Reeves is Max's maternal grandmother. Jerry is Gerald Greenwald.
+  // Each view keeps that couple's ancestors, siblings, cousins and descendants.
+  // The other grandparent appears only as a spouse, without their own parents.
+  const jerryView = {
+    root: 'gerald',
+    filterRoots: ['gerald', 'gerrie'],
+    title: 'The Family of Jerry & Gigi',
+    dek: 'Gerald (Jerry) Greenwald and Glenda (Gigi) Gerstein, and the family on their side',
+    youLabel: { gerald: 'Grandpa Jerry' },
+    center: 'Center on Jerry',
+  };
+  const honeyView = {
+    root: 'eleanor',
+    filterRoots: ['eleanor', 'murray'],
+    title: 'The Family of Grandma Honey',
+    dek: 'Eleanor Reeves and Murray Hoffman, and the family on their side',
+    youLabel: { eleanor: 'Grandma Honey' },
+    center: 'Center on Honey',
+  };
   const GIFT_VIEWS = {
-    honey: {
-      root: 'eleanor',
-      filterRoots: ['eleanor'],
-      title: 'The Family of Grandma Honey',
-      dek: 'Eleanor Reeves, and the family on her side',
-      youLabel: { eleanor: 'Grandma Honey' },
-      center: 'Center on Honey',
-    },
-    'gigi-jerry': {
-      root: 'gerald',
-      alsoYou: ['gerrie'],
-      filterRoots: ['gerald', 'gerrie'],
-      title: 'The Family of Gigi & Jerry',
-      dek: 'Glenda (Gigi) Gerstein and Gerald (Jerry) Greenwald',
-      youLabel: { gerald: 'Grandpa Jerry', gerrie: 'Grandma Gigi' },
-      center: 'Center on Gigi & Jerry',
-    },
+    honey: honeyView,
+    jerry: jerryView,
+    'gigi-jerry': jerryView,
   };
 
   // One bus per family. The parent stem drops straight down to a horizontal
