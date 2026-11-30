@@ -17,9 +17,7 @@ const PEOPLE = {
   julie_gw: { name: 'Julie Greenwald', initials: 'JG', rel: 'RELATIVE', branch: 'gerald', gender: 'F' },
 
   // Mother's siblings
-  hugh_p1: { name: 'Mrs. (name unknown)', initials: 'U', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', notes: 'Hugh\'s partner and the mother of Emma and Greta. First name unknown.' },
   hugh_h: { name: 'Hugh Hoffman', initials: 'HH', rel: 'AUNT/UNCLE', branch: 'hoffman', gender: 'M' },
-  hugh_p2: { name: 'Mrs. (name unknown)', initials: 'U', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', notes: 'Hugh\'s partner and the mother of Isabella. First name unknown.' },
   eric_h: { name: 'Eric Hoffman', initials: 'EH', rel: 'HALF AUNT/UNCLE', branch: 'hoffman', gender: 'M' },
 
   // === GEN 0 - Cousins ===
@@ -40,8 +38,7 @@ const PEOPLE = {
   gerrie: { name: 'Glenda (Gigi) Gerstein', initials: 'GG', rel: 'GRANDMOTHER', branch: 'gerald', gender: 'F', born: '1933, USA', notes: 'MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are Sidney Gerstein and Sarah Eisenberg.', sources: ['MyHeritage family site', 'Prabook'] },
   // Eleanor is listed before Murray so a person with two partners sits between them on the row.
   eleanor: { name: 'Eleanor Reeves', initials: 'ER', rel: 'GRANDMOTHER', branch: 'reeves', gender: 'F', born: '1932, USA', sources: ['MyHeritage family site'], links: [{ label: 'Wedding notice: "Eleanor Reeves Wed To Dr. M. S. Hoffman", IJN, Dec 28, 1962', url: 'https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75' }, { label: 'Obituary (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
-  murray: { name: 'Murray Stanley Hoffman', initials: 'MH', rel: 'GRANDFATHER', branch: 'hoffman', gender: 'M', born: '1922, USA', died: '2018, Denver', notes: 'Family site: born 1922, died 2018 at age 96. BillionGraves and the Feldman obituary say Apr 15, 1924 – Mar 23, 2018 (age 93). The year here follows the family site. Middle name Stanley is on the gravestone.', sources: ['MyHeritage family site', 'BillionGraves'], links: [{ label: 'Obituary (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }, { label: 'Obituary (Intermountain Jewish News)', url: 'https://www.ijn.com/dr-murray-hoffman/' }, { label: 'Wedding notice: "Eleanor Reeves Wed To Dr. M. S. Hoffman", IJN, Dec 28, 1962', url: 'https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75' }] },
-  eric_mother: { name: 'Mrs. (name unknown)', initials: 'U', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', notes: 'Murray\'s second partner and Eric\'s mother. First name unknown. Not Unknown Creamer.' },
+  murray: { name: 'Murray Stanley Hoffman', initials: 'MH', rel: 'GRANDFATHER', branch: 'hoffman', gender: 'M', born: '1922, USA', died: '2018, Denver', notes: 'Born 1922. Died 2018, Denver. Middle name Stanley is on the gravestone.', photo: 'photos/murray.jpg', photoSource: 'https://commons.wikimedia.org/wiki/File:Murray_S_Hoffman,_MD.jpg', photoCredit: 'Photo by Eric Hoffman, CC BY-SA 4.0, via Wikimedia Commons', sources: ['MyHeritage family site', 'BillionGraves'], links: [{ label: 'Obituary (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }, { label: 'Obituary (Intermountain Jewish News)', url: 'https://www.ijn.com/dr-murray-hoffman/' }, { label: 'Wedding notice: "Eleanor Reeves Wed To Dr. M. S. Hoffman", IJN, Dec 28, 1962', url: 'https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75' }] },
 
   // Gerald's siblings (children of Frank & Leah)
   baruch_gw2: { name: 'Baruch Greenwald', initials: 'BG', rel: 'HALF GREAT UNCLE', branch: 'greenwald', gender: 'M' },
@@ -71,9 +68,9 @@ const PEOPLE = {
 
   // Siblings of Frank Greenwald (children of Boruch & Keila)
   samuel_gw: { name: 'Samuel Greenwald', initials: 'SG', rel: '2ND GREAT AUNT/UNCLE', branch: 'greenwald', gender: 'M' },
-  morris_gw: { name: 'Morris (Moine) Greenwald (Grinwald)', initials: 'MG', rel: '2ND GREAT UNCLE', branch: 'greenwald', gender: 'M' },
+  morris_gw: { name: 'Morris Greenwald', initials: 'MG', rel: '2ND GREAT UNCLE', branch: 'greenwald', gender: 'M', former: 'Grinwald', notes: 'Grinwald was the family name before Ellis Island. His surname is Greenwald.' },
   belle_erlich: { name: 'Bertha Kantor', initials: 'BK', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
-  bertha_kutep: { name: 'Bertha Kutep', initials: 'BK', rel: '2ND GREAT AUNT', branch: 'greenwald', gender: 'F' },
+  bertha_kutep: { name: 'Bertha Kantor', initials: 'BK', rel: '2ND GREAT AUNT', branch: 'greenwald', gender: 'F', notes: 'Boruch and Keila\'s daughter, and Nathan Kantor\'s mother. Not the Bertha Kantor who married Morris Greenwald.' },
   chaika_steinberg: { name: 'Chaika Steinberg', initials: 'CS', rel: '2ND GREAT AUNT/UNCLE', branch: 'greenwald', gender: 'F' },
   bluma_gw: { name: 'Bluma Greenwald', initials: 'BG', rel: '2ND GREAT AUNT', branch: 'greenwald', gender: 'F', notes: 'never wed' },
 
@@ -105,8 +102,6 @@ const PEOPLE = {
   harry_t: { name: 'Harry Tokarsky', initials: 'HT', rel: '2ND GREAT UNCLE', branch: 'tolarsky', gender: 'M', notes: 'PTSD soldier. Not named on the MyHeritage family-site list of Benjamin\'s children. Kept from the earlier tree.' },
   sam_t: { name: 'Sam Tokarsky', initials: 'ST', rel: '2ND GREAT UNCLE', branch: 'tolarsky', gender: 'M', notes: 'Unmarried on the earlier tree. The Apr 19, 1940 Intermountain Jewish News names Sam Tokarsky together with Benjamin\'s daughters. The family-site profile itself lists daughters only.', sources: ['United States Newspapers from OldNews.com'] },
   minnie_t: { name: 'Minnie (Tokarsky) Glickman', initials: 'MG', rel: '2ND GREAT AUNT', branch: 'tolarsky', gender: 'F', born: '1897, New York, New York', notes: 'Married Edward Glickman in 1917.', sources: ['MyHeritage family site', 'New York City Marriages, 1829-1938'] },
-  ira_diamond: { name: 'Ira Diamond', initials: 'ID', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M', notes: 'MyHeritage does not mention Ira. Bernard was his son here and is now Jennie Diamond\'s son. Edward stays, because no MyHeritage record names Edward\'s parents.' },
-  harry_frincola: { name: 'Harry Frincola', initials: 'HF', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M' },
   ed_glickman: { name: 'Edward Glickman', initials: 'EG', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M', born: '1889, New York, New York', notes: 'First Glickman to emigrate. Husband of Minnie Tokarsky; married 1917.', sources: ['MyHeritage family site', 'New York City Marriages, 1829-1938'] },
 
   // Siblings of Minnie Cahners (children of Samuel & Celia)
@@ -114,7 +109,6 @@ const PEOPLE = {
   kitty_c: { name: 'Kitty Cahners', initials: 'KC', rel: 'RELATIVE', branch: 'cohens', gender: 'F', born: 'Jul 5, 1892', died: 'Dec 31, 1964', links: [{ label: 'Find a Grave: Katherine Louise Epstein Cahners', url: 'https://www.findagrave.com/memorial/50205959/katherine_louise-cahners' }, { label: 'Obituary of son Walter James Cahners, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
   sue_c: { name: 'Rae Cahners', initials: 'RC', rel: '2ND GREAT AUNT', branch: 'cohens', gender: 'F' },
   lee_c: { name: 'Lee Cahners', initials: 'LC', rel: '2ND GREAT UNCLE', branch: 'cohens', gender: 'M' },
-  milton_c: { name: 'Milton', initials: 'M', rel: 'RELATIVE', branch: 'cohens', gender: 'M' },
   bertha_c: { name: 'Bertha Cahners', initials: 'BC', rel: '2ND GREAT AUNT/UNCLE', branch: 'cohens', gender: 'F' },
   ruth_c: { name: 'Ruth Cahners', initials: 'RC', rel: '2ND GREAT AUNT', branch: 'cohens', gender: 'F' },
 
@@ -159,15 +153,12 @@ const PEOPLE = {
   edward_p: { name: 'Edward Patashnick', initials: 'EP', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
   ruth_robie: { name: 'Ruth Olive \'Rollo\' Reeves', initials: 'RR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'F', notes: 'Nickname Rollo.' },
   andy_r: { name: 'Abbott Reeves', initials: 'AR', rel: 'GREAT UNCLE', branch: 'reeves', gender: 'M', notes: 'Also called Andy, A.B., and A R. Husband of Carmen.' },
-  polly_r_ga: { name: 'Polly', initials: 'P', rel: 'RELATIVE', branch: 'reeves', gender: 'F' },
-  bruce_r: { name: 'Bruce', initials: 'B', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'M', photo: 'photos/bruce_r.jpg', photoSource: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/', links: [{ label: 'Obituary: Bruce Manning Reeves (Central Maine, Sep 24, 2024)', url: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
+  bruce_r: { name: 'Bruce Reeves', initials: 'BR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'M', photo: 'photos/bruce_r.jpg', photoSource: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/', notes: 'Eleanor Reeves\'s brother. Father of Phoebe Reeves.', links: [{ label: 'Obituary: Bruce Manning Reeves (Central Maine, Sep 24, 2024)', url: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
   thomas_boyer: { name: 'Thomas Boyce', initials: 'TB', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
   jane_r: { name: 'June Reeves', initials: 'JR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'F' },
   joseph_r: { name: 'Mr. Joseph', initials: 'J', rel: 'RELATIVE', branch: 'reeves', gender: 'M', notes: 'Surname only. First name unknown. Husband of Martha Reeves.' },
   martha_r: { name: 'Martha Reeves', initials: 'MR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'F' },
-  channing_r: { name: 'Channing Reeves', initials: 'CR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'M', notes: 'ex wife' },
-  carmen_r: { name: 'Carmen', initials: 'C', rel: 'RELATIVE', branch: 'reeves', gender: 'F' },
-  martin_r: { name: 'Martin Reeves', initials: 'MR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'M' },
+  channing_r: { name: 'Channing Reeves', initials: 'CR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'M' },
   ellen_berger: { name: 'Edward Berger', initials: 'EB', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
   david_r: { name: 'David Rachlin', initials: 'DR', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
 
@@ -176,7 +167,6 @@ const PEOPLE = {
   michael_baptista: { name: 'Michael Rachlin', initials: 'MR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
   ellen_reeves: { name: 'Ellen Reeves', initials: 'ER', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
   caroline_r2: { name: 'Caroline Reeves', initials: 'CR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
-  pam_r: { name: 'Pam', initials: 'P', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
   barbara_berger: { name: 'Barbara Berger', initials: 'BB', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
   stephen_berger: { name: 'Stephen Berger', initials: 'SB', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
   jane_pasternak: { name: 'Jane Patashnick', initials: 'JP', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
@@ -194,11 +184,11 @@ const PEOPLE = {
   nell_lauritzen: { name: 'Ruth Lauritzen', initials: 'RL', rel: '2ND COUSIN ONCE REMOVED', branch: 'cohens', gender: 'F', notes: 'Descends from Samuel and Celia Cahners through two generations whose names are unknown.' },
 
   // Cahners descendants
-  norman_c: { name: 'Norman Cahners', initials: 'NC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M', born: 'Jun 5, 1914, Bangor, Maine', died: 'Mar 14, 1986', photo: 'photos/norman_c.jpg', photoSource: 'https://www.findagrave.com/memorial/50225333/norman-lee-cahners', links: [{ label: 'Find a Grave: Norman Lee Cahners', url: 'https://www.findagrave.com/memorial/50225333/norman-lee-cahners' }, { label: 'Norman Cahners (Wikipedia)', url: 'https://en.wikipedia.org/wiki/Norman_Cahners' }, { label: 'Obituary (New York Times, Mar 18, 1986)', url: 'https://www.nytimes.com/1986/03/18/obituaries/norman-l-cahners.html' }, { label: 'Obituary of brother Walter James Cahners (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
+  norman_c: { name: 'Norman Cahners', initials: 'NC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M', born: 'Jun 5, 1914, Bangor, Maine', died: 'Mar 14, 1986', photo: 'photos/norman_c.jpg', photoSource: 'https://archive.org/details/potpourri00unse_39/page/n67/mode/1up', links: [{ label: 'Find a Grave: Norman Lee Cahners', url: 'https://www.findagrave.com/memorial/50225333/norman-lee-cahners' }, { label: 'Norman Cahners (Wikipedia)', url: 'https://en.wikipedia.org/wiki/Norman_Cahners' }, { label: 'Obituary (New York Times, Mar 18, 1986)', url: 'https://www.nytimes.com/1986/03/18/obituaries/norman-l-cahners.html' }, { label: 'Obituary of brother Walter James Cahners (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
   fulton_c: { name: 'Fulton Cahners', initials: 'FC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M', notes: 'died young', born: 'Jan 30, 1917', died: 'Mar 15, 1966', links: [{ label: 'Find a Grave: Fulton Irving Cahners', url: 'https://www.findagrave.com/memorial/49878080/fulton_irving-cahners' }, { label: 'Obituary of brother Walter James Cahners (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
   hazel_c: { name: 'Mr. Harpel', initials: 'H', rel: 'RELATIVE', branch: 'cohens', gender: 'M', notes: 'Surname only. First name unknown. Husband of Charlotte Cahners.' },
   channing_c: { name: 'Charlotte Cahners', initials: 'CC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'F', notes: 'Also Charlotte Cahners Harpel Glass.' },
-  walter_c: { name: 'Walter Cahners', initials: 'WC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M', died: 'Apr 11, 2016 (aged 90)', photo: 'photos/walter_c.jpg', photoSource: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/', links: [{ label: 'Obituary: Walter James Cahners (Brezniak Funeral Directors)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
+  walter_c: { name: 'Walter Cahners', initials: 'WC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M', died: 'Apr 11, 2016 (aged 90)', photo: 'photos/walter_c.jpg', photoSource: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/', photoCredit: 'Photo from the Brezniak Funeral Directors obituary of Walter James Cahners', links: [{ label: 'Obituary: Walter James Cahners (Brezniak Funeral Directors)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
   arthur_w: { name: 'Arthur Winn', initials: 'AW', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M' },
   deidree_w: { name: 'Deidree Winn', initials: 'DW', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'F' },
   danny_w: { name: 'Danny Winn', initials: 'DW', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M' },
@@ -250,8 +240,6 @@ const PEOPLE = {
   shaina_ember: { name: 'Shayna Farkas', initials: 'SF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
   amanda_farkas: { name: 'Amanda Farkas', initials: 'AF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
   andrew_farkas: { name: 'Andrew Farkas', initials: 'AF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'M' },
-  naomi_gw: { name: 'Neomi', initials: 'N', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
-  jonah_gw: { name: 'Jonah', initials: 'J', rel: '2ND COUSIN', branch: 'greenwald', gender: 'M' },
   tali_st: { name: 'Tair Steinmetz', initials: 'TS', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'F' },
   adi_st: { name: 'Adi Steinmetz', initials: 'AS', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'M' },
   matanya_st: { name: 'Matanya Steinmetz', initials: 'MS', rel: 'HALF 2ND COUSIN', branch: 'greenwald' },
@@ -260,33 +248,31 @@ const PEOPLE = {
   // Tolarsky descendants
   holocaust1: { name: 'Holocaust Survivor', initials: 'H', rel: '1ST COUSIN TWICE REMOVED', branch: 'hoffman', gender: 'M' },
   holocaust2: { name: 'Holocaust Survivor 2', initials: 'H', rel: '1ST COUSIN TWICE REMOVED', branch: 'hoffman', gender: 'M' },
-  bernard_d: { name: 'Bernard Diamond', initials: 'BD', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M', notes: 'Son of Jennie and Joseph Diamond on the 1930 census and the Brenner tree. The earlier tree put him under Ira Diamond.', sources: ['1930 United States Federal Census', 'Brenner Web Site', 'Geni World Family Tree'] },
-  edward_diamond: { name: 'Edward Diamond', initials: 'ED', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M' },
-  paul_frincola: { name: 'Paul Frincola', initials: 'PF', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M' },
-  lamont_f: { name: 'Lamont Frincola', initials: 'LF', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M' },
-  yvonne_f: { name: 'Yvonne Frincola', initials: 'YF', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'F' },
+  bernard_d: { name: 'Bernard Diamond', initials: 'BD', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M', notes: 'Son of Jennie and Joseph Diamond. Husband of Charlotte (Altberger) Diamond and father of Felicia and Stephen. The earlier tree put him under a separate Ira Diamond; Ira was Joseph.', sources: ['1930 United States Federal Census', 'Brenner Web Site', 'Geni World Family Tree'] },
+  charlotte_diamond: { name: 'Charlotte (Altberger) Diamond', initials: 'CD', rel: 'RELATIVE', branch: 'tolarsky', gender: 'F', born: '1917', died: '2016, Denver, Colorado', notes: 'Wife of Bernard Diamond and mother of Felicia and Stephen.', links: [{ label: 'Obituary (Feldman Mortuary, 2016)', url: 'https://feldmanmortuary.com/tribute/details/3012/Charlotte-Diamond/obituary.html' }] },
+  edward_diamond: { name: 'Edward Diamond', initials: 'ED', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M', notes: 'Son of Jennie and Joseph Diamond, and Bernard\'s brother. Not the father of Felicia and Stephen.' },
+  lamont_f: { name: 'Lamont Primock', initials: 'LP', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M', notes: 'Son of Becky Tokarsky and Harry Primock. The earlier tree spelled the surname Frincola.' },
+  yvonne_f: { name: 'Yvonne Primock', initials: 'YP', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'F', notes: 'Daughter of Becky Tokarsky and Harry Primock. The earlier tree spelled the surname Frincola.' },
   stanley_t: { name: 'Stanley Glickman', initials: 'SG', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M', notes: 'Son of Minnie and Edward Glickman on the 1930 and 1940 censuses and on Geni. The earlier tree put him under Becky.', sources: ['1930 United States Federal Census', '1940 United States Federal Census', 'Geni World Family Tree'] },
   bernie_f: { name: 'Bernie Frincola', initials: 'BF', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M', notes: 'The earlier tree made him a son of Minnie Tokarsky. MyHeritage has Minnie married to Edward Glickman, with son Stanley. Bernie is no longer linked to her.' },
-  marian_t: { name: 'Marian', initials: 'M', rel: 'RELATIVE', branch: 'tolarsky', gender: 'F', notes: 'The earlier tree made her a daughter of Minnie Tokarsky. That link is removed; MyHeritage does not name her there. Not the same person as Marian Ethel Priver.' },
   jeff_barber: { name: 'Jeff Barter', initials: 'JB', rel: '1ST COUSIN ONCE REMOVED', branch: 'hoffman', gender: 'M', notes: 'Maxine and Gerson\'s son. The unlinked Jeff on the Hoffman branch was the same person.' },
-  felicia_diamond: { name: 'Felicia Diamond', initials: 'FD', rel: '2ND COUSIN ONCE REMOVED', branch: 'tolarsky', gender: 'F' },
-  steve_diamond: { name: 'Steve Diamond', initials: 'SD', rel: '2ND COUSIN ONCE REMOVED', branch: 'tolarsky', gender: 'M' },
+  felicia_diamond: { name: 'Felicia Diamond', initials: 'FD', rel: '2ND COUSIN ONCE REMOVED', branch: 'tolarsky', gender: 'F', notes: 'Daughter of Bernard and Charlotte Diamond. Charlotte\'s 2016 obituary names her Felicia Diamond (Gene Bloom).' },
+  steve_diamond: { name: 'Stephen (Steve) Diamond', initials: 'SD', rel: '2ND COUSIN ONCE REMOVED', branch: 'tolarsky', gender: 'M', died: '1995', notes: 'Son of Bernard and Charlotte Diamond. Temple Emanuel plaque, 1995. No birth date is recorded here.' },
 
   // Bloom/Toursley descendants
   marian_goldman: { name: 'Marian Goldman', initials: 'MG', rel: '1ST COUSIN TWICE REMOVED', branch: 'bloom', gender: 'F' },
   broome_bloom: { name: 'Broome Bloom', initials: 'RB', rel: '1ST COUSIN TWICE REMOVED', branch: 'bloom', gender: 'M' },
-  bill_archibald: { name: 'Bill Archibald', initials: 'BA', rel: 'RELATIVE', branch: 'bloom', gender: 'M' },
+  bill_archibald: { name: 'William (Bill) Archenhold', initials: 'WA', rel: 'RELATIVE', branch: 'bloom', gender: 'M', died: '2003', notes: 'Husband of Bernita (Bloom) Archenhold. The earlier tree read his surname as Archibald.', links: [{ label: 'Obituary (Feldman Mortuary, 2003)', url: 'https://feldmanmortuary.com/tribute/details/1808/William-Archenhold/obituary.html' }] },
   bernita_bloom: { name: 'Bernita (Bloom) Archenhold', initials: 'BA', rel: '1ST COUSIN TWICE REMOVED', branch: 'bloom', gender: 'F', notes: 'Will Bloom\'s 1960 obituary names his daughter Bernita Archenhold.', sources: ['United States Obituary Index from OldNews.com'] },
   eve_bloom: { name: 'Eve Bloom', initials: 'EB', rel: '1ST COUSIN TWICE REMOVED', branch: 'bloom', gender: 'F', notes: 'The same obituary, which is cut off, also names a daughter Evelyn. She may be Eve. Marian Goldman and Broome Bloom are not in the visible part of that obituary and stay from the earlier tree.' },
   esta_bloom: { name: 'Esta Bloom', initials: 'EB', rel: '1ST COUSIN TWICE REMOVED', branch: 'bloom', gender: 'F' },
-  nathan_gard: { name: 'Nathan Gardenschwartz (Dempsey)', initials: 'NG', rel: 'RELATIVE', branch: 'bloom', gender: 'M' },
-  marsha_b: { name: 'Marsha', initials: 'M', rel: 'RELATIVE', branch: 'bloom', gender: 'F' },
-  lee_gard: { name: 'Lee Gardenschwartz', initials: 'LG', rel: '2ND COUSIN ONCE REMOVED', branch: 'bloom', gender: 'M' },
-  beth_gard: { name: 'Beth Gardenschwartz', initials: 'BG', rel: '2ND COUSIN ONCE REMOVED', branch: 'bloom', gender: 'F' },
-  mary_gard: { name: 'Mary Gardenschwartz', initials: 'MG', rel: '2ND COUSIN ONCE REMOVED', branch: 'bloom', gender: 'F' },
-  jill_gard: { name: 'Jill Gardenschwartz', initials: 'JG', rel: '2ND COUSIN ONCE REMOVED', branch: 'bloom', gender: 'F' },
-  ian_gard: { name: 'Ian Gardenschwartz', initials: 'IG', rel: '2ND COUSIN ONCE REMOVED', branch: 'bloom', gender: 'M' },
-  wesley_gard: { name: 'Wesley Gardenschwartz', initials: 'WG', rel: '2ND COUSIN ONCE REMOVED', branch: 'bloom', gender: 'M' },
+  lee_gard: { name: 'Lee Gardenswartz', initials: 'LG', rel: '2ND COUSIN ONCE REMOVED', branch: 'bloom', gender: 'M', notes: 'Child of Rosyne and Nathan Gardenswartz. A 1956 notice names Leah Ellen, daughter of Mr. and Mrs. Nathan Gardenswartz, so Lee may be female. No birth date is recorded here.' },
+  beth_gard: { name: 'Beth (Gardenswartz) Ojena', initials: 'BO', rel: '2ND COUSIN ONCE REMOVED', branch: 'bloom', gender: 'F', notes: 'Daughter of Rosyne and Nathan Gardenswartz. A 1958 notice names Beth Zandra. No birth date is recorded here.' },
+  mary_gard: { name: 'Mark Gardenswartz', initials: 'MG', rel: '2ND COUSIN ONCE REMOVED', branch: 'bloom', gender: 'M', notes: 'Son of Rosyne and Nathan Gardenswartz. The earlier tree misread his name as Mary. No birth date is recorded here.' },
+  jill_gard: { name: 'Jill (Gardenswartz) Ebstein', initials: 'JE', rel: '2ND COUSIN ONCE REMOVED', branch: 'bloom', gender: 'F', notes: 'Daughter of Rosyne and Nathan Gardenswartz. No birth date is recorded here.' },
+  ian_gard: { name: 'Ian Gardenswartz', initials: 'IG', rel: '2ND COUSIN ONCE REMOVED', branch: 'bloom', gender: 'M', notes: 'Son of Rosyne and Nathan Gardenswartz. No birth date is recorded here.' },
+  wesley_gard: { name: 'Rabbi Wes Gardenswartz', initials: 'WG', rel: '2ND COUSIN ONCE REMOVED', branch: 'bloom', gender: 'M', notes: 'Son of Rosyne and Nathan Gardenswartz. No birth date is recorded here.' },
+  marsha_b: { name: 'Marsha (Benjamin) Gardenswartz', initials: 'MG', rel: 'RELATIVE', branch: 'bloom', gender: 'F', born: 'Dec 12, 1953, Cleveland, Ohio', died: 'June 20, 2008, Denver, Colorado', notes: 'Married Ian Gardenswartz on Nov. 24, 1977. Mother-in-law Rosyne Gardenswartz.', links: [{ label: 'Obituary (Intermountain Jewish News, 2008)', url: 'https://www.ijn.com/marsha-gardenswartz/' }] },
 
   // Hoffman extended
   maxine_h: { name: 'Maxine Hoffman', initials: 'MH', rel: 'GREAT AUNT/UNCLE', branch: 'hoffman', gender: 'F', notes: 'MyHeritage matches and Murray\'s obituary call her Maxine Barter. The family-site profile for Rose names only Murray; FamilySearch and the Brenner tree name Maxine as Rose\'s child.', sources: ['FamilySearch Family Tree', 'Brenner Web Site', 'United States Obituary Index from Online Sources'], links: [{ label: 'Obituary of husband Gerson Barter (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html' }, { label: 'Obituary of husband Gerson Barter (IJN)', url: 'https://www.ijn.com/gerson-barter/' }, { label: 'Obituary of brother Murray Hoffman (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }] },
@@ -315,18 +301,18 @@ const PEOPLE = {
   rashke_tok: { name: 'Rashke Tokarski', initials: 'RT', rel: '1ST COUSIN 3 TIMES REMOVED', branch: 'tolarsky', gender: 'F', born: 'Circa 1900, Lomza, Poland', died: 'Circa 1905, Lomza, Poland', sources: ['MyHeritage family site'] },
 
   jennie_diamond: { name: 'Jennie (Tokarsky) Diamond', initials: 'JD', rel: '2ND GREAT AUNT', branch: 'tolarsky', gender: 'F', born: '1889, New York, New York', died: '1949, Denver, Colorado', notes: 'Death year 1949 is from the Brenner tree. The family site says she died in Denver and does not give the year.', sources: ['MyHeritage family site', 'Brenner Web Site'] },
-  joseph_diamond: { name: 'Joseph H. Diamond', initials: 'JD', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M', born: '1886, Pennsylvania', sources: ['MyHeritage family site'] },
+  joseph_diamond: { name: 'Joseph H. Diamond', initials: 'JD', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M', born: '1886, Pennsylvania', notes: 'Husband of Jennie Tokarsky and father of Bernard and Edward. The earlier tree\'s Ira Diamond was this same person.', sources: ['MyHeritage family site'] },
   harry_primock: { name: 'Harry Howard Primock', initials: 'HP', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M', born: 'Dec 6, 1881', died: 'Oct 20, 1932, Phoenix, Arizona', sources: ['MyHeritage family site'] },
   paul_primock: { name: 'Paul H. Primock', initials: 'PP', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M', notes: 'Named as a son of Harry and Rebecca on the 1930 census. An Arizona certificate for a son of Harry gives 1913–1963 and does not print the first name, so that death is not attached here.', sources: ['1930 United States Federal Census'] },
   marian_priver: { name: 'Marian Ethel (Primock) Priver', initials: 'MP', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'F', notes: 'Daughter of Rebecca and Harry. Geni, FamilySearch, and the Brenner tree name her. No birth year is in the extract; her parents were born in 1881 and 1890.', sources: ['Geni World Family Tree', 'FamilySearch Family Tree', 'Brenner Web Site'] },
 
-  rosyne_g: { name: 'Rosyne Miriam (Bloom) Gardenswartz', initials: 'RG', rel: '1ST COUSIN TWICE REMOVED', branch: 'bloom', gender: 'F', born: 'Oct 1, 1924, Colorado', died: 'Oct 3, 2016, Denver, Colorado', notes: 'Daughter of Shirley and William Bloom. The family-site scrape left her father unnamed; the 1960 obituary and the 1942 marriage notice name him.', sources: ['MyHeritage family site', 'United States Obituary Index from OldNews.com'] },
-  nathan_gardenswartz: { name: 'Nathan W. Gardenswartz', initials: 'NG', rel: 'RELATIVE', branch: 'bloom', gender: 'M', born: 'Aug 13, 1915', died: 'Dec 14, 1981', sources: ['MyHeritage family site'] },
+  rosyne_g: { name: 'Rosyne Miriam (Bloom) Gardenswartz', initials: 'RG', rel: '1ST COUSIN TWICE REMOVED', branch: 'bloom', gender: 'F', born: 'Oct 1, 1924, Colorado', died: 'Oct 3, 2016, Denver, Colorado', notes: 'Daughter of Shirley and William Bloom. Married Nathan "Dempsey" Gardenswartz on March 15, 1941. The surname is Gardenswartz.', sources: ['MyHeritage family site', 'United States Obituary Index from OldNews.com'], links: [{ label: 'Obituary (Intermountain Jewish News, 2016)', url: 'https://www.ijn.com/rosyne-gardenswartz-obit/' }] },
+  nathan_gardenswartz: { name: 'Nathan W. "Dempsey" Gardenswartz', initials: 'NG', rel: 'RELATIVE', branch: 'bloom', gender: 'M', born: 'Aug 13, 1915', died: 'Dec 14, 1981', notes: 'Nickname Dempsey. Husband of Rosyne Bloom. The earlier duplicate "Nathan Gardenschwartz (Dempsey)" was this person.', sources: ['MyHeritage family site'] },
   sam_gardenswartz: { name: 'Sam B. Gardenswartz', initials: 'SG', rel: 'RELATIVE', branch: 'bloom', gender: 'M', born: 'Sep 15, 1888, Russia', died: 'Feb 22, 1962', sources: ['MyHeritage family site'] },
   sarah_leba: { name: 'Sarah Leba (Rosenberg) Gardenswartz', initials: 'SG', rel: 'RELATIVE', branch: 'bloom', gender: 'F', born: 'July 10, 1891, Russia', died: 'June 15, 1984', notes: 'Maiden name Rosenberg is on Geni and FamilySearch.', sources: ['MyHeritage family site', 'Geni World Family Tree', 'FamilySearch Family Tree'] },
 
-  // Murray's partner and her family. Delia Kal is deceased.
-  unknown_creamer: { name: 'Unknown Creamer', initials: 'UC', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', notes: 'Murray Hoffman\'s partner, and also the wife of Frederick Melvin Kal. Mother of Delia Kal. The family site has no birth date. Her brother George was born in 1925. She is not recorded as Eric Hoffman\'s mother.', sources: ['MyHeritage family site'] },
+  // Kal and Creamer family. Delia Kal is deceased. Not connected to Murray.
+  unknown_creamer: { name: 'Unknown Creamer', initials: 'UC', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', notes: 'Wife of Frederick Melvin Kal and mother of Delia Kal. Daughter of Nathan Creamer and Ann Ginsberg. The family site has no birth date. Her brother George was born in 1925.', sources: ['MyHeritage family site'] },
   nathan_creamer: { name: 'Nathan Creamer', initials: 'NC', rel: 'RELATIVE', branch: 'hoffman', gender: 'M', born: 'May 12, 1899, New York', died: 'May 1987, Denver, Colorado', notes: 'Buried Fairmont, Denver. Draft cards disagree on a middle name (Harris or Harry), so none is used.', sources: ['MyHeritage family site'] },
   ann_ginsberg: { name: 'Ann (Ginsberg) Creamer', initials: 'AC', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', born: 'Apr 12, 1900, Colorado', died: 'June 1981, Denver, Colorado', notes: 'Buried Fairmont Mausoleum, Denver. The family site repeats the surname Ginsberg.', sources: ['MyHeritage family site'] },
   george_creamer: { name: 'George Louis Creamer', initials: 'GC', rel: 'RELATIVE', branch: 'hoffman', gender: 'M', born: '1925, Denver', died: '1973', sources: ['MyHeritage family site', 'Hoffman Web Site'] },
@@ -344,13 +330,12 @@ const COUPLES = [
   ['stacey_gw', null, ['ruthie_gg', 'henry_gg']],
   ['joshua_gw', null, ['amelia_gw', 'lila_gw']],
   ['scott_gw', 'julie_gw', ['brandon_gw', 'carlyn_gw', 'isabella_gw']],
-  ['hugh_h', 'hugh_p1', ['emma_h', 'greta_h']], // [S3]
-  ['hugh_h', 'hugh_p2', ['isabella_h']], // [S3] Isabella's mother is Hugh's other partner
+  ['hugh_h', null, ['emma_h', 'greta_h', 'isabella_h']], // [S3]
   ['eric_h', null, ['elana_h']], // [S3]
   // Gen 2
   ['gerald', 'gerrie', ['stacey_gw', 'joshua_gw', 'scott_gw', 'bradley']],
   ['murray', 'eleanor', ['mother', 'hugh_h']], // [S3]
-  ['murray', 'eric_mother', ['eric_h']], // [S3] Eric's mother is Murray's unnamed second partner
+  ['murray', null, ['eric_h']], // [S3] Eric's mother is not named. He hangs from Murray only.
   // Gen 3
   ['frank_gw', 'leah_w', ['suzanne_gw', 'gerald']], // [S5]
   ['frank_gw', 'bertha_ketay', ['baruch_gw2']], // [S5] Baruch's mother is Bertha Ketay, not Leah (half great-uncle)
@@ -396,20 +381,20 @@ const COUPLES = [
   ['suzanne_gw', 'bruce_farkas', ['david_farkas', 'alan_farkas', 'debbie_farkas']],
   ['david_farkas', 'mary_squires', ['jacob_farkas', 'shaina_ember']],
   ['alan_farkas', 'aimee_weitz', ['amanda_farkas', 'andrew_farkas']],
-  ['debbie_farkas', 'mona_mcdonald', ['naomi_gw', 'jonah_gw']],
+  ['debbie_farkas', 'mona_mcdonald', []],
 
   // Kapstein [S2]
   ['harold_k', null, ['joan_kapstein']],
 
   // Reeves (Charles & Minnie's grandchildren) [S6][S1]
   ['norma_r', 'david_r', ['susan_baptista', 'michael_baptista']],
-  ['william_r', 'ann_r', ['ellen_reeves', 'caroline_r2', 'pam_r']],
+  ['william_r', 'ann_r', ['ellen_reeves', 'caroline_r2']],
   ['doris_r', 'ellen_berger', ['barbara_berger', 'stephen_berger']],
   ['ruth_robie', 'edward_p', ['jane_pasternak', 'kent_pasternak', 'scott_pasternak']],
-  ['bruce_r', 'polly_r_ga', ['polly_reeves', 'charlie_reeves']],
+  ['bruce_r', null, ['polly_reeves', 'charlie_reeves']],
   ['jane_r', 'thomas_boyer', ['kenneth_boyer']],
   ['martha_r', 'joseph_r', ['robert_reeves', 'michael_reeves']],
-  ['andy_r', 'carmen_r', ['alex_reeves', 'catherine_reeves', 'john_reeves', 'e_reeves']],
+  ['andy_r', null, ['alex_reeves', 'catherine_reeves', 'john_reeves', 'e_reeves']],
 
   // Cahners descendants [S1][S3]
   ['james_c', 'kitty_c', ['norman_c', 'fulton_c', 'channing_c', 'walter_c']],
@@ -417,16 +402,14 @@ const COUPLES = [
   ['bertha_c', 'winn_c', ['arthur_w', 'deidree_w', 'danny_w']],
 
   // Tolarsky descendants (not in the screenshots; unchanged)
-  ['ira_diamond', null, ['edward_diamond']],
-  ['harry_frincola', null, ['paul_frincola', 'lamont_f', 'yvonne_f']],
-  ['jennie_diamond', 'joseph_diamond', ['bernard_d']],
-  ['becky_t', 'harry_primock', ['paul_primock', 'marian_priver']],
+  ['jennie_diamond', 'joseph_diamond', ['bernard_d', 'edward_diamond']],
+  ['bernard_d', 'charlotte_diamond', ['felicia_diamond', 'steve_diamond']],
+  ['becky_t', 'harry_primock', ['paul_primock', 'marian_priver', 'lamont_f', 'yvonne_f']],
   ['minnie_t', 'ed_glickman', ['stanley_t']],
-  ['edward_diamond', null, ['felicia_diamond', 'steve_diamond']],
 
-  // Bloom descendants (not in the screenshots; unchanged)
-  ['nathan_gard', null, ['lee_gard', 'beth_gard', 'mary_gard', 'jill_gard']],
-  ['bill_archibald', 'marsha_b', ['ian_gard', 'wesley_gard']],
+  // Bloom descendants. Broome Bloom is left as-is. Bernie Frincola stays unlinked.
+  ['bernita_bloom', 'bill_archibald', []],
+  ['ian_gard', 'marsha_b', []],
 
   // Hoffman extended [S3]
   ['unknown_brother2', null, ['holocaust1', 'holocaust2']],
@@ -437,14 +420,232 @@ const COUPLES = [
   ['szmul_tok', 'frieda_tok', ['eliz_melnick', 'gittel_book', 'rose_reback', 'ida_richmond', 'charlie_tucker', 'sarah_grossman', 'ralph_tucker', 'rashke_tok']],
 
   // Shirley and Will's daughter, and her husband's parents
-  ['rosyne_g', 'nathan_gardenswartz', []],
+  ['rosyne_g', 'nathan_gardenswartz', ['lee_gard', 'beth_gard', 'mary_gard', 'ian_gard', 'jill_gard', 'wesley_gard']],
   ['sam_gardenswartz', 'sarah_leba', ['nathan_gardenswartz']],
 
-  // Unknown Creamer is a separate partner from Eric's mother.
-  ['murray', 'unknown_creamer', []],
   ['nathan_creamer', 'ann_ginsberg', ['unknown_creamer', 'george_creamer']],
   ['frederick_kal', 'unknown_creamer', ['delia_kal']],
   ['delia_cohen', null, ['frederick_kal']],
 ];
 
-if (typeof module !== 'undefined') module.exports = { PEOPLE, COUPLES };
+
+const CLIPPINGS = [
+  {
+    "person_id": "benjamin_t",
+    "name": "Benjamin Tokarsky",
+    "publication": "The Denver Jewish News",
+    "date": "1921-05-04",
+    "text_excerpt": "Mr. and Mrs. Benjamin Tokarsky announce the engagement of their daughter, Shirley, to Mr. William Bloom. No date has been set for the wedding.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1921-05-04/ed-1/"
+  },
+  {
+    "person_id": "shirley_t",
+    "name": "Shirley (Sarah) Irene Bloom",
+    "publication": "The Denver Jewish News",
+    "date": "1921-05-04",
+    "text_excerpt": "Mr. and Mrs. Benjamin Tokarsky announce the engagement of their daughter, Shirley, to Mr. William Bloom. No date has been set for the wedding.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1921-05-04/ed-1/"
+  },
+  {
+    "person_id": "will_bloom",
+    "name": "William (Will) Bloom",
+    "publication": "The Denver Jewish News",
+    "date": "1921-05-04",
+    "text_excerpt": "Mr. and Mrs. Benjamin Tokarsky announce the engagement of their daughter, Shirley, to Mr. William Bloom. No date has been set for the wedding.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1921-05-04/ed-1/"
+  },
+  {
+    "person_id": "benjamin_t",
+    "name": "Benjamin Tokarsky",
+    "publication": "The Denver Jewish News",
+    "date": "1922-02-15",
+    "text_excerpt": "Mr. and Mrs. Benjamin Tokarsky announce the marriage of their daughter, Shirley, to Mr. Wm. Bloom.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1922-02-15/ed-1/"
+  },
+  {
+    "person_id": "shirley_t",
+    "name": "Shirley (Sarah) Irene Bloom",
+    "publication": "The Denver Jewish News",
+    "date": "1922-02-15",
+    "text_excerpt": "Mr. and Mrs. Benjamin Tokarsky announce the marriage of their daughter, Shirley, to Mr. Wm. Bloom.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1922-02-15/ed-1/"
+  },
+  {
+    "person_id": "minnie_t",
+    "name": "Minnie (Tokarsky) Glickman",
+    "publication": "The Denver Jewish News",
+    "date": "1922-02-15",
+    "text_excerpt": "Mr. and Mrs. Edward Glickman of Richmond Hill, Long Island, announce the birth of a baby daughter, February 3. Mrs. Glickman will be remembered as Miss Minnie Tokarsky of this city.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1922-02-15/ed-1/"
+  },
+  {
+    "person_id": "ed_glickman",
+    "name": "Edward Glickman",
+    "publication": "The Denver Jewish News",
+    "date": "1922-02-15",
+    "text_excerpt": "Mr. and Mrs. Edward Glickman of Richmond Hill, Long Island, announce the birth of a baby daughter, February 3. Mrs. Glickman will be remembered as Miss Minnie Tokarsky of this city.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1922-02-15/ed-1/"
+  },
+  {
+    "person_id": "benjamin_t",
+    "name": "Benjamin Tokarsky",
+    "publication": "Intermountain Jewish News",
+    "date": "1926-04-15",
+    "text_excerpt": "Mr. Benjamin Tokarsky is recovering nicely from a recent [illness].",
+    "image_file": null,
+    "source_url": null
+  },
+  {
+    "person_id": "benjamin_t",
+    "name": "Benjamin Tokarsky",
+    "publication": "Intermountain Jewish News",
+    "date": "1926-05-20",
+    "text_excerpt": "Mr. Benjamin Tokarsky who has been ill at Beth Israel Hospital...",
+    "image_file": null,
+    "source_url": null
+  },
+  {
+    "person_id": "esther_s",
+    "name": "Esther (Silverman) Tokarsky",
+    "publication": "Intermountain Jewish News",
+    "date": "1940-04-19",
+    "text_excerpt": "Mrs. Esther Tokarsky, for nearly forty years a resident of Denver, died Saturday at the age of 74.",
+    "image_file": null,
+    "source_url": null
+  },
+  {
+    "person_id": "esther_s",
+    "name": "Esther (Silverman) Tokarsky",
+    "publication": "Intermountain Jewish News",
+    "date": "1940-05-10",
+    "text_excerpt": "NOTICE OF ADJUSTMENT DAY No. 65118, Estate of Esther Tokarsky, deceased. All persons having claims...",
+    "image_file": null,
+    "source_url": null
+  },
+  {
+    "person_id": "esther_s",
+    "name": "Esther (Silverman) Tokarsky",
+    "publication": "Intermountain Jewish News",
+    "date": "1940-10-04",
+    "text_excerpt": "APRIL 19 Deaths: Mrs. Esther Tokarsky, 74; Mrs. Rose Lamont, 71; Mrs. Rebecca [Platt], 71.",
+    "image_file": null,
+    "source_url": null
+  },
+  {
+    "person_id": "shirley_t",
+    "name": "Shirley (Sarah) Irene Bloom",
+    "publication": "The Denver Jewish News",
+    "date": "1919-01-02",
+    "text_excerpt": "Social News: Miss Shirley Tokarsky was hostess to the O.B.I. Girls...",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1919-01-02/ed-1/"
+  },
+  {
+    "person_id": "shirley_t",
+    "name": "Shirley (Sarah) Irene Bloom",
+    "publication": "The Denver Jewish News",
+    "date": "1919-09-24",
+    "text_excerpt": "The regular meeting of the O.B.I. girls was held at the home of Miss Shirley Tokarsky, Sunday afternoon. Plans for the...",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1919-09-24/ed-1/"
+  },
+  {
+    "person_id": "shirley_t",
+    "name": "Shirley (Sarah) Irene Bloom",
+    "publication": "The Denver Jewish News",
+    "date": "1919-11-05",
+    "text_excerpt": "Those who participated [in the entertainment] were: the Misses Hattie Wolf, Eugenia Sobering, Shirley Tokarsky, Julia Lang, Sara Kruwitz...",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1919-11-05/ed-1/"
+  },
+  {
+    "person_id": "shirley_t",
+    "name": "Shirley (Sarah) Irene Bloom",
+    "publication": "The Denver Jewish News",
+    "date": "1920-02-18",
+    "text_excerpt": "Miss Ernestine Alexander, president; Miss Fannie Goralnick, vice president; Miss Shirley Tokarsky, secretary...",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1920-02-18/ed-1/"
+  },
+  {
+    "person_id": "shirley_t",
+    "name": "Shirley (Sarah) Irene Bloom",
+    "publication": "The Denver Jewish News",
+    "date": "1920-01-07",
+    "text_excerpt": "...Fay Feurstein, Lena Rifkin, Anna Rifkin, Fanny Goralnick, Anna Geller, Ernestine Alexander, Shirley Tokarsky, Ethel Tonowsky...",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1920-01-07/ed-1/"
+  },
+  {
+    "person_id": "rosyne_g",
+    "name": "Rosyne Miriam (Bloom) Gardenswartz",
+    "publication": "Intermountain Jewish News",
+    "date": "1960-06-24",
+    "text_excerpt": "[From the William Bloom obituary:] He [was] the husband of Shirley Bloom; father of Rosyne Gardenswartz, Bernita Archenhold and Esta Bloom, Denver; Evelyn...",
+    "image_file": null,
+    "source_url": null
+  },
+  {
+    "person_id": "will_bloom",
+    "name": "William (Will) Bloom",
+    "publication": "Intermountain Jewish News",
+    "date": "1960-06-24",
+    "text_excerpt": "[William Bloom obituary notice:] husband of Shirley Bloom; father of Rosyne Gardenswartz, Bernita Archenhold and Esta Bloom, Denver; Evelyn...",
+    "image_file": null,
+    "source_url": null
+  },
+  {
+    "person_id": "nathan_gardenswartz",
+    "name": "Nathan W. Gardenswartz",
+    "publication": "Intermountain Jewish News",
+    "date": "1958-02-21",
+    "text_excerpt": "...Beth Zandra Gardenswartz, daughter of Mr. and Mrs. Nathan W. Gardenswartz; Carol Jean Pomeranz, daughter of...",
+    "image_file": null,
+    "source_url": null
+  },
+  {
+    "person_id": "murray",
+    "name": "Murray Stanley Hoffman",
+    "publication": "Intermountain Jewish News",
+    "date": "2018-03-29",
+    "text_excerpt": "Dr. Murray S. Hoffman, a longtime Denver cardiologist and former chief of cardiology at National Jewish Hospital, passed away peacefully on March 23, 2018, in Denver. He was born April 15, 1924, in Denver, earned his M.D. from the University of Colorado School of Medicine in 1947 (first in his class), trained at the Mayo Clinic, and later served as a professor of medicine and cardiology at CU. He is survived by his wife Eleanor Hoffman; children Rachel Hoffman (Brad) Greenwald of Denver, Dr. Eric (Jennifer) Hoffman, and Hugh (Diana) Hoffman; and grandchildren including Max, Grace and Oliver.",
+    "image_file": null,
+    "source_url": "https://www.ijn.com/dr-murray-hoffman/"
+  },
+  {
+    "person_id": "kitty_c",
+    "name": "Kitty Cahners",
+    "publication": "Bangor newspaper (clipping in the Congregation Beth Israel / Documenting Maine Jewry collection), headlined 'Sarah Epstein Dies In Bangor'",
+    "date": "1959-02-17",
+    "text_excerpt": "Sarah Epstein Dies In Bangor. Mrs. Sarah Epstein, 88, widow of Herman Epstein, died Tuesday at the home of her son, Attorney Myer W. Epstein, 41 Fountain street, in Bangor. Mrs. Epstein had been a resident of this city for many years. Surviving, besides her son, are three daughters, Mrs. Samuel Kurson of Chestnut Hill, Mass., Mrs. James A. Cahners of Bangor and Mrs. Harry M. Feinberg of Chestnut Hill, Mass.; several grandchildren and great-grandchildren. Funeral services will be held at the Jewish chapel on Center street this afternoon at 3 o'clock. Memorial week will be observed at the home of Mr. and Mrs. James A. Cahners, 58 Broadway.",
+    "image_file": "clippings/epstein-cahners-bangor-obituaries.jpg",
+    "source_url": "https://web.archive.org/web/20190823091419/https://mainejews.org/photo.php?photoid=12476"
+  },
+  {
+    "person_id": "james_c",
+    "name": "James Cahners",
+    "publication": "Bangor newspaper (same Congregation Beth Israel paste-up), headlined 'Former City Council Head Dead At 70'",
+    "date": "1960-12-04",
+    "text_excerpt": "Former City Council Head Dead At 70. Myer W. Epstein, 70, Bangor attorney and chairman of the Bangor City Council in 1917 and 1918, died at his 41 Fountain Street residence Sunday afternoon following a long illness. Born in Bangor, November 23, 1890, he was the son of Hyman and Sarah Epstein. Surviving are his wife, Isabelle H. (Charak) Epstein of Bangor; two daughters; three sisters, Marion Kurson of Chestnut Hill, Mass., Catherine L. Cahners of Bangor and Anna P. Finberg of Chestnut Hill, Mass.; and three grandchildren. Services will be at the United Hebrew Chapel, Center Street, Bangor, Tuesday morning at 11 o'clock.",
+    "image_file": "clippings/epstein-cahners-bangor-obituaries.jpg",
+    "source_url": "https://web.archive.org/web/20190823091419/https://mainejews.org/photo.php?photoid=12476"
+  },
+  {
+    "person_id": "george_barber",
+    "name": "Gerson Barter",
+    "publication": "Intermountain Jewish News",
+    "date": "2012-04-12",
+    "text_excerpt": "Gerson Barter, 93, passed away March 26, 2012, in Denver. He was born Nov. 19, 1918, in Denver, to Sam and Mary Barter. He served in the U.S. Army as a dental technician in World War II, married Maxine Hoffman on January 23, 1945 (she died in September 1971), and with his father established Barter Machinery and Supply Co. He is survived by his sons Dr. Bruce, Dr. Mark and Dr. Jeff Barter, and was brother-in-law of Dr. Murray (Eleanor) Hoffman.",
+    "image_file": null,
+    "source_url": "https://www.ijn.com/gerson-barter/"
+  }
+];
+
+if (typeof module !== 'undefined') module.exports = { PEOPLE, COUPLES, CLIPPINGS };

@@ -8,13 +8,12 @@
     edward_k: ['charles_r', 0], daniel_k: ['charles_r', 0], evelyn_k: ['charles_r', 0],
     milton_k: ['charles_r', 0], irving_k: ['charles_r', 0], sidney_k: ['charles_r', 0],
     dorothy_k: ['charles_r', 0], stevens_k: ['charles_r', 0],
-    ira_diamond: ['gussie_t', 0], harry_frincola: ['becky_t', 0],
-    bernie_f: ['minnie_t', -1], marian_t: ['minnie_t', -1],
-    milton_c: ['lee_c', 0], max_kapstein: ['fanny_e', 0],
+    bernie_f: ['minnie_t', -1],
+    max_kapstein: ['fanny_e', 0],
     pinchas_f: ['keila_f', 1], chaim_furer: ['keila_f', 1], chaim_tish: ['keila_f', 1],
-    edward_p: ['doris_r', 0], thomas_boyer: ['polly_r_ga', 0],
-    jane_r: ['bruce_r', 0], joseph_r: ['bruce_r', 0], martin_r: ['andy_r', 0], ellen_berger: ['doris_r', 0],
-    mary_squires: ['david_farkas', 0], bill_archibald: ['esta_bloom', 0], nathan_gard: ['marian_goldman', 0],
+    edward_p: ['doris_r', 0], thomas_boyer: ['jane_r', 0],
+    jane_r: ['bruce_r', 0], joseph_r: ['bruce_r', 0], ellen_berger: ['doris_r', 0],
+    mary_squires: ['david_farkas', 0],
   };
   const BRANCH_ORDER = ['greenwald', 'weinhaus', 'gerald', 'center', 'gerstein', 'kapstein', 'eisenberg', 'hoffman', 'tolarsky', 'bloom', 'reeves', 'cohens'];
 
@@ -77,76 +76,184 @@
   function layout(PEOPLE, COUPLES, opts = {}) {
     const SLOT = opts.slot || 150, ROW = opts.row || 230, GAP = opts.gap || 30;
     const G = buildGraph(PEOPLE, COUPLES);
-    const gen = generations(G, opts.root || 'max');
-    const rows = {};
-    G.ids.forEach(id => { (rows[gen[id]] = rows[gen[id]] || []).push(id); });
-    const genKeys = Object.keys(rows).map(Number).sort((a, b) => b - a); // oldest first
-    // units: a person plus partners in the same row, kept side by side
-    const unitOf = {}, unitsByRow = {};
-    genKeys.forEach(g => {
-      const seen = new Set(); unitsByRow[g] = [];
-      rows[g].forEach(id => {
-        if (seen.has(id)) return;
-        const u = []; const st = [id];
-        while (st.length) { const x = st.pop(); if (seen.has(x)) continue; seen.add(x); u.push(x); G.spouses[x].forEach(s => { if (gen[s] === g && !seen.has(s)) st.push(s); }); }
-        // order inside a unit: person with parents in tree stays nearer the middle; keep data order otherwise
-        u.sort((a, b) => G.ids.indexOf(a) - G.ids.indexOf(b));
-        const unit = { ids: u, x: 0 }; u.forEach(m => unitOf[m] = unit); unitsByRow[g].push(unit);
-      });
-    });
-    const x = {};
-    const branchRank = id => { const r = BRANCH_ORDER.indexOf(PEOPLE[id].branch); return r < 0 ? 99 : r; };
-    const setUnitX = (unit, cx) => { unit.x = cx; const w = unit.ids.length * SLOT; unit.ids.forEach((m, i) => x[m] = cx - w / 2 + SLOT / 2 + i * SLOT); };
-    const place = (g, desiredFn) => {
-      const units = unitsByRow[g];
-      units.forEach(u => { u.want = desiredFn(u); });
-      units.sort((p, q) => (p.want - q.want) || (p.ids[0] < q.ids[0] ? -1 : 1));
-      const xs = packBlocks(units.map(u => u.want), units.map(u => u.ids.length * SLOT), GAP);
-      units.forEach((u, i) => setUnitX(u, xs[i]));
-      // put the partner who has parents on the side closer to them
-      units.forEach(u => {
-        if (u.ids.length !== 2) return;
-        const pc = m => { const ps = G.parents[m].filter(p => x[p] !== undefined); return ps.length ? avg(ps.map(p => x[p])) : null; };
-        const [a, b] = u.ids; const pa = pc(a), pb = pc(b);
-        const swap = (pa !== null && pa > u.x && (pb === null || pb < pa)) || (pa === null && pb !== null && pb < u.x);
-        if (swap) { u.ids.reverse(); setUnitX(u, u.x); }
-      });
+    const focus = opts.root || 'max';
+    const gen = generations(G, focus);
+    const index = new Map(G.ids.map((id, i) => [id, i]));
+    const parentsOfFocus = G.parents[focus] || [];
+    const dad = parentsOfFocus.find(p => PEOPLE[p] && PEOPLE[p].gender === 'M') || parentsOfFocus[0] || null;
+    const mom = parentsOfFocus.find(p => p !== dad) || null;
+    const ancestorsOf = id => {
+      const s = new Set();
+      const walk = x => { if (!x || s.has(x)) return; s.add(x); (G.parents[x] || []).forEach(walk); };
+      walk(id); return s;
     };
-    const avg = a => a.reduce((s, v) => s + v, 0) / a.length;
-    // initial top-down pass
-    genKeys.forEach((g, gi) => {
-      const idxInRow = new Map(rows[g].map((id, i) => [id, i]));
-      place(g, u => {
-        const ps = u.ids.flatMap(m => G.parents[m]).filter(p => x[p] !== undefined);
-        if (ps.length) return avg(ps.map(p => x[p]));
-        const anc = u.ids.map(m => LOOSE_ANCHORS[m]).find(Boolean);
-        if (anc && x[anc[0]] !== undefined) return x[anc[0]] + 1;
-        return branchRank(u.ids[0]) * 2000 + idxInRow.get(u.ids[0]) * SLOT;
+    const patAnc = dad ? ancestorsOf(dad) : new Set();
+    const matAnc = mom ? ancestorsOf(mom) : new Set();
+
+    const birthFam = {};
+    G.families.forEach(f => (f.kids || []).forEach(k => { if (!birthFam[k]) birthFam[k] = f; }));
+    const couplePrimary = (a, b) => {
+      if (!b) return a;
+      if (a === dad || b === dad) return dad;
+      const aP = (G.parents[a] || []).length, bP = (G.parents[b] || []).length;
+      if (aP && !bP) return a;
+      if (bP && !aP) return b;
+      if (patAnc.has(a) && !patAnc.has(b)) return a;
+      if (patAnc.has(b) && !patAnc.has(a)) return b;
+      return index.get(a) <= index.get(b) ? a : b;
+    };
+    const birthPrimary = id => {
+      const f = birthFam[id];
+      if (!f) return null;
+      return couplePrimary(f.a, f.b);
+    };
+
+    // One node per primary person. Spouses sit beside them. Children keep data.js order.
+    const isSecondaryOnly = id => {
+      const fams = G.families.filter(f => f.a === id || f.b === id);
+      if (!fams.length) return false;
+      return fams.every(f => f.b && couplePrimary(f.a, f.b) !== id);
+    };
+    const nodeOf = {};
+    const makeNode = id => {
+      if (nodeOf[id]) return nodeOf[id];
+      const spouses = [];
+      G.families.forEach(f => {
+        if (f.b && couplePrimary(f.a, f.b) === id) {
+          const other = f.a === id ? f.b : f.a;
+          if (!spouses.includes(other)) spouses.push(other);
+        }
+      });
+      spouses.sort((a, b) => index.get(a) - index.get(b));
+      let members;
+      if (spouses.length === 2) members = [spouses[0], id, spouses[1]];
+      else if (spouses.length === 1) members = index.get(spouses[0]) < index.get(id) ? [spouses[0], id] : [id, spouses[0]];
+      else members = [id];
+      const kids = [];
+      G.families.forEach(f => {
+        if (!f.b && f.a === id) kids.push(...f.kids);
+        else if (f.b && couplePrimary(f.a, f.b) === id) kids.push(...f.kids);
+      });
+      const node = { id, members, kids: [], kidIds: kids };
+      nodeOf[id] = node;
+      members.forEach(m => { if (m !== id) nodeOf[m] = node; });
+      return node;
+    };
+    G.ids.forEach(id => { if (!isSecondaryOnly(id) && !nodeOf[id]) makeNode(id); });
+    Object.values(nodeOf).forEach(node => {
+      if (node._wired) return;
+      node._wired = true;
+      const seen = new Set();
+      node.kidIds.forEach(k => {
+        const child = nodeOf[k];
+        if (child && child !== node && !seen.has(child)) { seen.add(child); node.kids.push(child); }
       });
     });
-    // refine: alternate bottom-up and top-down
-    for (let it = 0; it < 6; it++) {
-      [...genKeys].reverse().forEach(g => place(g, u => {
-        const ks = u.ids.flatMap(m => G.children[m]);
-        if (ks.length) return avg(ks.map(k => x[k]));
-        return u.x;
-      }));
-      genKeys.forEach(g => place(g, u => {
-        const ps = u.ids.flatMap(m => G.parents[m]);
-        const ks = u.ids.flatMap(m => G.children[m]);
-        if (ps.length && ks.length) return (avg(ps.map(p => x[p])) + avg(ks.map(k => x[k]))) / 2;
-        if (ps.length) return avg(ps.map(p => x[p]));
-        const anc = u.ids.map(m => LOOSE_ANCHORS[m]).find(Boolean);
-        if (anc && !ks.length) return x[anc[0]] + 1;
-        return u.x;
-      }));
-    }
-    // close empty vertical corridors (no one in any row) so the tree stays compact
+    const nodes = [...new Set(Object.values(nodeOf))];
+    const roots = nodes.filter(n => !birthPrimary(n.id) || !nodeOf[birthPrimary(n.id)] || nodeOf[birthPrimary(n.id)] === n);
+
+    const measure = node => {
+      node.kids.forEach(measure);
+      const pW = node.members.length * SLOT;
+      if (!node.kids.length) { node.w = pW; node.pad = 0; return; }
+      let cursor = 0;
+      node.kids.forEach(k => { k.off = cursor; cursor += k.w + GAP; });
+      const cW = cursor - GAP;
+      if (cW <= pW) {
+        const extra = (pW - cW) / 2;
+        node.kids.forEach(k => { k.off += extra; });
+        node.w = pW; node.pad = 0;
+      } else {
+        node.w = cW; node.pad = (cW - pW) / 2;
+      }
+    };
+    const x = {};
+    const assign = (node, left) => {
+      node.members.forEach((id, i) => { x[id] = left + node.pad + SLOT / 2 + i * SLOT; });
+      node.kids.forEach(k => assign(k, left + k.off));
+    };
+    // Place the focus line first (paternal ancestors through the father), then
+    // attach every other tree beside the spouse who joins it, so maternal
+    // ancestors sit to the right and branches stay contiguous.
+    const containsFocusLine = node => {
+      const seen = new Set();
+      const walk = n => {
+        if (!n || seen.has(n)) return false;
+        seen.add(n);
+        if (n.members.includes(focus) || n.members.includes(dad)) return true;
+        return n.kids.some(walk);
+      };
+      return walk(node);
+    };
+    roots.forEach(measure);
+    const focusRoots = roots.filter(containsFocusLine).sort((a, b) => index.get(a.id) - index.get(b.id));
+    const otherRoots = roots.filter(n => !focusRoots.includes(n)).sort((a, b) => index.get(a.id) - index.get(b.id));
+    let cursor = 0;
+    focusRoots.forEach(n => { assign(n, cursor); cursor += n.w + GAP; });
+    const placed = new Set(Object.keys(x));
+    const shiftTree = (node, delta) => {
+      const seen = new Set();
+      const walk = n => {
+        if (!n || seen.has(n)) return;
+        seen.add(n);
+        n.members.forEach(id => { if (x[id] !== undefined) x[id] += delta; });
+        n.kids.forEach(walk);
+      };
+      walk(node);
+    };
+    const attach = node => {
+      assign(node, 0);
+      const link = node.members.find(id => (G.spouses[id] || []).some(s => placed.has(s)));
+      if (link) {
+        const partner = G.spouses[link].find(s => placed.has(s));
+        const want = x[partner] + (index.get(link) < index.get(partner) ? -SLOT : SLOT);
+        shiftTree(node, want - x[link]);
+      } else {
+        const min = Math.min(...node.members.map(id => x[id]));
+        const right = Math.max(...Object.values(x), 0);
+        shiftTree(node, right + GAP + SLOT - min);
+      }
+      node.members.forEach(id => placed.add(id));
+      const addKids = n => { n.members.forEach(id => placed.add(id)); n.kids.forEach(addKids); };
+      addKids(node);
+    };
+    otherRoots.forEach(attach);
+    G.ids.forEach(id => { if (x[id] === undefined) x[id] = cursor; });
+    // Keep partners adjacent and stop people from sitting on top of each other.
+    const genKeys = [...new Set(Object.values(gen))].sort((a, b) => b - a);
+    genKeys.forEach(g => {
+      const row = G.ids.filter(id => gen[id] === g);
+      const seen = new Set();
+      const blocks = [];
+      row.forEach(id => {
+        if (seen.has(id)) return;
+        const block = [];
+        const st = [id];
+        while (st.length) {
+          const n = st.pop();
+          if (seen.has(n) || gen[n] !== g) continue;
+          seen.add(n); block.push(n);
+          (G.spouses[n] || []).forEach(s => { if (gen[s] === g) st.push(s); });
+        }
+        block.sort((a, b) => x[a] - x[b]);
+        blocks.push(block);
+      });
+      blocks.sort((a, b) => x[a[0]] - x[b[0]]);
+      for (let i = 1; i < blocks.length; i++) {
+        const prevRight = Math.max(...blocks[i - 1].map(id => x[id]));
+        const left = Math.min(...blocks[i].map(id => x[id]));
+        const need = prevRight + SLOT;
+        if (left < need - 0.1) {
+          const delta = need - left;
+          for (let j = i; j < blocks.length; j++) blocks[j].forEach(id => { x[id] += delta; });
+        }
+      }
+    });
     const compact = () => {
       const all = [...new Set(Object.values(x).map(v => Math.round(v)))].sort((a, b) => a - b);
       const maxGap = SLOT * 1.6;
-      let shift = 0; const cuts = [];
-      for (let i = 1; i < all.length; i++) { const g = all[i] - all[i - 1]; if (g > maxGap) cuts.push([all[i - 1], g - maxGap]); }
+      const cuts = [];
+      for (let i = 1; i < all.length; i++) { const gap = all[i] - all[i - 1]; if (gap > maxGap) cuts.push([all[i - 1], gap - maxGap]); }
       if (!cuts.length) return;
       Object.keys(x).forEach(id => { let d = 0; cuts.forEach(([at, by]) => { if (x[id] > at + 1) d += by; }); x[id] -= d; });
     };
@@ -313,63 +420,42 @@
     },
   };
 
-  function rangesOverlap(a0, a1, b0, b1, pad) {
-    return !(a1 < b0 - pad || b1 < a0 - pad);
-  }
-
-  // One bus per family. The parent stem meets the bus with a small rounded
-  // corner; each child drops straight down from that bus.
-  function familyBusPath(k, rad) {
-    const bus = k.bus;
-    const top = k.stemTop;
-    const goesLeft = k.lo < k.px - 0.5;
-    const goesRight = k.hi > k.px + 0.5;
-    const rise = Math.abs(bus - top);
-    const span = Math.max(k.hi - k.px, k.px - k.lo);
-    const r = Math.max(0, Math.min(rad, rise / 2, span > 1 ? span / 2 : 0));
-    const childTop = p => p.y - 40;
-    if (!goesLeft && !goesRight) {
-      const end = Math.min(...k.drops.map(childTop));
-      return `M${k.px},${top} V${end}`;
-    }
-    let d = `M${k.px},${top} V${bus - r}`;
-    if (r > 1 && goesRight) d += ` Q${k.px},${bus} ${k.px + r},${bus} H${k.hi}`;
-    else if (goesRight) d += ` V${bus} H${k.hi}`;
-    if (goesLeft) {
-      const start = r > 1 && goesRight ? k.px : (r > 1 ? k.px - r : k.px);
-      if (r > 1 && !goesRight) d += ` Q${k.px},${bus} ${k.px - r},${bus}`;
-      else if (!goesRight && r <= 1) d += ` V${bus}`;
-      d += ` M${start},${bus} H${k.lo}`;
-    }
+  // One bus per family. The parent stem drops straight down to a horizontal
+  // sibling bar (square corner). Lines stop at each circle's edge.
+  function familyBusPath(k) {
+    const bus = round1(k.bus);
+    const top = round1(k.stemTop);
+    const px = round1(k.px);
+    let d = `M${px},${top} V${bus}`;
+    if (k.hi - k.lo > 0.5) d += ` M${round1(k.lo)},${bus} H${round1(k.hi)}`;
     k.drops.forEach(p => {
-      const end = childTop(p);
-      if (end > bus + 1) d += ` M${p.x},${bus} V${end}`;
+      const end = round1(p.y - p.r);
+      if (end > bus + 0.5) d += ` M${round1(p.x)},${bus} V${end}`;
     });
     return d;
   }
 
   function routeFamilies(families, pos, opts = {}) {
-    const RADIUS = opts.nodeRadius || 34;
-    const CLEAR = opts.clearBelow || 112;
-    const CHILD_CLEAR = opts.childClear || 48;
-    const CORNER = opts.corner || 12;
-    const BUS_GAP = opts.busGap || 22;
+    const radiusOf = opts.radiusOf || (() => opts.nodeRadius == null ? 28 : opts.nodeRadius);
+    const CLEAR = opts.clearBelow == null ? 112 : opts.clearBelow;
     const routes = (families || []).map(f => {
       const a = pos[f.a];
       const b = f.b ? pos[f.b] : null;
       let couple = null;
       if (b) {
-        const left = a.x <= b.x ? a : b;
-        const right = a.x <= b.x ? b : a;
-        const x1 = left.x + RADIUS;
-        const x2 = right.x - RADIUS;
-        if (x2 > x1 + 2) couple = `M${round1(x1)},${round1(left.y)} H${round1(x2)}`;
+        const leftId = a.x <= b.x ? f.a : f.b;
+        const rightId = a.x <= b.x ? f.b : f.a;
+        const left = pos[leftId];
+        const right = pos[rightId];
+        const x1 = left.x + radiusOf(leftId);
+        const x2 = right.x - radiusOf(rightId);
+        if (x2 > x1 + 0.5) couple = `M${round1(x1)},${round1(left.y)} H${round1(x2)}`;
       }
       let kids = null;
       if (f.kids && f.kids.length) {
         const px = b ? (a.x + b.x) / 2 : a.x;
         const py = a.y;
-        const drops = f.kids.map(id => ({ id, x: pos[id].x, y: pos[id].y }));
+        const drops = f.kids.map(id => ({ id, x: pos[id].x, y: pos[id].y, r: radiusOf(id) }));
         const xs = drops.map(p => p.x);
         kids = {
           px, py,
@@ -378,7 +464,7 @@
           hi: Math.max(px, ...xs),
           drops,
           row: Math.round(py),
-          stemTop: b ? py : py + RADIUS + 8,
+          stemTop: b ? py : py + radiusOf(f.a),
         };
       }
       return { i: f.i, couple, kids };
@@ -386,23 +472,15 @@
     const rows = {};
     routes.forEach(r => { if (r.kids) (rows[r.kids.row] = rows[r.kids.row] || []).push(r); });
     Object.values(rows).forEach(list => {
-      list.sort((p, q) => p.kids.lo - q.kids.lo || p.kids.px - q.kids.px);
-      const placed = [];
+      const py = list[0].kids.py;
+      const ceiling = Math.min(...list.flatMap(r => r.kids.drops.map(p => p.y - p.r))) - 12;
+      let y = py + CLEAR;
+      if (y > ceiling) y = ceiling;
+      const stem = Math.max(...list.map(r => r.kids.stemTop));
+      if (y < stem + 8) y = stem + 8;
       list.forEach(r => {
-        const k = r.kids;
-        let y = k.py + CLEAR;
-        const ceiling = k.ky - CHILD_CLEAR;
-        let guard = 0;
-        while (guard++ < 16) {
-          const hit = placed.find(p => rangesOverlap(p.lo, p.hi, k.lo, k.hi, 28) && Math.abs(p.y - y) < BUS_GAP - 0.5);
-          if (!hit) break;
-          y = hit.y + BUS_GAP;
-        }
-        if (y > ceiling) y = ceiling;
-        if (y < k.stemTop + 18) y = k.stemTop + 18;
-        placed.push({ lo: k.lo, hi: k.hi, y });
-        k.bus = y;
-        k.d = familyBusPath(k, CORNER);
+        r.kids.bus = y;
+        r.kids.d = familyBusPath(r.kids);
       });
     });
     return routes;

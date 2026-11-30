@@ -103,3 +103,21 @@ These replace the spellings in the section above where they differ. Person ids a
 - The family is Siegal, not Siegel or Seigel. Donald Siegal and Bertha Siegal (was Betty Seigel). Their children are Judith Lynn Siegal, Connie Siegal (was Connie Siegel), Bryan Keith Siegal, and Lori Siegal.
 - David Mosenkis (not Monasch, and not Mosenskis) is married to Judith Lynn Siegal. Their children are Sarah Mosenkis (was Sara Monasch) and Eitan Noach Mosenkis (was Elan Noah Monasch).
 - Mary Syzumio (was Mary Squires), still David Farkas's wife.
+- Naomi (`naomi_gw`) is spelled Naomi. The earlier reading Neomi is replaced. No Naome, Naomie, or Naomei spelling was in the data.
+
+## Further confirmations, Nov 30 2026
+
+- Murray Stanley Hoffman was born in 1922. The 1924 conflict note is removed.
+- Morris Greenwald has no nickname. Né Grinwald, the family name before Ellis Island. His surname is Greenwald.
+- Bertha Kutep is Bertha Kantor, Boruch and Keila's daughter and Nathan's mother. Morris Greenwald's wife is a different Bertha Kantor.
+- Bruce Reeves (`bruce_r`), Eleanor's brother and Phoebe's father. The "ex wife" note on Channing Reeves is removed.
+- Martin Reeves is removed.
+- People with no real surname are removed: Mrs. (name unknown) for Hugh and for Eric's mother; Milton; Polly; Carmen; Pam; Naomi; Jonah; Marian (the unlinked Tokarsky one, not Marian Kling); Marsha. Their children stay with the named parent. Hugh's children hang from Hugh. Eric hangs from Murray. Bruce's children hang from Bruce. Abbott's children hang from Abbott. Bill Archibald's children hang from him.
+- Unknown Creamer stays. She is Frederick Melvin Kal's wife, Delia Kal's mother, and Nathan Creamer's daughter. The empty couple that linked her to Murray is deleted.
+- Celia Cahners, Dorothy Levison, and Marian Kling are unchanged.
+- Charles and Minna still have 11 children, including Eleanor and Bruce Reeves.
+- Diamond: Felicia and Stephen are children of Bernard and Charlotte (Altberger) Diamond. Edward is a child of Jennie and Joseph. Ira Diamond was Joseph and is removed.
+- Primock: Harry Frincola was Harry Primock, and Paul Frincola was Paul Primock. Lamont and Yvonne Primock are children of Becky and Harry. Bernie Frincola stays unlinked.
+- Gardenswartz: Nathan "Dempsey" is one person. Lee, Beth, Mark, Ian, Jill and Wes are Rosyne and Nathan's children. Marsha (Benjamin) Gardenswartz is Ian's wife. William (Bill) Archenhold is Bernita Bloom's husband. Broome Bloom is unchanged.
+- milton_c and marian_t are deleted, including every reference.
+- Face photos for Murray Hoffman (CC BY-SA 4.0), Walter Cahners and Norman Cahners. Newspaper clippings are on the person card.

@@ -63,28 +63,12 @@
       "branch": "gerald",
       "gender": "F"
     },
-    "hugh_p1": {
-      "name": "Mrs. (name unknown)",
-      "initials": "U",
-      "rel": "RELATIVE",
-      "branch": "hoffman",
-      "gender": "F",
-      "notes": "Hugh's partner and the mother of Emma and Greta. First name unknown."
-    },
     "hugh_h": {
       "name": "Hugh Hoffman",
       "initials": "HH",
       "rel": "AUNT/UNCLE",
       "branch": "hoffman",
       "gender": "M"
-    },
-    "hugh_p2": {
-      "name": "Mrs. (name unknown)",
-      "initials": "U",
-      "rel": "RELATIVE",
-      "branch": "hoffman",
-      "gender": "F",
-      "notes": "Hugh's partner and the mother of Isabella. First name unknown."
     },
     "eric_h": {
       "name": "Eric Hoffman",
@@ -242,7 +226,10 @@
       "gender": "M",
       "born": "1922, USA",
       "died": "2018, Denver",
-      "notes": "Family site: born 1922, died 2018 at age 96. BillionGraves and the Feldman obituary say Apr 15, 1924 – Mar 23, 2018 (age 93). The year here follows the family site. Middle name Stanley is on the gravestone.",
+      "notes": "Born 1922. Died 2018, Denver. Middle name Stanley is on the gravestone.",
+      "photo": "photos/murray.jpg",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Murray_S_Hoffman,_MD.jpg",
+      "photoCredit": "Photo by Eric Hoffman, CC BY-SA 4.0, via Wikimedia Commons",
       "sources": [
         "MyHeritage family site",
         "BillionGraves"
@@ -261,14 +248,6 @@
           "url": "https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75"
         }
       ]
-    },
-    "eric_mother": {
-      "name": "Mrs. (name unknown)",
-      "initials": "U",
-      "rel": "RELATIVE",
-      "branch": "hoffman",
-      "gender": "F",
-      "notes": "Murray's second partner and Eric's mother. First name unknown. Not Unknown Creamer."
     },
     "baruch_gw2": {
       "name": "Baruch Greenwald",
@@ -475,11 +454,13 @@
       "gender": "M"
     },
     "morris_gw": {
-      "name": "Morris (Moine) Greenwald (Grinwald)",
+      "name": "Morris Greenwald",
       "initials": "MG",
       "rel": "2ND GREAT UNCLE",
       "branch": "greenwald",
-      "gender": "M"
+      "gender": "M",
+      "former": "Grinwald",
+      "notes": "Grinwald was the family name before Ellis Island. His surname is Greenwald."
     },
     "belle_erlich": {
       "name": "Bertha Kantor",
@@ -489,11 +470,12 @@
       "gender": "F"
     },
     "bertha_kutep": {
-      "name": "Bertha Kutep",
+      "name": "Bertha Kantor",
       "initials": "BK",
       "rel": "2ND GREAT AUNT",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Boruch and Keila's daughter, and Nathan Kantor's mother. Not the Bertha Kantor who married Morris Greenwald."
     },
     "chaika_steinberg": {
       "name": "Chaika Steinberg",
@@ -663,21 +645,6 @@
         "New York City Marriages, 1829-1938"
       ]
     },
-    "ira_diamond": {
-      "name": "Ira Diamond",
-      "initials": "ID",
-      "rel": "RELATIVE",
-      "branch": "tolarsky",
-      "gender": "M",
-      "notes": "MyHeritage does not mention Ira. Bernard was his son here and is now Jennie Diamond's son. Edward stays, because no MyHeritage record names Edward's parents."
-    },
-    "harry_frincola": {
-      "name": "Harry Frincola",
-      "initials": "HF",
-      "rel": "RELATIVE",
-      "branch": "tolarsky",
-      "gender": "M"
-    },
     "ed_glickman": {
       "name": "Edward Glickman",
       "initials": "EG",
@@ -744,13 +711,6 @@
       "name": "Lee Cahners",
       "initials": "LC",
       "rel": "2ND GREAT UNCLE",
-      "branch": "cohens",
-      "gender": "M"
-    },
-    "milton_c": {
-      "name": "Milton",
-      "initials": "M",
-      "rel": "RELATIVE",
       "branch": "cohens",
       "gender": "M"
     },
@@ -1056,21 +1016,15 @@
       "gender": "M",
       "notes": "Also called Andy, A.B., and A R. Husband of Carmen."
     },
-    "polly_r_ga": {
-      "name": "Polly",
-      "initials": "P",
-      "rel": "RELATIVE",
-      "branch": "reeves",
-      "gender": "F"
-    },
     "bruce_r": {
-      "name": "Bruce",
-      "initials": "B",
+      "name": "Bruce Reeves",
+      "initials": "BR",
       "rel": "GREAT AUNT/UNCLE",
       "branch": "reeves",
       "gender": "M",
       "photo": "photos/bruce_r.jpg",
       "photoSource": "https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/",
+      "notes": "Eleanor Reeves's brother. Father of Phoebe Reeves.",
       "links": [
         {
           "label": "Obituary: Bruce Manning Reeves (Central Maine, Sep 24, 2024)",
@@ -1116,21 +1070,6 @@
       "initials": "CR",
       "rel": "GREAT AUNT/UNCLE",
       "branch": "reeves",
-      "gender": "M",
-      "notes": "ex wife"
-    },
-    "carmen_r": {
-      "name": "Carmen",
-      "initials": "C",
-      "rel": "RELATIVE",
-      "branch": "reeves",
-      "gender": "F"
-    },
-    "martin_r": {
-      "name": "Martin Reeves",
-      "initials": "MR",
-      "rel": "GREAT AUNT/UNCLE",
-      "branch": "reeves",
       "gender": "M"
     },
     "ellen_berger": {
@@ -1171,13 +1110,6 @@
     "caroline_r2": {
       "name": "Caroline Reeves",
       "initials": "CR",
-      "rel": "1ST COUSIN ONCE REMOVED",
-      "branch": "reeves",
-      "gender": "F"
-    },
-    "pam_r": {
-      "name": "Pam",
-      "initials": "P",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "F"
@@ -1297,7 +1229,7 @@
       "born": "Jun 5, 1914, Bangor, Maine",
       "died": "Mar 14, 1986",
       "photo": "photos/norman_c.jpg",
-      "photoSource": "https://www.findagrave.com/memorial/50225333/norman-lee-cahners",
+      "photoSource": "https://archive.org/details/potpourri00unse_39/page/n67/mode/1up",
       "links": [
         {
           "label": "Find a Grave: Norman Lee Cahners",
@@ -1362,6 +1294,7 @@
       "died": "Apr 11, 2016 (aged 90)",
       "photo": "photos/walter_c.jpg",
       "photoSource": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/",
+      "photoCredit": "Photo from the Brezniak Funeral Directors obituary of Walter James Cahners",
       "links": [
         {
           "label": "Obituary: Walter James Cahners (Brezniak Funeral Directors)",
@@ -1672,20 +1605,6 @@
       "branch": "greenwald",
       "gender": "M"
     },
-    "naomi_gw": {
-      "name": "Neomi",
-      "initials": "N",
-      "rel": "2ND COUSIN",
-      "branch": "greenwald",
-      "gender": "F"
-    },
-    "jonah_gw": {
-      "name": "Jonah",
-      "initials": "J",
-      "rel": "2ND COUSIN",
-      "branch": "greenwald",
-      "gender": "M"
-    },
     "tali_st": {
       "name": "Tair Steinmetz",
       "initials": "TS",
@@ -1733,11 +1652,27 @@
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "tolarsky",
       "gender": "M",
-      "notes": "Son of Jennie and Joseph Diamond on the 1930 census and the Brenner tree. The earlier tree put him under Ira Diamond.",
+      "notes": "Son of Jennie and Joseph Diamond. Husband of Charlotte (Altberger) Diamond and father of Felicia and Stephen. The earlier tree put him under a separate Ira Diamond; Ira was Joseph.",
       "sources": [
         "1930 United States Federal Census",
         "Brenner Web Site",
         "Geni World Family Tree"
+      ]
+    },
+    "charlotte_diamond": {
+      "name": "Charlotte (Altberger) Diamond",
+      "initials": "CD",
+      "rel": "RELATIVE",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "1917",
+      "died": "2016, Denver, Colorado",
+      "notes": "Wife of Bernard Diamond and mother of Felicia and Stephen.",
+      "links": [
+        {
+          "label": "Obituary (Feldman Mortuary, 2016)",
+          "url": "https://feldmanmortuary.com/tribute/details/3012/Charlotte-Diamond/obituary.html"
+        }
       ]
     },
     "edward_diamond": {
@@ -1745,28 +1680,24 @@
       "initials": "ED",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "tolarsky",
-      "gender": "M"
-    },
-    "paul_frincola": {
-      "name": "Paul Frincola",
-      "initials": "PF",
-      "rel": "1ST COUSIN TWICE REMOVED",
-      "branch": "tolarsky",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Son of Jennie and Joseph Diamond, and Bernard's brother. Not the father of Felicia and Stephen."
     },
     "lamont_f": {
-      "name": "Lamont Frincola",
-      "initials": "LF",
+      "name": "Lamont Primock",
+      "initials": "LP",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "tolarsky",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Son of Becky Tokarsky and Harry Primock. The earlier tree spelled the surname Frincola."
     },
     "yvonne_f": {
-      "name": "Yvonne Frincola",
-      "initials": "YF",
+      "name": "Yvonne Primock",
+      "initials": "YP",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "tolarsky",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Daughter of Becky Tokarsky and Harry Primock. The earlier tree spelled the surname Frincola."
     },
     "stanley_t": {
       "name": "Stanley Glickman",
@@ -1789,14 +1720,6 @@
       "gender": "M",
       "notes": "The earlier tree made him a son of Minnie Tokarsky. MyHeritage has Minnie married to Edward Glickman, with son Stanley. Bernie is no longer linked to her."
     },
-    "marian_t": {
-      "name": "Marian",
-      "initials": "M",
-      "rel": "RELATIVE",
-      "branch": "tolarsky",
-      "gender": "F",
-      "notes": "The earlier tree made her a daughter of Minnie Tokarsky. That link is removed; MyHeritage does not name her there. Not the same person as Marian Ethel Priver."
-    },
     "jeff_barber": {
       "name": "Jeff Barter",
       "initials": "JB",
@@ -1810,14 +1733,17 @@
       "initials": "FD",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "tolarsky",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Daughter of Bernard and Charlotte Diamond. Charlotte's 2016 obituary names her Felicia Diamond (Gene Bloom)."
     },
     "steve_diamond": {
-      "name": "Steve Diamond",
+      "name": "Stephen (Steve) Diamond",
       "initials": "SD",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "tolarsky",
-      "gender": "M"
+      "gender": "M",
+      "died": "1995",
+      "notes": "Son of Bernard and Charlotte Diamond. Temple Emanuel plaque, 1995. No birth date is recorded here."
     },
     "marian_goldman": {
       "name": "Marian Goldman",
@@ -1834,11 +1760,19 @@
       "gender": "M"
     },
     "bill_archibald": {
-      "name": "Bill Archibald",
-      "initials": "BA",
+      "name": "William (Bill) Archenhold",
+      "initials": "WA",
       "rel": "RELATIVE",
       "branch": "bloom",
-      "gender": "M"
+      "gender": "M",
+      "died": "2003",
+      "notes": "Husband of Bernita (Bloom) Archenhold. The earlier tree read his surname as Archibald.",
+      "links": [
+        {
+          "label": "Obituary (Feldman Mortuary, 2003)",
+          "url": "https://feldmanmortuary.com/tribute/details/1808/William-Archenhold/obituary.html"
+        }
+      ]
     },
     "bernita_bloom": {
       "name": "Bernita (Bloom) Archenhold",
@@ -1866,61 +1800,69 @@
       "branch": "bloom",
       "gender": "F"
     },
-    "nathan_gard": {
-      "name": "Nathan Gardenschwartz (Dempsey)",
-      "initials": "NG",
-      "rel": "RELATIVE",
-      "branch": "bloom",
-      "gender": "M"
-    },
-    "marsha_b": {
-      "name": "Marsha",
-      "initials": "M",
-      "rel": "RELATIVE",
-      "branch": "bloom",
-      "gender": "F"
-    },
     "lee_gard": {
-      "name": "Lee Gardenschwartz",
+      "name": "Lee Gardenswartz",
       "initials": "LG",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Child of Rosyne and Nathan Gardenswartz. A 1956 notice names Leah Ellen, daughter of Mr. and Mrs. Nathan Gardenswartz, so Lee may be female. No birth date is recorded here."
     },
     "beth_gard": {
-      "name": "Beth Gardenschwartz",
-      "initials": "BG",
+      "name": "Beth (Gardenswartz) Ojena",
+      "initials": "BO",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Daughter of Rosyne and Nathan Gardenswartz. A 1958 notice names Beth Zandra. No birth date is recorded here."
     },
     "mary_gard": {
-      "name": "Mary Gardenschwartz",
+      "name": "Mark Gardenswartz",
       "initials": "MG",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
-      "gender": "F"
+      "gender": "M",
+      "notes": "Son of Rosyne and Nathan Gardenswartz. The earlier tree misread his name as Mary. No birth date is recorded here."
     },
     "jill_gard": {
-      "name": "Jill Gardenschwartz",
-      "initials": "JG",
+      "name": "Jill (Gardenswartz) Ebstein",
+      "initials": "JE",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Daughter of Rosyne and Nathan Gardenswartz. No birth date is recorded here."
     },
     "ian_gard": {
-      "name": "Ian Gardenschwartz",
+      "name": "Ian Gardenswartz",
       "initials": "IG",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Son of Rosyne and Nathan Gardenswartz. No birth date is recorded here."
     },
     "wesley_gard": {
-      "name": "Wesley Gardenschwartz",
+      "name": "Rabbi Wes Gardenswartz",
       "initials": "WG",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Son of Rosyne and Nathan Gardenswartz. No birth date is recorded here."
+    },
+    "marsha_b": {
+      "name": "Marsha (Benjamin) Gardenswartz",
+      "initials": "MG",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "F",
+      "born": "Dec 12, 1953, Cleveland, Ohio",
+      "died": "June 20, 2008, Denver, Colorado",
+      "notes": "Married Ian Gardenswartz on Nov. 24, 1977. Mother-in-law Rosyne Gardenswartz.",
+      "links": [
+        {
+          "label": "Obituary (Intermountain Jewish News, 2008)",
+          "url": "https://www.ijn.com/marsha-gardenswartz/"
+        }
+      ]
     },
     "maxine_h": {
       "name": "Maxine Hoffman",
@@ -2231,6 +2173,7 @@
       "branch": "tolarsky",
       "gender": "M",
       "born": "1886, Pennsylvania",
+      "notes": "Husband of Jennie Tokarsky and father of Bernard and Edward. The earlier tree's Ira Diamond was this same person.",
       "sources": [
         "MyHeritage family site"
       ]
@@ -2279,20 +2222,27 @@
       "gender": "F",
       "born": "Oct 1, 1924, Colorado",
       "died": "Oct 3, 2016, Denver, Colorado",
-      "notes": "Daughter of Shirley and William Bloom. The family-site scrape left her father unnamed; the 1960 obituary and the 1942 marriage notice name him.",
+      "notes": "Daughter of Shirley and William Bloom. Married Nathan \"Dempsey\" Gardenswartz on March 15, 1941. The surname is Gardenswartz.",
       "sources": [
         "MyHeritage family site",
         "United States Obituary Index from OldNews.com"
+      ],
+      "links": [
+        {
+          "label": "Obituary (Intermountain Jewish News, 2016)",
+          "url": "https://www.ijn.com/rosyne-gardenswartz-obit/"
+        }
       ]
     },
     "nathan_gardenswartz": {
-      "name": "Nathan W. Gardenswartz",
+      "name": "Nathan W. \"Dempsey\" Gardenswartz",
       "initials": "NG",
       "rel": "RELATIVE",
       "branch": "bloom",
       "gender": "M",
       "born": "Aug 13, 1915",
       "died": "Dec 14, 1981",
+      "notes": "Nickname Dempsey. Husband of Rosyne Bloom. The earlier duplicate \"Nathan Gardenschwartz (Dempsey)\" was this person.",
       "sources": [
         "MyHeritage family site"
       ]
@@ -2330,7 +2280,7 @@
       "rel": "RELATIVE",
       "branch": "hoffman",
       "gender": "F",
-      "notes": "Murray Hoffman's partner, and also the wife of Frederick Melvin Kal. Mother of Delia Kal. The family site has no birth date. Her brother George was born in 1925. She is not recorded as Eric Hoffman's mother.",
+      "notes": "Wife of Frederick Melvin Kal and mother of Delia Kal. Daughter of Nathan Creamer and Ann Ginsberg. The family site has no birth date. Her brother George was born in 1925.",
       "sources": [
         "MyHeritage family site"
       ]
@@ -2450,16 +2400,10 @@
     ],
     [
       "hugh_h",
-      "hugh_p1",
+      null,
       [
         "emma_h",
-        "greta_h"
-      ]
-    ],
-    [
-      "hugh_h",
-      "hugh_p2",
-      [
+        "greta_h",
         "isabella_h"
       ]
     ],
@@ -2490,7 +2434,7 @@
     ],
     [
       "murray",
-      "eric_mother",
+      null,
       [
         "eric_h"
       ]
@@ -2806,10 +2750,7 @@
     [
       "debbie_farkas",
       "mona_mcdonald",
-      [
-        "naomi_gw",
-        "jonah_gw"
-      ]
+      []
     ],
     [
       "harold_k",
@@ -2831,8 +2772,7 @@
       "ann_r",
       [
         "ellen_reeves",
-        "caroline_r2",
-        "pam_r"
+        "caroline_r2"
       ]
     ],
     [
@@ -2854,7 +2794,7 @@
     ],
     [
       "bruce_r",
-      "polly_r_ga",
+      null,
       [
         "polly_reeves",
         "charlie_reeves"
@@ -2877,7 +2817,7 @@
     ],
     [
       "andy_r",
-      "carmen_r",
+      null,
       [
         "alex_reeves",
         "catherine_reeves",
@@ -2912,26 +2852,19 @@
       ]
     ],
     [
-      "ira_diamond",
-      null,
+      "jennie_diamond",
+      "joseph_diamond",
       [
+        "bernard_d",
         "edward_diamond"
       ]
     ],
     [
-      "harry_frincola",
-      null,
+      "bernard_d",
+      "charlotte_diamond",
       [
-        "paul_frincola",
-        "lamont_f",
-        "yvonne_f"
-      ]
-    ],
-    [
-      "jennie_diamond",
-      "joseph_diamond",
-      [
-        "bernard_d"
+        "felicia_diamond",
+        "steve_diamond"
       ]
     ],
     [
@@ -2939,7 +2872,9 @@
       "harry_primock",
       [
         "paul_primock",
-        "marian_priver"
+        "marian_priver",
+        "lamont_f",
+        "yvonne_f"
       ]
     ],
     [
@@ -2950,30 +2885,14 @@
       ]
     ],
     [
-      "edward_diamond",
-      null,
-      [
-        "felicia_diamond",
-        "steve_diamond"
-      ]
-    ],
-    [
-      "nathan_gard",
-      null,
-      [
-        "lee_gard",
-        "beth_gard",
-        "mary_gard",
-        "jill_gard"
-      ]
-    ],
-    [
+      "bernita_bloom",
       "bill_archibald",
+      []
+    ],
+    [
+      "ian_gard",
       "marsha_b",
-      [
-        "ian_gard",
-        "wesley_gard"
-      ]
+      []
     ],
     [
       "unknown_brother2",
@@ -3024,7 +2943,14 @@
     [
       "rosyne_g",
       "nathan_gardenswartz",
-      []
+      [
+        "lee_gard",
+        "beth_gard",
+        "mary_gard",
+        "ian_gard",
+        "jill_gard",
+        "wesley_gard"
+      ]
     ],
     [
       "sam_gardenswartz",
@@ -3032,11 +2958,6 @@
       [
         "nathan_gardenswartz"
       ]
-    ],
-    [
-      "murray",
-      "unknown_creamer",
-      []
     ],
     [
       "nathan_creamer",

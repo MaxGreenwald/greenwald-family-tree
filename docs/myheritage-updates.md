@@ -24,8 +24,8 @@ Thirty-five people were added. Two people who had no path to Max are now linked 
 - Minnie Tokarsky is **Minnie Glickman**, wife of Edward Glickman (married 1917). **Stanley Glickman** is their son. Bernie Frincola and Marian are no longer attached to her.
 - Jennie Tokarsky is **Jennie Diamond**, wife of Joseph H. Diamond. **Bernard Diamond** is their son. He is no longer Ira Diamond's son. Ira still has Edward, whose parents MyHeritage does not name.
 - Rosyne Miriam Gardenswartz is a daughter of Shirley and William Bloom, and the wife of Nathan W. Gardenswartz. Nathan's parents are Sam B. Gardenswartz and Sarah Leba Rosenberg.
-- Murray Stanley Hoffman also had a partner, **Unknown Creamer** (daughter of Nathan Creamer and Ann Ginsberg, and wife of Frederick Melvin Kal). Their daughter Delia Kal died in 2017. Eric Hoffman is still Murray's son with no mother recorded. MyHeritage does not say the Creamer partner is Eric's mother.
-- Murray's birth year on the card is **1922**, from the family site (died 2018 at age 96). BillionGraves and the Feldman obituary say April 15, 1924 – March 23, 2018, age 93. Those links stay on the card.
+- **Unknown Creamer** is Frederick Melvin Kal's wife, Delia Kal's mother, and Nathan Creamer's daughter. She is not linked to Murray Hoffman. Eric Hoffman is Murray's son with no mother recorded.
+- Murray's birth year is **1922**, confirmed by Max.
 
 ## Left out on purpose
 

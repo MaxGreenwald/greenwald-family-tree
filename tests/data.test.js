@@ -1,7 +1,7 @@
 // Run: node --test tests/
 const test = require('node:test');
 const assert = require('node:assert');
-const { PEOPLE, COUPLES } = require('../data.js');
+const { PEOPLE, COUPLES, CLIPPINGS } = require('../data.js');
 // Reviewed snapshot. Change it only on purpose, with evidence noted in docs/family-data-changes.md or docs/myheritage-updates.md.
 const snapshot = require('./data-snapshot.json');
 const F = require('../family.js');
@@ -101,23 +101,33 @@ test('gift views keep one grandparent side', () => {
   assert.ok(gigi.ids.length < Object.keys(PEOPLE).length);
 });
 
-test('each family is one bus and children drop straight down', () => {
+test('connectors meet the circles and drop straight to a square bar', () => {
   const G = F.buildGraph(PEOPLE, COUPLES);
   const L = F.layout(PEOPLE, COUPLES, { slot: 160, row: 240, gap: 34 });
-  const routes = F.routeFamilies(G.families, L.pos);
-  const frank = routes.find(r => r.kids && r.kids.drops.some(d => d.id === 'suzanne_gw'));
-  assert.ok(frank.kids.bus > L.pos.frank_gw.y + 90, 'bus clears the parents');
-  assert.match(frank.kids.d, /Q/, 'parent stem turns onto the bus with a rounded corner');
-  frank.kids.drops.forEach(d => assert.match(frank.kids.d, new RegExp(`M${d.x},`)));
-  const sameRow = routes.filter(r => r.kids && Math.abs(r.kids.py - frank.kids.py) < 1 && rangesNear(r.kids, frank.kids));
-  const ys = sameRow.map(r => r.kids.bus);
-  ys.sort((a, b) => a - b);
-  for (let i = 1; i < ys.length; i++) assert.ok(ys[i] - ys[i - 1] >= 20, 'overlapping buses share a height');
+  const R = 28;
+  const routes = F.routeFamilies(G.families, L.pos, { radiusOf: () => R });
+  routes.forEach(r => {
+    if (r.couple) assert.doesNotMatch(r.couple, /[QC]/, 'couple line is straight');
+    if (r.kids) assert.doesNotMatch(r.kids.d, /[QC]/, 'child bus has square corners');
+  });
+  const parents = routes.find(r => r.kids && r.kids.drops.some(d => d.id === 'max'));
+  const b = L.pos.bradley, m = L.pos.mother;
+  const left = b.x <= m.x ? b : m;
+  const right = b.x <= m.x ? m : b;
+  const r1 = n => Math.round(n * 10) / 10;
+  const mid = (b.x + m.x) / 2;
+  const bus = r1(parents.kids.bus);
+  assert.strictEqual(parents.couple, `M${r1(left.x + R)},${r1(left.y)} H${r1(right.x - R)}`);
+  assert.match(parents.kids.d, new RegExp(`M${r1(mid)},${r1(b.y)} V${bus}`));
+  const xs = parents.kids.drops.map(d => d.x);
+  const lo = Math.min(mid, ...xs), hi = Math.max(mid, ...xs);
+  assert.match(parents.kids.d, new RegExp(`M${r1(lo)},${bus} H${r1(hi)}`));
+  parents.kids.drops.forEach(d => {
+    assert.match(parents.kids.d, new RegExp(`M${r1(d.x)},${bus} V${r1(d.y - R)}`));
+  });
+  const row = routes.filter(r => r.kids && Math.abs(r.kids.py - parents.kids.py) < 1);
+  assert.strictEqual(new Set(row.map(r => r.kids.bus)).size, 1, 'no offset jog on one parent row');
 });
-
-function rangesNear(a, b) {
-  return !(a.hi < b.lo - 28 || b.hi < a.lo - 28);
-}
 
 test('links are {label,url} with https URLs, and photos exist on disk', () => {
   const fs = require('node:fs'); const path = require('node:path');
@@ -130,5 +140,27 @@ test('links are {label,url} with https URLs, and photos exist on disk', () => {
       assert.ok(fs.existsSync(path.join(__dirname, '..', p.photo)), `${id} photo missing: ${p.photo}`);
       assert.match(p.photoSource || '', /^https?:\/\//, `${id} photo needs a photoSource URL`);
     }
+  });
+  assert.match(PEOPLE.murray.photoCredit, /CC BY-SA 4\.0/);
+});
+
+test('newspaper clippings point at real people', () => {
+  const fs = require('node:fs'); const path = require('node:path');
+  assert.ok(CLIPPINGS.length >= 20);
+  CLIPPINGS.forEach(c => {
+    assert.ok(PEOPLE[c.person_id], c.person_id);
+    assert.ok(c.publication && c.text_excerpt);
+    if (c.image_file) assert.ok(fs.existsSync(path.join(__dirname, '..', c.image_file)), c.image_file);
+    if (c.source_url) assert.match(c.source_url, /^https?:\/\//);
+  });
+});
+
+test('everyone except Bernie and the Kal/Creamer family is connected to Max', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const apart = new Set(['bernie_f', 'unknown_creamer', 'nathan_creamer', 'ann_ginsberg', 'george_creamer', 'frederick_kal', 'delia_cohen', 'delia_kal']);
+  Object.keys(PEOPLE).forEach(id => {
+    const path = F.findPath(G, 'max', id);
+    if (apart.has(id)) assert.strictEqual(path, null, id);
+    else assert.ok(path, `${id} is not connected to Max`);
   });
 });
