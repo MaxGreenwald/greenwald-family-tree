@@ -254,14 +254,13 @@ const PEOPLE = {
   lamont_f: { name: 'Lamont Primock', initials: 'LP', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M', notes: 'Son of Becky Tokarsky and Harry Primock. The earlier tree spelled the surname Frincola.' },
   yvonne_f: { name: 'Yvonne Primock', initials: 'YP', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'F', notes: 'Daughter of Becky Tokarsky and Harry Primock. The earlier tree spelled the surname Frincola.' },
   stanley_t: { name: 'Stanley Glickman', initials: 'SG', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M', notes: 'Son of Minnie and Edward Glickman on the 1930 and 1940 censuses and on Geni. The earlier tree put him under Becky.', sources: ['1930 United States Federal Census', '1940 United States Federal Census', 'Geni World Family Tree'] },
-  bernie_f: { name: 'Bernie Frincola', initials: 'BF', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M', notes: 'The earlier tree made him a son of Minnie Tokarsky. MyHeritage has Minnie married to Edward Glickman, with son Stanley. Bernie is no longer linked to her.' },
+  bernie_f: { name: 'Bernie Priver', initials: 'BP', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M', notes: 'Husband of Marian Ethel (Primock) Priver. The earlier tree called him Bernie Frincola and placed him under Minnie Tokarsky.' },
   jeff_barber: { name: 'Jeff Barter', initials: 'JB', rel: '1ST COUSIN ONCE REMOVED', branch: 'hoffman', gender: 'M', notes: 'Maxine and Gerson\'s son. The unlinked Jeff on the Hoffman branch was the same person.' },
   felicia_diamond: { name: 'Felicia Diamond', initials: 'FD', rel: '2ND COUSIN ONCE REMOVED', branch: 'tolarsky', gender: 'F', notes: 'Daughter of Bernard and Charlotte Diamond. Charlotte\'s 2016 obituary names her Felicia Diamond (Gene Bloom).' },
   steve_diamond: { name: 'Stephen (Steve) Diamond', initials: 'SD', rel: '2ND COUSIN ONCE REMOVED', branch: 'tolarsky', gender: 'M', died: '1995', notes: 'Son of Bernard and Charlotte Diamond. Temple Emanuel plaque, 1995. No birth date is recorded here.' },
 
   // Bloom/Toursley descendants
   marian_goldman: { name: 'Marian Goldman', initials: 'MG', rel: '1ST COUSIN TWICE REMOVED', branch: 'bloom', gender: 'F' },
-  broome_bloom: { name: 'Broome Bloom', initials: 'RB', rel: '1ST COUSIN TWICE REMOVED', branch: 'bloom', gender: 'M' },
   bill_archibald: { name: 'William (Bill) Archenhold', initials: 'WA', rel: 'RELATIVE', branch: 'bloom', gender: 'M', died: '2003', notes: 'Husband of Bernita (Bloom) Archenhold. The earlier tree read his surname as Archibald.', links: [{ label: 'Obituary (Feldman Mortuary, 2003)', url: 'https://feldmanmortuary.com/tribute/details/1808/William-Archenhold/obituary.html' }] },
   bernita_bloom: { name: 'Bernita (Bloom) Archenhold', initials: 'BA', rel: '1ST COUSIN TWICE REMOVED', branch: 'bloom', gender: 'F', notes: 'Will Bloom\'s 1960 obituary names his daughter Bernita Archenhold.', sources: ['United States Obituary Index from OldNews.com'] },
   eve_bloom: { name: 'Eve Bloom', initials: 'EB', rel: '1ST COUSIN TWICE REMOVED', branch: 'bloom', gender: 'F', notes: 'The same obituary, which is cut off, also names a daughter Evelyn. She may be Eve. Marian Goldman and Broome Bloom are not in the visible part of that obituary and stay from the earlier tree.' },
@@ -353,7 +352,7 @@ const COUPLES = [
   ['samuel_c', 'celia_c', ['james_c', 'sue_c', 'lee_c', 'bertha_c', 'ruth_c', 'minnie_c', 'cahners_u1']], // [S1][S3] Kitty is James's wife. cahners_u1 leads to Ruth Lauritzen
   ['cahners_u1', null, ['cahners_u2']],
   ['cahners_u2', null, ['nell_lauritzen']],
-  ['will_bloom', 'shirley_t', ['marian_goldman', 'broome_bloom', 'bernita_bloom', 'eve_bloom', 'esta_bloom', 'rosyne_g']],
+  ['will_bloom', 'shirley_t', ['marian_goldman', 'bernita_bloom', 'eve_bloom', 'esta_bloom', 'rosyne_g']],
   ['abraham_k', 'dora_l', ['max_kapstein']], // [S2]
   // Gen 5
   ['max_shamep', 's_shapira', ['boruch_gw']], // [S4]
@@ -405,9 +404,10 @@ const COUPLES = [
   ['jennie_diamond', 'joseph_diamond', ['bernard_d', 'edward_diamond']],
   ['bernard_d', 'charlotte_diamond', ['felicia_diamond', 'steve_diamond']],
   ['becky_t', 'harry_primock', ['paul_primock', 'marian_priver', 'lamont_f', 'yvonne_f']],
+  ['marian_priver', 'bernie_f', []],
   ['minnie_t', 'ed_glickman', ['stanley_t']],
 
-  // Bloom descendants. Broome Bloom is left as-is. Bernie Frincola stays unlinked.
+  // Bloom descendants. Broome Bloom was merged into Rosyne.
   ['bernita_bloom', 'bill_archibald', []],
   ['ian_gard', 'marsha_b', []],
 

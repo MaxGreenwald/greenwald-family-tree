@@ -8,7 +8,6 @@
     edward_k: ['charles_r', 0], daniel_k: ['charles_r', 0], evelyn_k: ['charles_r', 0],
     milton_k: ['charles_r', 0], irving_k: ['charles_r', 0], sidney_k: ['charles_r', 0],
     dorothy_k: ['charles_r', 0], stevens_k: ['charles_r', 0],
-    bernie_f: ['minnie_t', -1],
     max_kapstein: ['fanny_e', 0],
     pinchas_f: ['keila_f', 1], chaim_furer: ['keila_f', 1], chaim_tish: ['keila_f', 1],
     edward_p: ['doris_r', 0], thomas_boyer: ['jane_r', 0],

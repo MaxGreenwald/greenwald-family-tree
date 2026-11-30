@@ -117,7 +117,7 @@ These replace the spellings in the section above where they differ. Person ids a
 - Celia Cahners, Dorothy Levison, and Marian Kling are unchanged.
 - Charles and Minna still have 11 children, including Eleanor and Bruce Reeves.
 - Diamond: Felicia and Stephen are children of Bernard and Charlotte (Altberger) Diamond. Edward is a child of Jennie and Joseph. Ira Diamond was Joseph and is removed.
-- Primock: Harry Frincola was Harry Primock, and Paul Frincola was Paul Primock. Lamont and Yvonne Primock are children of Becky and Harry. Bernie Frincola stays unlinked.
-- Gardenswartz: Nathan "Dempsey" is one person. Lee, Beth, Mark, Ian, Jill and Wes are Rosyne and Nathan's children. Marsha (Benjamin) Gardenswartz is Ian's wife. William (Bill) Archenhold is Bernita Bloom's husband. Broome Bloom is unchanged.
+- Primock: Harry Frincola was Harry Primock, and Paul Frincola was Paul Primock. Lamont and Yvonne Primock are children of Becky and Harry. Bernie Priver (was Bernie Frincola) is Marian Ethel (Primock) Priver's husband.
+- Gardenswartz: Nathan "Dempsey" is one person. Lee, Beth, Mark, Ian, Jill and Wes are Rosyne and Nathan's children. Marsha (Benjamin) Gardenswartz is Ian's wife. William (Bill) Archenhold is Bernita Bloom's husband. Broome Bloom was a misreading of Rosyne and is removed.
 - milton_c and marian_t are deleted, including every reference.
 - Face photos for Murray Hoffman (CC BY-SA 4.0), Walter Cahners and Norman Cahners. Newspaper clippings are on the person card.

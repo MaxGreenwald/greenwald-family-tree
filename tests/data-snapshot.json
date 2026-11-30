@@ -1713,12 +1713,12 @@
       ]
     },
     "bernie_f": {
-      "name": "Bernie Frincola",
-      "initials": "BF",
+      "name": "Bernie Priver",
+      "initials": "BP",
       "rel": "RELATIVE",
       "branch": "tolarsky",
       "gender": "M",
-      "notes": "The earlier tree made him a son of Minnie Tokarsky. MyHeritage has Minnie married to Edward Glickman, with son Stanley. Bernie is no longer linked to her."
+      "notes": "Husband of Marian Ethel (Primock) Priver. The earlier tree called him Bernie Frincola and placed him under Minnie Tokarsky."
     },
     "jeff_barber": {
       "name": "Jeff Barter",
@@ -1751,13 +1751,6 @@
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "bloom",
       "gender": "F"
-    },
-    "broome_bloom": {
-      "name": "Broome Bloom",
-      "initials": "RB",
-      "rel": "1ST COUSIN TWICE REMOVED",
-      "branch": "bloom",
-      "gender": "M"
     },
     "bill_archibald": {
       "name": "William (Bill) Archenhold",
@@ -2594,7 +2587,6 @@
       "shirley_t",
       [
         "marian_goldman",
-        "broome_bloom",
         "bernita_bloom",
         "eve_bloom",
         "esta_bloom",
@@ -2876,6 +2868,11 @@
         "lamont_f",
         "yvonne_f"
       ]
+    ],
+    [
+      "marian_priver",
+      "bernie_f",
+      []
     ],
     [
       "minnie_t",
