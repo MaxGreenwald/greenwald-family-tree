@@ -208,6 +208,7 @@
     const rel = id === ME ? null : Family.describe(G, PEOPLE, ME, id);
     const facts = [];
     if (p.born) facts.push(['Born', p.born]); if (p.died) facts.push(['Died', p.died]);
+    if (p.sources && p.sources.length) facts.push(['Sources', p.sources.join('; ')]);
     facts.push(['Branch', BRANCH_LABEL[p.branch] || p.branch]);
     facts.push(['Generation', GEN_NAMES[pos[id].gen] || pos[id].gen]);
     if (rel && rel.term && differs(p.rel, rel.term)) facts.push(['By the links', `Max's ${rel.term}`]);
@@ -249,7 +250,7 @@
 
   // ---------- Search ----------
   const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const index = ids.map(id => ({ id, hay: norm(`${PEOPLE[id].name} ${PEOPLE[id].notes || ''} ${PEOPLE[id].rel} ${PEOPLE[id].branch}`), name: norm(PEOPLE[id].name) }));
+  const index = ids.map(id => ({ id, hay: norm(`${PEOPLE[id].name} ${PEOPLE[id].notes || ''} ${(PEOPLE[id].sources || []).join(' ')} ${PEOPLE[id].rel} ${PEOPLE[id].branch}`), name: norm(PEOPLE[id].name) }));
   const input = $('#search'), results = $('#results');
   let hits = [], hi = 0;
   const showResults = () => {

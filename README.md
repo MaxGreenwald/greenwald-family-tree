@@ -9,4 +9,4 @@ A static site, no build step. Open `index.html` in a browser.
 - `app.js`, `styles.css`: the interface.
 - `npm test`: checks the data is intact and the layout has no overlaps.
 
-Optional fields you can add to any person in `data.js` and the card will show them: `born`, `died`, `photo` (an image URL or a path like `photos/gerald.jpg`).
+Optional fields you can add to any person in `data.js` and the card will show them: `born`, `died`, `photo` (an image URL or a path like `photos/gerald.jpg`), `sources` (a list of source names, such as `MyHeritage family site`).
