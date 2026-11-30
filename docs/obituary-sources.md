@@ -43,7 +43,7 @@ No photo was found for Doris, Murray, or the others.
 
 ## Uncertain: for Max to confirm (not in the data)
 
-1. **Arthur Wiles (`arthur_w`) = Arthur Winn?** Arthur Winn (WinnCompanies founder, Boston) calls Norman Cahners his "older cousin"; his father died when he was 16. In the tree, Arthur is a son of Bertha Cahners + Winn. Source: https://www.huffpost.com/entry/winning---an-interview-wi_b_7939246
+1. **Arthur Winn (`arthur_w`) and the WinnCompanies founder.** The tree now uses the surname Winn for Bertha Cahners's husband and their children, because the 23andMe drawing had only that surname. Whether Arthur Winn here is Arthur Winn of WinnCompanies (who called Norman Cahners his older cousin) is still unconfirmed. Source: https://www.huffpost.com/entry/winning---an-interview-wi_b_7939246
 2. **Channing Cohens (`channing_c`) = Charlotte Cahners Harpel Glass?** Walter's obituary names his sister "the late Charlotte Cahners Harpel Glass". It names no Channing. Same source as Walter.
 3. **Gerald's mother:** NNDB lists Gerald's mother as "Bertha", but Prabook and the Weinhaus obituary point to Leah. The tree follows 23andMe (Leah). No data change.
 4. **Gedalyah Weinhaus as cantor:** the Kol Rinah (Shaare Zedek, St. Louis) history mentions "Cantor G. Weinhaus" leading the choir in 1922: https://www.kolrinahstl.org/aboutus/history . The tree note says "Philadelphia Cantor". This is likely him, but it's only an initial.

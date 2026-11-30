@@ -192,10 +192,10 @@ const PEOPLE = {
   hazel_c: { name: 'Hazel', initials: 'H', rel: 'RELATIVE', branch: 'cohens', gender: 'F' },
   channing_c: { name: 'Channing Cohens', initials: 'CC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M' },
   walter_c: { name: 'Walter Cohens', initials: 'WC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M', died: 'Apr 11, 2016 (aged 90)', photo: 'photos/walter_c.jpg', photoSource: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/', links: [{ label: 'Obituary: Walter James Cahners (Brezniak Funeral Directors)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
-  arthur_w: { name: 'Arthur Wiles', initials: 'AW', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M' },
-  deidree_w: { name: 'Deidree Wiles', initials: 'DW', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'F' },
-  danny_w: { name: 'Danny', initials: 'D', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M' },
-  winn_c: { name: 'Winn', initials: 'W', rel: 'RELATIVE', branch: 'cohens' },
+  arthur_w: { name: 'Arthur Winn', initials: 'AW', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M' },
+  deidree_w: { name: 'Deidree Winn', initials: 'DW', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'F' },
+  danny_w: { name: 'Danny Winn', initials: 'DW', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M' },
+  winn_c: { name: 'Mr. Winn', initials: 'W', rel: 'RELATIVE', branch: 'cohens', gender: 'M', notes: 'Surname only. First name unknown. Husband of Bertha Cahners.' },
   peter_petach: { name: 'Peter Petach', initials: 'PP', rel: '2ND COUSIN ONCE REMOVED', branch: 'cohens', gender: 'M' },
 
   // Morris Greenwald descendants

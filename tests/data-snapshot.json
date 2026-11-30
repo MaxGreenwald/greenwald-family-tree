@@ -1306,31 +1306,33 @@
       ]
     },
     "arthur_w": {
-      "name": "Arthur Wiles",
+      "name": "Arthur Winn",
       "initials": "AW",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "cohens",
       "gender": "M"
     },
     "deidree_w": {
-      "name": "Deidree Wiles",
+      "name": "Deidree Winn",
       "initials": "DW",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "cohens",
       "gender": "F"
     },
     "danny_w": {
-      "name": "Danny",
-      "initials": "D",
+      "name": "Danny Winn",
+      "initials": "DW",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "cohens",
       "gender": "M"
     },
     "winn_c": {
-      "name": "Winn",
+      "name": "Mr. Winn",
       "initials": "W",
       "rel": "RELATIVE",
-      "branch": "cohens"
+      "branch": "cohens",
+      "gender": "M",
+      "notes": "Surname only. First name unknown. Husband of Bertha Cahners."
     },
     "peter_petach": {
       "name": "Peter Petach",
