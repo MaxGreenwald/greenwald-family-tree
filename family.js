@@ -491,6 +491,22 @@
 
   function round1(n) { return Math.round(n * 10) / 10; }
 
-  const api = { buildGraph, generations, layout, packBlocks, kinTerm, findPath, bloodRelation, describe, sideOf, relLabel, routeFamilies, GIFT_VIEWS, LOOSE_ANCHORS, BRANCH_ORDER };
+  // First view. The main tree frames Max. A gift tree frames its center
+  // couple (the filter roots) at that same zoom, not the whole tree.
+  function openingFrame(view, pos, opts = {}) {
+    const k = opts.mobile ? 0.62 : 0.8;
+    if (!view) {
+      const id = opts.person;
+      const row = opts.row || 240;
+      return { x: pos[id].x, y: pos[id].y - row * 0.45, k };
+    }
+    const ids = (view.filterRoots || [view.root]).filter(id => pos[id]);
+    const use = ids.length ? ids : [view.root];
+    const x = use.reduce((s, id) => s + pos[id].x, 0) / use.length;
+    const y = use.reduce((s, id) => s + pos[id].y, 0) / use.length;
+    return { x, y, k };
+  }
+
+  const api = { buildGraph, generations, layout, packBlocks, kinTerm, findPath, bloodRelation, describe, sideOf, relLabel, routeFamilies, openingFrame, GIFT_VIEWS, LOOSE_ANCHORS, BRANCH_ORDER };
   if (typeof module !== 'undefined') module.exports = api; else root.Family = api;
 })(this);

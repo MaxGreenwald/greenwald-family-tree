@@ -192,9 +192,8 @@
   };
   const fitAll = ms => fitBox(bounds.x0, bounds.y0, bounds.x1, bounds.y1, ms);
   const homeView = ms => {
-    if (FOCUS && !requested) { fitAll(ms); return; }
-    const k = innerWidth <= 760 ? 0.62 : 0.8;
-    flyTo(pos[ME].x, pos[ME].y - L.ROW * 0.45, k, ms);
+    const frame = Family.openingFrame(requested ? null : FOCUS, pos, { mobile: innerWidth <= 760, person: ME, row: L.ROW });
+    flyTo(frame.x, frame.y, frame.k, ms);
   };
   const pointers = new Map(); let pinch = null, moved = false, lastTap = 0;
   svg.addEventListener('pointerdown', e => {
@@ -243,7 +242,7 @@
   }, { passive: false });
   const centerZoom = f => { const { w, h } = stageSize(); const k = clampK(view.k * f); const cx = w / 2, cy = h / 2; animateTo(cx - (cx - view.x) * (k / view.k), cy - (cy - view.y) * (k / view.k), k, 220); };
   $('#zIn').onclick = () => centerZoom(1.4); $('#zOut').onclick = () => centerZoom(1 / 1.4);
-  $('#zFit').onclick = () => fitAll(); $('#zMe').onclick = () => { select(ME, { fly: false }); if (FOCUS) fitAll(); else homeView(); };
+  $('#zFit').onclick = () => fitAll(); $('#zMe').onclick = () => { select(ME, { fly: false }); homeView(); };
   addEventListener('resize', () => apply());
 
   // ---------- Highlight ----------
