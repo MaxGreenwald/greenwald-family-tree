@@ -310,14 +310,6 @@ const PEOPLE = {
   sam_gardenswartz: { name: 'Sam B. Gardenswartz', initials: 'SG', rel: 'RELATIVE', branch: 'bloom', gender: 'M', born: 'Sep 15, 1888, Russia', died: 'Feb 22, 1962', sources: ['MyHeritage family site'] },
   sarah_leba: { name: 'Sarah Leba (Rosenberg) Gardenswartz', initials: 'SG', rel: 'RELATIVE', branch: 'bloom', gender: 'F', born: 'July 10, 1891, Russia', died: 'June 15, 1984', notes: 'Maiden name Rosenberg is on Geni and FamilySearch.', sources: ['MyHeritage family site', 'Geni World Family Tree', 'FamilySearch Family Tree'] },
 
-  // Kal and Creamer family. Delia Kal is deceased. Not connected to Murray.
-  unknown_creamer: { name: 'Unknown Creamer', initials: 'UC', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', notes: 'Wife of Frederick Melvin Kal and mother of Delia Kal. Daughter of Nathan Creamer and Ann Ginsberg. The family site has no birth date. Her brother George was born in 1925.', sources: ['MyHeritage family site'] },
-  nathan_creamer: { name: 'Nathan Creamer', initials: 'NC', rel: 'RELATIVE', branch: 'hoffman', gender: 'M', born: 'May 12, 1899, New York', died: 'May 1987, Denver, Colorado', notes: 'Buried Fairmont, Denver. Draft cards disagree on a middle name (Harris or Harry), so none is used.', sources: ['MyHeritage family site'] },
-  ann_ginsberg: { name: 'Ann (Ginsberg) Creamer', initials: 'AC', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', born: 'Apr 12, 1900, Colorado', died: 'June 1981, Denver, Colorado', notes: 'Buried Fairmont Mausoleum, Denver. The family site repeats the surname Ginsberg.', sources: ['MyHeritage family site'] },
-  george_creamer: { name: 'George Louis Creamer', initials: 'GC', rel: 'RELATIVE', branch: 'hoffman', gender: 'M', born: '1925, Denver', died: '1973', sources: ['MyHeritage family site', 'Hoffman Web Site'] },
-  frederick_kal: { name: 'Frederick Melvin Kal', initials: 'FK', rel: 'RELATIVE', branch: 'hoffman', gender: 'M', born: 'Denver, Colorado', notes: 'Deceased. Buried Fairmont, Denver. The family site does not give a death date. Son of Delia Cohen.', sources: ['MyHeritage family site'] },
-  delia_cohen: { name: 'Delia (Cohen) Kalichstien', initials: 'DK', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', notes: 'Family site name Delia Cohen, mother of Frederick Melvin Kal. The Hoffman tree match calls her Delia Kalichstien (born Cohen). No dates.', sources: ['MyHeritage family site', 'Hoffman Web Site'] },
-  delia_kal: { name: 'Delia (Kal) Kal-Harp', initials: 'DK', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', born: 'Jan 17, 1959, Denver, Colorado', died: '2017, California', notes: 'Deceased daughter of Frederick Kal and Unknown Creamer. The Brenner tree uses the married name Kal-Harp.', sources: ['MyHeritage family site', 'Brenner Web Site'] },
 };
 
 // Links checked against Max's 23andMe tree screenshots (Oct 2026).
@@ -334,7 +326,7 @@ const COUPLES = [
   // Gen 2
   ['gerald', 'gerrie', ['stacey_gw', 'joshua_gw', 'scott_gw', 'bradley']],
   ['murray', 'eleanor', ['mother', 'hugh_h']], // [S3]
-  ['murray', null, ['eric_h']], // [S3] Eric's mother is not named. He hangs from Murray only.
+  ['murray', null, ['eric_h']], // [S3] Eric's mother is unnamed. He hangs from Murray only.
   // Gen 3
   ['frank_gw', 'leah_w', ['suzanne_gw', 'gerald']], // [S5]
   ['frank_gw', 'bertha_ketay', ['baruch_gw2']], // [S5] Baruch's mother is Bertha Ketay, not Leah (half great-uncle)
@@ -423,9 +415,6 @@ const COUPLES = [
   ['rosyne_g', 'nathan_gardenswartz', ['lee_gard', 'beth_gard', 'mary_gard', 'ian_gard', 'jill_gard', 'wesley_gard']],
   ['sam_gardenswartz', 'sarah_leba', ['nathan_gardenswartz']],
 
-  ['nathan_creamer', 'ann_ginsberg', ['unknown_creamer', 'george_creamer']],
-  ['frederick_kal', 'unknown_creamer', ['delia_kal']],
-  ['delia_cohen', null, ['frederick_kal']],
 ];
 
 

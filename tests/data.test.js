@@ -155,13 +155,9 @@ test('newspaper clippings point at real people', () => {
   });
 });
 
-test('every person on Max\'s tree is connected to him', () => {
+test('every person is connected to Max', () => {
   const G = F.buildGraph(PEOPLE, COUPLES);
-  // Max said Murray has no link to Unknown Creamer, so that household is a separate family.
-  const apart = new Set(['unknown_creamer', 'nathan_creamer', 'ann_ginsberg', 'george_creamer', 'frederick_kal', 'delia_cohen', 'delia_kal']);
   Object.keys(PEOPLE).forEach(id => {
-    const path = F.findPath(G, 'max', id);
-    if (apart.has(id)) assert.strictEqual(path, null, id);
-    else assert.ok(path, `${id} is not connected to Max`);
+    assert.ok(F.findPath(G, 'max', id), `${id} is not connected to Max`);
   });
 });

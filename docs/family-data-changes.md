@@ -113,7 +113,7 @@ These replace the spellings in the section above where they differ. Person ids a
 - Bruce Reeves (`bruce_r`), Eleanor's brother and Phoebe's father. The "ex wife" note on Channing Reeves is removed.
 - Martin Reeves is removed.
 - People with no real surname are removed: Mrs. (name unknown) for Hugh and for Eric's mother; Milton; Polly; Carmen; Pam; Naomi; Jonah; Marian (the unlinked Tokarsky one, not Marian Kling); Marsha. Their children stay with the named parent. Hugh's children hang from Hugh. Eric hangs from Murray. Bruce's children hang from Bruce. Abbott's children hang from Abbott. Bill Archibald's children hang from him.
-- Unknown Creamer stays. She is Frederick Melvin Kal's wife, Delia Kal's mother, and Nathan Creamer's daughter. The empty couple that linked her to Murray is deleted.
+- The Kal/Creamer household is removed: Unknown Creamer, Nathan Creamer, Ann Creamer, George Creamer, Frederick Kal, Delia Cohen, and Delia Kal, and the family rows that only involved them. Murray's remaining partners are Eleanor Reeves (children Rachel and Hugh) and an unnamed mother of Eric, who is not drawn. Eric hangs from Murray.
 - Celia Cahners, Dorothy Levison, and Marian Kling are unchanged.
 - Charles and Minna still have 11 children, including Eleanor and Bruce Reeves.
 - Diamond: Felicia and Stephen are children of Bernard and Charlotte (Altberger) Diamond. Edward is a child of Jennie and Joseph. Ira Diamond was Joseph and is removed.
