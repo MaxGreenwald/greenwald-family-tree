@@ -26,7 +26,7 @@ const PEOPLE = {
   amelia_gw: { name: 'Amelia Greenwald', initials: 'AG', rel: '1ST COUSIN', branch: 'gerald', gender: 'F' },
   lila_gw: { name: 'Lila Greenwald', initials: 'LG', rel: '1ST COUSIN', branch: 'gerald', gender: 'F' },
   brandon_gw: { name: 'Brandon Greenwald', initials: 'BG', rel: '1ST COUSIN', branch: 'gerald', gender: 'M' },
-  carter_gw: { name: 'Carter Greenwald', initials: 'CG', rel: '1ST COUSIN', branch: 'gerald', gender: 'M' },
+  carlyn_gw: { name: 'Carlyn Greenwald', initials: 'CG', rel: '1ST COUSIN', branch: 'gerald', gender: 'F' },
   isabella_gw: { name: 'Isabella Greenwald', initials: 'IG', rel: '1ST COUSIN', branch: 'gerald', gender: 'F' },
   emma_h: { name: 'Emma Hoffman', initials: 'EH', rel: '1ST COUSIN', branch: 'hoffman', gender: 'F' },
   greta_h: { name: 'Greta Hoffman', initials: 'GH', rel: '1ST COUSIN', branch: 'hoffman', gender: 'F' },
@@ -338,7 +338,7 @@ const COUPLES = [
   // Gen 1
   ['stacey_gw', null, ['ruthie_gg', 'henry_gg']],
   ['joshua_gw', null, ['amelia_gw', 'lila_gw']],
-  ['scott_gw', 'julie_gw', ['brandon_gw', 'carter_gw', 'isabella_gw']],
+  ['scott_gw', 'julie_gw', ['brandon_gw', 'carlyn_gw', 'isabella_gw']],
   ['hugh_h', null, ['emma_h', 'greta_h', 'isabella_h']], // [S3] Isabella is Hugh's (other partner)
   ['eric_h', null, ['elana_h']], // [S3]
   // Gen 2

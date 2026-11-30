@@ -112,12 +112,12 @@
       "branch": "gerald",
       "gender": "M"
     },
-    "carter_gw": {
-      "name": "Carter Greenwald",
+    "carlyn_gw": {
+      "name": "Carlyn Greenwald",
       "initials": "CG",
       "rel": "1ST COUSIN",
       "branch": "gerald",
-      "gender": "M"
+      "gender": "F"
     },
     "isabella_gw": {
       "name": "Isabella Greenwald",
@@ -2388,7 +2388,7 @@
       "julie_gw",
       [
         "brandon_gw",
-        "carter_gw",
+        "carlyn_gw",
         "isabella_gw"
       ]
     ],
