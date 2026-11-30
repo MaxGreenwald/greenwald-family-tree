@@ -25,7 +25,7 @@ Only links/labels the screenshots clearly show were changed. The snapshot test (
 - William & Ann (Joan) → + Pam. Doris + Ellen (23andMe "Edward") Berger → Barbara, Stephen. Ruth Olive + Edward Pasternak → Jane, Kent, Scott. Bruce + Polly → Polly, Charlie. June + Thomas Boyer → Kenneth. Martha + Joseph → Robert, Michael. Andy Reeves (23andMe "A R", also A.B.) + Carmen → Alex, Catherine, Johnny, E. Reeves. Channing: no kids. [S6, S1]
 - Andy Reeves is not the parent of Polly/Charlie; Martin Reeves is not the parent of Nell (Ruth) Lauritzen, whose parents are unnamed Cohens descendants. [S6, S1]
 - Samuel & Celia Cohens → James, Sue, Lee, Bertha, Ruth, Minnie (Kitty is James's wife). [S1, S3]
-- James + Kitty → Norman, Fulton, Channing (23andMe "Charlotte"), Walter. Channing + Hazel ("Harpel") → Peter. Bertha Cohens (+ Winn) → Arthur, Deidree ("Debbie"), Danny. Lee: no kids shown. [S1]
+- James + Kitty → Norman, Fulton, Channing (23andMe "Charlotte"), Walter. Channing + Hazel ("Harpel") → Peter. Bertha Cahners (+ Winn) → Arthur, Deidree ("Debbie"), Danny. Lee: no kids shown. [S1]
 - Herschel & Rose → Murray and **Maxine Hoffman** (added: named in S3; needed to connect the Barters). Gerson Barter (earlier tree "George Barber") is Maxine's husband, not Murray's brother. Maxine + Gerson → Bruce, Mark, and Jeff Barter. [S3]
 - Murray + Eleanor → Rachel, Hugh. Murray + unnamed 2nd wife → Eric (half uncle). Hugh → Emma, Greta, Isabella. Eric → Elana. [S3]
 - Unknown Brother (2) → Holocaust Survivor 1 & 2 (moved from Gussie Tolarsky). [S3]
@@ -44,6 +44,6 @@ Names and labels exactly as in the screenshots; unnamed spouses skipped.
 - **Bertha Ketay** (RELATIVE), Frank Greenwald's partner, Baruch's mother. [S5]
 - **Ora Enosh** (RELATIVE), Baruch's partner, mother of Odea and Esther. [S5]
 - **Aimee Weitz** (RELATIVE), Alan Farkas's wife, mother of Amanda and Andrew. [S5]
-- **Winn** (RELATIVE), Bertha Cohens's husband, father of Arthur, Deidree (Debbie) and Danny. [S1, S3]
+- **Winn** (RELATIVE), Bertha Cahners's husband, father of Arthur, Deidree (Debbie) and Danny. [S1, S3]
 - **Matanya Steinmetz** (HALF 2ND COUSIN), child of Esther Greenwald and Avraham Steinmetz. [S5]
 Gender left blank for Winn and Matanya (the screenshots don't say).

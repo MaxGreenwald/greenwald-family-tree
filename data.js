@@ -110,7 +110,7 @@ const PEOPLE = {
   sue_c: { name: 'Sue Cohens', initials: 'SC', rel: '2ND GREAT AUNT', branch: 'cohens', gender: 'F' },
   lee_c: { name: 'Lee Cohens', initials: 'LC', rel: '2ND GREAT UNCLE', branch: 'cohens', gender: 'M' },
   milton_c: { name: 'Milton', initials: 'M', rel: 'RELATIVE', branch: 'cohens', gender: 'M' },
-  bertha_c: { name: 'Bertha Cohens', initials: 'BC', rel: '2ND GREAT AUNT/UNCLE', branch: 'cohens', gender: 'F' },
+  bertha_c: { name: 'Bertha Cahners', initials: 'BC', rel: '2ND GREAT AUNT/UNCLE', branch: 'cohens', gender: 'F' },
   ruth_c: { name: 'Ruth Cohens', initials: 'RC', rel: '2ND GREAT AUNT', branch: 'cohens', gender: 'F' },
 
   // === GEN 4 - 2nd Great-Grandparents ===
