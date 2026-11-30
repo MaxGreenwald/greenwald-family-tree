@@ -2,7 +2,7 @@
 const test = require('node:test');
 const assert = require('node:assert');
 const { PEOPLE, COUPLES } = require('../data.js');
-// Reviewed snapshot. Change it only on purpose, with evidence noted in docs/family-data-changes.md.
+// Reviewed snapshot. Change it only on purpose, with evidence noted in docs/family-data-changes.md or docs/myheritage-updates.md.
 const snapshot = require('./data-snapshot.json');
 const F = require('../family.js');
 
@@ -36,6 +36,26 @@ test('relationship finder names close relatives correctly', () => {
   assert.strictEqual(t('sara_monasch'), '3rd cousin');
   assert.strictEqual(F.kinTerm(1, 3, 'M'), 'grandnephew');
   assert.strictEqual(F.kinTerm(3, 1, 'F'), 'great-aunt');
+  assert.strictEqual(t('gerrie'), 'grandmother');
+  assert.strictEqual(t('esther_s'), '2nd great-grandmother');
+  assert.strictEqual(t('bendet_tok'), '3rd great-grandfather');
+  assert.strictEqual(t('raszka_tok'), '3rd great-grandmother');
+  assert.strictEqual(t('szmul_tok'), '3rd great-uncle');
+  assert.strictEqual(t('charlie_tucker'), '1st cousin 3 times removed');
+  assert.strictEqual(t('jennie_diamond'), '2nd great-aunt');
+  assert.strictEqual(t('bernard_d'), '1st cousin twice removed');
+  assert.strictEqual(t('stanley_t'), '1st cousin twice removed');
+  assert.strictEqual(t('rosyne_g'), '1st cousin twice removed');
+  assert.strictEqual(t('maxine_h'), 'great-aunt');
+});
+
+test('source notes are a list of names', () => {
+  Object.entries(PEOPLE).forEach(([id, p]) => {
+    if (p.sources !== undefined) {
+      assert.ok(Array.isArray(p.sources) && p.sources.length, `${id}.sources`);
+      p.sources.forEach(s => assert.strictEqual(typeof s, 'string', id));
+    }
+  });
 });
 
 test('links are {label,url} with https URLs, and photos exist on disk', () => {

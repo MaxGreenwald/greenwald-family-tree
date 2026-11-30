@@ -1,2349 +1,2978 @@
 {
- "PEOPLE": {
-  "max": {
-   "name": "Max Greenwald",
-   "initials": "MG",
-   "rel": "YOU",
-   "branch": "center",
-   "gender": "M"
-  },
-  "oliver": {
-   "name": "Oliver Greenwald",
-   "initials": "OG",
-   "rel": "BROTHER",
-   "branch": "center",
-   "gender": "M"
-  },
-  "grace": {
-   "name": "Grace Greenwald",
-   "initials": "GG",
-   "rel": "SISTER",
-   "branch": "center",
-   "gender": "F"
-  },
-  "bradley": {
-   "name": "Bradley Greenwald",
-   "initials": "BG",
-   "rel": "FATHER",
-   "branch": "gerald",
-   "gender": "M"
-  },
-  "mother": {
-   "name": "Rachel Hoffman",
-   "initials": "RH",
-   "rel": "MOTHER",
-   "branch": "hoffman",
-   "gender": "F"
-  },
-  "stacey_gw": {
-   "name": "Stacey Greenwald",
-   "initials": "SG",
-   "rel": "AUNT",
-   "branch": "gerald",
-   "gender": "F"
-  },
-  "joshua_gw": {
-   "name": "Joshua Greenwald",
-   "initials": "JG",
-   "rel": "UNCLE",
-   "branch": "gerald",
-   "gender": "M"
-  },
-  "scott_gw": {
-   "name": "Scott Greenwald",
-   "initials": "SG",
-   "rel": "UNCLE",
-   "branch": "gerald",
-   "gender": "M"
-  },
-  "julie_gw": {
-   "name": "Julie Greenwald",
-   "initials": "JG",
-   "rel": "RELATIVE",
-   "branch": "gerald",
-   "gender": "F"
-  },
-  "hugh_h": {
-   "name": "Hugh Hoffman",
-   "initials": "HH",
-   "rel": "AUNT/UNCLE",
-   "branch": "hoffman",
-   "gender": "M"
-  },
-  "eric_h": {
-   "name": "Eric Hoffman",
-   "initials": "EH",
-   "rel": "HALF AUNT/UNCLE",
-   "branch": "hoffman",
-   "gender": "M"
-  },
-  "ruthie_gg": {
-   "name": "Ruthie Mae Greenwald-Gallagher",
-   "initials": "RG",
-   "rel": "1ST COUSIN",
-   "branch": "gerald",
-   "gender": "F"
-  },
-  "henry_gg": {
-   "name": "Henry Greenwald-Gallagher",
-   "initials": "HG",
-   "rel": "1ST COUSIN",
-   "branch": "gerald",
-   "gender": "M"
-  },
-  "amelia_gw": {
-   "name": "Amelia Greenwald",
-   "initials": "AG",
-   "rel": "1ST COUSIN",
-   "branch": "gerald",
-   "gender": "F"
-  },
-  "lila_gw": {
-   "name": "Lila Greenwald",
-   "initials": "LG",
-   "rel": "1ST COUSIN",
-   "branch": "gerald",
-   "gender": "F"
-  },
-  "brandon_gw": {
-   "name": "Brandon Greenwald",
-   "initials": "BG",
-   "rel": "1ST COUSIN",
-   "branch": "gerald",
-   "gender": "M"
-  },
-  "carter_gw": {
-   "name": "Carter Greenwald",
-   "initials": "CG",
-   "rel": "1ST COUSIN",
-   "branch": "gerald",
-   "gender": "M"
-  },
-  "isabella_gw": {
-   "name": "Isabella Greenwald",
-   "initials": "IG",
-   "rel": "1ST COUSIN",
-   "branch": "gerald",
-   "gender": "F"
-  },
-  "emma_h": {
-   "name": "Emma Hoffman",
-   "initials": "EH",
-   "rel": "1ST COUSIN",
-   "branch": "hoffman",
-   "gender": "F"
-  },
-  "greta_h": {
-   "name": "Greta Hoffman",
-   "initials": "GH",
-   "rel": "1ST COUSIN",
-   "branch": "hoffman",
-   "gender": "F"
-  },
-  "isabella_h": {
-   "name": "Isabella Hoffman",
-   "initials": "IH",
-   "rel": "1ST COUSIN",
-   "branch": "hoffman",
-   "gender": "F"
-  },
-  "elana_h": {
-   "name": "Elana Hoffman",
-   "initials": "EH",
-   "rel": "HALF 1ST COUSIN",
-   "branch": "hoffman",
-   "gender": "F"
-  },
-  "gerald": {
-   "name": "Gerald Greenwald",
-   "initials": "GG",
-   "rel": "GRANDFATHER",
-   "branch": "gerald",
-   "gender": "M",
-   "links": [
-    {
-     "label": "Profile (NNDB)",
-     "url": "https://www.nndb.com/people/846/000127465/"
+  "PEOPLE": {
+    "max": {
+      "name": "Max Greenwald",
+      "initials": "MG",
+      "rel": "YOU",
+      "branch": "center",
+      "gender": "M"
     },
-    {
-     "label": "Profile (Prabook)",
-     "url": "https://prabook.com/web/gerald.greenwald/1316209"
+    "oliver": {
+      "name": "Oliver Greenwald",
+      "initials": "OG",
+      "rel": "BROTHER",
+      "branch": "center",
+      "gender": "M"
     },
-    {
-     "label": "Bio (Greenbriar Equity Group)",
-     "url": "https://www.greenbriar.com/team-member/gerald-greenwald-chair/"
+    "grace": {
+      "name": "Grace Greenwald",
+      "initials": "GG",
+      "rel": "SISTER",
+      "branch": "center",
+      "gender": "F"
+    },
+    "bradley": {
+      "name": "Bradley Greenwald",
+      "initials": "BG",
+      "rel": "FATHER",
+      "branch": "gerald",
+      "gender": "M"
+    },
+    "mother": {
+      "name": "Rachel Hoffman",
+      "initials": "RH",
+      "rel": "MOTHER",
+      "branch": "hoffman",
+      "gender": "F"
+    },
+    "stacey_gw": {
+      "name": "Stacey Greenwald",
+      "initials": "SG",
+      "rel": "AUNT",
+      "branch": "gerald",
+      "gender": "F"
+    },
+    "joshua_gw": {
+      "name": "Joshua Greenwald",
+      "initials": "JG",
+      "rel": "UNCLE",
+      "branch": "gerald",
+      "gender": "M"
+    },
+    "scott_gw": {
+      "name": "Scott Greenwald",
+      "initials": "SG",
+      "rel": "UNCLE",
+      "branch": "gerald",
+      "gender": "M"
+    },
+    "julie_gw": {
+      "name": "Julie Greenwald",
+      "initials": "JG",
+      "rel": "RELATIVE",
+      "branch": "gerald",
+      "gender": "F"
+    },
+    "hugh_h": {
+      "name": "Hugh Hoffman",
+      "initials": "HH",
+      "rel": "AUNT/UNCLE",
+      "branch": "hoffman",
+      "gender": "M"
+    },
+    "eric_h": {
+      "name": "Eric Hoffman",
+      "initials": "EH",
+      "rel": "HALF AUNT/UNCLE",
+      "branch": "hoffman",
+      "gender": "M"
+    },
+    "ruthie_gg": {
+      "name": "Ruthie Mae Greenwald-Gallagher",
+      "initials": "RG",
+      "rel": "1ST COUSIN",
+      "branch": "gerald",
+      "gender": "F"
+    },
+    "henry_gg": {
+      "name": "Henry Greenwald-Gallagher",
+      "initials": "HG",
+      "rel": "1ST COUSIN",
+      "branch": "gerald",
+      "gender": "M"
+    },
+    "amelia_gw": {
+      "name": "Amelia Greenwald",
+      "initials": "AG",
+      "rel": "1ST COUSIN",
+      "branch": "gerald",
+      "gender": "F"
+    },
+    "lila_gw": {
+      "name": "Lila Greenwald",
+      "initials": "LG",
+      "rel": "1ST COUSIN",
+      "branch": "gerald",
+      "gender": "F"
+    },
+    "brandon_gw": {
+      "name": "Brandon Greenwald",
+      "initials": "BG",
+      "rel": "1ST COUSIN",
+      "branch": "gerald",
+      "gender": "M"
+    },
+    "carter_gw": {
+      "name": "Carter Greenwald",
+      "initials": "CG",
+      "rel": "1ST COUSIN",
+      "branch": "gerald",
+      "gender": "M"
+    },
+    "isabella_gw": {
+      "name": "Isabella Greenwald",
+      "initials": "IG",
+      "rel": "1ST COUSIN",
+      "branch": "gerald",
+      "gender": "F"
+    },
+    "emma_h": {
+      "name": "Emma Hoffman",
+      "initials": "EH",
+      "rel": "1ST COUSIN",
+      "branch": "hoffman",
+      "gender": "F"
+    },
+    "greta_h": {
+      "name": "Greta Hoffman",
+      "initials": "GH",
+      "rel": "1ST COUSIN",
+      "branch": "hoffman",
+      "gender": "F"
+    },
+    "isabella_h": {
+      "name": "Isabella Hoffman",
+      "initials": "IH",
+      "rel": "1ST COUSIN",
+      "branch": "hoffman",
+      "gender": "F"
+    },
+    "elana_h": {
+      "name": "Elana Hoffman",
+      "initials": "EH",
+      "rel": "HALF 1ST COUSIN",
+      "branch": "hoffman",
+      "gender": "F"
+    },
+    "gerald": {
+      "name": "Gerald Greenwald",
+      "initials": "GG",
+      "rel": "GRANDFATHER",
+      "branch": "gerald",
+      "gender": "M",
+      "born": "Sep 11, 1935, St. Louis, Missouri",
+      "sources": [
+        "MyHeritage family site",
+        "Prabook"
+      ],
+      "links": [
+        {
+          "label": "Profile (NNDB)",
+          "url": "https://www.nndb.com/people/846/000127465/"
+        },
+        {
+          "label": "Profile (Prabook)",
+          "url": "https://prabook.com/web/gerald.greenwald/1316209"
+        },
+        {
+          "label": "Bio (Greenbriar Equity Group)",
+          "url": "https://www.greenbriar.com/team-member/gerald-greenwald-chair/"
+        }
+      ]
+    },
+    "gerrie": {
+      "name": "Glenda (Gigi) Gerstein",
+      "initials": "GG",
+      "rel": "GRANDMOTHER",
+      "branch": "gerald",
+      "gender": "F",
+      "born": "1933, USA",
+      "notes": "MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are still Sidney Gervitz and Sarah Eisenberg from that earlier tree; MyHeritage does not name them.",
+      "sources": [
+        "MyHeritage family site",
+        "Prabook"
+      ]
+    },
+    "eleanor": {
+      "name": "Eleanor Reeves",
+      "initials": "ER",
+      "rel": "GRANDMOTHER",
+      "branch": "reeves",
+      "gender": "F",
+      "born": "1932, USA",
+      "sources": [
+        "MyHeritage family site"
+      ],
+      "links": [
+        {
+          "label": "Wedding notice: \"Eleanor Reeves Wed To Dr. M. S. Hoffman\", IJN, Dec 28, 1962",
+          "url": "https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75"
+        },
+        {
+          "label": "Obituary (Feldman Mortuary)",
+          "url": "https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html"
+        },
+        {
+          "label": "Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/"
+        }
+      ]
+    },
+    "murray": {
+      "name": "Murray Stanley Hoffman",
+      "initials": "MH",
+      "rel": "GRANDFATHER",
+      "branch": "hoffman",
+      "gender": "M",
+      "born": "1922, USA",
+      "died": "2018, Denver",
+      "notes": "Family site: born 1922, died 2018 at age 96. BillionGraves and the Feldman obituary say Apr 15, 1924 – Mar 23, 2018 (age 93). The year here follows the family site. Middle name Stanley is on the gravestone.",
+      "sources": [
+        "MyHeritage family site",
+        "BillionGraves"
+      ],
+      "links": [
+        {
+          "label": "Obituary (Feldman Mortuary)",
+          "url": "https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html"
+        },
+        {
+          "label": "Obituary (Intermountain Jewish News)",
+          "url": "https://www.ijn.com/dr-murray-hoffman/"
+        },
+        {
+          "label": "Wedding notice: \"Eleanor Reeves Wed To Dr. M. S. Hoffman\", IJN, Dec 28, 1962",
+          "url": "https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75"
+        }
+      ]
+    },
+    "baruch_gw2": {
+      "name": "Baruch Greenwald",
+      "initials": "BG",
+      "rel": "HALF GREAT UNCLE",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "suzanne_gw": {
+      "name": "Suzanne Greenwald",
+      "initials": "SG",
+      "rel": "GREAT AUNT",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "sally_gidden": {
+      "name": "Sally Gidden",
+      "initials": "SG",
+      "rel": "GREAT AUNT/UNCLE",
+      "branch": "gervitz",
+      "gender": "F"
+    },
+    "joan_kapstein": {
+      "name": "Joan Kapstein",
+      "initials": "JK",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "gervitz",
+      "gender": "F"
+    },
+    "shirley_roberts": {
+      "name": "Shirley Hope Roberts (Cornwell)",
+      "initials": "SR",
+      "rel": "GREAT AUNT/UNCLE",
+      "branch": "gervitz",
+      "gender": "F"
+    },
+    "george_barber": {
+      "name": "George Barber",
+      "initials": "GB",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "M",
+      "born": "Nov 19, 1918, Denver",
+      "died": "Mar 26, 2012",
+      "photo": "photos/george_barber.jpg",
+      "photoSource": "https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html",
+      "links": [
+        {
+          "label": "Obituary of Gerson Barter (Feldman Mortuary)",
+          "url": "https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html"
+        },
+        {
+          "label": "Obituary of Gerson Barter (Intermountain Jewish News)",
+          "url": "https://www.ijn.com/gerson-barter/"
+        }
+      ]
+    },
+    "bertha_ketay": {
+      "name": "Bertha Ketay",
+      "initials": "BK",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "frank_gw": {
+      "name": "Frank Greenwald",
+      "initials": "FG",
+      "rel": "GREAT-GRANDFATHER",
+      "branch": "greenwald",
+      "gender": "M",
+      "links": [
+        {
+          "label": "Obituary of brother-in-law David Weinhaus, 2007 (St. Louis Jewish Light)",
+          "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
+        },
+        {
+          "label": "Son Gerald Greenwald profile (Prabook)",
+          "url": "https://prabook.com/web/gerald.greenwald/1316209"
+        }
+      ]
+    },
+    "leah_w": {
+      "name": "Leah Weinhaus",
+      "initials": "LW",
+      "rel": "GREAT-GRANDMOTHER",
+      "branch": "weinhaus",
+      "gender": "F",
+      "links": [
+        {
+          "label": "Obituary of brother David Weinhaus, 2007 (St. Louis Jewish Light)",
+          "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
+        },
+        {
+          "label": "Son Gerald Greenwald profile (Prabook)",
+          "url": "https://prabook.com/web/gerald.greenwald/1316209"
+        }
+      ]
+    },
+    "sidney_g": {
+      "name": "Sidney Gervitz",
+      "initials": "SG",
+      "rel": "GREAT-GRANDFATHER",
+      "branch": "gervitz",
+      "gender": "M"
+    },
+    "sarah_e": {
+      "name": "Sarah Eisenberg",
+      "initials": "SE",
+      "rel": "GREAT-GRANDMOTHER",
+      "branch": "eisenberg",
+      "gender": "F"
+    },
+    "herschel_h": {
+      "name": "Herschel (Harry W.) Hoffman",
+      "initials": "HH",
+      "rel": "GREAT-GRANDFATHER",
+      "branch": "hoffman",
+      "gender": "M",
+      "born": "Mar 17, 1894, Breznitz, Belarus",
+      "died": "Dec 26, 1963, Denver, Colorado",
+      "notes": "Wolf/Hans Ruth. Buried Mount Nebo Cemetery, Aurora, Colorado. Middle initial W. is on a JewishGen plaque for Harry W. Hoffman, died 1963.",
+      "sources": [
+        "MyHeritage family site",
+        "BillionGraves",
+        "JewishGen Memorial Plaques Database"
+      ]
+    },
+    "rose_t": {
+      "name": "Rose Tokarsky",
+      "initials": "RT",
+      "rel": "GREAT-GRANDMOTHER",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "Feb 5, 1896, Russia",
+      "died": "Mar 2, 1981, Mount Nebo, Denver, Colorado",
+      "sources": [
+        "MyHeritage family site",
+        "BillionGraves"
+      ]
+    },
+    "charles_r": {
+      "name": "Charles Moses Reeves",
+      "initials": "CR",
+      "rel": "GREAT-GRANDFATHER",
+      "branch": "reeves",
+      "gender": "M",
+      "notes": "fka Kapstein",
+      "links": [
+        {
+          "label": "WWI Statement of Military Service: \"Kapstein, Charles Reeves\" (Rhode Island State Archives)",
+          "url": "https://sosri.access.preservica.com/uncategorized/IO_f42b9dbd-6f0c-42a3-b09c-0f3cc1f70ad4/"
+        },
+        {
+          "label": "Obituary of son Bruce Manning Reeves, 2024 (Central Maine)",
+          "url": "https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/"
+        },
+        {
+          "label": "Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/"
+        }
+      ]
+    },
+    "minnie_c": {
+      "name": "Minnie Cohens",
+      "initials": "MC",
+      "rel": "GREAT-GRANDPARENT",
+      "branch": "cohens",
+      "gender": "F",
+      "links": [
+        {
+          "label": "Obituary of son Bruce Manning Reeves, 2024 (Central Maine)",
+          "url": "https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/"
+        },
+        {
+          "label": "Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/"
+        }
+      ]
+    },
+    "samuel_gw": {
+      "name": "Samuel Greenwald",
+      "initials": "SG",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "morris_gw": {
+      "name": "Morris (Moishe) Greenwald",
+      "initials": "MG",
+      "rel": "2ND GREAT UNCLE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Grinvald"
+    },
+    "belle_erlich": {
+      "name": "Belle Erlich",
+      "initials": "BE",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "bertha_kutep": {
+      "name": "Bertha Kutep",
+      "initials": "BK",
+      "rel": "2ND GREAT AUNT",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "chaika_steinberg": {
+      "name": "Chaika Steinberg",
+      "initials": "CS",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "bluma_gw": {
+      "name": "Bluma Greenwald",
+      "initials": "BG",
+      "rel": "2ND GREAT AUNT",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "never wed"
+    },
+    "chaika_goldberg": {
+      "name": "Chaika Goldberg",
+      "initials": "CG",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "weinhaus",
+      "gender": "F"
+    },
+    "harold_k": {
+      "name": "Harold Kapstein",
+      "initials": "HK",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "gervitz",
+      "gender": "M"
+    },
+    "sophie_k": {
+      "name": "Sophie Kapstein",
+      "initials": "SK",
+      "rel": "2ND GREAT AUNT",
+      "branch": "gervitz",
+      "gender": "F"
+    },
+    "florence_r": {
+      "name": "Florence Rappaport",
+      "initials": "FR",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "gervitz",
+      "gender": "F"
+    },
+    "edward_k": {
+      "name": "Edward Kapstein",
+      "initials": "EK",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "kapstein",
+      "gender": "M"
+    },
+    "daniel_k": {
+      "name": "Daniel Kapstein",
+      "initials": "DK",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "kapstein",
+      "gender": "M"
+    },
+    "evelyn_k": {
+      "name": "Evelyn Kapstein",
+      "initials": "EK",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "kapstein",
+      "gender": "F"
+    },
+    "milton_k": {
+      "name": "Milton Kapstein",
+      "initials": "MK",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "kapstein",
+      "gender": "M"
+    },
+    "irving_k": {
+      "name": "Irving Kapstein",
+      "initials": "IK",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "kapstein",
+      "gender": "M"
+    },
+    "sidney_k": {
+      "name": "Sidney Kapstein",
+      "initials": "SK",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "kapstein",
+      "gender": "M"
+    },
+    "dorothy_k": {
+      "name": "Dorothy Kapstein",
+      "initials": "DK",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "kapstein",
+      "gender": "F"
+    },
+    "stevens_k": {
+      "name": "Stevens Kapstein",
+      "initials": "SK",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "kapstein",
+      "gender": "M"
+    },
+    "unknown_brother1": {
+      "name": "Unknown Brother",
+      "initials": "U",
+      "rel": "2ND GREAT UNCLE",
+      "branch": "hoffman",
+      "gender": "M"
+    },
+    "unknown_brother2": {
+      "name": "Unknown Brother",
+      "initials": "U",
+      "rel": "2ND GREAT UNCLE",
+      "branch": "hoffman",
+      "gender": "M"
+    },
+    "gussie_t": {
+      "name": "Gussie Tokarsky",
+      "initials": "GT",
+      "rel": "2ND GREAT AUNT",
+      "branch": "tolarsky",
+      "gender": "F",
+      "notes": "Not named on the MyHeritage family-site list of Benjamin's children. Kept from the earlier tree; censuses count more children than the five daughters that list names."
+    },
+    "becky_t": {
+      "name": "Rebecca (Becky) Primock",
+      "initials": "RP",
+      "rel": "2ND GREAT AUNT",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "May 5, 1890, New York, New York",
+      "died": "Dec 3, 1943",
+      "notes": "Born Tokarsky.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "harry_t": {
+      "name": "Harry Tokarsky",
+      "initials": "HT",
+      "rel": "2ND GREAT UNCLE",
+      "branch": "tolarsky",
+      "gender": "M",
+      "notes": "PTSD soldier. Not named on the MyHeritage family-site list of Benjamin's children. Kept from the earlier tree."
+    },
+    "sam_t": {
+      "name": "Sam Tokarsky",
+      "initials": "ST",
+      "rel": "2ND GREAT UNCLE",
+      "branch": "tolarsky",
+      "gender": "M",
+      "notes": "Unmarried on the earlier tree. The Apr 19, 1940 Intermountain Jewish News names Sam Tokarsky together with Benjamin's daughters. The family-site profile itself lists daughters only.",
+      "sources": [
+        "United States Newspapers from OldNews.com"
+      ]
+    },
+    "minnie_t": {
+      "name": "Minnie (Tokarsky) Glickman",
+      "initials": "MG",
+      "rel": "2ND GREAT AUNT",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "1897, New York, New York",
+      "notes": "Married Edward Glickman in 1917.",
+      "sources": [
+        "MyHeritage family site",
+        "New York City Marriages, 1829-1938"
+      ]
+    },
+    "ira_diamond": {
+      "name": "Ira Diamond",
+      "initials": "ID",
+      "rel": "RELATIVE",
+      "branch": "tolarsky",
+      "gender": "M",
+      "notes": "MyHeritage does not mention Ira. Bernard was his son here and is now Jennie Diamond's son. Edward stays, because no MyHeritage record names Edward's parents."
+    },
+    "harry_frincola": {
+      "name": "Harry Frincola",
+      "initials": "HF",
+      "rel": "RELATIVE",
+      "branch": "tolarsky",
+      "gender": "M"
+    },
+    "ed_glickman": {
+      "name": "Edward Glickman",
+      "initials": "EG",
+      "rel": "RELATIVE",
+      "branch": "tolarsky",
+      "gender": "M",
+      "born": "1889, New York, New York",
+      "notes": "First Glickman to emigrate. Husband of Minnie Tokarsky; married 1917.",
+      "sources": [
+        "MyHeritage family site",
+        "New York City Marriages, 1829-1938"
+      ]
+    },
+    "james_c": {
+      "name": "James Cohens",
+      "initials": "JC",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "cohens",
+      "gender": "M",
+      "born": "Sep 5, 1888",
+      "died": "Mar 13, 1963",
+      "links": [
+        {
+          "label": "Find a Grave: James Albert Cahners",
+          "url": "https://www.findagrave.com/memorial/50206663/james_albert-cahners"
+        },
+        {
+          "label": "Obituary of son Walter James Cahners, 2016 (Brezniak)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/"
+        },
+        {
+          "label": "Son Norman Cahners (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Norman_Cahners"
+        }
+      ]
+    },
+    "kitty_c": {
+      "name": "Kitty Cohens",
+      "initials": "KC",
+      "rel": "RELATIVE",
+      "branch": "cohens",
+      "gender": "F",
+      "born": "Jul 5, 1892",
+      "died": "Dec 31, 1964",
+      "links": [
+        {
+          "label": "Find a Grave: Katherine Louise Epstein Cahners",
+          "url": "https://www.findagrave.com/memorial/50205959/katherine_louise-cahners"
+        },
+        {
+          "label": "Obituary of son Walter James Cahners, 2016 (Brezniak)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/"
+        }
+      ]
+    },
+    "sue_c": {
+      "name": "Sue Cohens",
+      "initials": "SC",
+      "rel": "2ND GREAT AUNT",
+      "branch": "cohens",
+      "gender": "F"
+    },
+    "lee_c": {
+      "name": "Lee Cohens",
+      "initials": "LC",
+      "rel": "2ND GREAT UNCLE",
+      "branch": "cohens",
+      "gender": "M"
+    },
+    "milton_c": {
+      "name": "Milton",
+      "initials": "M",
+      "rel": "RELATIVE",
+      "branch": "cohens",
+      "gender": "M"
+    },
+    "bertha_c": {
+      "name": "Bertha Cohens",
+      "initials": "BC",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "cohens",
+      "gender": "F"
+    },
+    "ruth_c": {
+      "name": "Ruth Cohens",
+      "initials": "RC",
+      "rel": "2ND GREAT AUNT",
+      "branch": "cohens",
+      "gender": "F"
+    },
+    "boruch_gw": {
+      "name": "Boruch Greenwald (Grinvald)",
+      "initials": "BG",
+      "rel": "2ND GREAT-GRANDFATHER",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "keila_f": {
+      "name": "Keila (Kala) Furer",
+      "initials": "KF",
+      "rel": "2ND GREAT-GRANDMOTHER",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "gedalyah_w": {
+      "name": "Gedalyah Weinhaus",
+      "initials": "GW",
+      "rel": "2ND GREAT-GRANDFATHER",
+      "branch": "weinhaus",
+      "gender": "M",
+      "notes": "Philadelphia Cantor",
+      "links": [
+        {
+          "label": "Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)",
+          "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
+        }
+      ]
+    },
+    "sonya_k": {
+      "name": "Sonya Kaplan",
+      "initials": "SK",
+      "rel": "2ND GREAT-GRANDPARENT",
+      "branch": "weinhaus",
+      "gender": "F",
+      "links": [
+        {
+          "label": "Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)",
+          "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
+        }
+      ]
+    },
+    "sol": {
+      "name": "Sol",
+      "initials": "S",
+      "rel": "2ND GREAT-GRANDFATHER",
+      "branch": "gervitz",
+      "gender": "M"
+    },
+    "fanny_sol": {
+      "name": "Fanny",
+      "initials": "F",
+      "rel": "2ND GREAT-GRANDMOTHER",
+      "branch": "gervitz",
+      "gender": "F"
+    },
+    "joseph_e": {
+      "name": "Joseph Eisenberg",
+      "initials": "JE",
+      "rel": "2ND GREAT-GRANDFATHER",
+      "branch": "eisenberg",
+      "gender": "M"
+    },
+    "fanny_e": {
+      "name": "Fanny Eisenberg",
+      "initials": "FE",
+      "rel": "2ND GREAT-GRANDMOTHER",
+      "branch": "eisenberg",
+      "gender": "F"
+    },
+    "max_kapstein": {
+      "name": "Max Kapstein",
+      "initials": "MK",
+      "rel": "2ND GREAT-GRANDFATHER",
+      "branch": "eisenberg",
+      "gender": "M"
+    },
+    "benjamin_t": {
+      "name": "Benjamin Tokarsky",
+      "initials": "BT",
+      "rel": "2ND GREAT-GRANDFATHER",
+      "branch": "tolarsky",
+      "gender": "M",
+      "born": "Circa 1865, Lomza, Podlachia, Poland",
+      "died": "Apr 16, 1927, Denver, Colorado",
+      "notes": "Born Tokarski. Son of Bendet Baruch Tokarski and Raszka Zdanowicz.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "esther_s": {
+      "name": "Esther (Silverman) Tokarsky",
+      "initials": "ES",
+      "rel": "2ND GREAT-GRANDMOTHER",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "Circa 1866",
+      "died": "Apr 13, 1940, Denver, Colorado",
+      "notes": "Maiden name Silverman. The earlier tree called her Esther Steinman.",
+      "sources": [
+        "MyHeritage family site",
+        "Geni World Family Tree"
+      ]
+    },
+    "rose_kapstein": {
+      "name": "Rose Kapstein",
+      "initials": "RK",
+      "rel": "2ND GREAT-GRANDMOTHER",
+      "branch": "kapstein",
+      "gender": "F"
+    },
+    "samuel_c": {
+      "name": "Samuel Cohens",
+      "initials": "SC",
+      "rel": "2ND GREAT-GRANDFATHER",
+      "branch": "cohens",
+      "gender": "M"
+    },
+    "celia_c": {
+      "name": "Celia Cohens",
+      "initials": "CC",
+      "rel": "2ND GREAT-GRANDMOTHER",
+      "branch": "cohens",
+      "gender": "F"
+    },
+    "will_bloom": {
+      "name": "William (Will) Bloom",
+      "initials": "WB",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "M",
+      "notes": "Denver Jewish News, May 4, 1921: Benjamin and Mrs. Tokarsky announce the engagement of their daughter Shirley to William Bloom. A 1960 obituary calls him the husband of Shirley Bloom.",
+      "sources": [
+        "United States, Marriages from Newspapers on OldNews.com",
+        "United States Obituary Index from OldNews.com"
+      ]
+    },
+    "shirley_t": {
+      "name": "Shirley (Sarah) Irene Bloom",
+      "initials": "SB",
+      "rel": "2ND GREAT AUNT",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "Sep 6, 1901, Denver, Colorado",
+      "died": "Jan 5, 1986, Denver, Colorado",
+      "notes": "Born Tokarsky. The earlier tree called her Shirley Toursley.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "max_shamep": {
+      "name": "Max Zelig Shamep",
+      "initials": "MS",
+      "rel": "3RD GREAT-GRANDPARENT",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "s_shapira": {
+      "name": "S. Shapira",
+      "initials": "S",
+      "rel": "3RD GREAT-GRANDPARENT",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "pinchas_f": {
+      "name": "Pinchas Furer",
+      "initials": "PF",
+      "rel": "3RD GREAT-GRANDPARENT",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "chaim_tish": {
+      "name": "Chaim Tish",
+      "initials": "CT",
+      "rel": "3RD GREAT-GRANDFATHER",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "chaim_furer": {
+      "name": "Chaim Furer",
+      "initials": "CF",
+      "rel": "3RD GREAT AUNT/UNCLE",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "israel_w": {
+      "name": "Israel Weinhaus",
+      "initials": "IW",
+      "rel": "3RD GREAT-GRANDFATHER",
+      "branch": "weinhaus",
+      "gender": "M"
+    },
+    "mamceia_r": {
+      "name": "Mamceia Rushenson",
+      "initials": "MR",
+      "rel": "3RD GREAT-GRANDMOTHER",
+      "branch": "weinhaus",
+      "gender": "F"
+    },
+    "abraham_k": {
+      "name": "Abraham Kapstein",
+      "initials": "AK",
+      "rel": "3RD GREAT-GRANDPARENT",
+      "branch": "kapstein",
+      "gender": "M"
+    },
+    "dora_l": {
+      "name": "Dora Lieberman",
+      "initials": "DL",
+      "rel": "3RD GREAT-GRANDMOTHER",
+      "branch": "kapstein",
+      "gender": "F"
+    },
+    "norma_r": {
+      "name": "Norma Reeves",
+      "initials": "NR",
+      "rel": "GREAT AUNT",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "william_r": {
+      "name": "William (Billy) Reeves",
+      "initials": "WR",
+      "rel": "GREAT UNCLE",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "ann_r": {
+      "name": "Ann Reeves",
+      "initials": "AR",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "doris_r": {
+      "name": "Doris Reeves",
+      "initials": "DR",
+      "rel": "GREAT AUNT",
+      "branch": "reeves",
+      "gender": "F",
+      "born": "1926",
+      "died": "Dec 22, 2016",
+      "links": [
+        {
+          "label": "Obituary: Dorris (Reeves) Berger (Brezniak Funeral Directors)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/"
+        }
+      ]
+    },
+    "edward_p": {
+      "name": "Edward Pasternak",
+      "initials": "EP",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "ruth_robie": {
+      "name": "Ruth Olive (Robie) Reeves",
+      "initials": "RR",
+      "rel": "GREAT AUNT/UNCLE",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "andy_r": {
+      "name": "Andy Reeves",
+      "initials": "AR",
+      "rel": "GREAT AUNT/UNCLE",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "polly_r_ga": {
+      "name": "Polly",
+      "initials": "P",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "bruce_r": {
+      "name": "Bruce",
+      "initials": "B",
+      "rel": "GREAT AUNT/UNCLE",
+      "branch": "reeves",
+      "gender": "M",
+      "photo": "photos/bruce_r.jpg",
+      "photoSource": "https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/",
+      "links": [
+        {
+          "label": "Obituary: Bruce Manning Reeves (Central Maine, Sep 24, 2024)",
+          "url": "https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/"
+        },
+        {
+          "label": "Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/"
+        }
+      ]
+    },
+    "thomas_boyer": {
+      "name": "Thomas Boyer",
+      "initials": "TB",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "jane_r": {
+      "name": "Jane",
+      "initials": "J",
+      "rel": "GREAT AUNT/UNCLE",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "joseph_r": {
+      "name": "Joseph",
+      "initials": "J",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "martha_r": {
+      "name": "Martha Reeves",
+      "initials": "MR",
+      "rel": "GREAT AUNT/UNCLE",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "channing_r": {
+      "name": "Channing Reeves",
+      "initials": "CR",
+      "rel": "GREAT AUNT/UNCLE",
+      "branch": "reeves",
+      "gender": "M",
+      "notes": "ex wife"
+    },
+    "ab_r": {
+      "name": "A.B.",
+      "initials": "AB",
+      "rel": "GREAT UNCLE",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "carmen_r": {
+      "name": "Carmen",
+      "initials": "C",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "martin_r": {
+      "name": "Martin Reeves",
+      "initials": "MR",
+      "rel": "GREAT AUNT/UNCLE",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "ellen_berger": {
+      "name": "Ellen Berger",
+      "initials": "EB",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "david_r": {
+      "name": "David",
+      "initials": "D",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "susan_baptista": {
+      "name": "Susan Baptista",
+      "initials": "SB",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "michael_baptista": {
+      "name": "Michael Baptista",
+      "initials": "MB",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "ellen_reeves": {
+      "name": "Ellen Reeves",
+      "initials": "ER",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "caroline_r2": {
+      "name": "Caroline Reeves",
+      "initials": "CR",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "pam_r": {
+      "name": "Pam",
+      "initials": "P",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "barbara_berger": {
+      "name": "Barbara Berger",
+      "initials": "BB",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "stephen_berger": {
+      "name": "Stephen Berger",
+      "initials": "SB",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "jane_pasternak": {
+      "name": "Jane Pasternak",
+      "initials": "JP",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "kent_pasternak": {
+      "name": "Kent Pasternak",
+      "initials": "KP",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "scott_pasternak": {
+      "name": "Scott Pasternak",
+      "initials": "SP",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "polly_reeves": {
+      "name": "Polly Reeves",
+      "initials": "PR",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "charlie_reeves": {
+      "name": "Charlie Reeves",
+      "initials": "CR",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "kenneth_boyer": {
+      "name": "Kenneth Boyer",
+      "initials": "KB",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "robert_reeves": {
+      "name": "Robert Reeves",
+      "initials": "RR",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "michael_reeves": {
+      "name": "Michael Reeves",
+      "initials": "MR",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "alex_reeves": {
+      "name": "Alex Reeves",
+      "initials": "AR",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "catherine_reeves": {
+      "name": "Catherine Reeves",
+      "initials": "CR",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "john_reeves": {
+      "name": "John Reeves",
+      "initials": "JR",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "M"
+    },
+    "e_reeves": {
+      "name": "E. Reeves",
+      "initials": "ER",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "nell_lauritzen": {
+      "name": "Nell Lauritzen",
+      "initials": "NL",
+      "rel": "ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "norman_c": {
+      "name": "Norman Cohens",
+      "initials": "NC",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "cohens",
+      "gender": "M",
+      "born": "Jun 5, 1914, Bangor, Maine",
+      "died": "Mar 14, 1986",
+      "photo": "photos/norman_c.jpg",
+      "photoSource": "https://www.findagrave.com/memorial/50225333/norman-lee-cahners",
+      "links": [
+        {
+          "label": "Find a Grave: Norman Lee Cahners",
+          "url": "https://www.findagrave.com/memorial/50225333/norman-lee-cahners"
+        },
+        {
+          "label": "Norman Cahners (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Norman_Cahners"
+        },
+        {
+          "label": "Obituary (New York Times, Mar 18, 1986)",
+          "url": "https://www.nytimes.com/1986/03/18/obituaries/norman-l-cahners.html"
+        },
+        {
+          "label": "Obituary of brother Walter James Cahners (Brezniak)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/"
+        }
+      ]
+    },
+    "fulton_c": {
+      "name": "Fulton Cohens",
+      "initials": "FC",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "cohens",
+      "gender": "M",
+      "notes": "died young",
+      "born": "Jan 30, 1917",
+      "died": "Mar 15, 1966",
+      "links": [
+        {
+          "label": "Find a Grave: Fulton Irving Cahners",
+          "url": "https://www.findagrave.com/memorial/49878080/fulton_irving-cahners"
+        },
+        {
+          "label": "Obituary of brother Walter James Cahners (Brezniak)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/"
+        }
+      ]
+    },
+    "hazel_c": {
+      "name": "Hazel",
+      "initials": "H",
+      "rel": "RELATIVE",
+      "branch": "cohens",
+      "gender": "F"
+    },
+    "channing_c": {
+      "name": "Channing Cohens",
+      "initials": "CC",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "cohens",
+      "gender": "M"
+    },
+    "walter_c": {
+      "name": "Walter Cohens",
+      "initials": "WC",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "cohens",
+      "gender": "M",
+      "died": "Apr 11, 2016 (aged 90)",
+      "photo": "photos/walter_c.jpg",
+      "photoSource": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/",
+      "links": [
+        {
+          "label": "Obituary: Walter James Cahners (Brezniak Funeral Directors)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/"
+        }
+      ]
+    },
+    "arthur_w": {
+      "name": "Arthur Wiles",
+      "initials": "AW",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "cohens",
+      "gender": "M"
+    },
+    "deidree_w": {
+      "name": "Deidree Wiles",
+      "initials": "DW",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "cohens",
+      "gender": "F"
+    },
+    "danny_w": {
+      "name": "Danny",
+      "initials": "D",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "cohens",
+      "gender": "M"
+    },
+    "winn_c": {
+      "name": "Winn",
+      "initials": "W",
+      "rel": "RELATIVE",
+      "branch": "cohens"
+    },
+    "peter_petach": {
+      "name": "Peter Petach",
+      "initials": "PP",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "cohens",
+      "gender": "M"
+    },
+    "dorothy_leitman": {
+      "name": "Dorothy Leitman",
+      "initials": "DL",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "marian_king": {
+      "name": "Marian King",
+      "initials": "MK",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "kay_sandeles": {
+      "name": "Kay Sandeles",
+      "initials": "KS",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "donald_siegel": {
+      "name": "Donald Siegel",
+      "initials": "DS",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "betty_seigel": {
+      "name": "Betty Seigel",
+      "initials": "BS",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "nathan_accident": {
+      "name": "Nathan",
+      "initials": "N",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "early death by accident"
+    },
+    "meyer_gw": {
+      "name": "Meyer",
+      "initials": "M",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "sid_steinberg": {
+      "name": "Sid Steinberg",
+      "initials": "SS",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "esther_rosen": {
+      "name": "Esther Rosen",
+      "initials": "ER",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "david_monasch": {
+      "name": "David Monasch",
+      "initials": "DM",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "judith_siegel": {
+      "name": "Judith Lynn Siegel",
+      "initials": "JS",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "richard_simon": {
+      "name": "Richard Simon",
+      "initials": "RS",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "connie_singer": {
+      "name": "Connie Singer",
+      "initials": "CS",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "bryan_seigel": {
+      "name": "Bryan Keith Seigel",
+      "initials": "BS",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "lori_seigel": {
+      "name": "Lori Seigel",
+      "initials": "LS",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "amichai_s": {
+      "name": "Amichai Shainap",
+      "initials": "AS",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "odrea_gw": {
+      "name": "Odrea Greenwald",
+      "initials": "OG",
+      "rel": "HALF 1ST COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "sara_monasch": {
+      "name": "Sara Monasch",
+      "initials": "SM",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "elan_monasch": {
+      "name": "Elan Noah Monasch",
+      "initials": "EM",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "eliana_simon": {
+      "name": "Eliana Belle Simon",
+      "initials": "ES",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "benjamin_simon": {
+      "name": "Benjamin Micah Simon",
+      "initials": "BS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "esther_shamep": {
+      "name": "Esther Shamep",
+      "initials": "ES",
+      "rel": "HALF 2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "tamar_shamep": {
+      "name": "Tamar Shamep",
+      "initials": "TS",
+      "rel": "HALF 2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "haim_shamep": {
+      "name": "Haim Shamep",
+      "initials": "HS",
+      "rel": "HALF 2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "bruce_farkas": {
+      "name": "Bruce Farkas",
+      "initials": "BF",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "debbie_farkas": {
+      "name": "Debbie Farkas",
+      "initials": "DF",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "alan_farkas": {
+      "name": "Alan Farkas",
+      "initials": "AF",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "david_farkas": {
+      "name": "David Farkas",
+      "initials": "DF",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "ora_enosh": {
+      "name": "Ora Enosh",
+      "initials": "OE",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "aimee_weitz": {
+      "name": "Aimee Weitz",
+      "initials": "AW",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "avraham_st": {
+      "name": "Avraham Steinmetz",
+      "initials": "AS",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "esther_gw2": {
+      "name": "Esther Greenwald",
+      "initials": "EG",
+      "rel": "HALF 1ST COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "mary_squires": {
+      "name": "Mary Squires",
+      "initials": "MS",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "mona_mcdonald": {
+      "name": "Mona McDonald",
+      "initials": "MM",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "jacob_farkas": {
+      "name": "Jacob Farkas",
+      "initials": "JF",
+      "rel": "2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "shaina_ember": {
+      "name": "Shaina Ember",
+      "initials": "SE",
+      "rel": "2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "amanda_farkas": {
+      "name": "Amanda Farkas",
+      "initials": "AF",
+      "rel": "2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "andrew_farkas": {
+      "name": "Andrew Farkas",
+      "initials": "AF",
+      "rel": "2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "naomi_gw": {
+      "name": "Naomi",
+      "initials": "N",
+      "rel": "2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "jonah_gw": {
+      "name": "Jonah",
+      "initials": "J",
+      "rel": "2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "tali_st": {
+      "name": "Tali Steinmetz",
+      "initials": "TS",
+      "rel": "HALF 2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "adi_st": {
+      "name": "Adi Steinmetz",
+      "initials": "AS",
+      "rel": "HALF 2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "M"
+    },
+    "matanya_st": {
+      "name": "Matanya Steinmetz",
+      "initials": "MS",
+      "rel": "HALF 2ND COUSIN",
+      "branch": "greenwald"
+    },
+    "shiri_st": {
+      "name": "Shiri Steinmetz",
+      "initials": "SS",
+      "rel": "HALF 2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "holocaust1": {
+      "name": "Holocaust Survivor",
+      "initials": "H",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "tolarsky",
+      "gender": "M"
+    },
+    "holocaust2": {
+      "name": "Holocaust Survivor 2",
+      "initials": "H",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "tolarsky",
+      "gender": "M"
+    },
+    "bernard_d": {
+      "name": "Bernard Diamond",
+      "initials": "BD",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "tolarsky",
+      "gender": "M",
+      "notes": "Son of Jennie and Joseph Diamond on the 1930 census and the Brenner tree. The earlier tree put him under Ira Diamond.",
+      "sources": [
+        "1930 United States Federal Census",
+        "Brenner Web Site",
+        "Geni World Family Tree"
+      ]
+    },
+    "edward_diamond": {
+      "name": "Edward Diamond",
+      "initials": "ED",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "tolarsky",
+      "gender": "M"
+    },
+    "paul_frincola": {
+      "name": "Paul Frincola",
+      "initials": "PF",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "tolarsky",
+      "gender": "M"
+    },
+    "lamont_f": {
+      "name": "Lamont",
+      "initials": "L",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "tolarsky",
+      "gender": "M"
+    },
+    "yvonne_f": {
+      "name": "Yvonne",
+      "initials": "Y",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "tolarsky",
+      "gender": "F"
+    },
+    "stanley_t": {
+      "name": "Stanley Glickman",
+      "initials": "SG",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "tolarsky",
+      "gender": "M",
+      "notes": "Son of Minnie and Edward Glickman on the 1930 and 1940 censuses and on Geni. The earlier tree put him under Becky.",
+      "sources": [
+        "1930 United States Federal Census",
+        "1940 United States Federal Census",
+        "Geni World Family Tree"
+      ]
+    },
+    "bernie_f": {
+      "name": "Bernie Frincola",
+      "initials": "BF",
+      "rel": "RELATIVE",
+      "branch": "tolarsky",
+      "gender": "M",
+      "notes": "The earlier tree made him a son of Minnie Tokarsky. MyHeritage has Minnie married to Edward Glickman, with son Stanley. Bernie is no longer linked to her."
+    },
+    "marian_t": {
+      "name": "Marian",
+      "initials": "M",
+      "rel": "RELATIVE",
+      "branch": "tolarsky",
+      "gender": "F",
+      "notes": "The earlier tree made her a daughter of Minnie Tokarsky. That link is removed; MyHeritage does not name her there. Not the same person as Marian Ethel Priver."
+    },
+    "jeff_barber": {
+      "name": "Jeff Barber",
+      "initials": "JB",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "tolarsky",
+      "gender": "M"
+    },
+    "felicia_diamond": {
+      "name": "Felicia Diamond",
+      "initials": "FD",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "tolarsky",
+      "gender": "F"
+    },
+    "steve_diamond": {
+      "name": "Steve Diamond",
+      "initials": "SD",
+      "rel": "2ND COUSIN",
+      "branch": "tolarsky",
+      "gender": "M"
+    },
+    "marian_goldman": {
+      "name": "Marian Goldman",
+      "initials": "MG",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "bloom",
+      "gender": "F"
+    },
+    "broome_bloom": {
+      "name": "Broome Bloom",
+      "initials": "RB",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "bloom",
+      "gender": "M"
+    },
+    "bill_archibald": {
+      "name": "Bill Archibald",
+      "initials": "BA",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "M"
+    },
+    "bernita_bloom": {
+      "name": "Bernita (Bloom) Archenhold",
+      "initials": "BA",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "bloom",
+      "gender": "F",
+      "notes": "Will Bloom's 1960 obituary names his daughter Bernita Archenhold.",
+      "sources": [
+        "United States Obituary Index from OldNews.com"
+      ]
+    },
+    "eve_bloom": {
+      "name": "Eve Bloom",
+      "initials": "EB",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "bloom",
+      "gender": "F",
+      "notes": "The same obituary, which is cut off, also names a daughter Evelyn. She may be Eve. Marian Goldman and Broome Bloom are not in the visible part of that obituary and stay from the earlier tree."
+    },
+    "esta_bloom": {
+      "name": "Esta Bloom",
+      "initials": "EB",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "bloom",
+      "gender": "F"
+    },
+    "nathan_gard": {
+      "name": "Nathan Gardenschwartz (Dempsey)",
+      "initials": "NG",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "M"
+    },
+    "marsha_b": {
+      "name": "Marsha",
+      "initials": "M",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "F"
+    },
+    "lee_gard": {
+      "name": "Lee Gardenschwartz",
+      "initials": "LG",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "bloom",
+      "gender": "M"
+    },
+    "beth_gard": {
+      "name": "Beth Gardenschwartz",
+      "initials": "BG",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "bloom",
+      "gender": "F"
+    },
+    "mary_gard": {
+      "name": "Mary Gardenschwartz",
+      "initials": "MG",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "bloom",
+      "gender": "F"
+    },
+    "jill_gard": {
+      "name": "Jill Gardenschwartz",
+      "initials": "JG",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "bloom",
+      "gender": "F"
+    },
+    "ian_gard": {
+      "name": "Ian Gardenschwartz",
+      "initials": "IG",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "bloom",
+      "gender": "M"
+    },
+    "wesley_gard": {
+      "name": "Wesley Gardenschwartz",
+      "initials": "WG",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "bloom",
+      "gender": "M"
+    },
+    "maxine_h": {
+      "name": "Maxine Hoffman",
+      "initials": "MH",
+      "rel": "GREAT AUNT/UNCLE",
+      "branch": "hoffman",
+      "gender": "F",
+      "notes": "MyHeritage matches and Murray's obituary call her Maxine Barter. The family-site profile for Rose names only Murray; FamilySearch and the Brenner tree name Maxine as Rose's child.",
+      "sources": [
+        "FamilySearch Family Tree",
+        "Brenner Web Site",
+        "United States Obituary Index from Online Sources"
+      ],
+      "links": [
+        {
+          "label": "Obituary of husband Gerson Barter (Feldman Mortuary)",
+          "url": "https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html"
+        },
+        {
+          "label": "Obituary of husband Gerson Barter (IJN)",
+          "url": "https://www.ijn.com/gerson-barter/"
+        },
+        {
+          "label": "Obituary of brother Murray Hoffman (Feldman Mortuary)",
+          "url": "https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html"
+        }
+      ]
+    },
+    "bruce_barber": {
+      "name": "Bruce Barber",
+      "initials": "BB",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "hoffman",
+      "gender": "M"
+    },
+    "mark_hoffman": {
+      "name": "Mark Hoffman",
+      "initials": "MH",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "hoffman",
+      "gender": "M"
+    },
+    "jeff_h": {
+      "name": "Jeff",
+      "initials": "J",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "hoffman",
+      "gender": "M"
+    },
+    "bendet_tok": {
+      "name": "Bendet Baruch Tokarski",
+      "initials": "BT",
+      "rel": "3RD GREAT-GRANDFATHER",
+      "branch": "tolarsky",
+      "gender": "M",
+      "born": "Circa 1830, Suwalki, Poland",
+      "died": "1904, Lomza, Poland",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "raszka_tok": {
+      "name": "Raszka (Zdanowicz) Tokarski",
+      "initials": "RZ",
+      "rel": "3RD GREAT-GRANDMOTHER",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "Circa 1837, Lomza, Poland",
+      "died": "Before 1886, Lomza, Poland",
+      "notes": "Maiden name Zdanowicz is on Geni. The family site also lists her as mother of Chana and Yetta, both born in 1886, and says she died before 1886.",
+      "sources": [
+        "MyHeritage family site",
+        "Geni World Family Tree"
+      ]
+    },
+    "szmul_tok": {
+      "name": "Szmul (Samuel) Hersz Tokarski",
+      "initials": "ST",
+      "rel": "3RD GREAT UNCLE",
+      "branch": "tolarsky",
+      "gender": "M",
+      "born": "Mar 24, 1856, Łomża, Poland",
+      "died": "Oct 7, 1935, Łomża, Poland",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "frieda_tok": {
+      "name": "Frumi (Frieda) Tokarski",
+      "initials": "FT",
+      "rel": "RELATIVE",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "Jan 7, 1862, Wizna, Poland",
+      "died": "Aug 27, 1953, Buffalo, New York",
+      "notes": "Born Buchbinder, also written Bookbinder. The family site also writes Frumi <Frona-Dnew>. Wife of Szmul, not a blood aunt.",
+      "sources": [
+        "MyHeritage family site",
+        "Geni World Family Tree",
+        "Brenner Web Site"
+      ]
+    },
+    "leah_levinsky": {
+      "name": "Leah Myndla (Tokarski) Levinsky",
+      "initials": "LL",
+      "rel": "3RD GREAT AUNT",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "1858, Lomza, Poland",
+      "died": "Oct 9, 1936, Chicago, Illinois",
+      "notes": "Buried Waldheim Jewish Cemetery, Forest Park, Illinois. A gravestone gives birth about 1861; the family site says 1858.",
+      "sources": [
+        "MyHeritage family site",
+        "BillionGraves"
+      ]
+    },
+    "eliasz_tok": {
+      "name": "Eliasz Tokarski",
+      "initials": "ET",
+      "rel": "3RD GREAT UNCLE",
+      "branch": "tolarsky",
+      "gender": "M",
+      "born": "Circa 1860, Lomza, Poland",
+      "died": "1866, Lomza, Poland",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "ida_kroch": {
+      "name": "Ida (Chaja) Krochmalczyk",
+      "initials": "IK",
+      "rel": "3RD GREAT AUNT",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "1862, Lomza, Poland",
+      "notes": "Born Tokarski.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "jacob_jaffe": {
+      "name": "Jacob Jaffe",
+      "initials": "JJ",
+      "rel": "3RD GREAT UNCLE",
+      "branch": "tolarsky",
+      "gender": "M",
+      "born": "1876",
+      "died": "1944",
+      "notes": "Born Tokarski. The family site gives the same birth year for his brother Hyman.",
+      "sources": [
+        "MyHeritage family site",
+        "Geni World Family Tree"
+      ]
+    },
+    "hyman_tok": {
+      "name": "Hyman Tokarsky",
+      "initials": "HT",
+      "rel": "3RD GREAT UNCLE",
+      "branch": "tolarsky",
+      "gender": "M",
+      "born": "1876, Lomza, Poland",
+      "died": "Jan 23, 1943, Chicago, Illinois",
+      "notes": "Born Tokarski.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "chana_judes": {
+      "name": "Chana Judes",
+      "initials": "CJ",
+      "rel": "3RD GREAT AUNT",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "1886, Lomza, Poland",
+      "died": "Sep 30, 1970, Chicago, Illinois",
+      "notes": "Born Tokarski.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "yetta_bakst": {
+      "name": "Yetta (Jenta) Bakst",
+      "initials": "YB",
+      "rel": "3RD GREAT AUNT",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "1886, Lomza, Poland",
+      "died": "Dec 15, 1960, Ohio",
+      "notes": "Born Tokarski.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "eliz_melnick": {
+      "name": "Elizabeth (Bejla, Baki) Melnick",
+      "initials": "EM",
+      "rel": "1ST COUSIN 3 TIMES REMOVED",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "Mar 10, 1879, Lomza, Poland",
+      "died": "1925, Brooklyn, New York",
+      "notes": "Born Tokarski. A New York City death index entry for Bella Melnick says 1928; the family site says 1925.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "gittel_book": {
+      "name": "Gittel (Jennie) Bookbinder",
+      "initials": "GB",
+      "rel": "1ST COUSIN 3 TIMES REMOVED",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "May 5, 1881, Łomża, Poland",
+      "died": "Circa 1966, Buffalo, New York",
+      "notes": "Born Tokarski.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "rose_reback": {
+      "name": "Rose Reback",
+      "initials": "RR",
+      "rel": "1ST COUSIN 3 TIMES REMOVED",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "June 8, 1884, Lomza, Poland",
+      "notes": "Born Tokarski. No death date on the family site.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "ida_richmond": {
+      "name": "Ida (Odis) Richmond",
+      "initials": "IR",
+      "rel": "1ST COUSIN 3 TIMES REMOVED",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "Circa 1888, Lomza, Poland",
+      "died": "1954, Chicago, Illinois",
+      "notes": "Born Tokarski.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "charlie_tucker": {
+      "name": "Charlie Tucker",
+      "initials": "CT",
+      "rel": "1ST COUSIN 3 TIMES REMOVED",
+      "branch": "tolarsky",
+      "gender": "M",
+      "born": "Oct 15, 1892, Lomza, Poland",
+      "died": "Apr 5, 1984, Miami, Florida",
+      "notes": "Born Tokarski. A 1917 draft card calls him Charles Tokarski.",
+      "sources": [
+        "MyHeritage family site",
+        "United States, World War I Draft Registrations, 1917-1918"
+      ]
+    },
+    "sarah_grossman": {
+      "name": "Sarah Grossman",
+      "initials": "SG",
+      "rel": "1ST COUSIN 3 TIMES REMOVED",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "1893, Lomza, Poland",
+      "died": "1977, Chicago, Illinois",
+      "notes": "Born Tokarski.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "ralph_tucker": {
+      "name": "Ralph Tucker",
+      "initials": "RT",
+      "rel": "1ST COUSIN 3 TIMES REMOVED",
+      "branch": "tolarsky",
+      "gender": "M",
+      "born": "Jan 18, 1898, Lomza, Poland",
+      "died": "Sep 14, 1991, New York, New York",
+      "notes": "Born Tokarski.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "rashke_tok": {
+      "name": "Rashke Tokarski",
+      "initials": "RT",
+      "rel": "1ST COUSIN 3 TIMES REMOVED",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "Circa 1900, Lomza, Poland",
+      "died": "Circa 1905, Lomza, Poland",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "jennie_diamond": {
+      "name": "Jennie (Tokarsky) Diamond",
+      "initials": "JD",
+      "rel": "2ND GREAT AUNT",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "1889, New York, New York",
+      "died": "1949, Denver, Colorado",
+      "notes": "Death year 1949 is from the Brenner tree. The family site says she died in Denver and does not give the year.",
+      "sources": [
+        "MyHeritage family site",
+        "Brenner Web Site"
+      ]
+    },
+    "joseph_diamond": {
+      "name": "Joseph H. Diamond",
+      "initials": "JD",
+      "rel": "RELATIVE",
+      "branch": "tolarsky",
+      "gender": "M",
+      "born": "1886, Pennsylvania",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "harry_primock": {
+      "name": "Harry Howard Primock",
+      "initials": "HP",
+      "rel": "RELATIVE",
+      "branch": "tolarsky",
+      "gender": "M",
+      "born": "Dec 6, 1881",
+      "died": "Oct 20, 1932, Phoenix, Arizona",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "paul_primock": {
+      "name": "Paul H. Primock",
+      "initials": "PP",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "tolarsky",
+      "gender": "M",
+      "notes": "Named as a son of Harry and Rebecca on the 1930 census. An Arizona certificate for a son of Harry gives 1913–1963 and does not print the first name, so that death is not attached here.",
+      "sources": [
+        "1930 United States Federal Census"
+      ]
+    },
+    "marian_priver": {
+      "name": "Marian Ethel (Primock) Priver",
+      "initials": "MP",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "tolarsky",
+      "gender": "F",
+      "notes": "Daughter of Rebecca and Harry. Geni, FamilySearch, and the Brenner tree name her. No birth year is in the extract; her parents were born in 1881 and 1890.",
+      "sources": [
+        "Geni World Family Tree",
+        "FamilySearch Family Tree",
+        "Brenner Web Site"
+      ]
+    },
+    "rosyne_g": {
+      "name": "Rosyne Miriam (Bloom) Gardenswartz",
+      "initials": "RG",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "bloom",
+      "gender": "F",
+      "born": "Oct 1, 1924, Colorado",
+      "died": "Oct 3, 2016, Denver, Colorado",
+      "notes": "Daughter of Shirley and William Bloom. The family-site scrape left her father unnamed; the 1960 obituary and the 1942 marriage notice name him.",
+      "sources": [
+        "MyHeritage family site",
+        "United States Obituary Index from OldNews.com"
+      ]
+    },
+    "nathan_gardenswartz": {
+      "name": "Nathan W. Gardenswartz",
+      "initials": "NG",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "M",
+      "born": "Aug 13, 1915",
+      "died": "Dec 14, 1981",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "sam_gardenswartz": {
+      "name": "Sam B. Gardenswartz",
+      "initials": "SG",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "M",
+      "born": "Sep 15, 1888, Russia",
+      "died": "Feb 22, 1962",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "sarah_leba": {
+      "name": "Sarah Leba (Rosenberg) Gardenswartz",
+      "initials": "SG",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "F",
+      "born": "July 10, 1891, Russia",
+      "died": "June 15, 1984",
+      "notes": "Maiden name Rosenberg is on Geni and FamilySearch.",
+      "sources": [
+        "MyHeritage family site",
+        "Geni World Family Tree",
+        "FamilySearch Family Tree"
+      ]
+    },
+    "unknown_creamer": {
+      "name": "Unknown Creamer",
+      "initials": "UC",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "F",
+      "notes": "Murray Hoffman's partner, and also the wife of Frederick Melvin Kal. Mother of Delia Kal. The family site has no birth date. Her brother George was born in 1925. She is not recorded as Eric Hoffman's mother.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "nathan_creamer": {
+      "name": "Nathan Creamer",
+      "initials": "NC",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "M",
+      "born": "May 12, 1899, New York",
+      "died": "May 1987, Denver, Colorado",
+      "notes": "Buried Fairmont, Denver. Draft cards disagree on a middle name (Harris or Harry), so none is used.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "ann_ginsberg": {
+      "name": "Ann (Ginsberg) Creamer",
+      "initials": "AC",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "F",
+      "born": "Apr 12, 1900, Colorado",
+      "died": "June 1981, Denver, Colorado",
+      "notes": "Buried Fairmont Mausoleum, Denver. The family site repeats the surname Ginsberg.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "george_creamer": {
+      "name": "George Louis Creamer",
+      "initials": "GC",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "M",
+      "born": "1925, Denver",
+      "died": "1973",
+      "sources": [
+        "MyHeritage family site",
+        "Hoffman Web Site"
+      ]
+    },
+    "frederick_kal": {
+      "name": "Frederick Melvin Kal",
+      "initials": "FK",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "M",
+      "born": "Denver, Colorado",
+      "notes": "Deceased. Buried Fairmont, Denver. The family site does not give a death date. Son of Delia Cohen.",
+      "sources": [
+        "MyHeritage family site"
+      ]
+    },
+    "delia_cohen": {
+      "name": "Delia (Cohen) Kalichstien",
+      "initials": "DK",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "F",
+      "notes": "Family site name Delia Cohen, mother of Frederick Melvin Kal. The Hoffman tree match calls her Delia Kalichstien (born Cohen). No dates.",
+      "sources": [
+        "MyHeritage family site",
+        "Hoffman Web Site"
+      ]
+    },
+    "delia_kal": {
+      "name": "Delia (Kal) Kal-Harp",
+      "initials": "DK",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "F",
+      "born": "Jan 17, 1959, Denver, Colorado",
+      "died": "2017, California",
+      "notes": "Deceased daughter of Frederick Kal and Unknown Creamer. The Brenner tree uses the married name Kal-Harp.",
+      "sources": [
+        "MyHeritage family site",
+        "Brenner Web Site"
+      ]
     }
-   ]
   },
-  "gerrie": {
-   "name": "Gigi Greenwald",
-   "initials": "GG",
-   "rel": "GRANDMOTHER",
-   "branch": "gerald",
-   "gender": "F"
-  },
-  "murray": {
-   "name": "Murray Hoffman",
-   "initials": "MH",
-   "rel": "GRANDFATHER",
-   "branch": "hoffman",
-   "gender": "M",
-   "born": "Apr 15, 1924, Denver",
-   "died": "Mar 23, 2018",
-   "links": [
-    {
-     "label": "Obituary (Feldman Mortuary)",
-     "url": "https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html"
-    },
-    {
-     "label": "Obituary (Intermountain Jewish News)",
-     "url": "https://www.ijn.com/dr-murray-hoffman/"
-    },
-    {
-     "label": "Wedding notice: \"Eleanor Reeves Wed To Dr. M. S. Hoffman\", IJN, Dec 28, 1962",
-     "url": "https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75"
-    }
-   ]
-  },
-  "eleanor": {
-   "name": "Eleanor Reeves",
-   "initials": "ER",
-   "rel": "GRANDMOTHER",
-   "branch": "reeves",
-   "gender": "F",
-   "links": [
-    {
-     "label": "Wedding notice: \"Eleanor Reeves Wed To Dr. M. S. Hoffman\", IJN, Dec 28, 1962",
-     "url": "https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75"
-    },
-    {
-     "label": "Obituary (Feldman Mortuary)",
-     "url": "https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html"
-    },
-    {
-     "label": "Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)",
-     "url": "https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/"
-    }
-   ]
-  },
-  "baruch_gw2": {
-   "name": "Baruch Greenwald",
-   "initials": "BG",
-   "rel": "HALF GREAT UNCLE",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "suzanne_gw": {
-   "name": "Suzanne Greenwald",
-   "initials": "SG",
-   "rel": "GREAT AUNT",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "sally_gidden": {
-   "name": "Sally Gidden",
-   "initials": "SG",
-   "rel": "GREAT AUNT/UNCLE",
-   "branch": "gervitz",
-   "gender": "F"
-  },
-  "joan_kapstein": {
-   "name": "Joan Kapstein",
-   "initials": "JK",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "gervitz",
-   "gender": "F"
-  },
-  "shirley_roberts": {
-   "name": "Shirley Hope Roberts (Cornwell)",
-   "initials": "SR",
-   "rel": "GREAT AUNT/UNCLE",
-   "branch": "gervitz",
-   "gender": "F"
-  },
-  "george_barber": {
-   "name": "George Barber",
-   "initials": "GB",
-   "rel": "RELATIVE",
-   "branch": "hoffman",
-   "gender": "M",
-   "born": "Nov 19, 1918, Denver",
-   "died": "Mar 26, 2012",
-   "photo": "photos/george_barber.jpg",
-   "photoSource": "https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html",
-   "links": [
-    {
-     "label": "Obituary of Gerson Barter (Feldman Mortuary)",
-     "url": "https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html"
-    },
-    {
-     "label": "Obituary of Gerson Barter (Intermountain Jewish News)",
-     "url": "https://www.ijn.com/gerson-barter/"
-    }
-   ]
-  },
-  "bertha_ketay": {
-   "name": "Bertha Ketay",
-   "initials": "BK",
-   "rel": "RELATIVE",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "frank_gw": {
-   "name": "Frank Greenwald",
-   "initials": "FG",
-   "rel": "GREAT-GRANDFATHER",
-   "branch": "greenwald",
-   "gender": "M",
-   "links": [
-    {
-     "label": "Obituary of brother-in-law David Weinhaus, 2007 (St. Louis Jewish Light)",
-     "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
-    },
-    {
-     "label": "Son Gerald Greenwald profile (Prabook)",
-     "url": "https://prabook.com/web/gerald.greenwald/1316209"
-    }
-   ]
-  },
-  "leah_w": {
-   "name": "Leah Weinhaus",
-   "initials": "LW",
-   "rel": "GREAT-GRANDMOTHER",
-   "branch": "weinhaus",
-   "gender": "F",
-   "links": [
-    {
-     "label": "Obituary of brother David Weinhaus, 2007 (St. Louis Jewish Light)",
-     "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
-    },
-    {
-     "label": "Son Gerald Greenwald profile (Prabook)",
-     "url": "https://prabook.com/web/gerald.greenwald/1316209"
-    }
-   ]
-  },
-  "sidney_g": {
-   "name": "Sidney Gervitz",
-   "initials": "SG",
-   "rel": "GREAT-GRANDFATHER",
-   "branch": "gervitz",
-   "gender": "M"
-  },
-  "sarah_e": {
-   "name": "Sarah Eisenberg",
-   "initials": "SE",
-   "rel": "GREAT-GRANDMOTHER",
-   "branch": "eisenberg",
-   "gender": "F"
-  },
-  "herschel_h": {
-   "name": "Herschel (Harry) Hoffman",
-   "initials": "HH",
-   "rel": "GREAT-GRANDFATHER",
-   "branch": "hoffman",
-   "gender": "M",
-   "notes": "Wolf/Hans Ruth"
-  },
-  "rose_t": {
-   "name": "Rose Tolarsky",
-   "initials": "RT",
-   "rel": "GREAT-GRANDPARENT",
-   "branch": "tolarsky",
-   "gender": "F"
-  },
-  "charles_r": {
-   "name": "Charles Moses Reeves",
-   "initials": "CR",
-   "rel": "GREAT-GRANDFATHER",
-   "branch": "reeves",
-   "gender": "M",
-   "notes": "fka Kapstein",
-   "links": [
-    {
-     "label": "WWI Statement of Military Service: \"Kapstein, Charles Reeves\" (Rhode Island State Archives)",
-     "url": "https://sosri.access.preservica.com/uncategorized/IO_f42b9dbd-6f0c-42a3-b09c-0f3cc1f70ad4/"
-    },
-    {
-     "label": "Obituary of son Bruce Manning Reeves, 2024 (Central Maine)",
-     "url": "https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/"
-    },
-    {
-     "label": "Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)",
-     "url": "https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/"
-    }
-   ]
-  },
-  "minnie_c": {
-   "name": "Minnie Cohens",
-   "initials": "MC",
-   "rel": "GREAT-GRANDPARENT",
-   "branch": "cohens",
-   "gender": "F",
-   "links": [
-    {
-     "label": "Obituary of son Bruce Manning Reeves, 2024 (Central Maine)",
-     "url": "https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/"
-    },
-    {
-     "label": "Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)",
-     "url": "https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/"
-    }
-   ]
-  },
-  "samuel_gw": {
-   "name": "Samuel Greenwald",
-   "initials": "SG",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "morris_gw": {
-   "name": "Morris (Moishe) Greenwald",
-   "initials": "MG",
-   "rel": "2ND GREAT UNCLE",
-   "branch": "greenwald",
-   "gender": "M",
-   "notes": "Grinvald"
-  },
-  "belle_erlich": {
-   "name": "Belle Erlich",
-   "initials": "BE",
-   "rel": "RELATIVE",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "bertha_kutep": {
-   "name": "Bertha Kutep",
-   "initials": "BK",
-   "rel": "2ND GREAT AUNT",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "chaika_steinberg": {
-   "name": "Chaika Steinberg",
-   "initials": "CS",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "bluma_gw": {
-   "name": "Bluma Greenwald",
-   "initials": "BG",
-   "rel": "2ND GREAT AUNT",
-   "branch": "greenwald",
-   "gender": "F",
-   "notes": "never wed"
-  },
-  "chaika_goldberg": {
-   "name": "Chaika Goldberg",
-   "initials": "CG",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "weinhaus",
-   "gender": "F"
-  },
-  "harold_k": {
-   "name": "Harold Kapstein",
-   "initials": "HK",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "gervitz",
-   "gender": "M"
-  },
-  "sophie_k": {
-   "name": "Sophie Kapstein",
-   "initials": "SK",
-   "rel": "2ND GREAT AUNT",
-   "branch": "gervitz",
-   "gender": "F"
-  },
-  "florence_r": {
-   "name": "Florence Rappaport",
-   "initials": "FR",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "gervitz",
-   "gender": "F"
-  },
-  "edward_k": {
-   "name": "Edward Kapstein",
-   "initials": "EK",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "kapstein",
-   "gender": "M"
-  },
-  "daniel_k": {
-   "name": "Daniel Kapstein",
-   "initials": "DK",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "kapstein",
-   "gender": "M"
-  },
-  "evelyn_k": {
-   "name": "Evelyn Kapstein",
-   "initials": "EK",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "kapstein",
-   "gender": "F"
-  },
-  "milton_k": {
-   "name": "Milton Kapstein",
-   "initials": "MK",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "kapstein",
-   "gender": "M"
-  },
-  "irving_k": {
-   "name": "Irving Kapstein",
-   "initials": "IK",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "kapstein",
-   "gender": "M"
-  },
-  "sidney_k": {
-   "name": "Sidney Kapstein",
-   "initials": "SK",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "kapstein",
-   "gender": "M"
-  },
-  "dorothy_k": {
-   "name": "Dorothy Kapstein",
-   "initials": "DK",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "kapstein",
-   "gender": "F"
-  },
-  "stevens_k": {
-   "name": "Stevens Kapstein",
-   "initials": "SK",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "kapstein",
-   "gender": "M"
-  },
-  "unknown_brother1": {
-   "name": "Unknown Brother",
-   "initials": "U",
-   "rel": "2ND GREAT UNCLE",
-   "branch": "hoffman",
-   "gender": "M"
-  },
-  "unknown_brother2": {
-   "name": "Unknown Brother",
-   "initials": "U",
-   "rel": "2ND GREAT UNCLE",
-   "branch": "hoffman",
-   "gender": "M"
-  },
-  "gussie_t": {
-   "name": "Gussie Tolarsky",
-   "initials": "GT",
-   "rel": "2ND GREAT AUNT",
-   "branch": "tolarsky",
-   "gender": "F"
-  },
-  "becky_t": {
-   "name": "Becky Tolarsky",
-   "initials": "BT",
-   "rel": "2ND GREAT AUNT",
-   "branch": "tolarsky",
-   "gender": "F"
-  },
-  "harry_t": {
-   "name": "Harry Tolarsky",
-   "initials": "HT",
-   "rel": "2ND GREAT UNCLE",
-   "branch": "tolarsky",
-   "gender": "M",
-   "notes": "PTSD soldier"
-  },
-  "sam_t": {
-   "name": "Sam Tolarsky",
-   "initials": "ST",
-   "rel": "2ND GREAT UNCLE",
-   "branch": "tolarsky",
-   "gender": "M",
-   "notes": "unmarried"
-  },
-  "minnie_t": {
-   "name": "Minnie Tolarsky",
-   "initials": "MT",
-   "rel": "2ND GREAT AUNT",
-   "branch": "tolarsky",
-   "gender": "F"
-  },
-  "ira_diamond": {
-   "name": "Ira Diamond",
-   "initials": "ID",
-   "rel": "RELATIVE",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "harry_frincola": {
-   "name": "Harry Frincola",
-   "initials": "HF",
-   "rel": "RELATIVE",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "ed_glickman": {
-   "name": "Ed Glickman",
-   "initials": "EG",
-   "rel": "RELATIVE",
-   "branch": "tolarsky",
-   "gender": "M",
-   "notes": "first Glickman to emigrate"
-  },
-  "james_c": {
-   "name": "James Cohens",
-   "initials": "JC",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "cohens",
-   "gender": "M",
-   "born": "Sep 5, 1888",
-   "died": "Mar 13, 1963",
-   "links": [
-    {
-     "label": "Find a Grave: James Albert Cahners",
-     "url": "https://www.findagrave.com/memorial/50206663/james_albert-cahners"
-    },
-    {
-     "label": "Obituary of son Walter James Cahners, 2016 (Brezniak)",
-     "url": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/"
-    },
-    {
-     "label": "Son Norman Cahners (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/Norman_Cahners"
-    }
-   ]
-  },
-  "kitty_c": {
-   "name": "Kitty Cohens",
-   "initials": "KC",
-   "rel": "RELATIVE",
-   "branch": "cohens",
-   "gender": "F",
-   "born": "Jul 5, 1892",
-   "died": "Dec 31, 1964",
-   "links": [
-    {
-     "label": "Find a Grave: Katherine Louise Epstein Cahners",
-     "url": "https://www.findagrave.com/memorial/50205959/katherine_louise-cahners"
-    },
-    {
-     "label": "Obituary of son Walter James Cahners, 2016 (Brezniak)",
-     "url": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/"
-    }
-   ]
-  },
-  "sue_c": {
-   "name": "Sue Cohens",
-   "initials": "SC",
-   "rel": "2ND GREAT AUNT",
-   "branch": "cohens",
-   "gender": "F"
-  },
-  "lee_c": {
-   "name": "Lee Cohens",
-   "initials": "LC",
-   "rel": "2ND GREAT UNCLE",
-   "branch": "cohens",
-   "gender": "M"
-  },
-  "milton_c": {
-   "name": "Milton",
-   "initials": "M",
-   "rel": "RELATIVE",
-   "branch": "cohens",
-   "gender": "M"
-  },
-  "bertha_c": {
-   "name": "Bertha Cohens",
-   "initials": "BC",
-   "rel": "2ND GREAT AUNT/UNCLE",
-   "branch": "cohens",
-   "gender": "F"
-  },
-  "ruth_c": {
-   "name": "Ruth Cohens",
-   "initials": "RC",
-   "rel": "2ND GREAT AUNT",
-   "branch": "cohens",
-   "gender": "F"
-  },
-  "boruch_gw": {
-   "name": "Boruch Greenwald (Grinvald)",
-   "initials": "BG",
-   "rel": "2ND GREAT-GRANDFATHER",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "keila_f": {
-   "name": "Keila (Kala) Furer",
-   "initials": "KF",
-   "rel": "2ND GREAT-GRANDMOTHER",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "gedalyah_w": {
-   "name": "Gedalyah Weinhaus",
-   "initials": "GW",
-   "rel": "2ND GREAT-GRANDFATHER",
-   "branch": "weinhaus",
-   "gender": "M",
-   "notes": "Philadelphia Cantor",
-   "links": [
-    {
-     "label": "Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)",
-     "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
-    }
-   ]
-  },
-  "sonya_k": {
-   "name": "Sonya Kaplan",
-   "initials": "SK",
-   "rel": "2ND GREAT-GRANDPARENT",
-   "branch": "weinhaus",
-   "gender": "F",
-   "links": [
-    {
-     "label": "Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)",
-     "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
-    }
-   ]
-  },
-  "sol": {
-   "name": "Sol",
-   "initials": "S",
-   "rel": "2ND GREAT-GRANDFATHER",
-   "branch": "gervitz",
-   "gender": "M"
-  },
-  "fanny_sol": {
-   "name": "Fanny",
-   "initials": "F",
-   "rel": "2ND GREAT-GRANDMOTHER",
-   "branch": "gervitz",
-   "gender": "F"
-  },
-  "joseph_e": {
-   "name": "Joseph Eisenberg",
-   "initials": "JE",
-   "rel": "2ND GREAT-GRANDFATHER",
-   "branch": "eisenberg",
-   "gender": "M"
-  },
-  "fanny_e": {
-   "name": "Fanny Eisenberg",
-   "initials": "FE",
-   "rel": "2ND GREAT-GRANDMOTHER",
-   "branch": "eisenberg",
-   "gender": "F"
-  },
-  "max_kapstein": {
-   "name": "Max Kapstein",
-   "initials": "MK",
-   "rel": "2ND GREAT-GRANDFATHER",
-   "branch": "eisenberg",
-   "gender": "M"
-  },
-  "benjamin_t": {
-   "name": "Benjamin Tolarsky",
-   "initials": "BT",
-   "rel": "2ND GREAT-GRANDFATHER",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "esther_s": {
-   "name": "Esther Steinman",
-   "initials": "ES",
-   "rel": "2ND GREAT-GRANDMOTHER",
-   "branch": "tolarsky",
-   "gender": "F"
-  },
-  "rose_kapstein": {
-   "name": "Rose Kapstein",
-   "initials": "RK",
-   "rel": "2ND GREAT-GRANDMOTHER",
-   "branch": "kapstein",
-   "gender": "F"
-  },
-  "samuel_c": {
-   "name": "Samuel Cohens",
-   "initials": "SC",
-   "rel": "2ND GREAT-GRANDFATHER",
-   "branch": "cohens",
-   "gender": "M"
-  },
-  "celia_c": {
-   "name": "Celia Cohens",
-   "initials": "CC",
-   "rel": "2ND GREAT-GRANDMOTHER",
-   "branch": "cohens",
-   "gender": "F"
-  },
-  "will_bloom": {
-   "name": "Will Bloom",
-   "initials": "WB",
-   "rel": "RELATIVE",
-   "branch": "bloom",
-   "gender": "M"
-  },
-  "shirley_t": {
-   "name": "Shirley Toursley",
-   "initials": "ST",
-   "rel": "2ND GREAT AUNT",
-   "branch": "tolarsky",
-   "gender": "F"
-  },
-  "max_shamep": {
-   "name": "Max Zelig Shamep",
-   "initials": "MS",
-   "rel": "3RD GREAT-GRANDPARENT",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "s_shapira": {
-   "name": "S. Shapira",
-   "initials": "S",
-   "rel": "3RD GREAT-GRANDPARENT",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "pinchas_f": {
-   "name": "Pinchas Furer",
-   "initials": "PF",
-   "rel": "3RD GREAT-GRANDPARENT",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "chaim_tish": {
-   "name": "Chaim Tish",
-   "initials": "CT",
-   "rel": "3RD GREAT-GRANDFATHER",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "chaim_furer": {
-   "name": "Chaim Furer",
-   "initials": "CF",
-   "rel": "3RD GREAT AUNT/UNCLE",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "israel_w": {
-   "name": "Israel Weinhaus",
-   "initials": "IW",
-   "rel": "3RD GREAT-GRANDFATHER",
-   "branch": "weinhaus",
-   "gender": "M"
-  },
-  "mamceia_r": {
-   "name": "Mamceia Rushenson",
-   "initials": "MR",
-   "rel": "3RD GREAT-GRANDMOTHER",
-   "branch": "weinhaus",
-   "gender": "F"
-  },
-  "abraham_k": {
-   "name": "Abraham Kapstein",
-   "initials": "AK",
-   "rel": "3RD GREAT-GRANDPARENT",
-   "branch": "kapstein",
-   "gender": "M"
-  },
-  "dora_l": {
-   "name": "Dora Lieberman",
-   "initials": "DL",
-   "rel": "3RD GREAT-GRANDMOTHER",
-   "branch": "kapstein",
-   "gender": "F"
-  },
-  "norma_r": {
-   "name": "Norma Reeves",
-   "initials": "NR",
-   "rel": "GREAT AUNT",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "william_r": {
-   "name": "William (Billy) Reeves",
-   "initials": "WR",
-   "rel": "GREAT UNCLE",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "ann_r": {
-   "name": "Ann Reeves",
-   "initials": "AR",
-   "rel": "RELATIVE",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "doris_r": {
-   "name": "Doris Reeves",
-   "initials": "DR",
-   "rel": "GREAT AUNT",
-   "branch": "reeves",
-   "gender": "F",
-   "born": "1926",
-   "died": "Dec 22, 2016",
-   "links": [
-    {
-     "label": "Obituary: Dorris (Reeves) Berger (Brezniak Funeral Directors)",
-     "url": "https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/"
-    }
-   ]
-  },
-  "edward_p": {
-   "name": "Edward Pasternak",
-   "initials": "EP",
-   "rel": "RELATIVE",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "ruth_robie": {
-   "name": "Ruth Olive (Robie) Reeves",
-   "initials": "RR",
-   "rel": "GREAT AUNT/UNCLE",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "andy_r": {
-   "name": "Andy Reeves",
-   "initials": "AR",
-   "rel": "GREAT AUNT/UNCLE",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "polly_r_ga": {
-   "name": "Polly",
-   "initials": "P",
-   "rel": "RELATIVE",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "bruce_r": {
-   "name": "Bruce",
-   "initials": "B",
-   "rel": "GREAT AUNT/UNCLE",
-   "branch": "reeves",
-   "gender": "M",
-   "photo": "photos/bruce_r.jpg",
-   "photoSource": "https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/",
-   "links": [
-    {
-     "label": "Obituary: Bruce Manning Reeves (Central Maine, Sep 24, 2024)",
-     "url": "https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/"
-    },
-    {
-     "label": "Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)",
-     "url": "https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/"
-    }
-   ]
-  },
-  "thomas_boyer": {
-   "name": "Thomas Boyer",
-   "initials": "TB",
-   "rel": "RELATIVE",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "jane_r": {
-   "name": "Jane",
-   "initials": "J",
-   "rel": "GREAT AUNT/UNCLE",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "joseph_r": {
-   "name": "Joseph",
-   "initials": "J",
-   "rel": "RELATIVE",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "martha_r": {
-   "name": "Martha Reeves",
-   "initials": "MR",
-   "rel": "GREAT AUNT/UNCLE",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "channing_r": {
-   "name": "Channing Reeves",
-   "initials": "CR",
-   "rel": "GREAT AUNT/UNCLE",
-   "branch": "reeves",
-   "gender": "M",
-   "notes": "ex wife"
-  },
-  "ab_r": {
-   "name": "A.B.",
-   "initials": "AB",
-   "rel": "GREAT UNCLE",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "carmen_r": {
-   "name": "Carmen",
-   "initials": "C",
-   "rel": "RELATIVE",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "martin_r": {
-   "name": "Martin Reeves",
-   "initials": "MR",
-   "rel": "GREAT AUNT/UNCLE",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "ellen_berger": {
-   "name": "Ellen Berger",
-   "initials": "EB",
-   "rel": "RELATIVE",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "david_r": {
-   "name": "David",
-   "initials": "D",
-   "rel": "RELATIVE",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "susan_baptista": {
-   "name": "Susan Baptista",
-   "initials": "SB",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "michael_baptista": {
-   "name": "Michael Baptista",
-   "initials": "MB",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "ellen_reeves": {
-   "name": "Ellen Reeves",
-   "initials": "ER",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "caroline_r2": {
-   "name": "Caroline Reeves",
-   "initials": "CR",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "pam_r": {
-   "name": "Pam",
-   "initials": "P",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "barbara_berger": {
-   "name": "Barbara Berger",
-   "initials": "BB",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "stephen_berger": {
-   "name": "Stephen Berger",
-   "initials": "SB",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "jane_pasternak": {
-   "name": "Jane Pasternak",
-   "initials": "JP",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "kent_pasternak": {
-   "name": "Kent Pasternak",
-   "initials": "KP",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "scott_pasternak": {
-   "name": "Scott Pasternak",
-   "initials": "SP",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "polly_reeves": {
-   "name": "Polly Reeves",
-   "initials": "PR",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "charlie_reeves": {
-   "name": "Charlie Reeves",
-   "initials": "CR",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "kenneth_boyer": {
-   "name": "Kenneth Boyer",
-   "initials": "KB",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "robert_reeves": {
-   "name": "Robert Reeves",
-   "initials": "RR",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "michael_reeves": {
-   "name": "Michael Reeves",
-   "initials": "MR",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "alex_reeves": {
-   "name": "Alex Reeves",
-   "initials": "AR",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "catherine_reeves": {
-   "name": "Catherine Reeves",
-   "initials": "CR",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "john_reeves": {
-   "name": "John Reeves",
-   "initials": "JR",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "M"
-  },
-  "e_reeves": {
-   "name": "E. Reeves",
-   "initials": "ER",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "nell_lauritzen": {
-   "name": "Nell Lauritzen",
-   "initials": "NL",
-   "rel": "ONCE REMOVED",
-   "branch": "reeves",
-   "gender": "F"
-  },
-  "norman_c": {
-   "name": "Norman Cohens",
-   "initials": "NC",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "cohens",
-   "gender": "M",
-   "born": "Jun 5, 1914, Bangor, Maine",
-   "died": "Mar 14, 1986",
-   "photo": "photos/norman_c.jpg",
-   "photoSource": "https://www.findagrave.com/memorial/50225333/norman-lee-cahners",
-   "links": [
-    {
-     "label": "Find a Grave: Norman Lee Cahners",
-     "url": "https://www.findagrave.com/memorial/50225333/norman-lee-cahners"
-    },
-    {
-     "label": "Norman Cahners (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/Norman_Cahners"
-    },
-    {
-     "label": "Obituary (New York Times, Mar 18, 1986)",
-     "url": "https://www.nytimes.com/1986/03/18/obituaries/norman-l-cahners.html"
-    },
-    {
-     "label": "Obituary of brother Walter James Cahners (Brezniak)",
-     "url": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/"
-    }
-   ]
-  },
-  "fulton_c": {
-   "name": "Fulton Cohens",
-   "initials": "FC",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "cohens",
-   "gender": "M",
-   "notes": "died young",
-   "born": "Jan 30, 1917",
-   "died": "Mar 15, 1966",
-   "links": [
-    {
-     "label": "Find a Grave: Fulton Irving Cahners",
-     "url": "https://www.findagrave.com/memorial/49878080/fulton_irving-cahners"
-    },
-    {
-     "label": "Obituary of brother Walter James Cahners (Brezniak)",
-     "url": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/"
-    }
-   ]
-  },
-  "hazel_c": {
-   "name": "Hazel",
-   "initials": "H",
-   "rel": "RELATIVE",
-   "branch": "cohens",
-   "gender": "F"
-  },
-  "channing_c": {
-   "name": "Channing Cohens",
-   "initials": "CC",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "cohens",
-   "gender": "M"
-  },
-  "walter_c": {
-   "name": "Walter Cohens",
-   "initials": "WC",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "cohens",
-   "gender": "M",
-   "died": "Apr 11, 2016 (aged 90)",
-   "photo": "photos/walter_c.jpg",
-   "photoSource": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/",
-   "links": [
-    {
-     "label": "Obituary: Walter James Cahners (Brezniak Funeral Directors)",
-     "url": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/"
-    }
-   ]
-  },
-  "arthur_w": {
-   "name": "Arthur Wiles",
-   "initials": "AW",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "cohens",
-   "gender": "M"
-  },
-  "deidree_w": {
-   "name": "Deidree Wiles",
-   "initials": "DW",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "cohens",
-   "gender": "F"
-  },
-  "danny_w": {
-   "name": "Danny",
-   "initials": "D",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "cohens",
-   "gender": "M"
-  },
-  "winn_c": {
-   "name": "Winn",
-   "initials": "W",
-   "rel": "RELATIVE",
-   "branch": "cohens"
-  },
-  "peter_petach": {
-   "name": "Peter Petach",
-   "initials": "PP",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "cohens",
-   "gender": "M"
-  },
-  "dorothy_leitman": {
-   "name": "Dorothy Leitman",
-   "initials": "DL",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "marian_king": {
-   "name": "Marian King",
-   "initials": "MK",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "kay_sandeles": {
-   "name": "Kay Sandeles",
-   "initials": "KS",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "donald_siegel": {
-   "name": "Donald Siegel",
-   "initials": "DS",
-   "rel": "RELATIVE",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "betty_seigel": {
-   "name": "Betty Seigel",
-   "initials": "BS",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "nathan_accident": {
-   "name": "Nathan",
-   "initials": "N",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "greenwald",
-   "gender": "M",
-   "notes": "early death by accident"
-  },
-  "meyer_gw": {
-   "name": "Meyer",
-   "initials": "M",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "sid_steinberg": {
-   "name": "Sid Steinberg",
-   "initials": "SS",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "esther_rosen": {
-   "name": "Esther Rosen",
-   "initials": "ER",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "david_monasch": {
-   "name": "David Monasch",
-   "initials": "DM",
-   "rel": "RELATIVE",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "judith_siegel": {
-   "name": "Judith Lynn Siegel",
-   "initials": "JS",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "richard_simon": {
-   "name": "Richard Simon",
-   "initials": "RS",
-   "rel": "RELATIVE",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "connie_singer": {
-   "name": "Connie Singer",
-   "initials": "CS",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "bryan_seigel": {
-   "name": "Bryan Keith Seigel",
-   "initials": "BS",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "lori_seigel": {
-   "name": "Lori Seigel",
-   "initials": "LS",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "amichai_s": {
-   "name": "Amichai Shainap",
-   "initials": "AS",
-   "rel": "RELATIVE",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "odrea_gw": {
-   "name": "Odrea Greenwald",
-   "initials": "OG",
-   "rel": "HALF 1ST COUSIN ONCE REMOVED",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "sara_monasch": {
-   "name": "Sara Monasch",
-   "initials": "SM",
-   "rel": "3RD COUSIN",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "elan_monasch": {
-   "name": "Elan Noah Monasch",
-   "initials": "EM",
-   "rel": "3RD COUSIN",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "eliana_simon": {
-   "name": "Eliana Belle Simon",
-   "initials": "ES",
-   "rel": "3RD COUSIN",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "benjamin_simon": {
-   "name": "Benjamin Micah Simon",
-   "initials": "BS",
-   "rel": "3RD COUSIN",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "esther_shamep": {
-   "name": "Esther Shamep",
-   "initials": "ES",
-   "rel": "HALF 2ND COUSIN",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "tamar_shamep": {
-   "name": "Tamar Shamep",
-   "initials": "TS",
-   "rel": "HALF 2ND COUSIN",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "haim_shamep": {
-   "name": "Haim Shamep",
-   "initials": "HS",
-   "rel": "HALF 2ND COUSIN",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "bruce_farkas": {
-   "name": "Bruce Farkas",
-   "initials": "BF",
-   "rel": "RELATIVE",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "debbie_farkas": {
-   "name": "Debbie Farkas",
-   "initials": "DF",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "alan_farkas": {
-   "name": "Alan Farkas",
-   "initials": "AF",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "david_farkas": {
-   "name": "David Farkas",
-   "initials": "DF",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "ora_enosh": {
-   "name": "Ora Enosh",
-   "initials": "OE",
-   "rel": "RELATIVE",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "aimee_weitz": {
-   "name": "Aimee Weitz",
-   "initials": "AW",
-   "rel": "RELATIVE",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "avraham_st": {
-   "name": "Avraham Steinmetz",
-   "initials": "AS",
-   "rel": "RELATIVE",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "esther_gw2": {
-   "name": "Esther Greenwald",
-   "initials": "EG",
-   "rel": "HALF 1ST COUSIN ONCE REMOVED",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "mary_squires": {
-   "name": "Mary Squires",
-   "initials": "MS",
-   "rel": "RELATIVE",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "mona_mcdonald": {
-   "name": "Mona McDonald",
-   "initials": "MM",
-   "rel": "RELATIVE",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "jacob_farkas": {
-   "name": "Jacob Farkas",
-   "initials": "JF",
-   "rel": "2ND COUSIN",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "shaina_ember": {
-   "name": "Shaina Ember",
-   "initials": "SE",
-   "rel": "2ND COUSIN",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "amanda_farkas": {
-   "name": "Amanda Farkas",
-   "initials": "AF",
-   "rel": "2ND COUSIN",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "andrew_farkas": {
-   "name": "Andrew Farkas",
-   "initials": "AF",
-   "rel": "2ND COUSIN",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "naomi_gw": {
-   "name": "Naomi",
-   "initials": "N",
-   "rel": "2ND COUSIN",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "jonah_gw": {
-   "name": "Jonah",
-   "initials": "J",
-   "rel": "2ND COUSIN",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "tali_st": {
-   "name": "Tali Steinmetz",
-   "initials": "TS",
-   "rel": "HALF 2ND COUSIN",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "adi_st": {
-   "name": "Adi Steinmetz",
-   "initials": "AS",
-   "rel": "HALF 2ND COUSIN",
-   "branch": "greenwald",
-   "gender": "M"
-  },
-  "matanya_st": {
-   "name": "Matanya Steinmetz",
-   "initials": "MS",
-   "rel": "HALF 2ND COUSIN",
-   "branch": "greenwald"
-  },
-  "shiri_st": {
-   "name": "Shiri Steinmetz",
-   "initials": "SS",
-   "rel": "HALF 2ND COUSIN",
-   "branch": "greenwald",
-   "gender": "F"
-  },
-  "holocaust1": {
-   "name": "Holocaust Survivor",
-   "initials": "H",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "holocaust2": {
-   "name": "Holocaust Survivor 2",
-   "initials": "H",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "bernard_d": {
-   "name": "Bernard Diamond",
-   "initials": "BD",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "edward_diamond": {
-   "name": "Edward Diamond",
-   "initials": "ED",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "paul_frincola": {
-   "name": "Paul Frincola",
-   "initials": "PF",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "lamont_f": {
-   "name": "Lamont",
-   "initials": "L",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "yvonne_f": {
-   "name": "Yvonne",
-   "initials": "Y",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "tolarsky",
-   "gender": "F"
-  },
-  "stanley_t": {
-   "name": "Stanley",
-   "initials": "S",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "bernie_f": {
-   "name": "Bernie Frincola",
-   "initials": "BF",
-   "rel": "RELATIVE",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "marian_t": {
-   "name": "Marian",
-   "initials": "M",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "tolarsky",
-   "gender": "F"
-  },
-  "jeff_barber": {
-   "name": "Jeff Barber",
-   "initials": "JB",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "felicia_diamond": {
-   "name": "Felicia Diamond",
-   "initials": "FD",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "tolarsky",
-   "gender": "F"
-  },
-  "steve_diamond": {
-   "name": "Steve Diamond",
-   "initials": "SD",
-   "rel": "2ND COUSIN",
-   "branch": "tolarsky",
-   "gender": "M"
-  },
-  "marian_goldman": {
-   "name": "Marian Goldman",
-   "initials": "MG",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "bloom",
-   "gender": "F"
-  },
-  "broome_bloom": {
-   "name": "Broome Bloom",
-   "initials": "RB",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "bloom",
-   "gender": "M"
-  },
-  "bill_archibald": {
-   "name": "Bill Archibald",
-   "initials": "BA",
-   "rel": "RELATIVE",
-   "branch": "bloom",
-   "gender": "M"
-  },
-  "bernita_bloom": {
-   "name": "Bernita Bloom",
-   "initials": "BB",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "bloom",
-   "gender": "F"
-  },
-  "eve_bloom": {
-   "name": "Eve Bloom",
-   "initials": "EB",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "bloom",
-   "gender": "F"
-  },
-  "esta_bloom": {
-   "name": "Esta Bloom",
-   "initials": "EB",
-   "rel": "1ST COUSIN TWICE REMOVED",
-   "branch": "bloom",
-   "gender": "F"
-  },
-  "nathan_gard": {
-   "name": "Nathan Gardenschwartz (Dempsey)",
-   "initials": "NG",
-   "rel": "RELATIVE",
-   "branch": "bloom",
-   "gender": "M"
-  },
-  "marsha_b": {
-   "name": "Marsha",
-   "initials": "M",
-   "rel": "RELATIVE",
-   "branch": "bloom",
-   "gender": "F"
-  },
-  "lee_gard": {
-   "name": "Lee Gardenschwartz",
-   "initials": "LG",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "bloom",
-   "gender": "M"
-  },
-  "beth_gard": {
-   "name": "Beth Gardenschwartz",
-   "initials": "BG",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "bloom",
-   "gender": "F"
-  },
-  "mary_gard": {
-   "name": "Mary Gardenschwartz",
-   "initials": "MG",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "bloom",
-   "gender": "F"
-  },
-  "jill_gard": {
-   "name": "Jill Gardenschwartz",
-   "initials": "JG",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "bloom",
-   "gender": "F"
-  },
-  "ian_gard": {
-   "name": "Ian Gardenschwartz",
-   "initials": "IG",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "bloom",
-   "gender": "M"
-  },
-  "wesley_gard": {
-   "name": "Wesley Gardenschwartz",
-   "initials": "WG",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "bloom",
-   "gender": "M"
-  },
-  "maxine_h": {
-   "name": "Maxine Hoffman",
-   "initials": "MH",
-   "rel": "GREAT AUNT/UNCLE",
-   "branch": "hoffman",
-   "gender": "F",
-   "links": [
-    {
-     "label": "Obituary of husband Gerson Barter (Feldman Mortuary)",
-     "url": "https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html"
-    },
-    {
-     "label": "Obituary of husband Gerson Barter (IJN)",
-     "url": "https://www.ijn.com/gerson-barter/"
-    },
-    {
-     "label": "Obituary of brother Murray Hoffman (Feldman Mortuary)",
-     "url": "https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html"
-    }
-   ]
-  },
-  "bruce_barber": {
-   "name": "Bruce Barber",
-   "initials": "BB",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "hoffman",
-   "gender": "M"
-  },
-  "mark_hoffman": {
-   "name": "Mark Hoffman",
-   "initials": "MH",
-   "rel": "1ST COUSIN ONCE REMOVED",
-   "branch": "hoffman",
-   "gender": "M"
-  },
-  "jeff_h": {
-   "name": "Jeff",
-   "initials": "J",
-   "rel": "2ND COUSIN ONCE REMOVED",
-   "branch": "hoffman",
-   "gender": "M"
-  }
- },
- "COUPLES": [
-  [
-   "bradley",
-   "mother",
-   [
-    "max",
-    "oliver",
-    "grace"
-   ]
-  ],
-  [
-   "stacey_gw",
-   null,
-   [
-    "ruthie_gg",
-    "henry_gg"
-   ]
-  ],
-  [
-   "joshua_gw",
-   null,
-   [
-    "amelia_gw",
-    "lila_gw"
-   ]
-  ],
-  [
-   "scott_gw",
-   "julie_gw",
-   [
-    "brandon_gw",
-    "carter_gw",
-    "isabella_gw"
-   ]
-  ],
-  [
-   "hugh_h",
-   null,
-   [
-    "emma_h",
-    "greta_h",
-    "isabella_h"
-   ]
-  ],
-  [
-   "eric_h",
-   null,
-   [
-    "elana_h"
-   ]
-  ],
-  [
-   "gerald",
-   "gerrie",
-   [
-    "stacey_gw",
-    "joshua_gw",
-    "scott_gw",
-    "bradley"
-   ]
-  ],
-  [
-   "murray",
-   "eleanor",
-   [
-    "mother",
-    "hugh_h"
-   ]
-  ],
-  [
-   "murray",
-   null,
-   [
-    "eric_h"
-   ]
-  ],
-  [
-   "frank_gw",
-   "leah_w",
-   [
-    "suzanne_gw",
-    "gerald"
-   ]
-  ],
-  [
-   "frank_gw",
-   "bertha_ketay",
-   [
-    "baruch_gw2"
-   ]
-  ],
-  [
-   "sidney_g",
-   "sarah_e",
-   [
-    "sally_gidden",
-    "gerrie"
-   ]
-  ],
-  [
-   "herschel_h",
-   "rose_t",
-   [
-    "murray",
-    "maxine_h"
-   ]
-  ],
-  [
-   "charles_r",
-   "minnie_c",
-   [
-    "shirley_roberts",
-    "eleanor",
-    "norma_r",
-    "william_r",
-    "doris_r",
-    "ruth_robie",
-    "bruce_r",
-    "jane_r",
-    "martha_r",
-    "channing_r",
-    "ab_r"
-   ]
-  ],
-  [
-   "boruch_gw",
-   "keila_f",
-   [
-    "samuel_gw",
-    "morris_gw",
-    "frank_gw",
-    "bertha_kutep",
-    "chaika_steinberg",
-    "bluma_gw"
-   ]
-  ],
-  [
-   "gedalyah_w",
-   "sonya_k",
-   [
-    "chaika_goldberg",
-    "leah_w"
-   ]
-  ],
-  [
-   "sol",
-   "fanny_sol",
-   [
-    "sidney_g"
-   ]
-  ],
-  [
-   "joseph_e",
-   "fanny_e",
-   [
-    "sarah_e"
-   ]
-  ],
-  [
-   "max_kapstein",
-   "rose_kapstein",
-   [
-    "harold_k",
-    "sophie_k",
-    "florence_r",
-    "edward_k",
-    "daniel_k",
-    "evelyn_k",
-    "milton_k",
-    "irving_k",
-    "sidney_k",
-    "dorothy_k",
-    "stevens_k",
-    "charles_r"
-   ]
-  ],
-  [
-   "benjamin_t",
-   "esther_s",
-   [
-    "gussie_t",
-    "becky_t",
-    "harry_t",
-    "sam_t",
-    "minnie_t",
-    "rose_t",
-    "shirley_t"
-   ]
-  ],
-  [
-   "samuel_c",
-   "celia_c",
-   [
-    "james_c",
-    "sue_c",
-    "lee_c",
-    "bertha_c",
-    "ruth_c",
-    "minnie_c"
-   ]
-  ],
-  [
-   "will_bloom",
-   "shirley_t",
-   [
-    "marian_goldman",
-    "broome_bloom",
-    "bernita_bloom",
-    "eve_bloom",
-    "esta_bloom"
-   ]
-  ],
-  [
-   "abraham_k",
-   "dora_l",
-   [
-    "max_kapstein"
-   ]
-  ],
-  [
-   "max_shamep",
-   "s_shapira",
-   [
-    "boruch_gw"
-   ]
-  ],
-  [
-   "pinchas_f",
-   null,
-   [
-    "keila_f",
-    "chaim_furer"
-   ]
-  ],
-  [
-   "chaim_tish",
-   null,
-   [
-    "sonya_k"
-   ]
-  ],
-  [
-   "israel_w",
-   "mamceia_r",
-   [
-    "gedalyah_w"
-   ]
-  ],
-  [
-   "samuel_gw",
-   null,
-   [
-    "dorothy_leitman",
-    "marian_king"
-   ]
-  ],
-  [
-   "morris_gw",
-   "belle_erlich",
-   [
-    "kay_sandeles",
-    "betty_seigel"
-   ]
-  ],
-  [
-   "bertha_kutep",
-   null,
-   [
-    "nathan_accident"
-   ]
-  ],
-  [
-   "chaika_steinberg",
-   null,
-   [
-    "meyer_gw",
-    "sid_steinberg",
-    "esther_rosen"
-   ]
-  ],
-  [
-   "betty_seigel",
-   "donald_siegel",
-   [
-    "judith_siegel",
-    "connie_singer",
-    "bryan_seigel",
-    "lori_seigel"
-   ]
-  ],
-  [
-   "judith_siegel",
-   "david_monasch",
-   [
-    "sara_monasch",
-    "elan_monasch"
-   ]
-  ],
-  [
-   "connie_singer",
-   "richard_simon",
-   [
-    "eliana_simon",
-    "benjamin_simon"
-   ]
-  ],
-  [
-   "baruch_gw2",
-   "ora_enosh",
-   [
-    "odrea_gw",
-    "esther_gw2"
-   ]
-  ],
-  [
-   "odrea_gw",
-   "amichai_s",
-   [
-    "esther_shamep",
-    "tamar_shamep",
-    "haim_shamep"
-   ]
-  ],
-  [
-   "esther_gw2",
-   "avraham_st",
-   [
-    "tali_st",
-    "adi_st",
-    "shiri_st",
-    "matanya_st"
-   ]
-  ],
-  [
-   "suzanne_gw",
-   "bruce_farkas",
-   [
-    "david_farkas",
-    "alan_farkas",
-    "debbie_farkas"
-   ]
-  ],
-  [
-   "david_farkas",
-   "mary_squires",
-   [
-    "jacob_farkas",
-    "shaina_ember"
-   ]
-  ],
-  [
-   "alan_farkas",
-   "aimee_weitz",
-   [
-    "amanda_farkas",
-    "andrew_farkas"
-   ]
-  ],
-  [
-   "debbie_farkas",
-   "mona_mcdonald",
-   [
-    "naomi_gw",
-    "jonah_gw"
-   ]
-  ],
-  [
-   "harold_k",
-   null,
-   [
-    "joan_kapstein"
-   ]
-  ],
-  [
-   "norma_r",
-   "david_r",
-   [
-    "susan_baptista",
-    "michael_baptista"
-   ]
-  ],
-  [
-   "william_r",
-   "ann_r",
-   [
-    "ellen_reeves",
-    "caroline_r2",
-    "pam_r"
-   ]
-  ],
-  [
-   "doris_r",
-   "ellen_berger",
-   [
-    "barbara_berger",
-    "stephen_berger"
-   ]
-  ],
-  [
-   "ruth_robie",
-   "edward_p",
-   [
-    "jane_pasternak",
-    "kent_pasternak",
-    "scott_pasternak"
-   ]
-  ],
-  [
-   "bruce_r",
-   "polly_r_ga",
-   [
-    "polly_reeves",
-    "charlie_reeves"
-   ]
-  ],
-  [
-   "jane_r",
-   "thomas_boyer",
-   [
-    "kenneth_boyer"
-   ]
-  ],
-  [
-   "martha_r",
-   "joseph_r",
-   [
-    "robert_reeves",
-    "michael_reeves"
-   ]
-  ],
-  [
-   "ab_r",
-   "carmen_r",
-   [
-    "alex_reeves",
-    "catherine_reeves",
-    "john_reeves",
-    "e_reeves"
-   ]
-  ],
-  [
-   "james_c",
-   "kitty_c",
-   [
-    "norman_c",
-    "fulton_c",
-    "channing_c",
-    "walter_c"
-   ]
-  ],
-  [
-   "channing_c",
-   "hazel_c",
-   [
-    "peter_petach"
-   ]
-  ],
-  [
-   "bertha_c",
-   "winn_c",
-   [
-    "arthur_w",
-    "deidree_w",
-    "danny_w"
-   ]
-  ],
-  [
-   "ira_diamond",
-   null,
-   [
-    "bernard_d",
-    "edward_diamond"
-   ]
-  ],
-  [
-   "harry_frincola",
-   null,
-   [
-    "paul_frincola",
-    "lamont_f",
-    "yvonne_f"
-   ]
-  ],
-  [
-   "becky_t",
-   null,
-   [
-    "stanley_t"
-   ]
-  ],
-  [
-   "minnie_t",
-   null,
-   [
-    "bernie_f",
-    "marian_t"
-   ]
-  ],
-  [
-   "edward_diamond",
-   null,
-   [
-    "felicia_diamond",
-    "steve_diamond"
-   ]
-  ],
-  [
-   "nathan_gard",
-   null,
-   [
-    "lee_gard",
-    "beth_gard",
-    "mary_gard",
-    "jill_gard"
-   ]
-  ],
-  [
-   "bill_archibald",
-   "marsha_b",
-   [
-    "ian_gard",
-    "wesley_gard"
-   ]
-  ],
-  [
-   "unknown_brother2",
-   null,
-   [
-    "holocaust1",
-    "holocaust2"
-   ]
-  ],
-  [
-   "maxine_h",
-   "george_barber",
-   [
-    "bruce_barber",
-    "mark_hoffman",
-    "jeff_barber"
-   ]
+  "COUPLES": [
+    [
+      "bradley",
+      "mother",
+      [
+        "max",
+        "oliver",
+        "grace"
+      ]
+    ],
+    [
+      "stacey_gw",
+      null,
+      [
+        "ruthie_gg",
+        "henry_gg"
+      ]
+    ],
+    [
+      "joshua_gw",
+      null,
+      [
+        "amelia_gw",
+        "lila_gw"
+      ]
+    ],
+    [
+      "scott_gw",
+      "julie_gw",
+      [
+        "brandon_gw",
+        "carter_gw",
+        "isabella_gw"
+      ]
+    ],
+    [
+      "hugh_h",
+      null,
+      [
+        "emma_h",
+        "greta_h",
+        "isabella_h"
+      ]
+    ],
+    [
+      "eric_h",
+      null,
+      [
+        "elana_h"
+      ]
+    ],
+    [
+      "gerald",
+      "gerrie",
+      [
+        "stacey_gw",
+        "joshua_gw",
+        "scott_gw",
+        "bradley"
+      ]
+    ],
+    [
+      "murray",
+      "eleanor",
+      [
+        "mother",
+        "hugh_h"
+      ]
+    ],
+    [
+      "murray",
+      null,
+      [
+        "eric_h"
+      ]
+    ],
+    [
+      "frank_gw",
+      "leah_w",
+      [
+        "suzanne_gw",
+        "gerald"
+      ]
+    ],
+    [
+      "frank_gw",
+      "bertha_ketay",
+      [
+        "baruch_gw2"
+      ]
+    ],
+    [
+      "sidney_g",
+      "sarah_e",
+      [
+        "sally_gidden",
+        "gerrie"
+      ]
+    ],
+    [
+      "herschel_h",
+      "rose_t",
+      [
+        "murray",
+        "maxine_h"
+      ]
+    ],
+    [
+      "charles_r",
+      "minnie_c",
+      [
+        "shirley_roberts",
+        "eleanor",
+        "norma_r",
+        "william_r",
+        "doris_r",
+        "ruth_robie",
+        "bruce_r",
+        "jane_r",
+        "martha_r",
+        "channing_r",
+        "ab_r"
+      ]
+    ],
+    [
+      "boruch_gw",
+      "keila_f",
+      [
+        "samuel_gw",
+        "morris_gw",
+        "frank_gw",
+        "bertha_kutep",
+        "chaika_steinberg",
+        "bluma_gw"
+      ]
+    ],
+    [
+      "gedalyah_w",
+      "sonya_k",
+      [
+        "chaika_goldberg",
+        "leah_w"
+      ]
+    ],
+    [
+      "sol",
+      "fanny_sol",
+      [
+        "sidney_g"
+      ]
+    ],
+    [
+      "joseph_e",
+      "fanny_e",
+      [
+        "sarah_e"
+      ]
+    ],
+    [
+      "max_kapstein",
+      "rose_kapstein",
+      [
+        "harold_k",
+        "sophie_k",
+        "florence_r",
+        "edward_k",
+        "daniel_k",
+        "evelyn_k",
+        "milton_k",
+        "irving_k",
+        "sidney_k",
+        "dorothy_k",
+        "stevens_k",
+        "charles_r"
+      ]
+    ],
+    [
+      "benjamin_t",
+      "esther_s",
+      [
+        "jennie_diamond",
+        "gussie_t",
+        "becky_t",
+        "harry_t",
+        "sam_t",
+        "minnie_t",
+        "rose_t",
+        "shirley_t"
+      ]
+    ],
+    [
+      "samuel_c",
+      "celia_c",
+      [
+        "james_c",
+        "sue_c",
+        "lee_c",
+        "bertha_c",
+        "ruth_c",
+        "minnie_c"
+      ]
+    ],
+    [
+      "will_bloom",
+      "shirley_t",
+      [
+        "marian_goldman",
+        "broome_bloom",
+        "bernita_bloom",
+        "eve_bloom",
+        "esta_bloom",
+        "rosyne_g"
+      ]
+    ],
+    [
+      "abraham_k",
+      "dora_l",
+      [
+        "max_kapstein"
+      ]
+    ],
+    [
+      "max_shamep",
+      "s_shapira",
+      [
+        "boruch_gw"
+      ]
+    ],
+    [
+      "pinchas_f",
+      null,
+      [
+        "keila_f",
+        "chaim_furer"
+      ]
+    ],
+    [
+      "chaim_tish",
+      null,
+      [
+        "sonya_k"
+      ]
+    ],
+    [
+      "israel_w",
+      "mamceia_r",
+      [
+        "gedalyah_w"
+      ]
+    ],
+    [
+      "samuel_gw",
+      null,
+      [
+        "dorothy_leitman",
+        "marian_king"
+      ]
+    ],
+    [
+      "morris_gw",
+      "belle_erlich",
+      [
+        "kay_sandeles",
+        "betty_seigel"
+      ]
+    ],
+    [
+      "bertha_kutep",
+      null,
+      [
+        "nathan_accident"
+      ]
+    ],
+    [
+      "chaika_steinberg",
+      null,
+      [
+        "meyer_gw",
+        "sid_steinberg",
+        "esther_rosen"
+      ]
+    ],
+    [
+      "betty_seigel",
+      "donald_siegel",
+      [
+        "judith_siegel",
+        "connie_singer",
+        "bryan_seigel",
+        "lori_seigel"
+      ]
+    ],
+    [
+      "judith_siegel",
+      "david_monasch",
+      [
+        "sara_monasch",
+        "elan_monasch"
+      ]
+    ],
+    [
+      "connie_singer",
+      "richard_simon",
+      [
+        "eliana_simon",
+        "benjamin_simon"
+      ]
+    ],
+    [
+      "baruch_gw2",
+      "ora_enosh",
+      [
+        "odrea_gw",
+        "esther_gw2"
+      ]
+    ],
+    [
+      "odrea_gw",
+      "amichai_s",
+      [
+        "esther_shamep",
+        "tamar_shamep",
+        "haim_shamep"
+      ]
+    ],
+    [
+      "esther_gw2",
+      "avraham_st",
+      [
+        "tali_st",
+        "adi_st",
+        "shiri_st",
+        "matanya_st"
+      ]
+    ],
+    [
+      "suzanne_gw",
+      "bruce_farkas",
+      [
+        "david_farkas",
+        "alan_farkas",
+        "debbie_farkas"
+      ]
+    ],
+    [
+      "david_farkas",
+      "mary_squires",
+      [
+        "jacob_farkas",
+        "shaina_ember"
+      ]
+    ],
+    [
+      "alan_farkas",
+      "aimee_weitz",
+      [
+        "amanda_farkas",
+        "andrew_farkas"
+      ]
+    ],
+    [
+      "debbie_farkas",
+      "mona_mcdonald",
+      [
+        "naomi_gw",
+        "jonah_gw"
+      ]
+    ],
+    [
+      "harold_k",
+      null,
+      [
+        "joan_kapstein"
+      ]
+    ],
+    [
+      "norma_r",
+      "david_r",
+      [
+        "susan_baptista",
+        "michael_baptista"
+      ]
+    ],
+    [
+      "william_r",
+      "ann_r",
+      [
+        "ellen_reeves",
+        "caroline_r2",
+        "pam_r"
+      ]
+    ],
+    [
+      "doris_r",
+      "ellen_berger",
+      [
+        "barbara_berger",
+        "stephen_berger"
+      ]
+    ],
+    [
+      "ruth_robie",
+      "edward_p",
+      [
+        "jane_pasternak",
+        "kent_pasternak",
+        "scott_pasternak"
+      ]
+    ],
+    [
+      "bruce_r",
+      "polly_r_ga",
+      [
+        "polly_reeves",
+        "charlie_reeves"
+      ]
+    ],
+    [
+      "jane_r",
+      "thomas_boyer",
+      [
+        "kenneth_boyer"
+      ]
+    ],
+    [
+      "martha_r",
+      "joseph_r",
+      [
+        "robert_reeves",
+        "michael_reeves"
+      ]
+    ],
+    [
+      "ab_r",
+      "carmen_r",
+      [
+        "alex_reeves",
+        "catherine_reeves",
+        "john_reeves",
+        "e_reeves"
+      ]
+    ],
+    [
+      "james_c",
+      "kitty_c",
+      [
+        "norman_c",
+        "fulton_c",
+        "channing_c",
+        "walter_c"
+      ]
+    ],
+    [
+      "channing_c",
+      "hazel_c",
+      [
+        "peter_petach"
+      ]
+    ],
+    [
+      "bertha_c",
+      "winn_c",
+      [
+        "arthur_w",
+        "deidree_w",
+        "danny_w"
+      ]
+    ],
+    [
+      "ira_diamond",
+      null,
+      [
+        "edward_diamond"
+      ]
+    ],
+    [
+      "harry_frincola",
+      null,
+      [
+        "paul_frincola",
+        "lamont_f",
+        "yvonne_f"
+      ]
+    ],
+    [
+      "jennie_diamond",
+      "joseph_diamond",
+      [
+        "bernard_d"
+      ]
+    ],
+    [
+      "becky_t",
+      "harry_primock",
+      [
+        "paul_primock",
+        "marian_priver"
+      ]
+    ],
+    [
+      "minnie_t",
+      "ed_glickman",
+      [
+        "stanley_t"
+      ]
+    ],
+    [
+      "edward_diamond",
+      null,
+      [
+        "felicia_diamond",
+        "steve_diamond"
+      ]
+    ],
+    [
+      "nathan_gard",
+      null,
+      [
+        "lee_gard",
+        "beth_gard",
+        "mary_gard",
+        "jill_gard"
+      ]
+    ],
+    [
+      "bill_archibald",
+      "marsha_b",
+      [
+        "ian_gard",
+        "wesley_gard"
+      ]
+    ],
+    [
+      "unknown_brother2",
+      null,
+      [
+        "holocaust1",
+        "holocaust2"
+      ]
+    ],
+    [
+      "maxine_h",
+      "george_barber",
+      [
+        "bruce_barber",
+        "mark_hoffman",
+        "jeff_barber"
+      ]
+    ],
+    [
+      "bendet_tok",
+      "raszka_tok",
+      [
+        "szmul_tok",
+        "leah_levinsky",
+        "eliasz_tok",
+        "ida_kroch",
+        "benjamin_t",
+        "jacob_jaffe",
+        "hyman_tok",
+        "chana_judes",
+        "yetta_bakst"
+      ]
+    ],
+    [
+      "szmul_tok",
+      "frieda_tok",
+      [
+        "eliz_melnick",
+        "gittel_book",
+        "rose_reback",
+        "ida_richmond",
+        "charlie_tucker",
+        "sarah_grossman",
+        "ralph_tucker",
+        "rashke_tok"
+      ]
+    ],
+    [
+      "rosyne_g",
+      "nathan_gardenswartz",
+      []
+    ],
+    [
+      "sam_gardenswartz",
+      "sarah_leba",
+      [
+        "nathan_gardenswartz"
+      ]
+    ],
+    [
+      "murray",
+      "unknown_creamer",
+      []
+    ],
+    [
+      "nathan_creamer",
+      "ann_ginsberg",
+      [
+        "unknown_creamer",
+        "george_creamer"
+      ]
+    ],
+    [
+      "frederick_kal",
+      "unknown_creamer",
+      [
+        "delia_kal"
+      ]
+    ],
+    [
+      "delia_cohen",
+      null,
+      [
+        "frederick_kal"
+      ]
+    ]
   ]
- ]
 }
