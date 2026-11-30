@@ -490,13 +490,6 @@
     storyBtn.innerHTML = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 1-1.7z"/><path d="M8 8h7M8 12h7M8 16h4"/></svg><span>Stories</span>';
     labelBtn.after(storyBtn);
   }
-  const legend = document.createElement('p');
-  legend.className = 'story-legend';
-  legend.innerHTML = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 1-1.7z"/><path d="M8 8h7M8 12h7M8 16h4"/></svg><span>Newspaper icon: has clippings, tap to read</span>';
-  document.body.appendChild(legend);
-  const placeLegend = () => { legend.style.top = ($('.topbar').getBoundingClientRect().height + 8) + 'px'; };
-  placeLegend();
-  addEventListener('resize', placeLegend);
   const storyBtn = $('#storyBtn');
   const showStories = on => {
     document.body.classList.toggle('stories-on', on);
