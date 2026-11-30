@@ -17,7 +17,9 @@ const PEOPLE = {
   julie_gw: { name: 'Julie Greenwald', initials: 'JG', rel: 'RELATIVE', branch: 'gerald', gender: 'F' },
 
   // Mother's siblings
+  hugh_p1: { name: 'Mrs. (name unknown)', initials: 'U', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', notes: 'Hugh\'s partner and the mother of Emma and Greta. First name unknown.' },
   hugh_h: { name: 'Hugh Hoffman', initials: 'HH', rel: 'AUNT/UNCLE', branch: 'hoffman', gender: 'M' },
+  hugh_p2: { name: 'Mrs. (name unknown)', initials: 'U', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', notes: 'Hugh\'s partner and the mother of Isabella. First name unknown.' },
   eric_h: { name: 'Eric Hoffman', initials: 'EH', rel: 'HALF AUNT/UNCLE', branch: 'hoffman', gender: 'M' },
 
   // === GEN 0 - Cousins ===
@@ -35,19 +37,20 @@ const PEOPLE = {
 
   // === GEN 2 - Grandparents ===
   gerald: { name: 'Gerald Greenwald', initials: 'GG', rel: 'GRANDFATHER', branch: 'gerald', gender: 'M', born: 'Sep 11, 1935, St. Louis, Missouri', sources: ['MyHeritage family site', 'Prabook'], links: [{ label: 'Profile (NNDB)', url: 'https://www.nndb.com/people/846/000127465/' }, { label: 'Profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }, { label: 'Bio (Greenbriar Equity Group)', url: 'https://www.greenbriar.com/team-member/gerald-greenwald-chair/' }] },
-  gerrie: { name: 'Glenda (Gigi) Gerstein', initials: 'GG', rel: 'GRANDMOTHER', branch: 'gerald', gender: 'F', born: '1933, USA', notes: 'MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are still Sidney Gervitz and Sarah Eisenberg from that earlier tree; MyHeritage does not name them.', sources: ['MyHeritage family site', 'Prabook'] },
+  gerrie: { name: 'Glenda (Gigi) Gerstein', initials: 'GG', rel: 'GRANDMOTHER', branch: 'gerald', gender: 'F', born: '1933, USA', notes: 'MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are Sidney Gerstein and Sarah Eisenberg.', sources: ['MyHeritage family site', 'Prabook'] },
   // Eleanor is listed before Murray so a person with two partners sits between them on the row.
   eleanor: { name: 'Eleanor Reeves', initials: 'ER', rel: 'GRANDMOTHER', branch: 'reeves', gender: 'F', born: '1932, USA', sources: ['MyHeritage family site'], links: [{ label: 'Wedding notice: "Eleanor Reeves Wed To Dr. M. S. Hoffman", IJN, Dec 28, 1962', url: 'https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75' }, { label: 'Obituary (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
   murray: { name: 'Murray Stanley Hoffman', initials: 'MH', rel: 'GRANDFATHER', branch: 'hoffman', gender: 'M', born: '1922, USA', died: '2018, Denver', notes: 'Family site: born 1922, died 2018 at age 96. BillionGraves and the Feldman obituary say Apr 15, 1924 – Mar 23, 2018 (age 93). The year here follows the family site. Middle name Stanley is on the gravestone.', sources: ['MyHeritage family site', 'BillionGraves'], links: [{ label: 'Obituary (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }, { label: 'Obituary (Intermountain Jewish News)', url: 'https://www.ijn.com/dr-murray-hoffman/' }, { label: 'Wedding notice: "Eleanor Reeves Wed To Dr. M. S. Hoffman", IJN, Dec 28, 1962', url: 'https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75' }] },
+  eric_mother: { name: 'Mrs. (name unknown)', initials: 'U', rel: 'RELATIVE', branch: 'hoffman', gender: 'F', notes: 'Murray\'s second partner and Eric\'s mother. First name unknown. Not Unknown Creamer.' },
 
   // Gerald's siblings (children of Frank & Leah)
   baruch_gw2: { name: 'Baruch Greenwald', initials: 'BG', rel: 'HALF GREAT UNCLE', branch: 'greenwald', gender: 'M' },
   suzanne_gw: { name: 'Suzanne Greenwald', initials: 'SG', rel: 'GREAT AUNT', branch: 'greenwald', gender: 'F' },
 
   // Glenda's siblings (children of Sidney & Sarah)
-  sally_gerstein: { name: 'Sally Gerstein', initials: 'SG', rel: 'GREAT AUNT/UNCLE', branch: 'gervitz', gender: 'F', notes: 'Gigi\'s sister. The earlier tree spelled her surname Gidden.' },
-  joan_kapstein: { name: 'Joan Kapstein', initials: 'JK', rel: '1ST COUSIN TWICE REMOVED', branch: 'gervitz', gender: 'F' },
-  shirley_roberts: { name: 'Shirley Hope Roberts (Cornwell)', initials: 'SR', rel: 'GREAT AUNT/UNCLE', branch: 'gervitz', gender: 'F' },
+  sally_gerstein: { name: 'Sally Gerstein', initials: 'SG', rel: 'GREAT AUNT/UNCLE', branch: 'gerstein', gender: 'F', notes: 'Gigi\'s sister. The earlier tree spelled her surname Gidden.' },
+  joan_kapstein: { name: 'Joan Kapstein', initials: 'JK', rel: '1ST COUSIN TWICE REMOVED', branch: 'gerstein', gender: 'F' },
+  shirley_roberts: { name: 'Shirley Hope Reeves', initials: 'SR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'F', notes: 'Unmarried. The earlier tree called her Shirley Hope Roberts (Cornwell).' },
 
   // Husband of Murray's sister Maxine Hoffman
   george_barber: { name: 'Gerson Barter', initials: 'GB', rel: 'RELATIVE', branch: 'hoffman', gender: 'M', born: 'Nov 19, 1918, Denver', died: 'Mar 26, 2012', notes: 'Earlier tree said George Barber. Obituaries and 23andMe use Barter.', photo: 'photos/george_barber.jpg', photoSource: 'https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html', links: [{ label: 'Obituary of Gerson Barter (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html' }, { label: 'Obituary of Gerson Barter (Intermountain Jewish News)', url: 'https://www.ijn.com/gerson-barter/' }] },
@@ -57,16 +60,18 @@ const PEOPLE = {
   bertha_ketay: { name: 'Bertha Ketay', initials: 'BK', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
   frank_gw: { name: 'Frank Greenwald', initials: 'FG', rel: 'GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M', links: [{ label: 'Obituary of brother-in-law David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }, { label: 'Son Gerald Greenwald profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }] },
   leah_w: { name: 'Leah Weinhaus', initials: 'LW', rel: 'GREAT-GRANDMOTHER', branch: 'weinhaus', gender: 'F', links: [{ label: 'Obituary of brother David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }, { label: 'Son Gerald Greenwald profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }] },
-  sidney_g: { name: 'Sidney Gervitz', initials: 'SG', rel: 'GREAT-GRANDFATHER', branch: 'gervitz', gender: 'M' },
+  sidney_g: { name: 'Sidney Gerstein', initials: 'SG', rel: 'GREAT-GRANDFATHER', branch: 'gerstein', gender: 'M' },
   sarah_e: { name: 'Sarah Eisenberg', initials: 'SE', rel: 'GREAT-GRANDMOTHER', branch: 'eisenberg', gender: 'F' },
-  herschel_h: { name: 'Herschel (Harry W.) Hoffman', initials: 'HH', rel: 'GREAT-GRANDFATHER', branch: 'hoffman', gender: 'M', born: 'Mar 17, 1894, Breznitz, Belarus', died: 'Dec 26, 1963, Denver, Colorado', notes: 'Wolf/Hans Ruth. Buried Mount Nebo Cemetery, Aurora, Colorado. Middle initial W. is on a JewishGen plaque for Harry W. Hoffman, died 1963.', sources: ['MyHeritage family site', 'BillionGraves', 'JewishGen Memorial Plaques Database'] },
+  hoffman_gf: { name: 'Mr. Hoffman', initials: 'H', rel: '2ND GREAT-GRANDFATHER', branch: 'hoffman', gender: 'M', notes: 'First name unknown. Father of Herschel and his two brothers.' },
+  hoffman_gm: { name: 'Mrs. Hoffman', initials: 'H', rel: '2ND GREAT-GRANDMOTHER', branch: 'hoffman', gender: 'F', notes: 'First name unknown. Mother of Herschel and his two brothers.' },
+  herschel_h: { name: 'Herschel (Harry W.) Hoffman', initials: 'HH', rel: 'GREAT-GRANDFATHER', branch: 'hoffman', gender: 'M', born: 'Mar 17, 1894, Breznitz, Belarus', died: 'Dec 26, 1963, Denver, Colorado', notes: 'Wolf/Hoch-Roch. Buried Mount Nebo Cemetery, Aurora, Colorado. Middle initial W. is on a JewishGen plaque for Harry W. Hoffman, died 1963.', sources: ['MyHeritage family site', 'BillionGraves', 'JewishGen Memorial Plaques Database'] },
   rose_t: { name: 'Rose Tokarsky', initials: 'RT', rel: 'GREAT-GRANDMOTHER', branch: 'tolarsky', gender: 'F', born: 'Feb 5, 1896, Russia', died: 'Mar 2, 1981, Mount Nebo, Denver, Colorado', sources: ['MyHeritage family site', 'BillionGraves'] },
-  charles_r: { name: 'Charles Moses Reeves', initials: 'CR', rel: 'GREAT-GRANDFATHER', branch: 'reeves', gender: 'M', notes: 'fka Kapstein', links: [{ label: 'WWI Statement of Military Service: "Kapstein, Charles Reeves" (Rhode Island State Archives)', url: 'https://sosri.access.preservica.com/uncategorized/IO_f42b9dbd-6f0c-42a3-b09c-0f3cc1f70ad4/' }, { label: 'Obituary of son Bruce Manning Reeves, 2024 (Central Maine)', url: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
-  minnie_c: { name: 'Minnie Cohens', initials: 'MC', rel: 'GREAT-GRANDPARENT', branch: 'cohens', gender: 'F', links: [{ label: 'Obituary of son Bruce Manning Reeves, 2024 (Central Maine)', url: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
+  charles_r: { name: 'Charles Manes Reeves (former Kapstein)', initials: 'CR', rel: 'GREAT-GRANDFATHER', branch: 'reeves', gender: 'M', notes: 'Changed surname from Kapstein to Reeves during the war to avoid sounding Jewish.', links: [{ label: 'WWI Statement of Military Service: "Kapstein, Charles Reeves" (Rhode Island State Archives)', url: 'https://sosri.access.preservica.com/uncategorized/IO_f42b9dbd-6f0c-42a3-b09c-0f3cc1f70ad4/' }, { label: 'Obituary of son Bruce Manning Reeves, 2024 (Central Maine)', url: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
+  minnie_c: { name: 'Minna Cahners', initials: 'MC', rel: 'GREAT-GRANDPARENT', branch: 'cohens', gender: 'F', links: [{ label: 'Obituary of son Bruce Manning Reeves, 2024 (Central Maine)', url: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
 
   // Siblings of Frank Greenwald (children of Boruch & Keila)
   samuel_gw: { name: 'Samuel Greenwald', initials: 'SG', rel: '2ND GREAT AUNT/UNCLE', branch: 'greenwald', gender: 'M' },
-  morris_gw: { name: 'Morris (Moishe) Greenwald', initials: 'MG', rel: '2ND GREAT UNCLE', branch: 'greenwald', gender: 'M', notes: 'Grinvald' },
+  morris_gw: { name: 'Morris (Moishe) Greenwald', initials: 'MG', rel: '2ND GREAT UNCLE', branch: 'greenwald', gender: 'M', notes: 'Grinwald' },
   belle_erlich: { name: 'Belle Erlich', initials: 'BE', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
   bertha_kutep: { name: 'Bertha Kutep', initials: 'BK', rel: '2ND GREAT AUNT', branch: 'greenwald', gender: 'F' },
   chaika_steinberg: { name: 'Chaika Steinberg', initials: 'CS', rel: '2ND GREAT AUNT/UNCLE', branch: 'greenwald', gender: 'F' },
@@ -76,9 +81,9 @@ const PEOPLE = {
   chaika_goldberg: { name: 'Chaika Goldberg', initials: 'CG', rel: '2ND GREAT AUNT/UNCLE', branch: 'weinhaus', gender: 'F' },
 
   // Children of Max Kapstein & Rose Kapstein (siblings of Charles Moses Reeves)
-  harold_k: { name: 'Harold Kapstein', initials: 'HK', rel: '2ND GREAT AUNT/UNCLE', branch: 'gervitz', gender: 'M' },
-  sophie_k: { name: 'Sophie Kapstein', initials: 'SK', rel: '2ND GREAT AUNT', branch: 'gervitz', gender: 'F' },
-  florence_r: { name: 'Florence Rappaport', initials: 'FR', rel: '2ND GREAT AUNT/UNCLE', branch: 'gervitz', gender: 'F' },
+  harold_k: { name: 'Harold Kapstein', initials: 'HK', rel: '2ND GREAT AUNT/UNCLE', branch: 'gerstein', gender: 'M' },
+  sophie_k: { name: 'Sayde Kapstein', initials: 'SK', rel: '2ND GREAT AUNT', branch: 'gerstein', gender: 'F' },
+  florence_r: { name: 'Florence Rappaport', initials: 'FR', rel: '2ND GREAT AUNT/UNCLE', branch: 'gerstein', gender: 'F' },
 
   // More children of Max Kapstein & Rose Kapstein
   edward_k: { name: 'Edward Kapstein', initials: 'EK', rel: '2ND GREAT AUNT/UNCLE', branch: 'kapstein', gender: 'M' },
@@ -88,11 +93,11 @@ const PEOPLE = {
   irving_k: { name: 'Irving Kapstein', initials: 'IK', rel: '2ND GREAT AUNT/UNCLE', branch: 'kapstein', gender: 'M' },
   sidney_k: { name: 'Sidney Kapstein', initials: 'SK', rel: '2ND GREAT AUNT/UNCLE', branch: 'kapstein', gender: 'M' },
   dorothy_k: { name: 'Dorothy Kapstein', initials: 'DK', rel: '2ND GREAT AUNT/UNCLE', branch: 'kapstein', gender: 'F' },
-  stevens_k: { name: 'Stevens Kapstein', initials: 'SK', rel: '2ND GREAT AUNT/UNCLE', branch: 'kapstein', gender: 'M' },
+  stevens_k: { name: 'Sherwin Kapstein', initials: 'SK', rel: '2ND GREAT AUNT/UNCLE', branch: 'kapstein', gender: 'M' },
 
   // Siblings of Herschel Hoffman
-  unknown_brother1: { name: 'Unknown Brother', initials: 'U', rel: '2ND GREAT UNCLE', branch: 'hoffman', gender: 'M' },
-  unknown_brother2: { name: 'Unknown Brother', initials: 'U', rel: '2ND GREAT UNCLE', branch: 'hoffman', gender: 'M' },
+  unknown_brother1: { name: 'Mr. Hoffman', initials: 'H', rel: 'GREAT UNCLE', branch: 'hoffman', gender: 'M', notes: 'Herschel\'s brother. First name unknown.' },
+  unknown_brother2: { name: 'Mr. Hoffman', initials: 'H', rel: 'GREAT UNCLE', branch: 'hoffman', gender: 'M', notes: 'Herschel\'s brother. First name unknown. Father of the two Holocaust survivors.' },
 
   // Siblings of Rose Tolarsky (children of Benjamin & Esther)
   gussie_t: { name: 'Gussie Tokarsky', initials: 'GT', rel: '2ND GREAT AUNT', branch: 'tolarsky', gender: 'F', notes: 'Not named on the MyHeritage family-site list of Benjamin\'s children. Kept from the earlier tree; censuses count more children than the five daughters that list names.' },
@@ -104,39 +109,41 @@ const PEOPLE = {
   harry_frincola: { name: 'Harry Frincola', initials: 'HF', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M' },
   ed_glickman: { name: 'Edward Glickman', initials: 'EG', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M', born: '1889, New York, New York', notes: 'First Glickman to emigrate. Husband of Minnie Tokarsky; married 1917.', sources: ['MyHeritage family site', 'New York City Marriages, 1829-1938'] },
 
-  // Siblings of Minnie Cohens (children of Samuel & Celia)
-  james_c: { name: 'James Cohens', initials: 'JC', rel: '2ND GREAT AUNT/UNCLE', branch: 'cohens', gender: 'M', born: 'Sep 5, 1888', died: 'Mar 13, 1963', links: [{ label: 'Find a Grave: James Albert Cahners', url: 'https://www.findagrave.com/memorial/50206663/james_albert-cahners' }, { label: 'Obituary of son Walter James Cahners, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }, { label: 'Son Norman Cahners (Wikipedia)', url: 'https://en.wikipedia.org/wiki/Norman_Cahners' }] },
-  kitty_c: { name: 'Kitty Cohens', initials: 'KC', rel: 'RELATIVE', branch: 'cohens', gender: 'F', born: 'Jul 5, 1892', died: 'Dec 31, 1964', links: [{ label: 'Find a Grave: Katherine Louise Epstein Cahners', url: 'https://www.findagrave.com/memorial/50205959/katherine_louise-cahners' }, { label: 'Obituary of son Walter James Cahners, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
-  sue_c: { name: 'Sue Cohens', initials: 'SC', rel: '2ND GREAT AUNT', branch: 'cohens', gender: 'F' },
-  lee_c: { name: 'Lee Cohens', initials: 'LC', rel: '2ND GREAT UNCLE', branch: 'cohens', gender: 'M' },
+  // Siblings of Minnie Cahners (children of Samuel & Celia)
+  james_c: { name: 'James Cahners', initials: 'JC', rel: '2ND GREAT AUNT/UNCLE', branch: 'cohens', gender: 'M', born: 'Sep 5, 1888', died: 'Mar 13, 1963', links: [{ label: 'Find a Grave: James Albert Cahners', url: 'https://www.findagrave.com/memorial/50206663/james_albert-cahners' }, { label: 'Obituary of son Walter James Cahners, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }, { label: 'Son Norman Cahners (Wikipedia)', url: 'https://en.wikipedia.org/wiki/Norman_Cahners' }] },
+  kitty_c: { name: 'Kitty Cahners', initials: 'KC', rel: 'RELATIVE', branch: 'cohens', gender: 'F', born: 'Jul 5, 1892', died: 'Dec 31, 1964', links: [{ label: 'Find a Grave: Katherine Louise Epstein Cahners', url: 'https://www.findagrave.com/memorial/50205959/katherine_louise-cahners' }, { label: 'Obituary of son Walter James Cahners, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
+  sue_c: { name: 'Rae Cahners', initials: 'RC', rel: '2ND GREAT AUNT', branch: 'cohens', gender: 'F' },
+  lee_c: { name: 'Lee Cahners', initials: 'LC', rel: '2ND GREAT UNCLE', branch: 'cohens', gender: 'M' },
   milton_c: { name: 'Milton', initials: 'M', rel: 'RELATIVE', branch: 'cohens', gender: 'M' },
   bertha_c: { name: 'Bertha Cahners', initials: 'BC', rel: '2ND GREAT AUNT/UNCLE', branch: 'cohens', gender: 'F' },
-  ruth_c: { name: 'Ruth Cohens', initials: 'RC', rel: '2ND GREAT AUNT', branch: 'cohens', gender: 'F' },
+  ruth_c: { name: 'Ruth Cahners', initials: 'RC', rel: '2ND GREAT AUNT', branch: 'cohens', gender: 'F' },
 
   // === GEN 4 - 2nd Great-Grandparents ===
-  boruch_gw: { name: 'Boruch Greenwald (Grinvald)', initials: 'BG', rel: '2ND GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M' },
-  keila_f: { name: 'Keila (Kala) Furer', initials: 'KF', rel: '2ND GREAT-GRANDMOTHER', branch: 'greenwald', gender: 'F' },
+  boruch_gw: { name: 'Boruch Greenwald (Grinwald)', initials: 'BG', rel: '2ND GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M' },
+  keila_f: { name: 'Keila \'Kala\' Furer', initials: 'KF', rel: '2ND GREAT-GRANDMOTHER', branch: 'greenwald', gender: 'F', notes: 'Nickname Kala.' },
   gedalyah_w: { name: 'Gedalyah Weinhaus', initials: 'GW', rel: '2ND GREAT-GRANDFATHER', branch: 'weinhaus', gender: 'M', notes: 'Philadelphia Cantor', links: [{ label: 'Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }] },
-  sonya_k: { name: 'Sonya Kaplan', initials: 'SK', rel: '2ND GREAT-GRANDPARENT', branch: 'weinhaus', gender: 'F', links: [{ label: 'Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }] },
-  sol: { name: 'Sol', initials: 'S', rel: '2ND GREAT-GRANDFATHER', branch: 'gervitz', gender: 'M' },
-  fanny_sol: { name: 'Fanny', initials: 'F', rel: '2ND GREAT-GRANDMOTHER', branch: 'gervitz', gender: 'F' },
+  sonya_k: { name: 'Sossia Kazdan', initials: 'SK', rel: '2ND GREAT-GRANDPARENT', branch: 'weinhaus', gender: 'F', links: [{ label: 'Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }] },
+  sol: { name: 'Sol Hoffman', initials: 'SH', rel: '2ND GREAT-GRANDFATHER', branch: 'gerstein', gender: 'M', notes: 'Stepfather of Sidney.' },
+  fanny_sol: { name: 'Fanny Gerstein', initials: 'FG', rel: '2ND GREAT-GRANDMOTHER', branch: 'gerstein', gender: 'F' },
   joseph_e: { name: 'Joseph Eisenberg', initials: 'JE', rel: '2ND GREAT-GRANDFATHER', branch: 'eisenberg', gender: 'M' },
   fanny_e: { name: 'Fanny Eisenberg', initials: 'FE', rel: '2ND GREAT-GRANDMOTHER', branch: 'eisenberg', gender: 'F' },
   max_kapstein: { name: 'Max Kapstein', initials: 'MK', rel: '2ND GREAT-GRANDFATHER', branch: 'eisenberg', gender: 'M' },
   benjamin_t: { name: 'Benjamin Tokarsky', initials: 'BT', rel: '2ND GREAT-GRANDFATHER', branch: 'tolarsky', gender: 'M', born: 'Circa 1865, Lomza, Podlachia, Poland', died: 'Apr 16, 1927, Denver, Colorado', notes: 'Born Tokarski. Son of Bendet Baruch Tokarski and Raszka Zdanowicz.', sources: ['MyHeritage family site'] },
   esther_s: { name: 'Esther (Silverman) Tokarsky', initials: 'ES', rel: '2ND GREAT-GRANDMOTHER', branch: 'tolarsky', gender: 'F', born: 'Circa 1866', died: 'Apr 13, 1940, Denver, Colorado', notes: 'Maiden name Silverman. The earlier tree called her Esther Steinman.', sources: ['MyHeritage family site', 'Geni World Family Tree'] },
   rose_kapstein: { name: 'Rose Kapstein', initials: 'RK', rel: '2ND GREAT-GRANDMOTHER', branch: 'kapstein', gender: 'F' },
-  samuel_c: { name: 'Samuel Cohens', initials: 'SC', rel: '2ND GREAT-GRANDFATHER', branch: 'cohens', gender: 'M' },
-  celia_c: { name: 'Celia Cohens', initials: 'CC', rel: '2ND GREAT-GRANDMOTHER', branch: 'cohens', gender: 'F' },
+  samuel_c: { name: 'Samuel Cahners', initials: 'SC', rel: '2ND GREAT-GRANDFATHER', branch: 'cohens', gender: 'M' },
+  celia_c: { name: 'Celia Cahners', initials: 'CC', rel: '2ND GREAT-GRANDMOTHER', branch: 'cohens', gender: 'F' },
+  cahners_u1: { name: '(first name unknown) Cahners', initials: 'C', rel: '2ND GREAT AUNT/UNCLE', branch: 'cohens', notes: 'Child of Samuel and Celia. First name and gender unknown.' },
+  cahners_u2: { name: '(first name unknown) Cahners', initials: 'C', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', notes: 'Grandchild of Samuel and Celia. First name and gender unknown. Parent of Ruth Lauritzen.' },
 
   // Bloom/Toursley
   will_bloom: { name: 'William (Will) Bloom', initials: 'WB', rel: 'RELATIVE', branch: 'bloom', gender: 'M', notes: 'Denver Jewish News, May 4, 1921: Benjamin and Mrs. Tokarsky announce the engagement of their daughter Shirley to William Bloom. A 1960 obituary calls him the husband of Shirley Bloom.', sources: ['United States, Marriages from Newspapers on OldNews.com', 'United States Obituary Index from OldNews.com'] },
   shirley_t: { name: 'Shirley (Sarah) Irene Bloom', initials: 'SB', rel: '2ND GREAT AUNT', branch: 'tolarsky', gender: 'F', born: 'Sep 6, 1901, Denver, Colorado', died: 'Jan 5, 1986, Denver, Colorado', notes: 'Born Tokarsky. The earlier tree called her Shirley Toursley.', sources: ['MyHeritage family site'] },
 
   // === GEN 5 - 3rd Great-Grandparents ===
-  max_shamep: { name: 'Max Zelig Shamep', initials: 'MS', rel: '3RD GREAT-GRANDPARENT', branch: 'greenwald', gender: 'M' },
+  max_shamep: { name: 'Meir Zelig Shapira', initials: 'MS', rel: '3RD GREAT-GRANDPARENT', branch: 'greenwald', gender: 'M' },
   s_shapira: { name: 'S. Shapira', initials: 'S', rel: '3RD GREAT-GRANDPARENT', branch: 'greenwald', gender: 'F' },
-  pinchas_f: { name: 'Pinchas Furer', initials: 'PF', rel: '3RD GREAT-GRANDPARENT', branch: 'greenwald', gender: 'M' },
+  pinchas_f: { name: 'Pinckos Furer', initials: 'PF', rel: '3RD GREAT-GRANDPARENT', branch: 'greenwald', gender: 'M' },
   chaim_tish: { name: 'Chaim Tish', initials: 'CT', rel: '3RD GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M' },
   chaim_furer: { name: 'Chaim Furer', initials: 'CF', rel: '3RD GREAT AUNT/UNCLE', branch: 'greenwald', gender: 'M' },
   israel_w: { name: 'Israel Weinhaus', initials: 'IW', rel: '3RD GREAT-GRANDFATHER', branch: 'weinhaus', gender: 'M' },
@@ -147,56 +154,56 @@ const PEOPLE = {
   // === Charles & Minnie's children (Great Aunts/Uncles - Reeves line) ===
   norma_r: { name: 'Norma Reeves', initials: 'NR', rel: 'GREAT AUNT', branch: 'reeves', gender: 'F' },
   william_r: { name: 'William (Billy) Reeves', initials: 'WR', rel: 'GREAT UNCLE', branch: 'reeves', gender: 'M' },
-  ann_r: { name: 'Ann Reeves', initials: 'AR', rel: 'RELATIVE', branch: 'reeves', gender: 'F' },
-  doris_r: { name: 'Doris Reeves', initials: 'DR', rel: 'GREAT AUNT', branch: 'reeves', gender: 'F', born: '1926', died: 'Dec 22, 2016', links: [{ label: 'Obituary: Dorris (Reeves) Berger (Brezniak Funeral Directors)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
-  edward_p: { name: 'Edward Pasternak', initials: 'EP', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
-  ruth_robie: { name: 'Ruth Olive (Robie) Reeves', initials: 'RR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'F' },
-  andy_r: { name: 'Andy Reeves', initials: 'AR', rel: 'GREAT UNCLE', branch: 'reeves', gender: 'M', notes: 'Also called A.B. and A R. The floating Andy and the A.B. who married Carmen were the same person.' },
+  ann_r: { name: 'Joan Reeves', initials: 'JR', rel: 'RELATIVE', branch: 'reeves', gender: 'F' },
+  doris_r: { name: 'Dorris Reeves', initials: 'DR', rel: 'GREAT AUNT', branch: 'reeves', gender: 'F', born: '1926', died: 'Dec 22, 2016', links: [{ label: 'Obituary: Dorris (Reeves) Berger (Brezniak Funeral Directors)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
+  edward_p: { name: 'Edward Patashnick', initials: 'EP', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
+  ruth_robie: { name: 'Ruth Olive \'Rollo\' Reeves', initials: 'RR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'F', notes: 'Nickname Rollo.' },
+  andy_r: { name: 'Abbott Reeves', initials: 'AR', rel: 'GREAT UNCLE', branch: 'reeves', gender: 'M', notes: 'Also called Andy, A.B., and A R. Husband of Carmen.' },
   polly_r_ga: { name: 'Polly', initials: 'P', rel: 'RELATIVE', branch: 'reeves', gender: 'F' },
   bruce_r: { name: 'Bruce', initials: 'B', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'M', photo: 'photos/bruce_r.jpg', photoSource: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/', links: [{ label: 'Obituary: Bruce Manning Reeves (Central Maine, Sep 24, 2024)', url: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
-  thomas_boyer: { name: 'Thomas Boyer', initials: 'TB', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
-  jane_r: { name: 'Jane', initials: 'J', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'F' },
-  joseph_r: { name: 'Joseph', initials: 'J', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
+  thomas_boyer: { name: 'Thomas Boyce', initials: 'TB', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
+  jane_r: { name: 'June Reeves', initials: 'JR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'F' },
+  joseph_r: { name: 'Mr. Joseph', initials: 'J', rel: 'RELATIVE', branch: 'reeves', gender: 'M', notes: 'Surname only. First name unknown. Husband of Martha Reeves.' },
   martha_r: { name: 'Martha Reeves', initials: 'MR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'F' },
   channing_r: { name: 'Channing Reeves', initials: 'CR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'M', notes: 'ex wife' },
   carmen_r: { name: 'Carmen', initials: 'C', rel: 'RELATIVE', branch: 'reeves', gender: 'F' },
   martin_r: { name: 'Martin Reeves', initials: 'MR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'M' },
-  ellen_berger: { name: 'Ellen Berger', initials: 'EB', rel: 'RELATIVE', branch: 'reeves', gender: 'F' },
-  david_r: { name: 'David', initials: 'D', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
+  ellen_berger: { name: 'Edward Berger', initials: 'EB', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
+  david_r: { name: 'David Rachlin', initials: 'DR', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
 
   // Reeves grandchildren (1st Cousin Once Removed)
-  susan_baptista: { name: 'Susan Baptista', initials: 'SB', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
-  michael_baptista: { name: 'Michael Baptista', initials: 'MB', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
+  susan_baptista: { name: 'Susan Rachlin', initials: 'SR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
+  michael_baptista: { name: 'Michael Rachlin', initials: 'MR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
   ellen_reeves: { name: 'Ellen Reeves', initials: 'ER', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
   caroline_r2: { name: 'Caroline Reeves', initials: 'CR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
   pam_r: { name: 'Pam', initials: 'P', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
   barbara_berger: { name: 'Barbara Berger', initials: 'BB', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
   stephen_berger: { name: 'Stephen Berger', initials: 'SB', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
-  jane_pasternak: { name: 'Jane Pasternak', initials: 'JP', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
-  kent_pasternak: { name: 'Kent Pasternak', initials: 'KP', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
-  scott_pasternak: { name: 'Scott Pasternak', initials: 'SP', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
-  polly_reeves: { name: 'Polly Reeves', initials: 'PR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
+  jane_pasternak: { name: 'Jane Patashnick', initials: 'JP', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
+  kent_pasternak: { name: 'Kent Patashnick', initials: 'KP', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
+  scott_pasternak: { name: 'Scott Patashnick', initials: 'SP', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
+  polly_reeves: { name: 'Phoebe Reeves', initials: 'PR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
   charlie_reeves: { name: 'Charlie Reeves', initials: 'CR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
-  kenneth_boyer: { name: 'Kenneth Boyer', initials: 'KB', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
-  robert_reeves: { name: 'Robert Reeves', initials: 'RR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
-  michael_reeves: { name: 'Michael Reeves', initials: 'MR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
+  kenneth_boyer: { name: 'Kenneth Boyce', initials: 'KB', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
+  robert_reeves: { name: 'Robert Joseph', initials: 'RJ', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
+  michael_reeves: { name: 'Michael Joseph', initials: 'MJ', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
   alex_reeves: { name: 'Alex Reeves', initials: 'AR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
   catherine_reeves: { name: 'Catherine Reeves', initials: 'CR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
   john_reeves: { name: 'Johnny Reeves', initials: 'JR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
   e_reeves: { name: 'E. Reeves', initials: 'ER', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
-  nell_lauritzen: { name: 'Nell Lauritzen', initials: 'NL', rel: 'ONCE REMOVED', branch: 'reeves', gender: 'F' },
+  nell_lauritzen: { name: 'Ruth Lauritzen', initials: 'RL', rel: '2ND COUSIN ONCE REMOVED', branch: 'cohens', gender: 'F', notes: 'Descends from Samuel and Celia Cahners through two generations whose names are unknown.' },
 
-  // Cohens descendants
-  norman_c: { name: 'Norman Cohens', initials: 'NC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M', born: 'Jun 5, 1914, Bangor, Maine', died: 'Mar 14, 1986', photo: 'photos/norman_c.jpg', photoSource: 'https://www.findagrave.com/memorial/50225333/norman-lee-cahners', links: [{ label: 'Find a Grave: Norman Lee Cahners', url: 'https://www.findagrave.com/memorial/50225333/norman-lee-cahners' }, { label: 'Norman Cahners (Wikipedia)', url: 'https://en.wikipedia.org/wiki/Norman_Cahners' }, { label: 'Obituary (New York Times, Mar 18, 1986)', url: 'https://www.nytimes.com/1986/03/18/obituaries/norman-l-cahners.html' }, { label: 'Obituary of brother Walter James Cahners (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
-  fulton_c: { name: 'Fulton Cohens', initials: 'FC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M', notes: 'died young', born: 'Jan 30, 1917', died: 'Mar 15, 1966', links: [{ label: 'Find a Grave: Fulton Irving Cahners', url: 'https://www.findagrave.com/memorial/49878080/fulton_irving-cahners' }, { label: 'Obituary of brother Walter James Cahners (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
-  hazel_c: { name: 'Hazel', initials: 'H', rel: 'RELATIVE', branch: 'cohens', gender: 'F' },
-  channing_c: { name: 'Channing Cohens', initials: 'CC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M' },
-  walter_c: { name: 'Walter Cohens', initials: 'WC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M', died: 'Apr 11, 2016 (aged 90)', photo: 'photos/walter_c.jpg', photoSource: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/', links: [{ label: 'Obituary: Walter James Cahners (Brezniak Funeral Directors)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
+  // Cahners descendants
+  norman_c: { name: 'Norman Cahners', initials: 'NC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M', born: 'Jun 5, 1914, Bangor, Maine', died: 'Mar 14, 1986', photo: 'photos/norman_c.jpg', photoSource: 'https://www.findagrave.com/memorial/50225333/norman-lee-cahners', links: [{ label: 'Find a Grave: Norman Lee Cahners', url: 'https://www.findagrave.com/memorial/50225333/norman-lee-cahners' }, { label: 'Norman Cahners (Wikipedia)', url: 'https://en.wikipedia.org/wiki/Norman_Cahners' }, { label: 'Obituary (New York Times, Mar 18, 1986)', url: 'https://www.nytimes.com/1986/03/18/obituaries/norman-l-cahners.html' }, { label: 'Obituary of brother Walter James Cahners (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
+  fulton_c: { name: 'Fulton Cahners', initials: 'FC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M', notes: 'died young', born: 'Jan 30, 1917', died: 'Mar 15, 1966', links: [{ label: 'Find a Grave: Fulton Irving Cahners', url: 'https://www.findagrave.com/memorial/49878080/fulton_irving-cahners' }, { label: 'Obituary of brother Walter James Cahners (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
+  hazel_c: { name: 'Mr. Harpel', initials: 'H', rel: 'RELATIVE', branch: 'cohens', gender: 'M', notes: 'Surname only. First name unknown. Husband of Charlotte Cahners.' },
+  channing_c: { name: 'Charlotte Cahners', initials: 'CC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'F', notes: 'Also Charlotte Cahners Harpel Glass.' },
+  walter_c: { name: 'Walter Cahners', initials: 'WC', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M', died: 'Apr 11, 2016 (aged 90)', photo: 'photos/walter_c.jpg', photoSource: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/', links: [{ label: 'Obituary: Walter James Cahners (Brezniak Funeral Directors)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/' }] },
   arthur_w: { name: 'Arthur Winn', initials: 'AW', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M' },
   deidree_w: { name: 'Deidree Winn', initials: 'DW', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'F' },
   danny_w: { name: 'Danny Winn', initials: 'DW', rel: '1ST COUSIN TWICE REMOVED', branch: 'cohens', gender: 'M' },
   winn_c: { name: 'Mr. Winn', initials: 'W', rel: 'RELATIVE', branch: 'cohens', gender: 'M', notes: 'Surname only. First name unknown. Husband of Bertha Cahners.' },
-  peter_petach: { name: 'Peter Petach', initials: 'PP', rel: '2ND COUSIN ONCE REMOVED', branch: 'cohens', gender: 'M' },
+  peter_petach: { name: 'Peter Harpel', initials: 'PH', rel: '2ND COUSIN ONCE REMOVED', branch: 'cohens', gender: 'M' },
 
   // Morris Greenwald descendants
   dorothy_leitman: { name: 'Dorothy Leitman', initials: 'DL', rel: '1ST COUSIN TWICE REMOVED', branch: 'greenwald', gender: 'F' },
@@ -204,19 +211,19 @@ const PEOPLE = {
   kay_sandeles: { name: 'Kay Sandeles', initials: 'KS', rel: '1ST COUSIN TWICE REMOVED', branch: 'greenwald', gender: 'F' },
   donald_siegel: { name: 'Donald Siegel', initials: 'DS', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
   betty_seigel: { name: 'Betty Seigel', initials: 'BS', rel: '1ST COUSIN TWICE REMOVED', branch: 'greenwald', gender: 'F' },
-  nathan_accident: { name: 'Nathan', initials: 'N', rel: '1ST COUSIN TWICE REMOVED', branch: 'greenwald', gender: 'M', notes: 'early death by accident' },
-  meyer_gw: { name: 'Meyer', initials: 'M', rel: '1ST COUSIN TWICE REMOVED', branch: 'greenwald', gender: 'M' },
-  sid_steinberg: { name: 'Sid Steinberg', initials: 'SS', rel: '1ST COUSIN TWICE REMOVED', branch: 'greenwald', gender: 'M' },
+  nathan_accident: { name: 'Nathan Kantor', initials: 'NK', rel: '1ST COUSIN TWICE REMOVED', branch: 'greenwald', gender: 'M', notes: 'early death by accident' },
+  meyer_gw: { name: 'Meyer Steinberg', initials: 'MS', rel: '1ST COUSIN TWICE REMOVED', branch: 'greenwald', gender: 'M' },
+  sid_steinberg: { name: 'Sol Steinberg', initials: 'SS', rel: '1ST COUSIN TWICE REMOVED', branch: 'greenwald', gender: 'M' },
   esther_rosen: { name: 'Esther Rosen', initials: 'ER', rel: '1ST COUSIN TWICE REMOVED', branch: 'greenwald', gender: 'F' },
 
   // Morris descendants - next gen
   david_monasch: { name: 'David Monasch', initials: 'DM', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
   judith_siegel: { name: 'Judith Lynn Siegel', initials: 'JS', rel: '2ND COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
   richard_simon: { name: 'Richard Simon', initials: 'RS', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
-  connie_singer: { name: 'Connie Singer', initials: 'CS', rel: '2ND COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
+  connie_singer: { name: 'Connie Siegel', initials: 'CS', rel: '2ND COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
   bryan_seigel: { name: 'Bryan Keith Seigel', initials: 'BS', rel: '2ND COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'M' },
   lori_seigel: { name: 'Lori Seigel', initials: 'LS', rel: '2ND COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
-  amichai_s: { name: 'Amichai Shainap', initials: 'AS', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
+  amichai_s: { name: 'Amichai Shamay', initials: 'AS', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
   odea_gw: { name: 'Odea Greenwald', initials: 'OG', rel: 'HALF 1ST COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
 
   // Further Greenwald descendants
@@ -224,9 +231,9 @@ const PEOPLE = {
   elan_monasch: { name: 'Elan Noah Monasch', initials: 'EM', rel: '3RD COUSIN', branch: 'greenwald', gender: 'M' },
   eliana_simon: { name: 'Eliana Belle Simon', initials: 'ES', rel: '3RD COUSIN', branch: 'greenwald', gender: 'F' },
   benjamin_simon: { name: 'Benjamin Micah Simon', initials: 'BS', rel: '3RD COUSIN', branch: 'greenwald', gender: 'M' },
-  esther_shamep: { name: 'Esther Shamep', initials: 'ES', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'F' },
-  tamar_shamep: { name: 'Tamar Shamep', initials: 'TS', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'F' },
-  haim_shamep: { name: 'Haim Shamep', initials: 'HS', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'M' },
+  esther_shamep: { name: 'Esther Shamay', initials: 'ES', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'F' },
+  tamar_shamep: { name: 'Tamar Shamay', initials: 'TS', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'F' },
+  haim_shamep: { name: 'Haim Shamay', initials: 'HS', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'M' },
 
   // Farkas/Suzanne descendants
   bruce_farkas: { name: 'Bruce Farkas', initials: 'BF', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
@@ -238,32 +245,32 @@ const PEOPLE = {
   avraham_st: { name: 'Avraham Steinmetz', initials: 'AS', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
   esther_gw2: { name: 'Esther Greenwald', initials: 'EG', rel: 'HALF 1ST COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
   mary_squires: { name: 'Mary Squires', initials: 'MS', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
-  mona_mcdonald: { name: 'Mona McDonald', initials: 'MM', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
+  mona_mcdonald: { name: 'Moira McDonald', initials: 'MM', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
   jacob_farkas: { name: 'Jacob Farkas', initials: 'JF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'M' },
-  shaina_ember: { name: 'Shaina Ember', initials: 'SE', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
+  shaina_ember: { name: 'Shayna Farkas', initials: 'SF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
   amanda_farkas: { name: 'Amanda Farkas', initials: 'AF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
   andrew_farkas: { name: 'Andrew Farkas', initials: 'AF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'M' },
-  naomi_gw: { name: 'Naomi', initials: 'N', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
+  naomi_gw: { name: 'Neomi', initials: 'N', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
   jonah_gw: { name: 'Jonah', initials: 'J', rel: '2ND COUSIN', branch: 'greenwald', gender: 'M' },
-  tali_st: { name: 'Tali Steinmetz', initials: 'TS', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'F' },
+  tali_st: { name: 'Tair Steinmetz', initials: 'TS', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'F' },
   adi_st: { name: 'Adi Steinmetz', initials: 'AS', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'M' },
   matanya_st: { name: 'Matanya Steinmetz', initials: 'MS', rel: 'HALF 2ND COUSIN', branch: 'greenwald' },
-  shiri_st: { name: 'Shiri Steinmetz', initials: 'SS', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'F' },
+  shiri_st: { name: 'Shir Steinmetz', initials: 'SS', rel: 'HALF 2ND COUSIN', branch: 'greenwald', gender: 'F' },
 
   // Tolarsky descendants
-  holocaust1: { name: 'Holocaust Survivor', initials: 'H', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M' },
-  holocaust2: { name: 'Holocaust Survivor 2', initials: 'H', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M' },
+  holocaust1: { name: 'Holocaust Survivor', initials: 'H', rel: '1ST COUSIN TWICE REMOVED', branch: 'hoffman', gender: 'M' },
+  holocaust2: { name: 'Holocaust Survivor 2', initials: 'H', rel: '1ST COUSIN TWICE REMOVED', branch: 'hoffman', gender: 'M' },
   bernard_d: { name: 'Bernard Diamond', initials: 'BD', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M', notes: 'Son of Jennie and Joseph Diamond on the 1930 census and the Brenner tree. The earlier tree put him under Ira Diamond.', sources: ['1930 United States Federal Census', 'Brenner Web Site', 'Geni World Family Tree'] },
   edward_diamond: { name: 'Edward Diamond', initials: 'ED', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M' },
   paul_frincola: { name: 'Paul Frincola', initials: 'PF', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M' },
-  lamont_f: { name: 'Lamont', initials: 'L', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M' },
-  yvonne_f: { name: 'Yvonne', initials: 'Y', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'F' },
+  lamont_f: { name: 'Lamont Frincola', initials: 'LF', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M' },
+  yvonne_f: { name: 'Yvonne Frincola', initials: 'YF', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'F' },
   stanley_t: { name: 'Stanley Glickman', initials: 'SG', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M', notes: 'Son of Minnie and Edward Glickman on the 1930 and 1940 censuses and on Geni. The earlier tree put him under Becky.', sources: ['1930 United States Federal Census', '1940 United States Federal Census', 'Geni World Family Tree'] },
   bernie_f: { name: 'Bernie Frincola', initials: 'BF', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M', notes: 'The earlier tree made him a son of Minnie Tokarsky. MyHeritage has Minnie married to Edward Glickman, with son Stanley. Bernie is no longer linked to her.' },
   marian_t: { name: 'Marian', initials: 'M', rel: 'RELATIVE', branch: 'tolarsky', gender: 'F', notes: 'The earlier tree made her a daughter of Minnie Tokarsky. That link is removed; MyHeritage does not name her there. Not the same person as Marian Ethel Priver.' },
   jeff_barber: { name: 'Jeff Barter', initials: 'JB', rel: '1ST COUSIN ONCE REMOVED', branch: 'hoffman', gender: 'M', notes: 'Maxine and Gerson\'s son. The unlinked Jeff on the Hoffman branch was the same person.' },
   felicia_diamond: { name: 'Felicia Diamond', initials: 'FD', rel: '2ND COUSIN ONCE REMOVED', branch: 'tolarsky', gender: 'F' },
-  steve_diamond: { name: 'Steve Diamond', initials: 'SD', rel: '2ND COUSIN', branch: 'tolarsky', gender: 'M' },
+  steve_diamond: { name: 'Steve Diamond', initials: 'SD', rel: '2ND COUSIN ONCE REMOVED', branch: 'tolarsky', gender: 'M' },
 
   // Bloom/Toursley descendants
   marian_goldman: { name: 'Marian Goldman', initials: 'MG', rel: '1ST COUSIN TWICE REMOVED', branch: 'bloom', gender: 'F' },
@@ -337,16 +344,18 @@ const COUPLES = [
   ['stacey_gw', null, ['ruthie_gg', 'henry_gg']],
   ['joshua_gw', null, ['amelia_gw', 'lila_gw']],
   ['scott_gw', 'julie_gw', ['brandon_gw', 'carlyn_gw', 'isabella_gw']],
-  ['hugh_h', null, ['emma_h', 'greta_h', 'isabella_h']], // [S3] Isabella is Hugh's (other partner)
+  ['hugh_h', 'hugh_p1', ['emma_h', 'greta_h']], // [S3]
+  ['hugh_h', 'hugh_p2', ['isabella_h']], // [S3] Isabella's mother is Hugh's other partner
   ['eric_h', null, ['elana_h']], // [S3]
   // Gen 2
   ['gerald', 'gerrie', ['stacey_gw', 'joshua_gw', 'scott_gw', 'bradley']],
   ['murray', 'eleanor', ['mother', 'hugh_h']], // [S3]
-  ['murray', null, ['eric_h']], // [S3] Eric is from Murray's other marriage (half uncle)
+  ['murray', 'eric_mother', ['eric_h']], // [S3] Eric's mother is Murray's unnamed second partner
   // Gen 3
   ['frank_gw', 'leah_w', ['suzanne_gw', 'gerald']], // [S5]
   ['frank_gw', 'bertha_ketay', ['baruch_gw2']], // [S5] Baruch's mother is Bertha Ketay, not Leah (half great-uncle)
   ['sidney_g', 'sarah_e', ['sally_gerstein', 'gerrie']], // [S2]
+  ['hoffman_gf', 'hoffman_gm', ['herschel_h', 'unknown_brother1', 'unknown_brother2']],
   ['herschel_h', 'rose_t', ['murray', 'maxine_h']], // [S3] Maxine is confirmed by FamilySearch and the Brenner tree; the family site names only Murray
   ['charles_r', 'minnie_c', ['shirley_roberts', 'eleanor', 'norma_r', 'william_r', 'doris_r', 'ruth_robie', 'bruce_r', 'jane_r', 'martha_r', 'channing_r', 'andy_r']], // [S6][S1][S3][S2] Andy Reeves, also A.B. / A R
   // Gen 4
@@ -356,7 +365,9 @@ const COUPLES = [
   ['joseph_e', 'fanny_e', ['sarah_e']], // [S2]
   ['max_kapstein', 'rose_kapstein', ['harold_k', 'sophie_k', 'florence_r', 'edward_k', 'daniel_k', 'evelyn_k', 'milton_k', 'irving_k', 'sidney_k', 'dorothy_k', 'stevens_k', 'charles_r']], // [S2][S6]
   ['benjamin_t', 'esther_s', ['jennie_diamond', 'gussie_t', 'becky_t', 'harry_t', 'sam_t', 'minnie_t', 'rose_t', 'shirley_t']], // MyHeritage: five daughters are Jennie, Becky, Rose, Minnie, Shirley. Gussie, Harry and Sam stay from the earlier tree; a 1940 notice names Sam
-  ['samuel_c', 'celia_c', ['james_c', 'sue_c', 'lee_c', 'bertha_c', 'ruth_c', 'minnie_c']], // [S1][S3] Kitty is James's wife
+  ['samuel_c', 'celia_c', ['james_c', 'sue_c', 'lee_c', 'bertha_c', 'ruth_c', 'minnie_c', 'cahners_u1']], // [S1][S3] Kitty is James's wife. cahners_u1 leads to Ruth Lauritzen
+  ['cahners_u1', null, ['cahners_u2']],
+  ['cahners_u2', null, ['nell_lauritzen']],
   ['will_bloom', 'shirley_t', ['marian_goldman', 'broome_bloom', 'bernita_bloom', 'eve_bloom', 'esta_bloom', 'rosyne_g']],
   ['abraham_k', 'dora_l', ['max_kapstein']], // [S2]
   // Gen 5
@@ -400,7 +411,7 @@ const COUPLES = [
   ['martha_r', 'joseph_r', ['robert_reeves', 'michael_reeves']],
   ['andy_r', 'carmen_r', ['alex_reeves', 'catherine_reeves', 'john_reeves', 'e_reeves']],
 
-  // Cohens descendants [S1][S3]
+  // Cahners descendants [S1][S3]
   ['james_c', 'kitty_c', ['norman_c', 'fulton_c', 'channing_c', 'walter_c']],
   ['channing_c', 'hazel_c', ['peter_petach']],
   ['bertha_c', 'winn_c', ['arthur_w', 'deidree_w', 'danny_w']],
@@ -429,7 +440,7 @@ const COUPLES = [
   ['rosyne_g', 'nathan_gardenswartz', []],
   ['sam_gardenswartz', 'sarah_leba', ['nathan_gardenswartz']],
 
-  // Murray's partner. Eric stays a child of Murray with no mother: MyHeritage does not name her.
+  // Unknown Creamer is a separate partner from Eric's mother.
   ['murray', 'unknown_creamer', []],
   ['nathan_creamer', 'ann_ginsberg', ['unknown_creamer', 'george_creamer']],
   ['frederick_kal', 'unknown_creamer', ['delia_kal']],

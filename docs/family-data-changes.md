@@ -47,3 +47,46 @@ Names and labels exactly as in the screenshots; unnamed spouses skipped.
 - **Mr. Winn** (RELATIVE), Bertha Cahners's husband. The drawing had only the surname Winn. Father of Arthur, Deidree (Debbie), and Danny Winn. [S1, S3]
 - **Matanya Steinmetz** (HALF 2ND COUSIN), child of Esther Greenwald and Avraham Steinmetz. [S5]
 Gender left blank for Matanya (the screenshot doesn't say). Mr. Winn is male because he is Bertha's husband.
+
+## Corrections from Max, Nov 30 2026
+
+Names and links below replace the earlier 23andMe readings where Max has now said what the drawing meant. MyHeritage is still the source of truth where it conflicts; these items are Max's own readings of his drawings.
+
+### Cahners
+- Remaining Cohens spellings for that generation and their children are Cahners. Samuel is Samuel Cahners. His wife is Celia Cahners (not Cecilia).
+- Minnie is Minna Cahners.
+- Sue is Rae Cahners.
+- Channing (male) is Charlotte Cahners, female, also Charlotte Cahners Harpel Glass.
+- Hazel is Mr. Harpel, surname only, male, Charlotte's husband. Their son is Peter Harpel.
+- Ruth Lauritzen (was Nell) is a 2nd cousin once removed. She sits under two unnamed generations, `(first name unknown) Cahners`, descending from Samuel and Celia. Milton is unchanged.
+
+### Gerstein
+- The branch id `gervitz` is now `gerstein`.
+- Sidney Gervitz is Sidney Gerstein. Fanny is Fanny Gerstein. Sol is Sol Hoffman, noted as Sidney's stepfather. The parent link is unchanged.
+
+### Reeves
+- Charles is Charles Manes Reeves (former Kapstein). He changed his surname from Kapstein to Reeves during the war so it would not sound Jewish.
+- Abbott Reeves (was Andy, also A.B. and A R) stays Carmen's husband and the father of Alex, Catherine, Johnny, and E. Reeves.
+- Bruce's daughter Polly Reeves is Phoebe Reeves. Bruce's wife is still Polly.
+- David is David Rachlin. Norma’s children are Susan Rachlin and Michael Rachlin.
+- Ann Reeves is Joan Reeves. Doris is Dorris. Ellen Berger is Edward Berger, male.
+- Pasternak is Patashnick: Edward, Jane, Kent, and Scott.
+- Jane, daughter of Charles and Minna, is June Reeves. Boyer is Boyce: Thomas and Kenneth.
+- Shirley Hope Roberts (Cornwell) is Shirley Hope Reeves, unmarried. She had no spouse link to remove.
+- Martha's husband is Mr. Joseph (surname only). Their children are Robert Joseph and Michael Joseph.
+- Martin Reeves is unchanged.
+
+### Other names
+- Sophie Kapstein is Sayde. Stevens Kapstein is Sherwin.
+- Amichai Shainap and his children Esther, Tamar, and Haim are Shamay. Tali Steinmetz is Tair. Shiri Steinmetz is Shir. Max Zelig Shamep is Meir Zelig Shapira. The separate person S. Shapira is unchanged.
+- Sid Steinberg is Sol Steinberg. Mona McDonald is Moira. Naomi is Neomi. Connie Singer is Connie Siegel. Shaina Ember is Shayna Farkas. Grinvald is Grinwald. Sonya Kaplan is Sossia Kazdan.
+- Nathan is Nathan Kantor. Meyer is Meyer Steinberg. Lamont and Yvonne are Frincola.
+- Pinckos Furer (was Pinchas). His children are Keila 'Kala' Furer and Chaim Furer. No Forer spelling was in the data.
+- Steve Diamond is a 2nd cousin once removed, same as his sister Felicia.
+
+### Structure
+- Mr. Hoffman and Mrs. Hoffman, first names unknown, are the parents of Herschel and both brothers. The brothers are no longer unlinked. They display as Mr. Hoffman because the first name is unknown.
+- The two Holocaust survivors are on the Hoffman branch. They remain children of Herschel's second brother.
+- Eric's mother is an explicit unnamed partner of Murray, not Unknown Creamer.
+- Hugh has two unnamed partners: one the mother of Emma and Greta, the other the mother of Isabella.
+- Herschel's note Hans Ruth is now Hoch-Roch.

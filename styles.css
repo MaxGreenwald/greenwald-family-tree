@@ -3,7 +3,7 @@
   --accent: #2f6f4f; --accent-ink: #fff; --gold: #d4a017; --shadow: 0 6px 24px rgba(30,30,20,.12);
   --band: rgba(0,0,0,.025); --node-ring: #ffffff; --dim: .14; --radius: 14px;
   --b-greenwald:#2c5aa0; --b-weinhaus:#4a86d8; --b-gerald:#2f8f5b; --b-center:#2f8f5b;
-  --b-gervitz:#8b1a4a; --b-kapstein:#a3416b; --b-eisenberg:#6d2c55; --b-hoffman:#d35400;
+  --b-gervitz:#8b1a4a; --b-gerstein:#8b1a4a; --b-kapstein:#a3416b; --b-eisenberg:#6d2c55; --b-hoffman:#d35400;
   --b-tolarsky:#c0392b; --b-reeves:#b0573f; --b-cohens:#8e3b2a; --b-bloom:#c46a6a;
   color-scheme: light;
 }
