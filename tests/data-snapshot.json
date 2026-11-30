@@ -63,12 +63,28 @@
       "branch": "gerald",
       "gender": "F"
     },
+    "hugh_p1": {
+      "name": "Mrs. (name unknown)",
+      "initials": "U",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "F",
+      "notes": "Hugh's partner and the mother of Emma and Greta. First name unknown."
+    },
     "hugh_h": {
       "name": "Hugh Hoffman",
       "initials": "HH",
       "rel": "AUNT/UNCLE",
       "branch": "hoffman",
       "gender": "M"
+    },
+    "hugh_p2": {
+      "name": "Mrs. (name unknown)",
+      "initials": "U",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "F",
+      "notes": "Hugh's partner and the mother of Isabella. First name unknown."
     },
     "eric_h": {
       "name": "Eric Hoffman",
@@ -112,12 +128,12 @@
       "branch": "gerald",
       "gender": "M"
     },
-    "carter_gw": {
-      "name": "Carter Greenwald",
+    "carlyn_gw": {
+      "name": "Carlyn Greenwald",
       "initials": "CG",
       "rel": "1ST COUSIN",
       "branch": "gerald",
-      "gender": "M"
+      "gender": "F"
     },
     "isabella_gw": {
       "name": "Isabella Greenwald",
@@ -187,7 +203,7 @@
       "branch": "gerald",
       "gender": "F",
       "born": "1933, USA",
-      "notes": "MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are still Sidney Gervitz and Sarah Eisenberg from that earlier tree; MyHeritage does not name them.",
+      "notes": "MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are Sidney Gerstein and Sarah Eisenberg.",
       "sources": [
         "MyHeritage family site",
         "Prabook"
@@ -246,6 +262,14 @@
         }
       ]
     },
+    "eric_mother": {
+      "name": "Mrs. (name unknown)",
+      "initials": "U",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "F",
+      "notes": "Murray's second partner and Eric's mother. First name unknown. Not Unknown Creamer."
+    },
     "baruch_gw2": {
       "name": "Baruch Greenwald",
       "initials": "BG",
@@ -260,35 +284,38 @@
       "branch": "greenwald",
       "gender": "F"
     },
-    "sally_gidden": {
-      "name": "Sally Gidden",
+    "sally_gerstein": {
+      "name": "Sally Gerstein",
       "initials": "SG",
       "rel": "GREAT AUNT/UNCLE",
-      "branch": "gervitz",
-      "gender": "F"
+      "branch": "gerstein",
+      "gender": "F",
+      "notes": "Gigi's sister. The earlier tree spelled her surname Gidden."
     },
     "joan_kapstein": {
       "name": "Joan Kapstein",
       "initials": "JK",
       "rel": "1ST COUSIN TWICE REMOVED",
-      "branch": "gervitz",
+      "branch": "gerstein",
       "gender": "F"
     },
     "shirley_roberts": {
-      "name": "Shirley Hope Roberts (Cornwell)",
+      "name": "Shirley Hope Reeves",
       "initials": "SR",
       "rel": "GREAT AUNT/UNCLE",
-      "branch": "gervitz",
-      "gender": "F"
+      "branch": "reeves",
+      "gender": "F",
+      "notes": "Unmarried. The earlier tree called her Shirley Hope Roberts (Cornwell)."
     },
     "george_barber": {
-      "name": "George Barber",
+      "name": "Gerson Barter",
       "initials": "GB",
       "rel": "RELATIVE",
       "branch": "hoffman",
       "gender": "M",
       "born": "Nov 19, 1918, Denver",
       "died": "Mar 26, 2012",
+      "notes": "Earlier tree said George Barber. Obituaries and 23andMe use Barter.",
       "photo": "photos/george_barber.jpg",
       "photoSource": "https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html",
       "links": [
@@ -344,10 +371,10 @@
       ]
     },
     "sidney_g": {
-      "name": "Sidney Gervitz",
+      "name": "Sidney Gerstein",
       "initials": "SG",
       "rel": "GREAT-GRANDFATHER",
-      "branch": "gervitz",
+      "branch": "gerstein",
       "gender": "M"
     },
     "sarah_e": {
@@ -357,6 +384,22 @@
       "branch": "eisenberg",
       "gender": "F"
     },
+    "hoffman_gf": {
+      "name": "Mr. Hoffman",
+      "initials": "H",
+      "rel": "2ND GREAT-GRANDFATHER",
+      "branch": "hoffman",
+      "gender": "M",
+      "notes": "First name unknown. Father of Herschel and his two brothers."
+    },
+    "hoffman_gm": {
+      "name": "Mrs. Hoffman",
+      "initials": "H",
+      "rel": "2ND GREAT-GRANDMOTHER",
+      "branch": "hoffman",
+      "gender": "F",
+      "notes": "First name unknown. Mother of Herschel and his two brothers."
+    },
     "herschel_h": {
       "name": "Herschel (Harry W.) Hoffman",
       "initials": "HH",
@@ -365,7 +408,7 @@
       "gender": "M",
       "born": "Mar 17, 1894, Breznitz, Belarus",
       "died": "Dec 26, 1963, Denver, Colorado",
-      "notes": "Wolf/Hans Ruth. Buried Mount Nebo Cemetery, Aurora, Colorado. Middle initial W. is on a JewishGen plaque for Harry W. Hoffman, died 1963.",
+      "notes": "Wolf/Hoch-Roch. Buried Mount Nebo Cemetery, Aurora, Colorado. Middle initial W. is on a JewishGen plaque for Harry W. Hoffman, died 1963.",
       "sources": [
         "MyHeritage family site",
         "BillionGraves",
@@ -386,12 +429,12 @@
       ]
     },
     "charles_r": {
-      "name": "Charles Moses Reeves",
+      "name": "Charles Manes Reeves (former Kapstein)",
       "initials": "CR",
       "rel": "GREAT-GRANDFATHER",
       "branch": "reeves",
       "gender": "M",
-      "notes": "fka Kapstein",
+      "notes": "Changed surname from Kapstein to Reeves during the war to avoid sounding Jewish.",
       "links": [
         {
           "label": "WWI Statement of Military Service: \"Kapstein, Charles Reeves\" (Rhode Island State Archives)",
@@ -408,7 +451,7 @@
       ]
     },
     "minnie_c": {
-      "name": "Minnie Cohens",
+      "name": "Minna Cahners",
       "initials": "MC",
       "rel": "GREAT-GRANDPARENT",
       "branch": "cohens",
@@ -432,16 +475,15 @@
       "gender": "M"
     },
     "morris_gw": {
-      "name": "Morris (Moishe) Greenwald",
+      "name": "Morris (Moine) Greenwald (Grinwald)",
       "initials": "MG",
       "rel": "2ND GREAT UNCLE",
       "branch": "greenwald",
-      "gender": "M",
-      "notes": "Grinvald"
+      "gender": "M"
     },
     "belle_erlich": {
-      "name": "Belle Erlich",
-      "initials": "BE",
+      "name": "Bertha Kantor",
+      "initials": "BK",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "F"
@@ -479,21 +521,21 @@
       "name": "Harold Kapstein",
       "initials": "HK",
       "rel": "2ND GREAT AUNT/UNCLE",
-      "branch": "gervitz",
+      "branch": "gerstein",
       "gender": "M"
     },
     "sophie_k": {
-      "name": "Sophie Kapstein",
+      "name": "Sayde Kapstein",
       "initials": "SK",
       "rel": "2ND GREAT AUNT",
-      "branch": "gervitz",
+      "branch": "gerstein",
       "gender": "F"
     },
     "florence_r": {
       "name": "Florence Rappaport",
       "initials": "FR",
       "rel": "2ND GREAT AUNT/UNCLE",
-      "branch": "gervitz",
+      "branch": "gerstein",
       "gender": "F"
     },
     "edward_k": {
@@ -546,25 +588,27 @@
       "gender": "F"
     },
     "stevens_k": {
-      "name": "Stevens Kapstein",
+      "name": "Sherwin Kapstein",
       "initials": "SK",
       "rel": "2ND GREAT AUNT/UNCLE",
       "branch": "kapstein",
       "gender": "M"
     },
     "unknown_brother1": {
-      "name": "Unknown Brother",
-      "initials": "U",
-      "rel": "2ND GREAT UNCLE",
+      "name": "Mr. Hoffman",
+      "initials": "H",
+      "rel": "GREAT UNCLE",
       "branch": "hoffman",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Herschel's brother. First name unknown."
     },
     "unknown_brother2": {
-      "name": "Unknown Brother",
-      "initials": "U",
-      "rel": "2ND GREAT UNCLE",
+      "name": "Mr. Hoffman",
+      "initials": "H",
+      "rel": "GREAT UNCLE",
       "branch": "hoffman",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Herschel's brother. First name unknown. Father of the two Holocaust survivors."
     },
     "gussie_t": {
       "name": "Gussie Tokarsky",
@@ -648,7 +692,7 @@
       ]
     },
     "james_c": {
-      "name": "James Cohens",
+      "name": "James Cahners",
       "initials": "JC",
       "rel": "2ND GREAT AUNT/UNCLE",
       "branch": "cohens",
@@ -671,7 +715,7 @@
       ]
     },
     "kitty_c": {
-      "name": "Kitty Cohens",
+      "name": "Kitty Cahners",
       "initials": "KC",
       "rel": "RELATIVE",
       "branch": "cohens",
@@ -690,14 +734,14 @@
       ]
     },
     "sue_c": {
-      "name": "Sue Cohens",
-      "initials": "SC",
+      "name": "Rae Cahners",
+      "initials": "RC",
       "rel": "2ND GREAT AUNT",
       "branch": "cohens",
       "gender": "F"
     },
     "lee_c": {
-      "name": "Lee Cohens",
+      "name": "Lee Cahners",
       "initials": "LC",
       "rel": "2ND GREAT UNCLE",
       "branch": "cohens",
@@ -711,32 +755,33 @@
       "gender": "M"
     },
     "bertha_c": {
-      "name": "Bertha Cohens",
+      "name": "Bertha Cahners",
       "initials": "BC",
       "rel": "2ND GREAT AUNT/UNCLE",
       "branch": "cohens",
       "gender": "F"
     },
     "ruth_c": {
-      "name": "Ruth Cohens",
+      "name": "Ruth Cahners",
       "initials": "RC",
       "rel": "2ND GREAT AUNT",
       "branch": "cohens",
       "gender": "F"
     },
     "boruch_gw": {
-      "name": "Boruch Greenwald (Grinvald)",
+      "name": "Boruch Greenwald (Grinwald)",
       "initials": "BG",
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "greenwald",
       "gender": "M"
     },
     "keila_f": {
-      "name": "Keila (Kala) Furer",
+      "name": "Keila 'Kala' Furer",
       "initials": "KF",
       "rel": "2ND GREAT-GRANDMOTHER",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Nickname Kala."
     },
     "gedalyah_w": {
       "name": "Gedalyah Weinhaus",
@@ -753,7 +798,7 @@
       ]
     },
     "sonya_k": {
-      "name": "Sonya Kaplan",
+      "name": "Soszia Kazdan",
       "initials": "SK",
       "rel": "2ND GREAT-GRANDPARENT",
       "branch": "weinhaus",
@@ -766,17 +811,18 @@
       ]
     },
     "sol": {
-      "name": "Sol",
-      "initials": "S",
+      "name": "Sol Hoffman",
+      "initials": "SH",
       "rel": "2ND GREAT-GRANDFATHER",
-      "branch": "gervitz",
-      "gender": "M"
+      "branch": "gerstein",
+      "gender": "M",
+      "notes": "Stepfather of Sidney."
     },
     "fanny_sol": {
-      "name": "Fanny",
-      "initials": "F",
+      "name": "Fanny Gerstein",
+      "initials": "FG",
       "rel": "2ND GREAT-GRANDMOTHER",
-      "branch": "gervitz",
+      "branch": "gerstein",
       "gender": "F"
     },
     "joseph_e": {
@@ -835,18 +881,32 @@
       "gender": "F"
     },
     "samuel_c": {
-      "name": "Samuel Cohens",
+      "name": "Samuel Cahners",
       "initials": "SC",
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "cohens",
       "gender": "M"
     },
     "celia_c": {
-      "name": "Celia Cohens",
+      "name": "Celia Cahners",
       "initials": "CC",
       "rel": "2ND GREAT-GRANDMOTHER",
       "branch": "cohens",
       "gender": "F"
+    },
+    "cahners_u1": {
+      "name": "(first name unknown) Cahners",
+      "initials": "C",
+      "rel": "2ND GREAT AUNT/UNCLE",
+      "branch": "cohens",
+      "notes": "Child of Samuel and Celia. First name and gender unknown."
+    },
+    "cahners_u2": {
+      "name": "(first name unknown) Cahners",
+      "initials": "C",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "cohens",
+      "notes": "Grandchild of Samuel and Celia. First name and gender unknown. Parent of Ruth Lauritzen."
     },
     "will_bloom": {
       "name": "William (Will) Bloom",
@@ -874,7 +934,7 @@
       ]
     },
     "max_shamep": {
-      "name": "Max Zelig Shamep",
+      "name": "Meir Zelig Shapira",
       "initials": "MS",
       "rel": "3RD GREAT-GRANDPARENT",
       "branch": "greenwald",
@@ -888,14 +948,14 @@
       "gender": "F"
     },
     "pinchas_f": {
-      "name": "Pinchas Furer",
+      "name": "Pinckos Furer",
       "initials": "PF",
       "rel": "3RD GREAT-GRANDPARENT",
       "branch": "greenwald",
       "gender": "M"
     },
     "chaim_tish": {
-      "name": "Chaim Tish",
+      "name": "Chaim Tzvi",
       "initials": "CT",
       "rel": "3RD GREAT-GRANDFATHER",
       "branch": "greenwald",
@@ -916,11 +976,12 @@
       "gender": "M"
     },
     "mamceia_r": {
-      "name": "Mamceia Rushenson",
+      "name": "Maminta Rondereva",
       "initials": "MR",
-      "rel": "3RD GREAT-GRANDMOTHER",
+      "rel": "3RD GREAT-GRANDFATHER",
       "branch": "weinhaus",
-      "gender": "F"
+      "gender": "M",
+      "notes": "Max reads him as male. He stays the parent of Gedalyah with Israel Weinhaus. Soszia Kazdan stays Gedalyah's wife, matching the Weinhaus obituary."
     },
     "abraham_k": {
       "name": "Abraham Kapstein",
@@ -951,14 +1012,14 @@
       "gender": "M"
     },
     "ann_r": {
-      "name": "Ann Reeves",
-      "initials": "AR",
+      "name": "Joan Reeves",
+      "initials": "JR",
       "rel": "RELATIVE",
       "branch": "reeves",
       "gender": "F"
     },
     "doris_r": {
-      "name": "Doris Reeves",
+      "name": "Dorris Reeves",
       "initials": "DR",
       "rel": "GREAT AUNT",
       "branch": "reeves",
@@ -973,25 +1034,27 @@
       ]
     },
     "edward_p": {
-      "name": "Edward Pasternak",
+      "name": "Edward Patashnick",
       "initials": "EP",
       "rel": "RELATIVE",
       "branch": "reeves",
       "gender": "M"
     },
     "ruth_robie": {
-      "name": "Ruth Olive (Robie) Reeves",
+      "name": "Ruth Olive 'Rollo' Reeves",
       "initials": "RR",
       "rel": "GREAT AUNT/UNCLE",
       "branch": "reeves",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Nickname Rollo."
     },
     "andy_r": {
-      "name": "Andy Reeves",
+      "name": "Abbott Reeves",
       "initials": "AR",
-      "rel": "GREAT AUNT/UNCLE",
+      "rel": "GREAT UNCLE",
       "branch": "reeves",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Also called Andy, A.B., and A R. Husband of Carmen."
     },
     "polly_r_ga": {
       "name": "Polly",
@@ -1020,25 +1083,26 @@
       ]
     },
     "thomas_boyer": {
-      "name": "Thomas Boyer",
+      "name": "Thomas Boyce",
       "initials": "TB",
       "rel": "RELATIVE",
       "branch": "reeves",
       "gender": "M"
     },
     "jane_r": {
-      "name": "Jane",
-      "initials": "J",
+      "name": "June Reeves",
+      "initials": "JR",
       "rel": "GREAT AUNT/UNCLE",
       "branch": "reeves",
       "gender": "F"
     },
     "joseph_r": {
-      "name": "Joseph",
+      "name": "Mr. Joseph",
       "initials": "J",
       "rel": "RELATIVE",
       "branch": "reeves",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Surname only. First name unknown. Husband of Martha Reeves."
     },
     "martha_r": {
       "name": "Martha Reeves",
@@ -1055,13 +1119,6 @@
       "gender": "M",
       "notes": "ex wife"
     },
-    "ab_r": {
-      "name": "A.B.",
-      "initials": "AB",
-      "rel": "GREAT UNCLE",
-      "branch": "reeves",
-      "gender": "M"
-    },
     "carmen_r": {
       "name": "Carmen",
       "initials": "C",
@@ -1077,29 +1134,29 @@
       "gender": "M"
     },
     "ellen_berger": {
-      "name": "Ellen Berger",
+      "name": "Edward Berger",
       "initials": "EB",
       "rel": "RELATIVE",
       "branch": "reeves",
-      "gender": "F"
+      "gender": "M"
     },
     "david_r": {
-      "name": "David",
-      "initials": "D",
+      "name": "David Rachlin",
+      "initials": "DR",
       "rel": "RELATIVE",
       "branch": "reeves",
       "gender": "M"
     },
     "susan_baptista": {
-      "name": "Susan Baptista",
-      "initials": "SB",
+      "name": "Susan Rachlin",
+      "initials": "SR",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "F"
     },
     "michael_baptista": {
-      "name": "Michael Baptista",
-      "initials": "MB",
+      "name": "Michael Rachlin",
+      "initials": "MR",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "M"
@@ -1140,28 +1197,28 @@
       "gender": "M"
     },
     "jane_pasternak": {
-      "name": "Jane Pasternak",
+      "name": "Jane Patashnick",
       "initials": "JP",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "F"
     },
     "kent_pasternak": {
-      "name": "Kent Pasternak",
+      "name": "Kent Patashnick",
       "initials": "KP",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "M"
     },
     "scott_pasternak": {
-      "name": "Scott Pasternak",
+      "name": "Scott Patashnick",
       "initials": "SP",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "M"
     },
     "polly_reeves": {
-      "name": "Polly Reeves",
+      "name": "Phoebe Reeves",
       "initials": "PR",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
@@ -1175,22 +1232,22 @@
       "gender": "M"
     },
     "kenneth_boyer": {
-      "name": "Kenneth Boyer",
+      "name": "Kenneth Boyce",
       "initials": "KB",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "M"
     },
     "robert_reeves": {
-      "name": "Robert Reeves",
-      "initials": "RR",
+      "name": "Robert Joseph",
+      "initials": "RJ",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "M"
     },
     "michael_reeves": {
-      "name": "Michael Reeves",
-      "initials": "MR",
+      "name": "Michael Joseph",
+      "initials": "MJ",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "M"
@@ -1210,7 +1267,7 @@
       "gender": "F"
     },
     "john_reeves": {
-      "name": "John Reeves",
+      "name": "Johnny Reeves",
       "initials": "JR",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
@@ -1224,14 +1281,15 @@
       "gender": "F"
     },
     "nell_lauritzen": {
-      "name": "Nell Lauritzen",
-      "initials": "NL",
-      "rel": "ONCE REMOVED",
-      "branch": "reeves",
-      "gender": "F"
+      "name": "Ruth Lauritzen",
+      "initials": "RL",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Descends from Samuel and Celia Cahners through two generations whose names are unknown."
     },
     "norman_c": {
-      "name": "Norman Cohens",
+      "name": "Norman Cahners",
       "initials": "NC",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "cohens",
@@ -1260,7 +1318,7 @@
       ]
     },
     "fulton_c": {
-      "name": "Fulton Cohens",
+      "name": "Fulton Cahners",
       "initials": "FC",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "cohens",
@@ -1280,21 +1338,23 @@
       ]
     },
     "hazel_c": {
-      "name": "Hazel",
+      "name": "Mr. Harpel",
       "initials": "H",
       "rel": "RELATIVE",
       "branch": "cohens",
-      "gender": "F"
+      "gender": "M",
+      "notes": "Surname only. First name unknown. Husband of Charlotte Cahners."
     },
     "channing_c": {
-      "name": "Channing Cohens",
+      "name": "Charlotte Cahners",
       "initials": "CC",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "cohens",
-      "gender": "M"
+      "gender": "F",
+      "notes": "Also Charlotte Cahners Harpel Glass."
     },
     "walter_c": {
-      "name": "Walter Cohens",
+      "name": "Walter Cahners",
       "initials": "WC",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "cohens",
@@ -1310,91 +1370,93 @@
       ]
     },
     "arthur_w": {
-      "name": "Arthur Wiles",
+      "name": "Arthur Winn",
       "initials": "AW",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "cohens",
       "gender": "M"
     },
     "deidree_w": {
-      "name": "Deidree Wiles",
+      "name": "Deidree Winn",
       "initials": "DW",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "cohens",
       "gender": "F"
     },
     "danny_w": {
-      "name": "Danny",
-      "initials": "D",
+      "name": "Danny Winn",
+      "initials": "DW",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "cohens",
       "gender": "M"
     },
     "winn_c": {
-      "name": "Winn",
+      "name": "Mr. Winn",
       "initials": "W",
       "rel": "RELATIVE",
-      "branch": "cohens"
+      "branch": "cohens",
+      "gender": "M",
+      "notes": "Surname only. First name unknown. Husband of Bertha Cahners."
     },
     "peter_petach": {
-      "name": "Peter Petach",
-      "initials": "PP",
+      "name": "Peter Harpel",
+      "initials": "PH",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "cohens",
       "gender": "M"
     },
     "dorothy_leitman": {
-      "name": "Dorothy Leitman",
+      "name": "Dorothy Levison",
       "initials": "DL",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "F"
     },
     "marian_king": {
-      "name": "Marian King",
+      "name": "Marian Kling",
       "initials": "MK",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "F"
     },
     "kay_sandeles": {
-      "name": "Kay Sandeles",
+      "name": "Kay Sandweiss",
       "initials": "KS",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "F"
     },
     "donald_siegel": {
-      "name": "Donald Siegel",
+      "name": "Donald Siegal",
       "initials": "DS",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "M"
     },
     "betty_seigel": {
-      "name": "Betty Seigel",
+      "name": "Bertha Siegal",
       "initials": "BS",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "F"
     },
     "nathan_accident": {
-      "name": "Nathan",
-      "initials": "N",
+      "name": "Nathan Kantor",
+      "initials": "NK",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "M",
       "notes": "early death by accident"
     },
     "meyer_gw": {
-      "name": "Meyer",
-      "initials": "M",
+      "name": "Meyer Steinberg",
+      "initials": "MS",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "M"
     },
     "sid_steinberg": {
-      "name": "Sid Steinberg",
+      "name": "Sol Steinberg",
       "initials": "SS",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
@@ -1408,14 +1470,14 @@
       "gender": "F"
     },
     "david_monasch": {
-      "name": "David Monasch",
+      "name": "David Mosenkis",
       "initials": "DM",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "M"
     },
     "judith_siegel": {
-      "name": "Judith Lynn Siegel",
+      "name": "Judith Lynn Siegal",
       "initials": "JS",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
@@ -1429,49 +1491,49 @@
       "gender": "M"
     },
     "connie_singer": {
-      "name": "Connie Singer",
+      "name": "Connie Siegal",
       "initials": "CS",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "F"
     },
     "bryan_seigel": {
-      "name": "Bryan Keith Seigel",
+      "name": "Bryan Keith Siegal",
       "initials": "BS",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "M"
     },
     "lori_seigel": {
-      "name": "Lori Seigel",
+      "name": "Lori Siegal",
       "initials": "LS",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "F"
     },
     "amichai_s": {
-      "name": "Amichai Shainap",
+      "name": "Amichai Shamay",
       "initials": "AS",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "M"
     },
-    "odrea_gw": {
-      "name": "Odrea Greenwald",
+    "odea_gw": {
+      "name": "Odea Greenwald",
       "initials": "OG",
       "rel": "HALF 1ST COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "F"
     },
     "sara_monasch": {
-      "name": "Sara Monasch",
+      "name": "Sarah Mosenkis",
       "initials": "SM",
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "F"
     },
     "elan_monasch": {
-      "name": "Elan Noah Monasch",
+      "name": "Eitan Noach Mosenkis",
       "initials": "EM",
       "rel": "3RD COUSIN",
       "branch": "greenwald",
@@ -1492,21 +1554,21 @@
       "gender": "M"
     },
     "esther_shamep": {
-      "name": "Esther Shamep",
+      "name": "Esther Shamay",
       "initials": "ES",
       "rel": "HALF 2ND COUSIN",
       "branch": "greenwald",
       "gender": "F"
     },
     "tamar_shamep": {
-      "name": "Tamar Shamep",
+      "name": "Tamar Shamay",
       "initials": "TS",
       "rel": "HALF 2ND COUSIN",
       "branch": "greenwald",
       "gender": "F"
     },
     "haim_shamep": {
-      "name": "Haim Shamep",
+      "name": "Haim Shamay",
       "initials": "HS",
       "rel": "HALF 2ND COUSIN",
       "branch": "greenwald",
@@ -1569,14 +1631,14 @@
       "gender": "F"
     },
     "mary_squires": {
-      "name": "Mary Squires",
+      "name": "Mary Syzumio",
       "initials": "MS",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "F"
     },
     "mona_mcdonald": {
-      "name": "Mona McDonald",
+      "name": "Moira McDonald",
       "initials": "MM",
       "rel": "RELATIVE",
       "branch": "greenwald",
@@ -1590,8 +1652,8 @@
       "gender": "M"
     },
     "shaina_ember": {
-      "name": "Shaina Ember",
-      "initials": "SE",
+      "name": "Shayna Farkas",
+      "initials": "SF",
       "rel": "2ND COUSIN",
       "branch": "greenwald",
       "gender": "F"
@@ -1611,7 +1673,7 @@
       "gender": "M"
     },
     "naomi_gw": {
-      "name": "Naomi",
+      "name": "Neomi",
       "initials": "N",
       "rel": "2ND COUSIN",
       "branch": "greenwald",
@@ -1625,7 +1687,7 @@
       "gender": "M"
     },
     "tali_st": {
-      "name": "Tali Steinmetz",
+      "name": "Tair Steinmetz",
       "initials": "TS",
       "rel": "HALF 2ND COUSIN",
       "branch": "greenwald",
@@ -1645,7 +1707,7 @@
       "branch": "greenwald"
     },
     "shiri_st": {
-      "name": "Shiri Steinmetz",
+      "name": "Shir Steinmetz",
       "initials": "SS",
       "rel": "HALF 2ND COUSIN",
       "branch": "greenwald",
@@ -1655,14 +1717,14 @@
       "name": "Holocaust Survivor",
       "initials": "H",
       "rel": "1ST COUSIN TWICE REMOVED",
-      "branch": "tolarsky",
+      "branch": "hoffman",
       "gender": "M"
     },
     "holocaust2": {
       "name": "Holocaust Survivor 2",
       "initials": "H",
       "rel": "1ST COUSIN TWICE REMOVED",
-      "branch": "tolarsky",
+      "branch": "hoffman",
       "gender": "M"
     },
     "bernard_d": {
@@ -1693,15 +1755,15 @@
       "gender": "M"
     },
     "lamont_f": {
-      "name": "Lamont",
-      "initials": "L",
+      "name": "Lamont Frincola",
+      "initials": "LF",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "tolarsky",
       "gender": "M"
     },
     "yvonne_f": {
-      "name": "Yvonne",
-      "initials": "Y",
+      "name": "Yvonne Frincola",
+      "initials": "YF",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "tolarsky",
       "gender": "F"
@@ -1736,11 +1798,12 @@
       "notes": "The earlier tree made her a daughter of Minnie Tokarsky. That link is removed; MyHeritage does not name her there. Not the same person as Marian Ethel Priver."
     },
     "jeff_barber": {
-      "name": "Jeff Barber",
+      "name": "Jeff Barter",
       "initials": "JB",
       "rel": "1ST COUSIN ONCE REMOVED",
-      "branch": "tolarsky",
-      "gender": "M"
+      "branch": "hoffman",
+      "gender": "M",
+      "notes": "Maxine and Gerson's son. The unlinked Jeff on the Hoffman branch was the same person."
     },
     "felicia_diamond": {
       "name": "Felicia Diamond",
@@ -1752,7 +1815,7 @@
     "steve_diamond": {
       "name": "Steve Diamond",
       "initials": "SD",
-      "rel": "2ND COUSIN",
+      "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "tolarsky",
       "gender": "M"
     },
@@ -1887,23 +1950,16 @@
       ]
     },
     "bruce_barber": {
-      "name": "Bruce Barber",
+      "name": "Bruce Barter",
       "initials": "BB",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "hoffman",
       "gender": "M"
     },
     "mark_hoffman": {
-      "name": "Mark Hoffman",
-      "initials": "MH",
+      "name": "Mark Barter",
+      "initials": "MB",
       "rel": "1ST COUSIN ONCE REMOVED",
-      "branch": "hoffman",
-      "gender": "M"
-    },
-    "jeff_h": {
-      "name": "Jeff",
-      "initials": "J",
-      "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "hoffman",
       "gender": "M"
     },
@@ -2388,16 +2444,22 @@
       "julie_gw",
       [
         "brandon_gw",
-        "carter_gw",
+        "carlyn_gw",
         "isabella_gw"
       ]
     ],
     [
       "hugh_h",
-      null,
+      "hugh_p1",
       [
         "emma_h",
-        "greta_h",
+        "greta_h"
+      ]
+    ],
+    [
+      "hugh_h",
+      "hugh_p2",
+      [
         "isabella_h"
       ]
     ],
@@ -2428,7 +2490,7 @@
     ],
     [
       "murray",
-      null,
+      "eric_mother",
       [
         "eric_h"
       ]
@@ -2452,8 +2514,17 @@
       "sidney_g",
       "sarah_e",
       [
-        "sally_gidden",
+        "sally_gerstein",
         "gerrie"
+      ]
+    ],
+    [
+      "hoffman_gf",
+      "hoffman_gm",
+      [
+        "herschel_h",
+        "unknown_brother1",
+        "unknown_brother2"
       ]
     ],
     [
@@ -2478,7 +2549,7 @@
         "jane_r",
         "martha_r",
         "channing_r",
-        "ab_r"
+        "andy_r"
       ]
     ],
     [
@@ -2556,7 +2627,22 @@
         "lee_c",
         "bertha_c",
         "ruth_c",
-        "minnie_c"
+        "minnie_c",
+        "cahners_u1"
+      ]
+    ],
+    [
+      "cahners_u1",
+      null,
+      [
+        "cahners_u2"
+      ]
+    ],
+    [
+      "cahners_u2",
+      null,
+      [
+        "nell_lauritzen"
       ]
     ],
     [
@@ -2669,12 +2755,12 @@
       "baruch_gw2",
       "ora_enosh",
       [
-        "odrea_gw",
+        "odea_gw",
         "esther_gw2"
       ]
     ],
     [
-      "odrea_gw",
+      "odea_gw",
       "amichai_s",
       [
         "esther_shamep",
@@ -2790,7 +2876,7 @@
       ]
     ],
     [
-      "ab_r",
+      "andy_r",
       "carmen_r",
       [
         "alex_reeves",

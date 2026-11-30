@@ -21,7 +21,18 @@ test('layout places everyone, with no overlaps, children one row below parents',
   Object.entries(L.pos).forEach(([id, p]) => (rows[p.y] = rows[p.y] || []).push(p.x));
   Object.values(rows).forEach(xs => { xs.sort((a, b) => a - b); for (let i = 1; i < xs.length; i++) assert.ok(xs[i] - xs[i - 1] >= 159, 'overlapping people'); });
   COUPLES.forEach(([a, b, kids]) => kids.forEach(k => assert.strictEqual(L.pos[k].y - L.pos[a].y, 240, `${k} not one row below ${a}`)));
-  COUPLES.forEach(([a, b]) => { if (b) assert.strictEqual(Math.round(Math.abs(L.pos[a].x - L.pos[b].x)), 160, `${a} and ${b} not side by side`); });
+  const partners = {};
+  COUPLES.forEach(([a, b]) => { if (b) { partners[a] = (partners[a] || 0) + 1; partners[b] = (partners[b] || 0) + 1; } });
+  COUPLES.forEach(([a, b]) => {
+    if (!b) return;
+    const dx = Math.round(Math.abs(L.pos[a].x - L.pos[b].x));
+    if ((partners[a] || 0) > 2 || (partners[b] || 0) > 2) {
+      assert.strictEqual(L.pos[a].y, L.pos[b].y, `${a} and ${b} not on the same row`);
+      assert.ok(dx >= 160 && dx % 160 === 0, `${a} and ${b} not on the partner row`);
+    } else {
+      assert.strictEqual(dx, 160, `${a} and ${b} not side by side`);
+    }
+  });
 });
 
 test('relationship finder names close relatives correctly', () => {

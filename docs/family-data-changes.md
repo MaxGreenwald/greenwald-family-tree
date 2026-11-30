@@ -18,20 +18,20 @@ Only links/labels the screenshots clearly show were changed. The snapshot test (
 - Abraham Kapstein & Dora Lieberman → child is **Max Kapstein** (not Sol, not Rose). [S2]
 - **Max Kapstein + Rose Kapstein** are a couple; children: Harold, Sophie (Sayde), Florence, Edward, Daniel, Evelyn, Milton, Irving, Sidney, Dorothy, Stevens (Sherwin) Kapstein and **Charles Moses Reeves**. [S2, S6]
 - Sol & Fanny → only child Sidney (Harold/Sophie/Florence moved to Max & Rose). [S2]
-- Sidney & Sarah → children Sally and Gigi only. Joan moved to Harold Kapstein; Shirley moved to Charles & Minnie. [S2]
+- Sidney & Sarah → children Sally Gerstein and Gigi only. Joan moved to Harold Kapstein; Shirley moved to Charles & Minnie. [S2]
 - **Joan Kapstein** = child of Harold Kapstein (and an unnamed Eisenberg wife); label "1st cousin twice removed" was right. [S2]
 - Shirley Hope Roberts/Reeves → child of Charles & Minnie (her sibling bar runs toward the Reeves children, orange mother's-side line). [S2] *inferred across the screen edge*
 - Charles & Minnie's children: + Ruth Olive (Robie), + June (data "Jane"), + Shirley; − Polly (she is Bruce's wife). [S6, S1]
-- William & Ann (Joan) → + Pam. Doris + Ellen (23andMe "Edward") Berger → Barbara, Stephen. Ruth Olive + Edward Pasternak → Jane, Kent, Scott. Bruce + Polly → Polly, Charlie. June + Thomas Boyer → Kenneth. Martha + Joseph → Robert, Michael. A.B. + Carmen → Alex, Catherine, John, E. Reeves. Channing: no kids. [S6, S1]
-- Andy Reeves no longer parent of Polly/Charlie; Martin Reeves no longer parent of Nell (Ruth) Lauritzen, whose parents are unnamed Cohens descendants. [S6, S1]
+- William & Ann (Joan) → + Pam. Doris + Ellen (23andMe "Edward") Berger → Barbara, Stephen. Ruth Olive + Edward Pasternak → Jane, Kent, Scott. Bruce + Polly → Polly, Charlie. June + Thomas Boyer → Kenneth. Martha + Joseph → Robert, Michael. Andy Reeves (23andMe "A R", also A.B.) + Carmen → Alex, Catherine, Johnny, E. Reeves. Channing: no kids. [S6, S1]
+- Andy Reeves is not the parent of Polly/Charlie; Martin Reeves is not the parent of Nell (Ruth) Lauritzen, whose parents are unnamed Cohens descendants. [S6, S1]
 - Samuel & Celia Cohens → James, Sue, Lee, Bertha, Ruth, Minnie (Kitty is James's wife). [S1, S3]
-- James + Kitty → Norman, Fulton, Channing (23andMe "Charlotte"), Walter. Channing + Hazel ("Harpel") → Peter. Bertha Cohens (+ Winn) → Arthur, Deidree ("Debbie"), Danny. Lee: no kids shown. [S1]
-- Herschel & Rose → Murray and **Maxine Hoffman** (added: named in S3; needed to connect the Barters). George Barber (23andMe "Gerson Barter") is Maxine's husband, not Murray's brother. Maxine + George → Bruce, Mark, Jeff Barber. [S3]
+- James + Kitty → Norman, Fulton, Channing (23andMe "Charlotte"), Walter. Channing + Hazel ("Harpel") → Peter. Bertha Cahners + Mr. Winn (surname only) → Arthur Winn, Deidree ("Debbie") Winn, Danny Winn. Lee: no kids shown. [S1]
+- Herschel & Rose → Murray and **Maxine Hoffman** (added: named in S3; needed to connect the Barters). Gerson Barter (earlier tree "George Barber") is Maxine's husband, not Murray's brother. Maxine + Gerson → Bruce, Mark, and Jeff Barter. [S3]
 - Murray + Eleanor → Rachel, Hugh. Murray + unnamed 2nd wife → Eric (half uncle). Hugh → Emma, Greta, Isabella. Eric → Elana. [S3]
 - Unknown Brother (2) → Holocaust Survivor 1 & 2 (moved from Gussie Tolarsky). [S3]
 - Pinchas Furer → Keila Furer, Chaim Furer. Chaim Tish → Sonya Kaplan. [S4, S5]
 - Samuel Greenwald → Dorothy, Marian. Morris + Belle → Kay, Betty. Bertha Kutep → Nathan. Chaika → Meyer, Sid, Esther. Betty + Donald Siegel → Judith, Connie, Bryan, Lori. Judith + David Monasch → Sara, Elan. Connie + Richard Simon → Eliana, Benjamin. [S4]
-- Frank + Leah → Suzanne, Gerald. Frank + Bertha Ketay (not in data) → Baruch. Baruch (+ Ora Enosh, not in data) → Odrea, Esther. Odrea + Amichai → Esther, Tamar, Haim. Esther + Avraham Steinmetz → Tali, Adi, Shiri. [S4, S5]
+- Frank + Leah → Suzanne, Gerald. Frank + Bertha Ketay (not in data) → Baruch. Baruch (+ Ora Enosh, not in data) → Odea, Esther. Odea + Amichai → Esther, Tamar, Haim. Esther + Avraham Steinmetz → Tali, Adi, Shiri. [S4, S5]
 - Suzanne + Bruce Farkas → David, Alan, Debbie. David + Mary Squires → Jacob, Shaina. Alan → Amanda, Andrew. Debbie + Mona McDonald → Naomi, Jonah. [S5]
 
 ## Label changes (to the 23andMe label)
@@ -42,8 +42,64 @@ After these changes, every connected person's computed relationship to Max match
 ## People added (Max approved, Oct 17, 2026)
 Names and labels exactly as in the screenshots; unnamed spouses skipped.
 - **Bertha Ketay** (RELATIVE), Frank Greenwald's partner, Baruch's mother. [S5]
-- **Ora Enosh** (RELATIVE), Baruch's partner, mother of Odrea and Esther. [S5]
+- **Ora Enosh** (RELATIVE), Baruch's partner, mother of Odea and Esther. [S5]
 - **Aimee Weitz** (RELATIVE), Alan Farkas's wife, mother of Amanda and Andrew. [S5]
-- **Winn** (RELATIVE), Bertha Cohens's husband, father of Arthur, Deidree (Debbie) and Danny. [S1, S3]
+- **Mr. Winn** (RELATIVE), Bertha Cahners's husband. The drawing had only the surname Winn. Father of Arthur, Deidree (Debbie), and Danny Winn. [S1, S3]
 - **Matanya Steinmetz** (HALF 2ND COUSIN), child of Esther Greenwald and Avraham Steinmetz. [S5]
-Gender left blank for Winn and Matanya (the screenshots don't say).
+Gender left blank for Matanya (the screenshot doesn't say). Mr. Winn is male because he is Bertha's husband.
+
+## Corrections from Max, Nov 30 2026
+
+Names and links below replace the earlier 23andMe readings where Max has now said what the drawing meant. MyHeritage is still the source of truth where it conflicts; these items are Max's own readings of his drawings.
+
+### Cahners
+- Remaining Cohens spellings for that generation and their children are Cahners. Samuel is Samuel Cahners. His wife is Celia Cahners (not Cecilia).
+- Minnie is Minna Cahners.
+- Sue is Rae Cahners.
+- Channing (male) is Charlotte Cahners, female, also Charlotte Cahners Harpel Glass.
+- Hazel is Mr. Harpel, surname only, male, Charlotte's husband. Their son is Peter Harpel.
+- Ruth Lauritzen (was Nell) is a 2nd cousin once removed. She sits under two unnamed generations, `(first name unknown) Cahners`, descending from Samuel and Celia. Milton is unchanged.
+
+### Gerstein
+- The branch id `gervitz` is now `gerstein`.
+- Sidney Gervitz is Sidney Gerstein. Fanny is Fanny Gerstein. Sol is Sol Hoffman, noted as Sidney's stepfather. The parent link is unchanged.
+
+### Reeves
+- Charles is Charles Manes Reeves (former Kapstein). He changed his surname from Kapstein to Reeves during the war so it would not sound Jewish.
+- Abbott Reeves (was Andy, also A.B. and A R) stays Carmen's husband and the father of Alex, Catherine, Johnny, and E. Reeves.
+- Bruce's daughter Polly Reeves is Phoebe Reeves. Bruce's wife is still Polly.
+- David is David Rachlin. Norma’s children are Susan Rachlin and Michael Rachlin.
+- Ann Reeves is Joan Reeves. Doris is Dorris. Ellen Berger is Edward Berger, male.
+- Pasternak is Patashnick: Edward, Jane, Kent, and Scott.
+- Jane, daughter of Charles and Minna, is June Reeves. Boyer is Boyce: Thomas and Kenneth.
+- Shirley Hope Roberts (Cornwell) is Shirley Hope Reeves, unmarried. She had no spouse link to remove.
+- Martha's husband is Mr. Joseph (surname only). Their children are Robert Joseph and Michael Joseph.
+- Martin Reeves is unchanged.
+
+### Other names
+- Sophie Kapstein is Sayde. Stevens Kapstein is Sherwin.
+- Amichai Shainap and his children Esther, Tamar, and Haim are Shamay. Tali Steinmetz is Tair. Shiri Steinmetz is Shir. Max Zelig Shamep is Meir Zelig Shapira. The separate person S. Shapira is unchanged.
+- Sid Steinberg is Sol Steinberg. Mona McDonald is Moira. Naomi is Neomi. Connie Singer is Connie Siegel. Shaina Ember is Shayna Farkas. Grinvald is Grinwald. Sonya Kaplan is Sossia Kazdan.
+- Nathan is Nathan Kantor. Meyer is Meyer Steinberg. Lamont and Yvonne are Frincola.
+- Pinckos Furer (was Pinchas). His children are Keila 'Kala' Furer and Chaim Furer. No Forer spelling was in the data.
+- Steve Diamond is a 2nd cousin once removed, same as his sister Felicia.
+
+### Structure
+- Mr. Hoffman and Mrs. Hoffman, first names unknown, are the parents of Herschel and both brothers. The brothers are no longer unlinked. They display as Mr. Hoffman because the first name is unknown.
+- The two Holocaust survivors are on the Hoffman branch. They remain children of Herschel's second brother.
+- Eric's mother is an explicit unnamed partner of Murray, not Unknown Creamer.
+- Hugh has two unnamed partners: one the mother of Emma and Greta, the other the mother of Isabella.
+- Herschel's note Hans Ruth is now Hoch-Roch.
+
+## Further readings from Max, Nov 30 2026
+
+These replace the spellings in the section above where they differ. Person ids are unchanged.
+
+- Chaim Tish is Chaim Tzvi. Chaim Furer is unchanged.
+- Maminta Rondereva (was Mamceia Rushenson) is male. Soszia Kazdan replaces Sossia Kazdan and Sonya Kaplan. She stays Gedalyah Weinhaus's wife, and Maminta stays paired with Israel Weinhaus as Gedalyah's parent. Max called Soszia Maminta's wife; that couple was not rewired, because David Weinhaus's obituary names Gdalia and Sosia as the parents.
+- Morris is Morris (Moine) Greenwald (Grinwald). His wife is Bertha Kantor (was Belle Erlich). Their children are still Kay and Bertha Siegal. Nathan Kantor is unchanged.
+- Dorothy Levison and Marian Kling stay spelled that way. Not Levinson, not Marion King. The data had Leitman and King; those are now Levison and Kling.
+- Kay Sandweiss (was Kay Sandeles).
+- The family is Siegal, not Siegel or Seigel. Donald Siegal and Bertha Siegal (was Betty Seigel). Their children are Judith Lynn Siegal, Connie Siegal (was Connie Siegel), Bryan Keith Siegal, and Lori Siegal.
+- David Mosenkis (not Monasch, and not Mosenskis) is married to Judith Lynn Siegal. Their children are Sarah Mosenkis (was Sara Monasch) and Eitan Noach Mosenkis (was Elan Noah Monasch).
+- Mary Syzumio (was Mary Squires), still David Farkas's wife.
