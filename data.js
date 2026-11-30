@@ -218,7 +218,7 @@ const PEOPLE = {
   bryan_seigel: { name: 'Bryan Keith Seigel', initials: 'BS', rel: '2ND COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'M' },
   lori_seigel: { name: 'Lori Seigel', initials: 'LS', rel: '2ND COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
   amichai_s: { name: 'Amichai Shainap', initials: 'AS', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
-  odrea_gw: { name: 'Odrea Greenwald', initials: 'OG', rel: 'HALF 1ST COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
+  odea_gw: { name: 'Odea Greenwald', initials: 'OG', rel: 'HALF 1ST COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
 
   // Further Greenwald descendants
   sara_monasch: { name: 'Sara Monasch', initials: 'SM', rel: '3RD COUSIN', branch: 'greenwald', gender: 'F' },
@@ -379,8 +379,8 @@ const COUPLES = [
   ['connie_singer', 'richard_simon', ['eliana_simon', 'benjamin_simon']],
 
   // Baruch Greenwald (Frank's son) [S4][S5]
-  ['baruch_gw2', 'ora_enosh', ['odrea_gw', 'esther_gw2']],
-  ['odrea_gw', 'amichai_s', ['esther_shamep', 'tamar_shamep', 'haim_shamep']],
+  ['baruch_gw2', 'ora_enosh', ['odea_gw', 'esther_gw2']],
+  ['odea_gw', 'amichai_s', ['esther_shamep', 'tamar_shamep', 'haim_shamep']],
   ['esther_gw2', 'avraham_st', ['tali_st', 'adi_st', 'shiri_st', 'matanya_st']],
 
   // Suzanne Greenwald & Bruce Farkas [S5]

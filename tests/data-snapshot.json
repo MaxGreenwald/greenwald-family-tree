@@ -1456,8 +1456,8 @@
       "branch": "greenwald",
       "gender": "M"
     },
-    "odrea_gw": {
-      "name": "Odrea Greenwald",
+    "odea_gw": {
+      "name": "Odea Greenwald",
       "initials": "OG",
       "rel": "HALF 1ST COUSIN ONCE REMOVED",
       "branch": "greenwald",
@@ -2669,12 +2669,12 @@
       "baruch_gw2",
       "ora_enosh",
       [
-        "odrea_gw",
+        "odea_gw",
         "esther_gw2"
       ]
     ],
     [
-      "odrea_gw",
+      "odea_gw",
       "amichai_s",
       [
         "esther_shamep",

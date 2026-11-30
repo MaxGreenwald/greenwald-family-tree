@@ -31,7 +31,7 @@ Only links/labels the screenshots clearly show were changed. The snapshot test (
 - Unknown Brother (2) → Holocaust Survivor 1 & 2 (moved from Gussie Tolarsky). [S3]
 - Pinchas Furer → Keila Furer, Chaim Furer. Chaim Tish → Sonya Kaplan. [S4, S5]
 - Samuel Greenwald → Dorothy, Marian. Morris + Belle → Kay, Betty. Bertha Kutep → Nathan. Chaika → Meyer, Sid, Esther. Betty + Donald Siegel → Judith, Connie, Bryan, Lori. Judith + David Monasch → Sara, Elan. Connie + Richard Simon → Eliana, Benjamin. [S4]
-- Frank + Leah → Suzanne, Gerald. Frank + Bertha Ketay (not in data) → Baruch. Baruch (+ Ora Enosh, not in data) → Odrea, Esther. Odrea + Amichai → Esther, Tamar, Haim. Esther + Avraham Steinmetz → Tali, Adi, Shiri. [S4, S5]
+- Frank + Leah → Suzanne, Gerald. Frank + Bertha Ketay (not in data) → Baruch. Baruch (+ Ora Enosh, not in data) → Odea, Esther. Odea + Amichai → Esther, Tamar, Haim. Esther + Avraham Steinmetz → Tali, Adi, Shiri. [S4, S5]
 - Suzanne + Bruce Farkas → David, Alan, Debbie. David + Mary Squires → Jacob, Shaina. Alan → Amanda, Andrew. Debbie + Mona McDonald → Naomi, Jonah. [S5]
 
 ## Label changes (to the 23andMe label)
@@ -42,7 +42,7 @@ After these changes, every connected person's computed relationship to Max match
 ## People added (Max approved, Oct 17, 2026)
 Names and labels exactly as in the screenshots; unnamed spouses skipped.
 - **Bertha Ketay** (RELATIVE), Frank Greenwald's partner, Baruch's mother. [S5]
-- **Ora Enosh** (RELATIVE), Baruch's partner, mother of Odrea and Esther. [S5]
+- **Ora Enosh** (RELATIVE), Baruch's partner, mother of Odea and Esther. [S5]
 - **Aimee Weitz** (RELATIVE), Alan Farkas's wife, mother of Amanda and Andrew. [S5]
 - **Winn** (RELATIVE), Bertha Cohens's husband, father of Arthur, Deidree (Debbie) and Danny. [S1, S3]
 - **Matanya Steinmetz** (HALF 2ND COUSIN), child of Esther Greenwald and Avraham Steinmetz. [S5]
