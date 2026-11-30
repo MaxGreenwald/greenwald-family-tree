@@ -69,6 +69,56 @@ test('source notes are a list of names', () => {
   });
 });
 
+test('relationship labels follow the focused person', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const norm = s => s.toLowerCase().replace(/-/g, ' ').replace(/\b(aunt\/uncle|aunt|uncle|grandparent|grandmother|grandfather)\b/g, 'X').replace(/\s+/g, ' ').trim();
+  const known = ['bradley', 'grace', 'gerald', 'gerrie', 'eleanor', 'mother', 'ruthie_gg', 'boruch_gw', 'dorothy_leitman', 'sara_monasch', 'esther_s', 'bendet_tok', 'charlie_tucker', 'jennie_diamond', 'maxine_h'];
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'max', 'max'), 'YOU');
+  known.forEach(id => {
+    const got = F.relLabel(G, PEOPLE, 'max', id);
+    assert.strictEqual(got, F.describe(G, PEOPLE, 'max', id).term, id);
+    assert.strictEqual(norm(got), norm(PEOPLE[id].rel), `${id} stored ${PEOPLE[id].rel}`);
+  });
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'eleanor', 'max'), 'grandson');
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'eleanor', 'mother'), 'daughter');
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'eleanor', 'murray'), 'husband');
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'gerald', 'bradley'), 'son');
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'gerald', 'gerrie'), 'wife');
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'gerald', 'max'), 'grandson');
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'gerrie', 'sidney_g'), 'father');
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'bradley', 'grace'), 'daughter');
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'bradley', 'max'), 'son');
+});
+
+test('gift views keep one grandparent side', () => {
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  const gigi = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS['gigi-jerry'].filterRoots);
+  assert.ok(honey.people.eleanor && honey.people.max && honey.people.charles_r);
+  assert.ok(!honey.people.gerrie && !honey.people.gerald && !honey.people.bendet_tok);
+  assert.ok(gigi.people.gerald && gigi.people.gerrie && gigi.people.frank_gw && gigi.people.sidney_g && gigi.people.max);
+  assert.ok(!gigi.people.eleanor && !gigi.people.murray && !gigi.people.charles_r);
+  assert.ok(honey.ids.length < Object.keys(PEOPLE).length);
+  assert.ok(gigi.ids.length < Object.keys(PEOPLE).length);
+});
+
+test('each family is one bus and children drop straight down', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const L = F.layout(PEOPLE, COUPLES, { slot: 160, row: 240, gap: 34 });
+  const routes = F.routeFamilies(G.families, L.pos);
+  const frank = routes.find(r => r.kids && r.kids.drops.some(d => d.id === 'suzanne_gw'));
+  assert.ok(frank.kids.bus > L.pos.frank_gw.y + 90, 'bus clears the parents');
+  assert.match(frank.kids.d, /Q/, 'parent stem turns onto the bus with a rounded corner');
+  frank.kids.drops.forEach(d => assert.match(frank.kids.d, new RegExp(`M${d.x},`)));
+  const sameRow = routes.filter(r => r.kids && Math.abs(r.kids.py - frank.kids.py) < 1 && rangesNear(r.kids, frank.kids));
+  const ys = sameRow.map(r => r.kids.bus);
+  ys.sort((a, b) => a - b);
+  for (let i = 1; i < ys.length; i++) assert.ok(ys[i] - ys[i - 1] >= 20, 'overlapping buses share a height');
+});
+
+function rangesNear(a, b) {
+  return !(a.hi < b.lo - 28 || b.hi < a.lo - 28);
+}
+
 test('links are {label,url} with https URLs, and photos exist on disk', () => {
   const fs = require('node:fs'); const path = require('node:path');
   Object.entries(PEOPLE).forEach(([id, p]) => {
