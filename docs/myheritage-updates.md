@@ -2,7 +2,7 @@
 
 Source of truth: Max's MyHeritage family site (49 people) and his Discovery Hub matches. Where the family site and the earlier 23andMe tree disagree, the family site wins. A match is used for an extra fact only when the name, the dates, and the relatives are the same person.
 
-Living people born after about 1940 who were already on the site are unchanged. No birth dates were added for them, and no contact details were added. Delia Kal (1959–2017) is included because she is deceased.
+Living people born after about 1940 who were already on the site are unchanged. No birth dates were added for them, and no contact details were added.
 
 ## Counts
 
@@ -24,8 +24,8 @@ Thirty-five people were added. Two people who had no path to Max are now linked 
 - Minnie Tokarsky is **Minnie Glickman**, wife of Edward Glickman (married 1917). **Stanley Glickman** is their son. Bernie Frincola and Marian are no longer attached to her.
 - Jennie Tokarsky is **Jennie Diamond**, wife of Joseph H. Diamond. **Bernard Diamond** is their son. He is no longer Ira Diamond's son. Ira still has Edward, whose parents MyHeritage does not name.
 - Rosyne Miriam Gardenswartz is a daughter of Shirley and William Bloom, and the wife of Nathan W. Gardenswartz. Nathan's parents are Sam B. Gardenswartz and Sarah Leba Rosenberg.
-- Murray Stanley Hoffman also had a partner, **Unknown Creamer** (daughter of Nathan Creamer and Ann Ginsberg, and wife of Frederick Melvin Kal). Their daughter Delia Kal died in 2017. Eric Hoffman is still Murray's son with no mother recorded. MyHeritage does not say the Creamer partner is Eric's mother.
-- Murray's birth year on the card is **1922**, from the family site (died 2018 at age 96). BillionGraves and the Feldman obituary say April 15, 1924 – March 23, 2018, age 93. Those links stay on the card.
+- The Kal/Creamer household (Unknown Creamer, Nathan and Ann Creamer, George Creamer, Frederick Kal, Delia Cohen, and Delia Kal) is removed. Eric Hoffman hangs from Murray. His mother is unnamed and is not drawn.
+- Murray's birth year is **1922**, confirmed by Max.
 
 ## Left out on purpose
 

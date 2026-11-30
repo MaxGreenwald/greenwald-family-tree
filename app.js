@@ -38,11 +38,13 @@
     if (year && +year[0] > 1940 && !p.died) return null;
     return p.born;
   };
-  const photoSrc = p => {
-    if (!p.photo) return '';
-    if (!FOCUS || /^https?:/i.test(p.photo)) return p.photo;
-    return '../' + p.photo.replace(/^\//, '');
+  const assetSrc = path => {
+    if (!path) return '';
+    if (/^https?:/i.test(path)) return path;
+    if (!FOCUS) return path;
+    return '../' + path.replace(/^\//, '');
   };
+  const photoSrc = p => assetSrc(p.photo);
   if (FOCUS) {
     document.title = FOCUS.title;
     const h1 = document.querySelector('h1');
@@ -86,6 +88,7 @@
   // ---------- Draw ----------
   const svg = $('#svg'), vp = $('#viewport');
   const el = (tag, attrs = {}, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+  const defs = el('defs', {}, svg);
   const xs = ids.map(i => pos[i].x), ysAll = ids.map(i => pos[i].y);
   const bounds = { x0: Math.min(...xs) - 160, x1: Math.max(...xs) + 160, y0: Math.min(...ysAll) - 120, y1: Math.max(...ysAll) + 120 };
 
@@ -99,10 +102,13 @@
     t.dataset.gen = g;
   });
 
-  // edges: one rounded bus per family, children drop straight down
+  // edges: couple lines meet the circles; a straight drop meets a square sibling bar
   const edgesG = $('#edges');
+  const halos = el('g', { id: 'halos' });
+  edgesG.parentNode.insertBefore(halos, edgesG);
   const famEls = [];
-  Family.routeFamilies(G.families, pos).forEach(r => {
+  const nodeR = id => (isYou(id) ? 34 : 28);
+  Family.routeFamilies(G.families, pos, { radiusOf: nodeR }).forEach(r => {
     const grp = el('g', { 'data-fam': r.i }, edgesG);
     const parts = [];
     if (r.couple) parts.push(el('path', { class: 'edge couple', d: r.couple }, grp));
@@ -113,15 +119,25 @@
   // nodes
   const nodesG = $('#nodes');
   const nodeEl = {};
+  const haloEl = {};
   const wrap = (s, n) => { if (s.length <= n) return [s]; const w = s.split(' '); const out = ['']; w.forEach(x => { if ((out[out.length - 1] + ' ' + x).trim().length > n && out[out.length - 1]) out.push(x); else out[out.length - 1] = (out[out.length - 1] + ' ' + x).trim(); }); return out.slice(0, 2).map((l, i, arr) => (i === 1 && out.length > 2) ? l + '…' : l); };
   ids.forEach(id => {
     const p = FAM[id], { x, y } = pos[id];
     const g = el('g', { class: 'node' + (isYou(id) ? ' me' : ''), transform: `translate(${x},${y})`, tabindex: 0, role: 'button', 'aria-label': `${displayName(id)}, ${titleCase(relOf(id))}`, 'data-id': id }, nodesG);
     el('rect', { class: 'hit', x: -75, y: -36, width: 150, height: 120 }, g);
-    const r = isYou(id) ? 34 : 28;
-    el('circle', { class: 'ring', r: r + 5 }, g);
+    const r = nodeR(id);
+    const halo = el('g', { class: 'node', transform: `translate(${x},${y})` }, halos);
+    el('circle', { class: 'ring', r: r + 5 }, halo);
+    haloEl[id] = halo;
     el('circle', { class: 'disc', r, fill: color(id) }, g);
-    el('text', { class: 'ini', y: 1 }, g).textContent = p.initials;
+    if (p.photo) {
+      const cid = 'ph-' + id;
+      const cp = el('clipPath', { id: cid }, defs);
+      el('circle', { r }, cp);
+      el('image', { href: photoSrc(p), x: -r, y: -r, width: r * 2, height: r * 2, 'clip-path': 'url(#' + cid + ')', preserveAspectRatio: 'xMidYMid slice' }, g);
+    } else {
+      el('text', { class: 'ini', y: 1 }, g).textContent = p.initials;
+    }
     const lines = wrap(displayName(id), 18);
     lines.forEach((l, i) => { el('text', { class: 'nm', y: r + 22 + i * 17 }, g).textContent = l; });
     el('text', { class: 'rl rel-label', y: r + 22 + lines.length * 17 }, g).textContent = relOf(id);
@@ -226,7 +242,7 @@
   const clearHL = () => { svg.classList.remove('dimmed'); svg.querySelectorAll('.hl,.path,.sel').forEach(e => e.classList.remove('hl', 'path', 'sel')); legendBtns.forEach(b => b.setAttribute('aria-pressed', 'false')); };
   const highlight = (set, pathPairs) => {
     clearHL(); svg.classList.add('dimmed');
-    set.forEach(i => nodeEl[i].classList.add('hl'));
+    set.forEach(i => { nodeEl[i].classList.add('hl'); if (haloEl[i]) haloEl[i].classList.add('hl'); });
     G.families.forEach(f => {
       const ps = [f.a, f.b].filter(Boolean);
       const lit = ps.some(p => set.has(p)) && (f.kids.some(k => set.has(k)) || (ps.length === 2 && ps.every(p => set.has(p))));
@@ -243,11 +259,32 @@
   const group = (title, list) => list.length ? `<h3>${title}</h3><div class="chips">${list.map(chip).join('')}</div>` : '';
   // Online sources (obituaries, Find a Grave, notices). Only http(s) URLs are rendered.
   const safeUrl = u => /^https?:\/\//i.test(String(u || '')) ? String(u) : '';
+  function photoCreditHtml(p) {
+    if (!p.photo) return '';
+    const href = safeUrl(p.photoSource);
+    const link = href ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">source</a>` : '';
+    if (p.photoCredit) return `<p class="muted small photo-credit">${esc(p.photoCredit)}${link ? ' · ' + link : ''}</p>`;
+    return link ? `<p class="muted small photo-credit">Photo: ${link}</p>` : '';
+  }
   function linksSection(p) {
     const links = (p.links || []).filter(l => l && safeUrl(l.url));
-    const credit = p.photo && safeUrl(p.photoSource) ? `<p class="muted small photo-credit">Photo: <a href="${esc(p.photoSource)}" target="_blank" rel="noopener noreferrer">source</a></p>` : '';
-    if (!links.length) return credit;
-    return `<h3>Links</h3><ul class="links">${links.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label || l.url)}</a></li>`).join('')}</ul>${credit}`;
+    if (!links.length) return '';
+    return `<h3>Links</h3><ul class="links">${links.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label || l.url)}</a></li>`).join('')}</ul>`;
+  }
+  const clipDate = iso => {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    if (!m) return iso || '';
+    const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+    return `${months[+m[2] - 1]} ${+m[3]}, ${m[1]}`;
+  };
+  function clippingsSection(id) {
+    const rows = (typeof CLIPPINGS === 'undefined' ? [] : CLIPPINGS).filter(c => c.person_id === id);
+    if (!rows.length) return '';
+    return `<h3>Newspaper clippings</h3><div class="clippings">${rows.map(c => {
+      const thumb = c.image_file ? `<img class="clip-thumb" src="${esc(assetSrc(c.image_file))}" alt="Newspaper clipping from ${esc(c.publication || 'a newspaper')}">` : '';
+      const src = safeUrl(c.source_url) ? `<a href="${esc(c.source_url)}" target="_blank" rel="noopener noreferrer">Read the source</a>` : '';
+      return `<article class="clip">${thumb}<p class="clip-pub">${esc(c.publication || '')}</p><p class="clip-date">${esc(clipDate(c.date))}</p><blockquote>${esc(c.text_excerpt || '')}</blockquote>${src}</article>`;
+    }).join('')}</div>`;
   }
   const focusName = () => displayName(ME);
   function viewAs(id) {
@@ -263,6 +300,7 @@
     const facts = [];
     const born = bornText(p);
     if (born) facts.push(['Born', born]); if (p.died) facts.push(['Died', p.died]);
+    if (p.former) facts.push(['Né', p.former]);
     if (p.sources && p.sources.length) facts.push(['Sources', p.sources.join('; ')]);
     facts.push(['Branch', branchLabel(p.branch)]);
     facts.push(['Generation', GEN_NAMES[pos[id].gen] || pos[id].gen]);
@@ -271,8 +309,10 @@
     cardBody.innerHTML = `
       <div class="hero"><div class="avatar" style="background:${color(id)}">${photo ? `<img src="${esc(photo)}" alt="">` : esc(p.initials)}</div>
       <div><h2>${esc(p.name)}</h2><span class="tag rel-label">${esc(isYou(id) ? 'YOU' : titleCase(label))}</span></div></div>
+      ${photoCreditHtml(p)}
       ${p.notes ? `<div class="note">${esc(p.notes)}</div>` : ''}
       <dl class="facts">${facts.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
+      ${clippingsSection(id)}
       ${group('Parents', G.parents[id])}${group(G.spouses[id].length > 1 ? 'Partners' : 'Partner', G.spouses[id])}
       ${group('Siblings', G.siblings[id])}${group('Children', G.children[id])}
       ${linksSection(p)}
@@ -281,7 +321,7 @@
   }
   function select(id, { fly = true, push = true } = {}) {
     current = id; renderCard(id); card.hidden = false; document.body.classList.add('card-open');
-    highlight(lineage(id)); nodeEl[id].classList.add('sel');
+    highlight(lineage(id)); nodeEl[id].classList.add('sel'); if (haloEl[id]) haloEl[id].classList.add('sel');
     if (fly) flyTo(pos[id].x, pos[id].y); else ensureVisible(id);
     if (push) history.replaceState(null, '', '#p=' + id);
   }
