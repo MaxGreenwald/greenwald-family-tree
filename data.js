@@ -45,12 +45,12 @@ const PEOPLE = {
   suzanne_gw: { name: 'Suzanne Greenwald', initials: 'SG', rel: 'GREAT AUNT', branch: 'greenwald', gender: 'F' },
 
   // Glenda's siblings (children of Sidney & Sarah)
-  sally_gidden: { name: 'Sally Gidden', initials: 'SG', rel: 'GREAT AUNT/UNCLE', branch: 'gervitz', gender: 'F' },
+  sally_gerstein: { name: 'Sally Gerstein', initials: 'SG', rel: 'GREAT AUNT/UNCLE', branch: 'gervitz', gender: 'F', notes: 'Gigi\'s sister. The earlier tree spelled her surname Gidden.' },
   joan_kapstein: { name: 'Joan Kapstein', initials: 'JK', rel: '1ST COUSIN TWICE REMOVED', branch: 'gervitz', gender: 'F' },
   shirley_roberts: { name: 'Shirley Hope Roberts (Cornwell)', initials: 'SR', rel: 'GREAT AUNT/UNCLE', branch: 'gervitz', gender: 'F' },
 
   // Husband of Murray's sister Maxine Hoffman
-  george_barber: { name: 'George Barber', initials: 'GB', rel: 'RELATIVE', branch: 'hoffman', gender: 'M', born: 'Nov 19, 1918, Denver', died: 'Mar 26, 2012', photo: 'photos/george_barber.jpg', photoSource: 'https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html', links: [{ label: 'Obituary of Gerson Barter (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html' }, { label: 'Obituary of Gerson Barter (Intermountain Jewish News)', url: 'https://www.ijn.com/gerson-barter/' }] },
+  george_barber: { name: 'Gerson Barter', initials: 'GB', rel: 'RELATIVE', branch: 'hoffman', gender: 'M', born: 'Nov 19, 1918, Denver', died: 'Mar 26, 2012', notes: 'Earlier tree said George Barber. Obituaries and 23andMe use Barter.', photo: 'photos/george_barber.jpg', photoSource: 'https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html', links: [{ label: 'Obituary of Gerson Barter (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html' }, { label: 'Obituary of Gerson Barter (Intermountain Jewish News)', url: 'https://www.ijn.com/gerson-barter/' }] },
 
 
   // === GEN 3 - Great-Grandparents ===
@@ -151,7 +151,7 @@ const PEOPLE = {
   doris_r: { name: 'Doris Reeves', initials: 'DR', rel: 'GREAT AUNT', branch: 'reeves', gender: 'F', born: '1926', died: 'Dec 22, 2016', links: [{ label: 'Obituary: Dorris (Reeves) Berger (Brezniak Funeral Directors)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
   edward_p: { name: 'Edward Pasternak', initials: 'EP', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
   ruth_robie: { name: 'Ruth Olive (Robie) Reeves', initials: 'RR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'F' },
-  andy_r: { name: 'Andy Reeves', initials: 'AR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'M' },
+  andy_r: { name: 'Andy Reeves', initials: 'AR', rel: 'GREAT UNCLE', branch: 'reeves', gender: 'M', notes: 'Also called A.B. and A R. The floating Andy and the A.B. who married Carmen were the same person.' },
   polly_r_ga: { name: 'Polly', initials: 'P', rel: 'RELATIVE', branch: 'reeves', gender: 'F' },
   bruce_r: { name: 'Bruce', initials: 'B', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'M', photo: 'photos/bruce_r.jpg', photoSource: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/', links: [{ label: 'Obituary: Bruce Manning Reeves (Central Maine, Sep 24, 2024)', url: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
   thomas_boyer: { name: 'Thomas Boyer', initials: 'TB', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
@@ -159,7 +159,6 @@ const PEOPLE = {
   joseph_r: { name: 'Joseph', initials: 'J', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
   martha_r: { name: 'Martha Reeves', initials: 'MR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'F' },
   channing_r: { name: 'Channing Reeves', initials: 'CR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'M', notes: 'ex wife' },
-  ab_r: { name: 'A.B.', initials: 'AB', rel: 'GREAT UNCLE', branch: 'reeves', gender: 'M' },
   carmen_r: { name: 'Carmen', initials: 'C', rel: 'RELATIVE', branch: 'reeves', gender: 'F' },
   martin_r: { name: 'Martin Reeves', initials: 'MR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'M' },
   ellen_berger: { name: 'Ellen Berger', initials: 'EB', rel: 'RELATIVE', branch: 'reeves', gender: 'F' },
@@ -183,7 +182,7 @@ const PEOPLE = {
   michael_reeves: { name: 'Michael Reeves', initials: 'MR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
   alex_reeves: { name: 'Alex Reeves', initials: 'AR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
   catherine_reeves: { name: 'Catherine Reeves', initials: 'CR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
-  john_reeves: { name: 'John Reeves', initials: 'JR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
+  john_reeves: { name: 'Johnny Reeves', initials: 'JR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
   e_reeves: { name: 'E. Reeves', initials: 'ER', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
   nell_lauritzen: { name: 'Nell Lauritzen', initials: 'NL', rel: 'ONCE REMOVED', branch: 'reeves', gender: 'F' },
 
@@ -262,7 +261,7 @@ const PEOPLE = {
   stanley_t: { name: 'Stanley Glickman', initials: 'SG', rel: '1ST COUSIN TWICE REMOVED', branch: 'tolarsky', gender: 'M', notes: 'Son of Minnie and Edward Glickman on the 1930 and 1940 censuses and on Geni. The earlier tree put him under Becky.', sources: ['1930 United States Federal Census', '1940 United States Federal Census', 'Geni World Family Tree'] },
   bernie_f: { name: 'Bernie Frincola', initials: 'BF', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M', notes: 'The earlier tree made him a son of Minnie Tokarsky. MyHeritage has Minnie married to Edward Glickman, with son Stanley. Bernie is no longer linked to her.' },
   marian_t: { name: 'Marian', initials: 'M', rel: 'RELATIVE', branch: 'tolarsky', gender: 'F', notes: 'The earlier tree made her a daughter of Minnie Tokarsky. That link is removed; MyHeritage does not name her there. Not the same person as Marian Ethel Priver.' },
-  jeff_barber: { name: 'Jeff Barber', initials: 'JB', rel: '1ST COUSIN ONCE REMOVED', branch: 'tolarsky', gender: 'M' },
+  jeff_barber: { name: 'Jeff Barter', initials: 'JB', rel: '1ST COUSIN ONCE REMOVED', branch: 'hoffman', gender: 'M', notes: 'Maxine and Gerson\'s son. The unlinked Jeff on the Hoffman branch was the same person.' },
   felicia_diamond: { name: 'Felicia Diamond', initials: 'FD', rel: '2ND COUSIN ONCE REMOVED', branch: 'tolarsky', gender: 'F' },
   steve_diamond: { name: 'Steve Diamond', initials: 'SD', rel: '2ND COUSIN', branch: 'tolarsky', gender: 'M' },
 
@@ -284,9 +283,8 @@ const PEOPLE = {
 
   // Hoffman extended
   maxine_h: { name: 'Maxine Hoffman', initials: 'MH', rel: 'GREAT AUNT/UNCLE', branch: 'hoffman', gender: 'F', notes: 'MyHeritage matches and Murray\'s obituary call her Maxine Barter. The family-site profile for Rose names only Murray; FamilySearch and the Brenner tree name Maxine as Rose\'s child.', sources: ['FamilySearch Family Tree', 'Brenner Web Site', 'United States Obituary Index from Online Sources'], links: [{ label: 'Obituary of husband Gerson Barter (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html' }, { label: 'Obituary of husband Gerson Barter (IJN)', url: 'https://www.ijn.com/gerson-barter/' }, { label: 'Obituary of brother Murray Hoffman (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }] },
-  bruce_barber: { name: 'Bruce Barber', initials: 'BB', rel: '1ST COUSIN ONCE REMOVED', branch: 'hoffman', gender: 'M' },
-  mark_hoffman: { name: 'Mark Hoffman', initials: 'MH', rel: '1ST COUSIN ONCE REMOVED', branch: 'hoffman', gender: 'M' },
-  jeff_h: { name: 'Jeff', initials: 'J', rel: '2ND COUSIN ONCE REMOVED', branch: 'hoffman', gender: 'M' },
+  bruce_barber: { name: 'Bruce Barter', initials: 'BB', rel: '1ST COUSIN ONCE REMOVED', branch: 'hoffman', gender: 'M' },
+  mark_hoffman: { name: 'Mark Barter', initials: 'MB', rel: '1ST COUSIN ONCE REMOVED', branch: 'hoffman', gender: 'M' },
 
   // === MyHeritage family site: Tokarski line, Łomża ===
   bendet_tok: { name: 'Bendet Baruch Tokarski', initials: 'BT', rel: '3RD GREAT-GRANDFATHER', branch: 'tolarsky', gender: 'M', born: 'Circa 1830, Suwalki, Poland', died: '1904, Lomza, Poland', sources: ['MyHeritage family site'] },
@@ -348,9 +346,9 @@ const COUPLES = [
   // Gen 3
   ['frank_gw', 'leah_w', ['suzanne_gw', 'gerald']], // [S5]
   ['frank_gw', 'bertha_ketay', ['baruch_gw2']], // [S5] Baruch's mother is Bertha Ketay, not Leah (half great-uncle)
-  ['sidney_g', 'sarah_e', ['sally_gidden', 'gerrie']], // [S2]
+  ['sidney_g', 'sarah_e', ['sally_gerstein', 'gerrie']], // [S2]
   ['herschel_h', 'rose_t', ['murray', 'maxine_h']], // [S3] Maxine is confirmed by FamilySearch and the Brenner tree; the family site names only Murray
-  ['charles_r', 'minnie_c', ['shirley_roberts', 'eleanor', 'norma_r', 'william_r', 'doris_r', 'ruth_robie', 'bruce_r', 'jane_r', 'martha_r', 'channing_r', 'ab_r']], // [S6][S1][S3][S2]
+  ['charles_r', 'minnie_c', ['shirley_roberts', 'eleanor', 'norma_r', 'william_r', 'doris_r', 'ruth_robie', 'bruce_r', 'jane_r', 'martha_r', 'channing_r', 'andy_r']], // [S6][S1][S3][S2] Andy Reeves, also A.B. / A R
   // Gen 4
   ['boruch_gw', 'keila_f', ['samuel_gw', 'morris_gw', 'frank_gw', 'bertha_kutep', 'chaika_steinberg', 'bluma_gw']], // [S4][S5]
   ['gedalyah_w', 'sonya_k', ['chaika_goldberg', 'leah_w']],
@@ -400,7 +398,7 @@ const COUPLES = [
   ['bruce_r', 'polly_r_ga', ['polly_reeves', 'charlie_reeves']],
   ['jane_r', 'thomas_boyer', ['kenneth_boyer']],
   ['martha_r', 'joseph_r', ['robert_reeves', 'michael_reeves']],
-  ['ab_r', 'carmen_r', ['alex_reeves', 'catherine_reeves', 'john_reeves', 'e_reeves']],
+  ['andy_r', 'carmen_r', ['alex_reeves', 'catherine_reeves', 'john_reeves', 'e_reeves']],
 
   // Cohens descendants [S1][S3]
   ['james_c', 'kitty_c', ['norman_c', 'fulton_c', 'channing_c', 'walter_c']],

@@ -260,12 +260,13 @@
       "branch": "greenwald",
       "gender": "F"
     },
-    "sally_gidden": {
-      "name": "Sally Gidden",
+    "sally_gerstein": {
+      "name": "Sally Gerstein",
       "initials": "SG",
       "rel": "GREAT AUNT/UNCLE",
       "branch": "gervitz",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Gigi's sister. The earlier tree spelled her surname Gidden."
     },
     "joan_kapstein": {
       "name": "Joan Kapstein",
@@ -282,13 +283,14 @@
       "gender": "F"
     },
     "george_barber": {
-      "name": "George Barber",
+      "name": "Gerson Barter",
       "initials": "GB",
       "rel": "RELATIVE",
       "branch": "hoffman",
       "gender": "M",
       "born": "Nov 19, 1918, Denver",
       "died": "Mar 26, 2012",
+      "notes": "Earlier tree said George Barber. Obituaries and 23andMe use Barter.",
       "photo": "photos/george_barber.jpg",
       "photoSource": "https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html",
       "links": [
@@ -989,9 +991,10 @@
     "andy_r": {
       "name": "Andy Reeves",
       "initials": "AR",
-      "rel": "GREAT AUNT/UNCLE",
+      "rel": "GREAT UNCLE",
       "branch": "reeves",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Also called A.B. and A R. The floating Andy and the A.B. who married Carmen were the same person."
     },
     "polly_r_ga": {
       "name": "Polly",
@@ -1054,13 +1057,6 @@
       "branch": "reeves",
       "gender": "M",
       "notes": "ex wife"
-    },
-    "ab_r": {
-      "name": "A.B.",
-      "initials": "AB",
-      "rel": "GREAT UNCLE",
-      "branch": "reeves",
-      "gender": "M"
     },
     "carmen_r": {
       "name": "Carmen",
@@ -1210,7 +1206,7 @@
       "gender": "F"
     },
     "john_reeves": {
-      "name": "John Reeves",
+      "name": "Johnny Reeves",
       "initials": "JR",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
@@ -1736,11 +1732,12 @@
       "notes": "The earlier tree made her a daughter of Minnie Tokarsky. That link is removed; MyHeritage does not name her there. Not the same person as Marian Ethel Priver."
     },
     "jeff_barber": {
-      "name": "Jeff Barber",
+      "name": "Jeff Barter",
       "initials": "JB",
       "rel": "1ST COUSIN ONCE REMOVED",
-      "branch": "tolarsky",
-      "gender": "M"
+      "branch": "hoffman",
+      "gender": "M",
+      "notes": "Maxine and Gerson's son. The unlinked Jeff on the Hoffman branch was the same person."
     },
     "felicia_diamond": {
       "name": "Felicia Diamond",
@@ -1887,23 +1884,16 @@
       ]
     },
     "bruce_barber": {
-      "name": "Bruce Barber",
+      "name": "Bruce Barter",
       "initials": "BB",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "hoffman",
       "gender": "M"
     },
     "mark_hoffman": {
-      "name": "Mark Hoffman",
-      "initials": "MH",
+      "name": "Mark Barter",
+      "initials": "MB",
       "rel": "1ST COUSIN ONCE REMOVED",
-      "branch": "hoffman",
-      "gender": "M"
-    },
-    "jeff_h": {
-      "name": "Jeff",
-      "initials": "J",
-      "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "hoffman",
       "gender": "M"
     },
@@ -2452,7 +2442,7 @@
       "sidney_g",
       "sarah_e",
       [
-        "sally_gidden",
+        "sally_gerstein",
         "gerrie"
       ]
     ],
@@ -2478,7 +2468,7 @@
         "jane_r",
         "martha_r",
         "channing_r",
-        "ab_r"
+        "andy_r"
       ]
     ],
     [
@@ -2790,7 +2780,7 @@
       ]
     ],
     [
-      "ab_r",
+      "andy_r",
       "carmen_r",
       [
         "alex_reeves",
