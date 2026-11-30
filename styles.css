@@ -2,7 +2,7 @@
   --bg: #f6f4ef; --bg2: #ffffff; --ink: #1f2328; --muted: #6b6f76; --line: #d9d4c7;
   --accent: #2f6f4f; --accent-ink: #fff; --gold: #d4a017; --shadow: 0 6px 24px rgba(30,30,20,.12);
   --band: rgba(0,0,0,.025); --node-ring: #ffffff; --dim: .14; --radius: 14px;
-  --b-greenwald:#2c5aa0; --b-weinhaus:#4a86d8; --b-gerald:#2f8f5b; --b-center:#2f8f5b;
+  --b-greenwald:#2f8f5b; --b-weinhaus:#4a86d8; --b-gerald:#2f8f5b; --b-center:#2f8f5b;
   --b-gervitz:#8b1a4a; --b-gerstein:#8b1a4a; --b-kapstein:#a3416b; --b-eisenberg:#6d2c55; --b-hoffman:#d35400;
   --b-tolarsky:#c0392b; --b-reeves:#b0573f; --b-cohens:#8e3b2a; --b-bloom:#c46a6a;
   color-scheme: light;
@@ -58,7 +58,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 #svg.dragging { cursor: grabbing; }
 .band rect { fill: var(--band); }
 .band text { fill: var(--muted); font: 600 15px Georgia, serif; letter-spacing: 1px; text-transform: uppercase; }
-.edge { fill: none; stroke: var(--line); stroke-width: 1.8; vector-effect: non-scaling-stroke; transition: opacity .2s, stroke .2s; }
+.edge { fill: none; stroke: var(--line); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; transition: opacity .2s, stroke .2s; }
 :root[data-theme="dark"] .edge { stroke: #4a505a; }
 .edge.couple { stroke-width: 2.4; }
 .node { cursor: pointer; transition: opacity .2s; }
@@ -161,6 +161,9 @@ kbd { font: 12px ui-monospace, monospace; border: 1px solid var(--line); border-
   body.card-open .zoom, body.card-open .legend { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+body.hide-labels .rel-label { display: none !important; }
+.seg button.on, #labelBtn.on { background: var(--ink); color: var(--bg); }
 
 /* Print: whole tree, no chrome */
 @media print {

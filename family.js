@@ -77,7 +77,7 @@
   function layout(PEOPLE, COUPLES, opts = {}) {
     const SLOT = opts.slot || 150, ROW = opts.row || 230, GAP = opts.gap || 30;
     const G = buildGraph(PEOPLE, COUPLES);
-    const gen = generations(G);
+    const gen = generations(G, opts.root || 'max');
     const rows = {};
     G.ids.forEach(id => { (rows[gen[id]] = rows[gen[id]] || []).push(id); });
     const genKeys = Object.keys(rows).map(Number).sort((a, b) => b - a); // oldest first
@@ -217,6 +217,199 @@
     return { term, blood, path };
   }
 
-  const api = { buildGraph, generations, layout, packBlocks, kinTerm, findPath, bloodRelation, describe, LOOSE_ANCHORS, BRANCH_ORDER };
+  // One grandparent's side: their ancestors, those ancestors' descendants
+  // (siblings, cousins, and their own children), plus spouses of that blood
+  // family. A spouse's own parents and other lines stay out.
+  function sideOf(PEOPLE, COUPLES, roots) {
+    const G = buildGraph(PEOPLE, COUPLES);
+    const ancestors = new Set();
+    const up = id => {
+      if (!id || ancestors.has(id)) return;
+      ancestors.add(id);
+      (G.parents[id] || []).forEach(up);
+    };
+    roots.forEach(up);
+    const blood = new Set();
+    const down = id => {
+      if (!id || blood.has(id)) return;
+      blood.add(id);
+      (G.children[id] || []).forEach(down);
+    };
+    ancestors.forEach(id => {
+      if (!(G.parents[id] || []).some(p => ancestors.has(p))) down(id);
+    });
+    const keep = new Set(blood);
+    blood.forEach(id => (G.spouses[id] || []).forEach(s => keep.add(s)));
+    const people = {};
+    Object.keys(PEOPLE).forEach(id => { if (keep.has(id)) people[id] = PEOPLE[id]; });
+    const couples = [];
+    COUPLES.forEach(([a, b, kids]) => {
+      let A = a, B = b;
+      if (!keep.has(A) && B && keep.has(B)) { A = B; B = a; }
+      if (!keep.has(A)) return;
+      couples.push([A, B && keep.has(B) ? B : null, (kids || []).filter(k => keep.has(k))]);
+    });
+    return { people, couples, ids: Object.keys(people) };
+  }
+
+  // Spouse / in-law of someone whose blood term to the root is `blood`.
+  function inLawFromKin(blood, gender) {
+    const pick = (m, f, x) => gender === 'M' ? m : gender === 'F' ? f : x;
+    if (blood.up === 0 && blood.down === 1) return pick('son-in-law', 'daughter-in-law', 'child-in-law');
+    if (blood.up === 0 && blood.down > 1) return greats(blood.down - 2) + pick('grandson-in-law', 'granddaughter-in-law', 'grandchild-in-law');
+    if (blood.up === 1 && blood.down === 1) return pick('brother-in-law', 'sister-in-law', 'sibling-in-law');
+    if (blood.down === 1) return greats(blood.up - 2) + pick('uncle by marriage', 'aunt by marriage', 'relative by marriage');
+    if (blood.up > 1 && blood.down > 1) return blood.term + "'s " + pick('husband', 'wife', 'spouse');
+    return 'relative by marriage';
+  }
+
+  // Kinship of id as seen from root. Blood terms match describe(); spouses and
+  // in-laws are named too. The root is YOU.
+  function relLabel(G, PEOPLE, root, id) {
+    if (!PEOPLE[root] || !PEOPLE[id]) return 'not linked';
+    if (id === root) return 'YOU';
+    const blood = bloodRelation(G, PEOPLE, root, id);
+    if (blood) return blood.term;
+    const g = PEOPLE[id].gender;
+    const pick = (m, f, x) => g === 'M' ? m : g === 'F' ? f : x;
+    const rootSpouses = G.spouses[root] || [];
+    if (rootSpouses.includes(id)) return pick('husband', 'wife', 'spouse');
+    for (const s of (G.spouses[id] || [])) {
+      const b = bloodRelation(G, PEOPLE, root, s);
+      if (b) return inLawFromKin(b, g);
+    }
+    for (const sib of (G.siblings[id] || [])) {
+      if (sib === root || rootSpouses.includes(sib)) return pick('brother-in-law', 'sister-in-law', 'sibling-in-law');
+    }
+    for (const child of (G.children[id] || [])) {
+      if (rootSpouses.includes(child)) return pick('father-in-law', 'mother-in-law', 'parent-in-law');
+    }
+    for (const p of (G.parents[id] || [])) {
+      if (rootSpouses.includes(p)) return pick('stepson', 'stepdaughter', 'stepchild');
+    }
+    if (findPath(G, root, id)) return 'relative by marriage';
+    return 'not linked';
+  }
+
+  // Gift pages are a root plus a side filter. Honey is not stored as a name:
+  // Eleanor Reeves is Max's maternal grandmother. Jerry is Gerald Greenwald.
+  const GIFT_VIEWS = {
+    honey: {
+      root: 'eleanor',
+      filterRoots: ['eleanor'],
+      title: 'The Family of Grandma Honey',
+      dek: 'Eleanor Reeves, and the family on her side',
+      youLabel: { eleanor: 'Grandma Honey' },
+      center: 'Center on Honey',
+    },
+    'gigi-jerry': {
+      root: 'gerald',
+      alsoYou: ['gerrie'],
+      filterRoots: ['gerald', 'gerrie'],
+      title: 'The Family of Gigi & Jerry',
+      dek: 'Glenda (Gigi) Gerstein and Gerald (Jerry) Greenwald',
+      youLabel: { gerald: 'Grandpa Jerry', gerrie: 'Grandma Gigi' },
+      center: 'Center on Gigi & Jerry',
+    },
+  };
+
+  function rangesOverlap(a0, a1, b0, b1, pad) {
+    return !(a1 < b0 - pad || b1 < a0 - pad);
+  }
+
+  // One bus per family. The parent stem meets the bus with a small rounded
+  // corner; each child drops straight down from that bus.
+  function familyBusPath(k, rad) {
+    const bus = k.bus;
+    const top = k.stemTop;
+    const goesLeft = k.lo < k.px - 0.5;
+    const goesRight = k.hi > k.px + 0.5;
+    const rise = Math.abs(bus - top);
+    const span = Math.max(k.hi - k.px, k.px - k.lo);
+    const r = Math.max(0, Math.min(rad, rise / 2, span > 1 ? span / 2 : 0));
+    const childTop = p => p.y - 40;
+    if (!goesLeft && !goesRight) {
+      const end = Math.min(...k.drops.map(childTop));
+      return `M${k.px},${top} V${end}`;
+    }
+    let d = `M${k.px},${top} V${bus - r}`;
+    if (r > 1 && goesRight) d += ` Q${k.px},${bus} ${k.px + r},${bus} H${k.hi}`;
+    else if (goesRight) d += ` V${bus} H${k.hi}`;
+    if (goesLeft) {
+      const start = r > 1 && goesRight ? k.px : (r > 1 ? k.px - r : k.px);
+      if (r > 1 && !goesRight) d += ` Q${k.px},${bus} ${k.px - r},${bus}`;
+      else if (!goesRight && r <= 1) d += ` V${bus}`;
+      d += ` M${start},${bus} H${k.lo}`;
+    }
+    k.drops.forEach(p => {
+      const end = childTop(p);
+      if (end > bus + 1) d += ` M${p.x},${bus} V${end}`;
+    });
+    return d;
+  }
+
+  function routeFamilies(families, pos, opts = {}) {
+    const RADIUS = opts.nodeRadius || 34;
+    const CLEAR = opts.clearBelow || 112;
+    const CHILD_CLEAR = opts.childClear || 48;
+    const CORNER = opts.corner || 12;
+    const BUS_GAP = opts.busGap || 22;
+    const routes = (families || []).map(f => {
+      const a = pos[f.a];
+      const b = f.b ? pos[f.b] : null;
+      let couple = null;
+      if (b) {
+        const left = a.x <= b.x ? a : b;
+        const right = a.x <= b.x ? b : a;
+        const x1 = left.x + RADIUS;
+        const x2 = right.x - RADIUS;
+        if (x2 > x1 + 2) couple = `M${round1(x1)},${round1(left.y)} H${round1(x2)}`;
+      }
+      let kids = null;
+      if (f.kids && f.kids.length) {
+        const px = b ? (a.x + b.x) / 2 : a.x;
+        const py = a.y;
+        const drops = f.kids.map(id => ({ id, x: pos[id].x, y: pos[id].y }));
+        const xs = drops.map(p => p.x);
+        kids = {
+          px, py,
+          ky: Math.min(...drops.map(p => p.y)),
+          lo: Math.min(px, ...xs),
+          hi: Math.max(px, ...xs),
+          drops,
+          row: Math.round(py),
+          stemTop: b ? py : py + RADIUS + 8,
+        };
+      }
+      return { i: f.i, couple, kids };
+    });
+    const rows = {};
+    routes.forEach(r => { if (r.kids) (rows[r.kids.row] = rows[r.kids.row] || []).push(r); });
+    Object.values(rows).forEach(list => {
+      list.sort((p, q) => p.kids.lo - q.kids.lo || p.kids.px - q.kids.px);
+      const placed = [];
+      list.forEach(r => {
+        const k = r.kids;
+        let y = k.py + CLEAR;
+        const ceiling = k.ky - CHILD_CLEAR;
+        let guard = 0;
+        while (guard++ < 16) {
+          const hit = placed.find(p => rangesOverlap(p.lo, p.hi, k.lo, k.hi, 28) && Math.abs(p.y - y) < BUS_GAP - 0.5);
+          if (!hit) break;
+          y = hit.y + BUS_GAP;
+        }
+        if (y > ceiling) y = ceiling;
+        if (y < k.stemTop + 18) y = k.stemTop + 18;
+        placed.push({ lo: k.lo, hi: k.hi, y });
+        k.bus = y;
+        k.d = familyBusPath(k, CORNER);
+      });
+    });
+    return routes;
+  }
+
+  function round1(n) { return Math.round(n * 10) / 10; }
+
+  const api = { buildGraph, generations, layout, packBlocks, kinTerm, findPath, bloodRelation, describe, sideOf, relLabel, routeFamilies, GIFT_VIEWS, LOOSE_ANCHORS, BRANCH_ORDER };
   if (typeof module !== 'undefined') module.exports = api; else root.Family = api;
 })(this);
