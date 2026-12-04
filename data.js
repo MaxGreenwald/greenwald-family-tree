@@ -180,7 +180,8 @@ const PEOPLE = {
   alex_reeves: { name: 'Alex Reeves', initials: 'AR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
   catherine_reeves: { name: 'Catherine Reeves', initials: 'CR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
   john_reeves: { name: 'Johnny Reeves', initials: 'JR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'M' },
-  e_reeves: { name: 'E. Reeves', initials: 'ER', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
+  e_reeves: { name: 'Elizabeth Reeves', initials: 'ER', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
+  pamela_r: { name: 'Pamela Reeves', initials: 'PR', rel: '1ST COUSIN ONCE REMOVED', branch: 'reeves', gender: 'F' },
   nell_lauritzen: { name: 'Ruth Lauritzen', initials: 'RL', rel: '2ND COUSIN ONCE REMOVED', branch: 'cohens', gender: 'F', notes: 'Descends from Samuel and Celia Cahners through two generations whose names are unknown.' },
 
   // Cahners descendants
@@ -227,7 +228,7 @@ const PEOPLE = {
 
   // Farkas/Suzanne descendants
   bruce_farkas: { name: 'Bruce Farkas', initials: 'BF', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
-  debbie_farkas: { name: 'Debbie Farkas', initials: 'DF', rel: '1ST COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
+  debbie_farkas: { name: 'Debra Farkas', initials: 'DF', rel: '1ST COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
   alan_farkas: { name: 'Alan Farkas', initials: 'AF', rel: '1ST COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'M' },
   david_farkas: { name: 'David Farkas', initials: 'DF', rel: '1ST COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'M' },
   ora_enosh: { name: 'Ora Enosh', initials: 'OE', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
@@ -235,7 +236,9 @@ const PEOPLE = {
   avraham_st: { name: 'Avraham Steinmetz', initials: 'AS', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
   esther_gw2: { name: 'Esther Greenwald', initials: 'EG', rel: 'HALF 1ST COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
   mary_squires: { name: 'Mary Syzumio', initials: 'MS', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
-  mona_mcdonald: { name: 'Moira McDonald', initials: 'MM', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
+  mona_mcdonald: { name: 'Moira MacDonald', initials: 'MM', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
+  naomi_gw: { name: 'Naomi Farkas', initials: 'NF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
+  jonah_gw: { name: 'Jonah Farkas', initials: 'JF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'M' },
   jacob_farkas: { name: 'Jacob Farkas', initials: 'JF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'M' },
   shaina_ember: { name: 'Shayna Farkas', initials: 'SF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
   amanda_farkas: { name: 'Amanda Farkas', initials: 'AF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
@@ -372,14 +375,14 @@ const COUPLES = [
   ['suzanne_gw', 'bruce_farkas', ['david_farkas', 'alan_farkas', 'debbie_farkas']],
   ['david_farkas', 'mary_squires', ['jacob_farkas', 'shaina_ember']],
   ['alan_farkas', 'aimee_weitz', ['amanda_farkas', 'andrew_farkas']],
-  ['debbie_farkas', 'mona_mcdonald', []],
+  ['debbie_farkas', 'mona_mcdonald', ['naomi_gw', 'jonah_gw']],
 
   // Kapstein [S2]
   ['harold_k', null, ['joan_kapstein']],
 
   // Reeves (Charles & Minnie's grandchildren) [S6][S1]
   ['norma_r', 'david_r', ['susan_baptista', 'michael_baptista']],
-  ['william_r', 'ann_r', ['ellen_reeves', 'caroline_r2']],
+  ['william_r', 'ann_r', ['ellen_reeves', 'caroline_r2', 'pamela_r']],
   ['doris_r', 'ellen_berger', ['barbara_berger', 'stephen_berger']],
   ['ruth_robie', 'edward_p', ['jane_pasternak', 'kent_pasternak', 'scott_pasternak']],
   ['bruce_r', null, ['polly_reeves', 'charlie_reeves']],

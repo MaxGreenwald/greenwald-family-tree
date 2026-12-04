@@ -85,10 +85,26 @@
     : `${ids.length} people · ${L.genKeys.length} generations`;
 
   // ---------- Theme ----------
+  // Light is the start for a first visit. A saved choice wins; the operating
+  // system preference does not.
   const root = document.documentElement;
+  const applyTheme = theme => {
+    root.dataset.theme = theme;
+    document.querySelectorAll('meta[name="theme-color"]').forEach(m => m.setAttribute('content', theme === 'dark' ? '#14161a' : '#f6f4ef'));
+    const btn = $('#themeBtn');
+    if (btn) {
+      const toDark = theme !== 'dark';
+      btn.title = toDark ? 'Dark mode' : 'Light mode';
+      btn.setAttribute('aria-label', toDark ? 'Switch to dark mode' : 'Switch to light mode');
+    }
+  };
   const savedTheme = localStorage.getItem('ft-theme');
-  root.dataset.theme = savedTheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-  $('#themeBtn').onclick = () => { root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'; localStorage.setItem('ft-theme', root.dataset.theme); };
+  applyTheme(savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : 'light');
+  $('#themeBtn').onclick = () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    localStorage.setItem('ft-theme', next);
+  };
 
   // ---------- Draw ----------
   const svg = $('#svg'), vp = $('#viewport');
