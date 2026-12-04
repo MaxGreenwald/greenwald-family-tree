@@ -1206,8 +1206,15 @@
       "gender": "M"
     },
     "e_reeves": {
-      "name": "E. Reeves",
+      "name": "Elizabeth Reeves",
       "initials": "ER",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "pamela_r": {
+      "name": "Pamela Reeves",
+      "initials": "PR",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "F"
@@ -1515,7 +1522,7 @@
       "gender": "M"
     },
     "debbie_farkas": {
-      "name": "Debbie Farkas",
+      "name": "Debra Farkas",
       "initials": "DF",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "greenwald",
@@ -1571,11 +1578,25 @@
       "gender": "F"
     },
     "mona_mcdonald": {
-      "name": "Moira McDonald",
+      "name": "Moira MacDonald",
       "initials": "MM",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "F"
+    },
+    "naomi_gw": {
+      "name": "Naomi Farkas",
+      "initials": "NF",
+      "rel": "2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "jonah_gw": {
+      "name": "Jonah Farkas",
+      "initials": "JF",
+      "rel": "2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "M"
     },
     "jacob_farkas": {
       "name": "Jacob Farkas",
@@ -2654,7 +2675,10 @@
     [
       "debbie_farkas",
       "mona_mcdonald",
-      []
+      [
+        "naomi_gw",
+        "jonah_gw"
+      ]
     ],
     [
       "harold_k",
@@ -2676,7 +2700,8 @@
       "ann_r",
       [
         "ellen_reeves",
-        "caroline_r2"
+        "caroline_r2",
+        "pamela_r"
       ]
     ],
     [

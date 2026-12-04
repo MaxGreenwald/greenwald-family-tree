@@ -88,6 +88,24 @@ test('relationship labels follow the focused person', () => {
   assert.strictEqual(F.relLabel(G, PEOPLE, 'gerrie', 'sidney_g'), 'father');
   assert.strictEqual(F.relLabel(G, PEOPLE, 'bradley', 'grace'), 'daughter');
   assert.strictEqual(F.relLabel(G, PEOPLE, 'bradley', 'max'), 'son');
+  const term = id => F.describe(G, PEOPLE, 'max', id).term;
+  assert.strictEqual(PEOPLE.debbie_farkas.name, 'Debra Farkas');
+  assert.strictEqual(PEOPLE.mona_mcdonald.name, 'Moira MacDonald');
+  assert.strictEqual(PEOPLE.naomi_gw.name, 'Naomi Farkas');
+  assert.strictEqual(PEOPLE.jonah_gw.name, 'Jonah Farkas');
+  assert.strictEqual(term('naomi_gw'), '2nd cousin');
+  assert.strictEqual(term('jonah_gw'), '2nd cousin');
+  assert.deepStrictEqual([...G.parents.naomi_gw].sort(), ['debbie_farkas', 'mona_mcdonald']);
+  assert.deepStrictEqual([...G.parents.jonah_gw].sort(), ['debbie_farkas', 'mona_mcdonald']);
+  assert.strictEqual(PEOPLE.e_reeves.name, 'Elizabeth Reeves');
+  assert.deepStrictEqual(G.parents.e_reeves, ['andy_r']);
+  assert.strictEqual(PEOPLE.andy_r.name, 'Abbott Reeves');
+  assert.strictEqual(PEOPLE.pamela_r.name, 'Pamela Reeves');
+  assert.ok(!PEOPLE.pamela_r.born && !PEOPLE.naomi_gw.born && !PEOPLE.jonah_gw.born && !PEOPLE.e_reeves.born);
+  const william = COUPLES.find(c => c[0] === 'william_r' && c[1] === 'ann_r');
+  assert.deepStrictEqual(william[2], ['ellen_reeves', 'caroline_r2', 'pamela_r']);
+  assert.strictEqual(term('pamela_r'), '1st cousin once removed');
+  assert.strictEqual(term('e_reeves'), '1st cousin once removed');
 });
 
 test('gift views keep one grandparent side', () => {
@@ -102,6 +120,10 @@ test('gift views keep one grandparent side', () => {
   assert.ok(honey.people.eleanor && honey.people.murray && honey.people.max && honey.people.charles_r);
   assert.ok(honey.people.bradley && honey.people.mother && honey.people.rose_t && honey.people.herschel_h);
   assert.ok(!honey.people.gerrie && !honey.people.gerald && !honey.people.frank_gw && !honey.people.sidney_g && !honey.people.boruch_gw);
+  assert.ok(honey.people.e_reeves && honey.people.pamela_r && honey.people.andy_r && honey.people.william_r);
+  assert.ok(!honey.people.naomi_gw && !honey.people.debbie_farkas, 'Farkas children are on Jerry’s side, not Honey’s');
+  assert.ok(jerry.people.naomi_gw && jerry.people.jonah_gw && jerry.people.debbie_farkas && jerry.people.mona_mcdonald);
+  assert.ok(!jerry.people.e_reeves && !jerry.people.pamela_r);
   assert.ok(!G.parents.bradley.some(id => honey.people[id]), 'Honey includes Brad only as Rachel’s spouse');
   assert.ok(jerry.people.gerald && jerry.people.gerrie && jerry.people.frank_gw && jerry.people.sidney_g && jerry.people.max);
   assert.ok(jerry.people.bradley && jerry.people.mother);

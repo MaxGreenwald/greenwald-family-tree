@@ -121,3 +121,12 @@ These replace the spellings in the section above where they differ. Person ids a
 - Gardenswartz: Nathan "Dempsey" is one person. Lee, Beth, Mark, Ian, Jill and Wes are Rosyne and Nathan's children. Marsha (Benjamin) Gardenswartz is Ian's wife. William (Bill) Archenhold is Bernita Bloom's husband. Broome Bloom was a misreading of Rosyne and is removed.
 - milton_c and marian_t are deleted, including every reference.
 - Face photos for Murray Hoffman (CC BY-SA 4.0), Walter Cahners and Norman Cahners. Newspaper clippings are on the person card.
+
+## Corrections from Max, Dec 4 2026
+
+Names only. No birth dates or other private details. These people are living and younger.
+
+- Debra Farkas (was Debbie) and Moira MacDonald (was Moira McDonald) stay a couple. Their children are Naomi Farkas and Jonah Farkas, in that order. Max did not give a surname; it follows the Farkas children already in the tree (Jacob, Shayna, Amanda, Andrew), from Debra's side. They are on the main tree and on Jerry's tree. They are not on Honey's.
+- E. Reeves is Elizabeth Reeves. She was already Abbott Reeves's daughter, with Alex, Catherine, and Johnny, and stays there.
+- Pamela Reeves is William (Billy) and Joan Reeves's youngest daughter, after Ellen and Caroline.
+- Elizabeth and Pamela are on the main tree and on Honey's tree.
