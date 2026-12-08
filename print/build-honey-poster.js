@@ -1,5 +1,5 @@
 /* Honey poster in the same top-to-bottom layout as the website.
-   Width is the cousin rows. Height is a 36-inch banner roll.
+   One point in the PDF is 1/72 inch. No UserUnit.
    Run: node print/build-honey-poster.js
 */
 const fs = require('fs');
@@ -21,32 +21,30 @@ const BRANCH = {
   reeves: [0.690, 0.341, 0.247], cohens: [0.557, 0.231, 0.165], bloom: [0.769, 0.416, 0.416],
   kapstein: [0.639, 0.255, 0.420], eisenberg: [0.427, 0.173, 0.333],
 };
-const BG = [0.965, 0.957, 0.937];
-const INK = [0.122, 0.137, 0.157];
-const MUTED = [0.42, 0.44, 0.47];
-const LINE = [0.55, 0.53, 0.48];
-const BAND = [0, 0, 0];
+const BG = [1, 1, 1];
+const INK = [0.09, 0.10, 0.12];
+const MUTED = [0.22, 0.24, 0.27];
+const LINE = [0.20, 0.19, 0.17];
 
-const NAME_PT = 16;
+const NAME_PT = 28;
+const REL_PT = 18;
 const X_SCALE = NAME_PT / 14;
-const PAGE_H = 36 * 72;
-const MARGIN = 0.5 * 72;
-const TITLE_H = 58;
-const UU = 2;
+const Y_SCALE = X_SCALE;
+const MARGIN = 0.75 * 72;
+const TITLE_H = 92;
 
 const ys = ids.map(id => pos[id].y);
 const xs = ids.map(id => pos[id].x);
-const y0 = Math.min(...ys) - 90;
-const y1 = Math.max(...ys) + 150;
-const x0 = Math.min(...xs) - 200;
-const x1 = Math.max(...xs) + 200;
-const innerH = PAGE_H - MARGIN * 2 - TITLE_H;
-const Y_SCALE = innerH / (y1 - y0);
+const y0 = Math.min(...ys) - 120;
+const y1 = Math.max(...ys) + 210;
+const x0 = Math.min(...xs) - 240;
+const x1 = Math.max(...xs) + 240;
 const PAGE_W = (x1 - x0) * X_SCALE + MARGIN * 2;
+const PAGE_H = (y1 - y0) * Y_SCALE + MARGIN * 2 + TITLE_H;
 
 const X = wx => MARGIN + (wx - x0) * X_SCALE;
 const Y = wy => PAGE_H - MARGIN - TITLE_H - (wy - y0) * Y_SCALE;
-const uu = pt => pt / UU;
+const uu = pt => pt;
 
 const eg = pos.eleanor.gen;
 const COL_LABEL = {
@@ -112,36 +110,26 @@ fill(BG);
 rect(0, 0, PAGE_W, PAGE_H);
 
 fill(INK);
-textAt('F2', 28, MARGIN, PAGE_H - MARGIN - 30, 'The Hoffman & Reeves Family', false);
+textAt('F2', 48, MARGIN, PAGE_H - MARGIN - 42, 'The Hoffman & Reeves Family', false);
 fill(MUTED);
-const sizeLine = `${ids.length} people  ·  36 in high  ·  ${(PAGE_W / 72).toFixed(1)} in wide  ·  names ${NAME_PT} pt`;
-textAt('F1', 12, MARGIN, PAGE_H - MARGIN - 48, sizeLine, false);
-
-const gens = [...new Set(ids.map(id => pos[id].gen))].sort((a, b) => b - a);
-gens.forEach((g, i) => {
-  if (i % 2) return;
-  const wy = pos[ids.find(id => pos[id].gen === g)].y;
-  const top = Y(wy - 110);
-  const bot = Y(wy + 130);
-  fill([0, 0, 0]);
-  cmds.push('0.03 g');
-  rect(MARGIN, Math.min(top, bot), PAGE_W - MARGIN * 2, Math.abs(bot - top));
-  cmds.push('0 g');
-});
+const widthIn = PAGE_W / 72;
+const heightIn = PAGE_H / 72;
+const sizeLine = `${ids.length} people  ·  ${heightIn.toFixed(1)} in high  ·  ${widthIn.toFixed(1)} in wide  ·  names ${NAME_PT} pt`;
+textAt('F1', 18, MARGIN, PAGE_H - MARGIN - 72, sizeLine, false);
 
 stroke(LINE);
 routes.forEach(r => {
   if (r.couple) {
     const m = r.couple.match(/M([\d.-]+),([\d.-]+) H([\d.-]+)/);
-    if (m) hLine(X(+m[1]), X(+m[3]), Y(+m[2]), 1.6);
+    if (m) hLine(X(+m[1]), X(+m[3]), Y(+m[2]), 4);
   }
   if (r.kids) {
     const k = r.kids;
-    vLine(X(k.px), Y(k.stemTop), Y(k.bus), 1.25);
-    if (k.hi - k.lo > 0.5) hLine(X(k.lo), X(k.hi), Y(k.bus), 1.25);
+    vLine(X(k.px), Y(k.stemTop), Y(k.bus), 3.5);
+    if (k.hi - k.lo > 0.5) hLine(X(k.lo), X(k.hi), Y(k.bus), 3.5);
     k.drops.forEach(p => {
       const end = p.y - p.r;
-      if (end > k.bus + 0.5) vLine(X(p.x), Y(k.bus), Y(end), 1.25);
+      if (end > k.bus + 0.5) vLine(X(p.x), Y(k.bus), Y(end), 3.5);
     });
   }
 });
@@ -154,29 +142,29 @@ ids.forEach(id => {
   fill(BRANCH[p.branch] || [0.36, 0.38, 0.41]);
   circle(cx, cy, r);
   fill([1, 1, 1]);
-  const iniPt = Math.max(8, r * 0.42);
+  const iniPt = Math.max(18, r * 0.4);
   textAt('F2', iniPt, cx, cy - iniPt * 0.35, p.initials || '', true);
   const lines = wrap(p.name, 18);
   fill(INK);
-  lines.forEach((line, i) => textAt('F2', NAME_PT, cx, cy - r - 16 - i * (NAME_PT + 2), line, true));
+  lines.forEach((line, i) => textAt('F2', NAME_PT, cx, cy - r - 22 - i * (NAME_PT + 4), line, true));
   fill(MUTED);
-  textAt('F1', 11, cx, cy - r - 16 - lines.length * (NAME_PT + 2) - 2, relToHoney(id), true);
+  textAt('F1', REL_PT, cx, cy - r - 22 - lines.length * (NAME_PT + 4) - 6, relToHoney(id), true);
   const d = pos[id].gen - eg;
   if (COL_LABEL[d] && Math.abs(pos[id].x - Math.min(...ids.filter(i => pos[i].gen === pos[id].gen).map(i => pos[i].x))) < 1) {
     fill(MUTED);
-    textAt('F1', 11, MARGIN, cy + r + 4, COL_LABEL[d], false);
+    textAt('F1', 18, MARGIN, cy + r + 6, COL_LABEL[d], false);
   }
 });
 
 const stream = cmds.join('\n');
-const Wuu = uu(PAGE_W);
-const Huu = uu(PAGE_H);
+const Wuu = PAGE_W;
+const Huu = PAGE_H;
 const objects = [];
 function add(body) { objects.push(body); return objects.length; }
 const font1 = add('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>');
 const font2 = add('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>');
 const content = add(`<< /Length ${Buffer.byteLength(stream)} >>\nstream\n${stream}\nendstream`);
-const page = add(`<< /Type /Page /Parent PAGES 0 R /MediaBox [0 0 ${n(Wuu)} ${n(Huu)}] /UserUnit ${UU} /Contents ${content} 0 R /Resources << /Font << /F1 ${font1} 0 R /F2 ${font2} 0 R >> >> >>`);
+const page = add(`<< /Type /Page /Parent PAGES 0 R /MediaBox [0 0 ${n(Wuu)} ${n(Huu)}] /Contents ${content} 0 R /Resources << /Font << /F1 ${font1} 0 R /F2 ${font2} 0 R >> >> >>`);
 const pages = add(`<< /Type /Pages /Count 1 /Kids [${page} 0 R] >>`);
 const catalog = add(`<< /Type /Catalog /Pages ${pages} 0 R >>`);
 let pdf = '%PDF-1.6\n';
@@ -194,15 +182,19 @@ pdf += `trailer << /Size ${objects.length + 1} /Root ${catalog} 0 R >>\nstartxre
 const outDir = __dirname;
 fs.writeFileSync(path.join(outDir, 'honey-poster.pdf'), pdf);
 
-const inches = { w: PAGE_W / 72, h: PAGE_H / 72 };
+const inches = { w: widthIn, h: heightIn };
 const meta = {
   people: ids.length,
   namePt: NAME_PT,
+  relPt: REL_PT,
+  smallestPt: Math.min(REL_PT, 18),
   widthIn: Math.round(inches.w * 10) / 10,
-  heightIn: inches.h,
+  heightIn: Math.round(inches.h * 10) / 10,
   widthFeet: `${Math.floor(inches.w / 12)} ft ${(inches.w % 12).toFixed(1)} in`,
-  yScale: Math.round(Y_SCALE * 1000) / 1000,
-  xScale: Math.round(X_SCALE * 1000) / 1000,
+  heightFeet: `${Math.floor(inches.h / 12)} ft ${(inches.h % 12).toFixed(1)} in`,
+  mediaBox: [Math.round(PAGE_W * 100) / 100, Math.round(PAGE_H * 100) / 100],
+  yScale: Y_SCALE,
+  xScale: X_SCALE,
 };
 fs.writeFileSync(path.join(outDir, 'honey-poster-size.json'), JSON.stringify(meta, null, 2));
 console.log(JSON.stringify(meta));
@@ -211,7 +203,7 @@ function svgEsc(s) { return String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<
 const svg = [];
 svg.push(`<?xml version="1.0" encoding="UTF-8"?>`);
 svg.push(`<svg xmlns="http://www.w3.org/2000/svg" width="${n(PAGE_W)}pt" height="${n(PAGE_H)}pt" viewBox="0 0 ${n(PAGE_W)} ${n(PAGE_H)}">`);
-svg.push(`<rect width="100%" height="100%" fill="#f6f4ef"/>`);
+svg.push(`<rect width="100%" height="100%" fill="#ffffff"/>`);
 svg.push(`<text x="${n(MARGIN)}" y="${n(MARGIN + 28)}" font-family="Helvetica, sans-serif" font-size="28" font-weight="700" fill="#1f2328">The Hoffman &amp; Reeves Family</text>`);
 svg.push(`<text x="${n(MARGIN)}" y="${n(MARGIN + 48)}" font-family="Helvetica, sans-serif" font-size="12" fill="#6b6f76">${svgEsc(sizeLine)}</text>`);
 routes.forEach(r => {
@@ -229,7 +221,7 @@ routes.forEach(r => {
       if (end > k.bus + 0.5) parts.push(`M ${n(X(p.x))} ${n(PAGE_H - Y(k.bus))} V ${n(PAGE_H - Y(end))}`);
     });
   }
-  if (parts.length) svg.push(`<path d="${parts.join(' ')}" fill="none" stroke="#8d877c" stroke-width="1.4"/>`);
+  if (parts.length) svg.push(`<path d="${parts.join(' ')}" fill="none" stroke="#342f2a" stroke-width="3.5"/>`);
 });
 ids.forEach(id => {
   const p = side.people[id];
@@ -242,9 +234,9 @@ ids.forEach(id => {
   svg.push(`<text x="${n(cx)}" y="${n(cy + 3)}" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="${n(Math.max(8, r * 0.42))}" font-weight="700" fill="#fff">${svgEsc(p.initials || '')}</text>`);
   const lines = wrap(p.name, 18);
   lines.forEach((line, i) => {
-    svg.push(`<text x="${n(cx)}" y="${n(cy + r + 16 + i * (NAME_PT + 2))}" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="${NAME_PT}" font-weight="700" fill="#1f2328">${svgEsc(line)}</text>`);
+    svg.push(`<text x="${n(cx)}" y="${n(cy + r + 22 + i * (NAME_PT + 4))}" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="${NAME_PT}" font-weight="700" fill="#1f2328">${svgEsc(line)}</text>`);
   });
-  svg.push(`<text x="${n(cx)}" y="${n(cy + r + 16 + lines.length * (NAME_PT + 2) + 12)}" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="11" fill="#6b6f76">${svgEsc(relToHoney(id))}</text>`);
+  svg.push(`<text x="${n(cx)}" y="${n(cy + r + 22 + lines.length * (NAME_PT + 4) + REL_PT)}" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="${REL_PT}" fill="#383c44">${svgEsc(relToHoney(id))}</text>`);
 });
 svg.push('</svg>');
 fs.writeFileSync(path.join(outDir, 'honey-poster.svg'), svg.join('\n'));
