@@ -1,4 +1,4 @@
-/* Honey poster: generations packed independently, top to bottom.
+/* Honey poster: each family keeps its own colored connector.
    One PDF point is 1/72 inch. No UserUnit.
    Run: node print/build-honey-poster.js
 */
@@ -21,21 +21,20 @@ const BRANCH = {
 const BG = [1, 1, 1];
 const INK = [0.09, 0.10, 0.12];
 const MUTED = [0.16, 0.17, 0.20];
-const LINE = [0.18, 0.17, 0.15];
-
+const NODE_D = 112;
 const NAME_PT = 28;
 const REL_PT = 28;
 const CAPTION_PT = 18;
-const PERSON_GAP = 12;
-const FAMILY_GAP = 22;
-const PAD = 8;
+const PERSON_GAP = 14;
+const NODE = 112;
+const PAD = 10;
+const STROKE = 3.75;
 const R = id => (id === 'eleanor' ? 68 : 56);
 
 function cap(s) {
   return s.replace(/(^|\s)([a-z])/g, (m, sp, ch) => sp + ch.toUpperCase());
 }
 function pick(gender, m, f, x) { return gender === 'M' ? m : gender === 'F' ? f : x; }
-
 function fromHusband(term, gender) {
   const table = {
     father: ['father-in-law', 'mother-in-law', 'parent-in-law'],
@@ -89,11 +88,7 @@ function honeyLabel(id) {
 }
 
 const labels = {};
-const labelCount = {};
-ids.forEach(id => {
-  labels[id] = honeyLabel(id);
-  labelCount[labels[id]] = (labelCount[labels[id]] || 0) + 1;
-});
+ids.forEach(id => { labels[id] = honeyLabel(id); });
 const relatives = ids.filter(id => labels[id] === 'Relative' || /relative by marriage/i.test(labels[id]));
 if (relatives.length) console.log('RELATIVE', relatives.map(id => side.people[id].name + ' => ' + labels[id]).join(' | '));
 
@@ -109,13 +104,15 @@ function wrapBalanced(s) {
     const w = Math.max(textW(a, NAME_PT), textW(b, NAME_PT));
     if (w < bestW) { bestW = w; best = [a, b]; }
   }
-  if (best.length === 1 && textW(s, NAME_PT) > 220) {
-    const mid = Math.ceil(words.length / 2);
-    best = [words.slice(0, mid).join(' '), words.slice(mid).join(' ')];
+  if (best.length === 1 && textW(s, NAME_PT) > 240) {
+    const mid = Math.ceil(s.length / 2);
+    best = [s.slice(0, mid), s.slice(mid)];
   }
   return best;
 }
 function lineH(pt) { return pt + 6; }
+function darker(rgb) { return rgb.map(v => Math.max(0, v * 0.78)); }
+function hex(rgb) { return '#' + rgb.map(v => Math.round(Math.min(1, v) * 255).toString(16).padStart(2, '0')).join(''); }
 
 const genOf = {};
 ids.forEach(id => { genOf[id] = L.pos[id].gen; });
@@ -129,101 +126,320 @@ ids.forEach(id => {
   const nameW = Math.max(...nameLines.map(l => textW(l, NAME_PT)));
   const relW = Math.max(...relLines.map(l => textW(l, REL_PT)));
   people[id] = {
-    id, r,
-    nameLines, relLines,
+    id, r, nameLines, relLines, nameW, relW,
     nameH: nameLines.length * lineH(NAME_PT),
     relH: relLines.length * lineH(REL_PT),
     w: Math.max(r * 2, nameW, relW),
   };
 });
 
-function unitsFor(gen) {
-  const members = ids.filter(id => genOf[id] === gen).sort((a, b) => L.pos[a].x - L.pos[b].x);
-  const seen = new Set();
-  const units = [];
-  members.forEach(id => {
-    if (seen.has(id)) return;
-    const mates = (G.spouses[id] || []).filter(s => genOf[s] === gen && people[s]);
-    const group = [id, ...mates].sort((a, b) => L.pos[a].x - L.pos[b].x);
-    group.forEach(m => seen.add(m));
-    units.push(group);
-  });
-  return units;
+const rawFamilies = G.families.filter(f => people[f.a] && (f.kids || []).some(k => people[k])).map(f => ({
+  parents: [f.a, f.b].filter(id => id && people[id]),
+  kids: (f.kids || []).filter(id => people[id]),
+}));
+
+function sameGenMates(id) {
+  return (G.spouses[id] || []).filter(s => people[s] && genOf[s] === genOf[id]);
+}
+function byX(a, b) { return L.pos[a].x - L.pos[b].x; }
+
+function packVariable(desiredReal, widths, gapsAfter) {
+  const inflated = widths.map((w, i) => w + (gapsAfter[i] || 0));
+  const desiredInf = desiredReal.map((d, i) => d + (gapsAfter[i] || 0) / 2);
+  const centers = F.packBlocks(desiredInf, inflated, 0);
+  return centers.map((c, i) => c - (gapsAfter[i] || 0) / 2);
 }
 
-const rows = genKeys.map(gen => ({ gen, units: unitsFor(gen), people: [] }));
-rows.forEach(row => {
-  let x = 0;
-  row.units.forEach((unit, ui) => {
-    unit.forEach((id, i) => {
-      const p = people[id];
-      p.cx = x + p.w / 2;
-      p.left = x;
-      row.people.push(p);
-      x += p.w;
-      if (i < unit.length - 1) x += PERSON_GAP;
+function buildForest(familyGap) {
+  const bloodHome = {};
+  rawFamilies.forEach(fam => fam.kids.forEach(k => { if (people[k]) bloodHome[k] = fam; }));
+  const assigned = new Set();
+  const units = [];
+  rawFamilies.forEach(fam => {
+    const clusters = [];
+    fam.kids.slice().sort(byX).forEach(kid => {
+      if (assigned.has(kid)) return;
+      const external = sameGenMates(kid).filter(m => !bloodHome[m] && !assigned.has(m));
+      const leftM = external.filter(m => L.pos[m].x < L.pos[kid].x).sort(byX);
+      const rightM = external.filter(m => L.pos[m].x >= L.pos[kid].x).sort(byX);
+      const cluster = [...leftM, kid, ...rightM];
+      cluster.forEach(id => assigned.add(id));
+      clusters.push(cluster);
     });
-    if (ui < row.units.length - 1) x += FAMILY_GAP;
+    if (!clusters.length) return;
+    const members = clusters.flat();
+    units.push({ clusters, members, fam, gen: genOf[members[0]] });
   });
-  row.width = x;
-  const above = Math.max(...row.people.map(p => p.nameH + PAD + p.r));
-  const below = Math.max(...row.people.map(p => p.r + PAD + p.relH));
-  row.above = above;
-  row.below = below;
-  row.height = above + below;
+  ids.filter(id => !assigned.has(id)).sort(byX).forEach(id => {
+    if (assigned.has(id)) return;
+    const mates = sameGenMates(id).filter(s => !assigned.has(s)).sort(byX);
+    const members = [...mates.filter(m => L.pos[m].x < L.pos[id].x), id, ...mates.filter(m => L.pos[m].x >= L.pos[id].x)];
+    members.forEach(m => assigned.add(m));
+    units.push({ clusters: [members], members, fam: null, gen: genOf[id] });
+  });
+
+  const byGen = {};
+  units.forEach(u => { (byGen[u.gen] = byGen[u.gen] || []).push(u); });
+  function glueBridges(list) {
+    const arr = list.slice().sort((a, b) => Math.min(...a.members.map(id => L.pos[id].x)) - Math.min(...b.members.map(id => L.pos[id].x)));
+    const unitOf = {};
+    arr.forEach(u => u.members.forEach(id => { unitOf[id] = u; }));
+    const pairs = [];
+    const seen = new Set();
+    arr.forEach(u => u.members.forEach(id => {
+      (G.spouses[id] || []).forEach(m => {
+        const v = unitOf[m];
+        if (!v || v === u) return;
+        const key = [id, m].sort().join('|');
+        if (seen.has(key)) return;
+        seen.add(key);
+        const leftUnit = L.pos[id].x <= L.pos[m].x ? unitOf[id] : v;
+        const rightUnit = leftUnit === unitOf[id] ? v : unitOf[id];
+        pairs.push([leftUnit, rightUnit]);
+      });
+    }));
+    pairs.forEach(([leftUnit, rightUnit]) => {
+      const out = [];
+      let placed = false;
+      arr.forEach(x => {
+        if (x === leftUnit || x === rightUnit) {
+          if (!placed) { out.push(leftUnit, rightUnit); placed = true; }
+          return;
+        }
+        out.push(x);
+      });
+      arr.length = 0;
+      out.forEach(x => arr.push(x));
+    });
+    return arr;
+  }
+  function orientList(list) {
+    list.forEach((u, i) => {
+      const prev = new Set((list[i - 1] || { members: [] }).members);
+      const next = new Set((list[i + 1] || { members: [] }).members);
+      const left = [], mid = [], right = [];
+      u.clusters.forEach(c => {
+        const toward = side => c.filter(id => (G.spouses[id] || []).some(m => side.has(m)));
+        const bridgeL = toward(prev);
+        const bridgeR = toward(next);
+        if (bridgeL.length) {
+          const rest = c.filter(id => !bridgeL.includes(id));
+          left.push([...bridgeL, ...rest]);
+        } else if (bridgeR.length) {
+          const rest = c.filter(id => !bridgeR.includes(id));
+          right.push([...rest, ...bridgeR]);
+        } else mid.push(c);
+      });
+      u.clusters = [...left, ...mid, ...right];
+      u.members = u.clusters.flat();
+    });
+  }
+  Object.keys(byGen).forEach(gen => {
+    byGen[gen] = glueBridges(byGen[gen]);
+    orientList(byGen[gen]);
+  });
+
+  function unitWidth(u) {
+    return u.members.reduce((s, id) => s + people[id].w, 0) + PERSON_GAP * (u.members.length - 1);
+  }
+  function facing(a, b) {
+    if (!a || !b || !a.members.length || !b.members.length) return false;
+    return (G.spouses[a.members[a.members.length - 1]] || []).includes(b.members[0]);
+  }
+  function personalDesired(id) {
+    const kids = rawFamilies.filter(f => f.parents.includes(id)).flatMap(f => f.kids);
+    const xs = kids.map(k => people[k].cx).filter(v => v != null);
+    if (!xs.length) return null;
+    return xs.reduce((s, v) => s + v, 0) / xs.length;
+  }
+  function minLayout(u) {
+    return Math.min(...u.members.map(id => L.pos[id].x));
+  }
+  function unitDesired(u) {
+    if (u.fam) {
+      const ps = u.fam.parents.map(id => people[id] && people[id].cx).filter(v => v != null);
+      if (ps.length) return ps.reduce((s, v) => s + v, 0) / ps.length;
+    }
+    return 0;
+  }
+  function lockChains(list, desired, widths, gaps, face) {
+    let i = 0;
+    while (i < list.length) {
+      let j = i;
+      while (j < list.length - 1 && face[j]) j++;
+      if (j === i + 1) {
+        // Keep each sibling group on its own parents. packBlocks enforces the minimum gap.
+      } else if (j > i) {
+        const mid = desired.slice(i, j + 1).reduce((s, d) => s + d, 0) / (j - i + 1);
+        let chainW = 0;
+        for (let k = i; k <= j; k++) chainW += widths[k] + (k < j ? gaps[k] : 0);
+        let left = mid - chainW / 2;
+        for (let k = i; k <= j; k++) {
+          desired[k] = left + widths[k] / 2;
+          left += widths[k] + (gaps[k] || 0);
+        }
+      }
+      i = j + 1;
+    }
+  }
+
+  function bridgePairs(list) {
+    const unitOf = {};
+    list.forEach(u => u.members.forEach(id => { unitOf[id] = u; }));
+    const pairs = [];
+    const seen = new Set();
+    list.forEach(u => u.members.forEach(id => {
+      (G.spouses[id] || []).forEach(m => {
+        const v = unitOf[m];
+        if (!v || v === u) return;
+        const key = [id, m].sort().join('|');
+        if (seen.has(key)) return;
+        seen.add(key);
+        pairs.push(L.pos[id].x <= L.pos[m].x ? [u, v, id, m] : [v, u, m, id]);
+      });
+    }));
+    return pairs;
+  }
+
+  function parentTarget(id) {
+    const fam = bloodHome[id];
+    if (!fam) return null;
+    const ps = fam.parents.map(p => people[p] && people[p].cx).filter(v => v != null);
+    if (!ps.length) return null;
+    return ps.reduce((s, v) => s + v, 0) / ps.length;
+  }
+  function placeList(list) {
+    if (!list.length) return;
+    orientList(list);
+    const widths = list.map(unitWidth);
+    const desired = list.map(u => {
+      const ds = u.members.map(parentTarget).filter(v => v != null);
+      if (!ds.length) return 0;
+      return ds.reduce((s, v) => s + v, 0) / ds.length;
+    });
+    for (let i = 0; i < list.length - 1; i++) {
+      if (!facing(list[i], list[i + 1])) continue;
+      const mid = (desired[i] + desired[i + 1]) / 2;
+      const pairW = widths[i] + PERSON_GAP + widths[i + 1];
+      desired[i] = mid - pairW / 2 + widths[i] / 2;
+      desired[i + 1] = mid + pairW / 2 - widths[i + 1] / 2;
+    }
+    const gaps = [];
+    for (let i = 0; i < list.length - 1; i++) gaps.push(facing(list[i], list[i + 1]) ? PERSON_GAP : familyGap);
+    const centers = packVariable(desired, widths, gaps);
+    list.forEach((u, i) => {
+      let x = centers[i] - widths[i] / 2;
+      u.members.forEach((id, k) => {
+        people[id].left = x;
+        people[id].cx = x + people[id].w / 2;
+        people[id].unit = u;
+        x += people[id].w + (k < u.members.length - 1 ? PERSON_GAP : 0);
+      });
+      u.cx = centers[i];
+    });
+  }
+  genKeys.forEach(gen => placeList(byGen[gen] || []));
+  const minLeft = Math.min(...ids.map(id => people[id].left));
+  const maxRight = Math.max(...ids.map(id => people[id].left + people[id].w));
+  return { width: maxRight - minLeft, units };
+}
+
+function layoutAt(familyGap) {
+  ids.forEach(id => { delete people[id].cx; delete people[id].left; delete people[id].group; delete people[id].unit; });
+  return buildForest(familyGap);
+}
+
+let FAMILY_GAP = NODE * 1.5;
+let laid = layoutAt(FAMILY_GAP);
+if ((laid.width + 1.5 * 72) / 72 > 16 * 12) {
+  FAMILY_GAP = NODE;
+  laid = layoutAt(FAMILY_GAP);
+}
+
+const missing = ids.filter(id => people[id].cx == null);
+if (missing.length) {
+  console.error('unplaced', missing.join(', '));
+  process.exit(1);
+}
+
+const rows = genKeys.map(gen => {
+  const members = ids.filter(id => genOf[id] === gen);
+  const above = Math.max(...members.map(id => people[id].nameH + PAD + people[id].r));
+  const below = Math.max(...members.map(id => people[id].r + PAD + people[id].relH));
+  return { gen, members, above, below, height: above + below, people: members.map(id => people[id]) };
 });
 
-const families = G.families.filter(f => people[f.a] && (f.kids || []).some(k => people[k])).map(f => {
-  const parents = [f.a, f.b].filter(id => id && people[id]);
-  const kids = (f.kids || []).filter(id => people[id]);
-  return { parents, kids };
-}).filter(f => f.kids.length);
+const rowIndex = {};
+rows.forEach((row, i) => { rowIndex[row.gen] = i; });
 
-const maxTracks = Math.max(...rows.slice(0, -1).map((row, i) => {
-  const childGen = rows[i + 1].gen;
-  return families.filter(f => genOf[f.parents[0]] === row.gen && f.kids.some(k => genOf[k] === childGen)).length;
-}), 1);
-const TRACK = 14;
-const GUTTER = 24 + maxTracks * TRACK;
+function familySpan(fam) {
+  const xs = fam.kids.map(id => people[id].cx);
+  if (fam.parents.length >= 2) {
+    const pair = fam.parents.slice().sort((a, b) => people[a].cx - people[b].cx);
+    xs.push(coupleDropX(people[pair[0]], people[pair[1]]).dropX);
+  } else {
+    const p = people[fam.parents[0]];
+    xs.push(p.cx + Math.max(p.r, p.relW / 2) + 8);
+  }
+  return { lo: Math.min(...xs), hi: Math.max(...xs) };
+}
+
+const buses = [];
+rows.forEach((row, i) => {
+  if (i === rows.length - 1) return;
+  const next = rows[i + 1].gen;
+  const fams = rawFamilies.filter(f => f.parents.some(id => genOf[id] === row.gen) && f.kids.some(id => genOf[id] === next));
+  const spans = fams.map(fam => ({ fam, ...familySpan(fam) }));
+  spans.sort((a, b) => a.lo - b.lo);
+  const tracks = [];
+  spans.forEach(s => {
+    let t = 0;
+    while (tracks[t] && tracks[t].some(o => s.hi > o.lo + 2 && o.hi > s.lo + 2)) t++;
+    if (!tracks[t]) tracks[t] = [];
+    tracks[t].push(s);
+    s.fam.track = t;
+    s.fam.rowGen = row.gen;
+  });
+  row.tracks = Math.max(1, tracks.length);
+  row.gutter = 40 + row.tracks * 18;
+  spans.forEach(s => buses.push(s.fam));
+});
 
 const MARGIN = 0.75 * 72;
 const TITLE_H = 100;
-const maxRowW = Math.max(...rows.map(r => r.width));
-const PAGE_W = maxRowW + MARGIN * 2;
-const PAGE_H = MARGIN * 2 + TITLE_H + rows.reduce((s, r) => s + r.height, 0) + GUTTER * (rows.length - 1);
+const minX = Math.min(...ids.map(id => people[id].left));
+const maxX = Math.max(...ids.map(id => people[id].left + people[id].w));
+ids.forEach(id => { people[id].cx += MARGIN - minX; people[id].left += MARGIN - minX; });
+const PAGE_W = (maxX - minX) + MARGIN * 2;
+const PAGE_H = MARGIN * 2 + TITLE_H + rows.reduce((s, r) => s + r.height, 0) + rows.slice(0, -1).reduce((s, r) => s + r.gutter, 0);
 
-let top = PAGE_H - MARGIN - TITLE_H;
-rows.forEach((row, i) => {
-  const shift = MARGIN + (maxRowW - row.width) / 2;
-  row.people.forEach(p => { p.cx += shift; p.left += shift; });
-  row.cy = top - row.above;
-  row.namePeak = Math.max(...row.people.map(p => row.cy + p.r + PAD + p.nameH));
-  row.relFloor = Math.min(...row.people.map(p => row.cy - p.r - PAD - p.relH));
+let cursor = PAGE_H - MARGIN - TITLE_H;
+rows.forEach(row => {
+  row.cy = cursor - row.above;
   row.people.forEach(p => {
+    p.cy = row.cy;
     p.nameTop = row.cy + p.r + PAD + p.nameH;
     p.nameBottom = row.cy + p.r + PAD;
     p.relTop = row.cy - p.r - PAD;
     p.relBottom = row.cy - p.r - PAD - p.relH;
   });
-  if (i < rows.length - 1) {
-    const next = rows[i + 1];
-    const tracks = families.filter(f => genOf[f.parents[0]] === row.gen && f.kids.some(k => genOf[k] === next.gen));
-    tracks.sort((a, b) => {
-      const ax = a.parents.reduce((s, id) => s + people[id].cx, 0) / a.parents.length;
-      const bx = b.parents.reduce((s, id) => s + people[id].cx, 0) / b.parents.length;
-      return ax - bx;
-    });
-    tracks.forEach((f, t) => { f.busY = row.relFloor - 18 - t * TRACK; });
-    top = row.relFloor - GUTTER;
-  }
+  row.relFloor = Math.min(...row.people.map(p => p.relBottom));
+  cursor = row.relFloor - (row.gutter || 0);
+});
+rawFamilies.forEach(fam => {
+  if (fam.track == null) return;
+  const row = rows[rowIndex[fam.rowGen]];
+  fam.busY = row.relFloor - 18 - fam.track * 18;
 });
 
 const cmds = [];
-const segments = [];
-function fill(c) { cmds.push(`${c.map(v => n(v)).join(' ')} rg`); }
-function stroke(c) { cmds.push(`${c.map(v => n(v)).join(' ')} RG`); }
+const segs = [];
+const anchors = [];
+const textBoxes = [];
 function n(v) { return (Math.round(v * 100) / 100).toString(); }
 function esc(s) { return String(s).replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)'); }
+function fill(c) { cmds.push(`${c.map(v => n(v)).join(' ')} rg`); }
+function stroke(c) { cmds.push(`${c.map(v => n(v)).join(' ')} RG`); }
 function rect(x, y, w, h) { cmds.push(`${n(x)} ${n(y)} ${n(w)} ${n(h)} re f`); }
 function circle(cx, cy, r) {
   const k = 0.5522847498;
@@ -241,60 +457,193 @@ function textAt(font, pt, x, y, s, center) {
   cmds.push(`(${esc(s)}) Tj`);
   cmds.push('ET');
 }
-function hSeg(x1, x2, y, w) {
-  if (Math.abs(x2 - x1) < 0.4) return;
-  cmds.push(`${n(w)} w ${n(x1)} ${n(y)} m ${n(x2)} ${n(y)} l S`);
-  segments.push({ x1: Math.min(x1, x2), y1: y - w / 2, x2: Math.max(x1, x2), y2: y + w / 2 });
+function addSeg(x1, y1, x2, y2, color, role) {
+  const horiz = Math.abs(y1 - y2) < 0.01;
+  if (horiz && Math.abs(x2 - x1) < 0.2) return;
+  if (!horiz && Math.abs(y2 - y1) < 0.2) return;
+  stroke(color);
+  cmds.push(`${n(STROKE)} w ${n(x1)} ${n(y1)} m ${n(x2)} ${n(y2)} l S`);
+  segs.push({
+    h: horiz,
+    x1: horiz ? Math.min(x1, x2) : x1,
+    x2: horiz ? Math.max(x1, x2) : x1,
+    y1: horiz ? y1 : Math.min(y1, y2),
+    y2: horiz ? y1 : Math.max(y1, y2),
+    color,
+    role: role || 'line',
+  });
 }
-function vSeg(x, y1, y2, w) {
-  if (Math.abs(y2 - y1) < 0.4) return;
-  cmds.push(`${n(w)} w ${n(x)} ${n(y1)} m ${n(x)} ${n(y2)} l S`);
-  segments.push({ x1: x - w / 2, y1: Math.min(y1, y2), x2: x + w / 2, y2: Math.max(y1, y2) });
-}
-
-const textBoxes = [];
 function addTextBox(cx, baseline, pt, s) {
   const w = textW(s, pt);
-  textBoxes.push({ x1: cx - w / 2 - 1, y1: baseline - pt * 0.25, x2: cx + w / 2 + 1, y2: baseline + pt * 0.85 });
+  textBoxes.push({ x1: cx - w / 2 - 1, y1: baseline - pt * 0.28, x2: cx + w / 2 + 1, y2: baseline + pt * 0.92 });
+}
+function lineColor(parents, kids) {
+  const branches = kids.map(id => side.people[id] && side.people[id].branch).filter(Boolean);
+  const score = id => branches.filter(b => b === side.people[id].branch).length * 10 + (G.parents[id] || []).filter(p => people[p]).length;
+  const id = parents.slice().sort((a, b) => score(b) - score(a) || String(a).localeCompare(String(b)))[0];
+  return darker(BRANCH[side.people[id].branch] || [0.25, 0.25, 0.25]);
+}
+function coupleDropX(left, right) {
+  const x1 = left.cx + left.r;
+  const x2 = right.cx - right.r;
+  const gapLo = left.left + left.w;
+  const gapHi = right.left;
+  if (gapHi > gapLo + 1 && x2 > x1) {
+    const lo = Math.max(gapLo, x1);
+    const hi = Math.min(gapHi, x2);
+    if (hi > lo + 0.4) return { x1, x2, dropX: (lo + hi) / 2 };
+  }
+  return { x1, x2, dropX: (x1 + x2) / 2 };
 }
 
 fill(BG);
 rect(0, 0, PAGE_W, PAGE_H);
 fill(INK);
 textAt('F2', 48, MARGIN, PAGE_H - MARGIN - 46, 'The Hoffman & Reeves Family', false);
-addTextBox(MARGIN + textW('The Hoffman & Reeves Family', 48) / 2, PAGE_H - MARGIN - 46, 48, 'The Hoffman & Reeves Family');
 fill(MUTED);
 const widthIn = PAGE_W / 72;
 const heightIn = PAGE_H / 72;
 const sizeLine = `${ids.length} people  ·  ${heightIn.toFixed(1)} in high  ·  ${widthIn.toFixed(1)} in wide  ·  names ${NAME_PT} pt`;
-textAt('F1', CAPTION_PT, MARGIN, PAGE_H - MARGIN - 78, sizeLine, false);
+textAt('F1', CAPTION_PT, MARGIN, PAGE_H - MARGIN - 80, sizeLine, false);
 
-stroke(LINE);
-families.forEach(f => {
-  if (f.busY == null) return;
-  const pcs = f.parents.map(id => people[id]);
-  const px = pcs.reduce((s, p) => s + p.cx, 0) / pcs.length;
-  const parentBottom = Math.min(...pcs.map(p => p.relBottom));
-  vSeg(px, parentBottom - 8, f.busY, 3.5);
-  const xs = f.kids.map(id => people[id].cx);
-  const lo = Math.min(px, ...xs);
-  const hi = Math.max(px, ...xs);
-  hSeg(lo, hi, f.busY, 3.5);
-  f.kids.forEach(id => {
+const drawn = [];
+rawFamilies.forEach(fam => {
+  const color = lineColor(fam.parents, fam.kids);
+  const row = rows.find(r => r.gen === genOf[fam.parents[0]]);
+  const cy = row.cy;
+  let dropX;
+  let dropTop;
+  if (fam.parents.length >= 2) {
+    const pair = fam.parents.slice().sort((a, b) => people[a].cx - people[b].cx);
+    const left = people[pair[0]];
+    const right = people[pair[1]];
+    const ends = coupleDropX(left, right);
+    addSeg(ends.x1, cy, ends.x2, cy, color, 'spouse');
+    dropX = ends.dropX;
+    dropTop = cy;
+  } else {
+    const p = people[fam.parents[0]];
+    const jogY = ((p.cy - p.r) + p.relTop) / 2;
+    const jogX = p.cx + Math.max(p.r, p.relW / 2) + 8;
+    addSeg(p.cx, p.cy - p.r, p.cx, jogY, color, 'stem');
+    addSeg(p.cx, jogY, jogX, jogY, color, 'jog');
+    dropX = jogX;
+    dropTop = jogY;
+  }
+  const kidXs = fam.kids.map(id => people[id].cx);
+  const lo = Math.min(dropX, ...kidXs);
+  const hi = Math.max(dropX, ...kidXs);
+  addSeg(dropX, dropTop, dropX, fam.busY, color, 'drop');
+  if (hi - lo > 0.4) addSeg(lo, fam.busY, hi, fam.busY, color, 'bus');
+  fam.kids.forEach(id => {
     const child = people[id];
-    vSeg(child.cx, f.busY, child.nameTop + 10, 3.5);
+    addSeg(child.cx, fam.busY, child.cx, child.nameTop + 10, color, 'child');
+    anchors.push({ x: child.cx, y: child.nameTop + 10 });
   });
+  drawn.push({ fam, color, dropX, dropTop, lo, hi });
 });
+
 rows.forEach(row => {
-  row.units.forEach(unit => {
-    for (let i = 0; i < unit.length - 1; i++) {
-      const a = people[unit[i]];
-      const b = people[unit[i + 1]];
-      if (!(G.spouses[a.id] || []).includes(b.id)) continue;
-      hSeg(a.cx + a.r, b.cx - b.r, row.cy, 4);
-    }
+  const couples = [];
+  row.members.forEach(id => {
+    sameGenMates(id).forEach(s => {
+      if (people[id].cx < people[s].cx) couples.push([id, s]);
+    });
+  });
+  couples.forEach(([a, b]) => {
+    const left = people[a];
+    const right = people[b];
+    const fam = rawFamilies.find(f => f.parents.includes(a) && f.parents.includes(b) && f.kids.length);
+    if (fam) return;
+    const color = lineColor([a, b], []);
+    addSeg(left.cx + left.r, row.cy, right.cx - right.r, row.cy, color, 'spouse');
   });
 });
+
+function onSeg(x, y, s) {
+  const e = 0.8;
+  if (s.h) return Math.abs(y - s.y1) <= e && x >= s.x1 - e && x <= s.x2 + e;
+  return Math.abs(x - s.x1) <= e && y >= s.y1 - e && y <= s.y2 + e;
+}
+function touchesCircle(x, y) {
+  const e = 0.8;
+  return ids.some(id => Math.abs(Math.hypot(x - people[id].cx, y - people[id].cy) - people[id].r) <= e);
+}
+function touchesAnchor(x, y) {
+  const e = 0.8;
+  return anchors.some(a => Math.abs(a.x - x) <= e && Math.abs(a.y - y) <= e);
+}
+const logical = [];
+function remember(x1, y1, x2, y2) {
+  const h = Math.abs(y1 - y2) <= 0.01;
+  logical.push({
+    h,
+    x1: h ? Math.min(x1, x2) : x1,
+    x2: h ? Math.max(x1, x2) : x1,
+    y1: h ? y1 : Math.min(y1, y2),
+    y2: h ? y1 : Math.max(y1, y2),
+  });
+}
+segs.forEach(s => logical.push(s));
+
+const failures = [];
+logical.forEach((s, i) => {
+  [[s.x1, s.y1], [s.x2, s.y2]].forEach(([x, y], end) => {
+    const other = logical.some((o, j) => j !== i && onSeg(x, y, o));
+    if (other || touchesCircle(x, y) || touchesAnchor(x, y)) return;
+    failures.push(`floating end (${n(x)}, ${n(y)})`);
+  });
+});
+for (let i = 0; i < logical.length; i++) {
+  for (let j = i + 1; j < logical.length; j++) {
+    const a = logical[i], b = logical[j];
+    if (a.role !== 'bus' || b.role !== 'bus') continue;
+    if (!a.h || !b.h || Math.abs(a.y1 - b.y1) > 0.8) continue;
+    if (a.x2 > b.x1 + 0.8 && b.x2 > a.x1 + 0.8) failures.push(`bus overlap y=${n(a.y1)} a=${n(a.x1)}-${n(a.x2)} b=${n(b.x1)}-${n(b.x2)}`);
+  }
+}
+function circleHitsSpan(id, x1, x2, y) {
+  const p = people[id];
+  if (Math.abs(p.cy - y) >= p.r - 0.2) return false;
+  const dx = Math.sqrt(Math.max(0, p.r * p.r - (y - p.cy) * (y - p.cy)));
+  return p.cx + dx > x1 + 0.6 && p.cx - dx < x2 - 0.6;
+}
+rawFamilies.forEach(fam => {
+  fam.kids.forEach(id => {
+    const child = people[id];
+    const stem = logical.find(s => !s.h && Math.abs(s.x1 - child.cx) < 0.8 && Math.abs(s.y1 - (child.nameTop + 10)) < 0.8);
+    if (!stem) failures.push(`child stem misses ${id}`);
+    else if (!logical.some(s => s !== stem && onSeg(child.cx, fam.busY, s))) failures.push(`child stem misses bus ${id}`);
+  });
+  if (fam.parents.length < 2) {
+    const p = people[fam.parents[0]];
+    const stem = logical.find(s => !s.h && Math.abs(s.x1 - p.cx) < 0.8 && Math.abs(s.y2 - (p.cy - p.r)) < 1.2);
+    if (!stem) failures.push(`single parent stem misses ${fam.parents[0]}`);
+    return;
+  }
+  const pair = fam.parents.slice().sort((a, b) => people[a].cx - people[b].cx);
+  const left = people[pair[0]], right = people[pair[1]];
+  const ends = coupleDropX(left, right);
+  const y = left.cy;
+  const spouse = logical.find(s => s.h && s.role === 'spouse' && Math.abs(s.y1 - y) < 0.8 && s.x1 <= ends.x1 + 0.8 && s.x2 >= ends.x2 - 0.8);
+  if (!spouse) failures.push(`missing spouse line ${pair.join('+')}`);
+  else {
+    if (Math.abs(Math.hypot(spouse.x1 - left.cx, spouse.y1 - left.cy) - left.r) > 1.2) failures.push(`spouse line misses ${pair[0]}`);
+    if (Math.abs(Math.hypot(spouse.x2 - right.cx, spouse.y2 - right.cy) - right.r) > 1.2) failures.push(`spouse line misses ${pair[1]}`);
+    ids.forEach(id => {
+      if (id === pair[0] || id === pair[1]) return;
+      if (circleHitsSpan(id, spouse.x1, spouse.x2, y)) failures.push(`spouse line crosses ${id} ${pair.join('+')}`);
+    });
+  }
+  const drop = logical.find(s => !s.h && Math.abs(s.x1 - ends.dropX) < 0.8 && Math.abs(Math.max(s.y1, s.y2) - y) < 0.8);
+  if (!drop) failures.push(`drop misses spouse line ${pair.join('+')}`);
+  else if (spouse && !onSeg(ends.dropX, y, spouse)) failures.push(`drop misses spouse line ${pair.join('+')}`);
+});
+if (failures.length) {
+  console.error(failures.slice(0, 8).join('\n'));
+  console.error(`connector check failed: ${failures.length}`);
+  process.exit(1);
+}
 
 rows.forEach(row => {
   row.people.forEach(p => {
@@ -302,31 +651,36 @@ rows.forEach(row => {
     fill(col);
     circle(p.cx, row.cy, p.r);
     fill([1, 1, 1]);
-    const ini = side.people[p.id].initials || '';
     const iniPt = Math.max(20, p.r * 0.38);
-    textAt('F2', iniPt, p.cx, row.cy - iniPt * 0.35, ini, true);
+    textAt('F2', iniPt, p.cx, row.cy - iniPt * 0.35, side.people[p.id].initials || '', true);
     fill(INK);
     p.nameLines.forEach((line, i) => {
       const baseline = p.nameBottom + (p.nameLines.length - 1 - i) * lineH(NAME_PT) + 4;
       textAt('F2', NAME_PT, p.cx, baseline, line, true);
-      addTextBox(p.cx, baseline, NAME_PT, line);
+      textBoxes.push({ x1: p.cx - textW(line, NAME_PT) / 2, y1: baseline - 4, x2: p.cx + textW(line, NAME_PT) / 2, y2: baseline + NAME_PT });
     });
     fill(MUTED);
     p.relLines.forEach((line, i) => {
       const baseline = p.relTop - REL_PT - i * lineH(REL_PT);
       textAt('F1', REL_PT, p.cx, baseline, line, true);
-      addTextBox(p.cx, baseline, REL_PT, line);
+      textBoxes.push({ x1: p.cx - textW(line, REL_PT) / 2, y1: baseline - 4, x2: p.cx + textW(line, REL_PT) / 2, y2: baseline + REL_PT });
     });
   });
 });
 
 let hits = 0;
-segments.forEach(s => {
+segs.forEach(s => {
+  const box = s.h
+    ? { x1: s.x1, x2: s.x2, y1: s.y1 - STROKE / 2, y2: s.y1 + STROKE / 2 }
+    : { x1: s.x1 - STROKE / 2, x2: s.x1 + STROKE / 2, y1: s.y1, y2: s.y2 };
   textBoxes.forEach(t => {
-    if (s.x2 > t.x1 && s.x1 < t.x2 && s.y2 > t.y1 && s.y1 < t.y2) hits++;
+    if (box.x2 > t.x1 && box.x1 < t.x2 && box.y2 > t.y1 && box.y1 < t.y2) hits++;
   });
 });
-console.log('line/text overlaps', hits);
+if (hits) {
+  console.error(`lines cross text: ${hits}`);
+  process.exit(1);
+}
 
 const stream = cmds.join('\n');
 const objects = [];
@@ -347,40 +701,23 @@ const xref = Buffer.byteLength(pdf);
 pdf += `xref\n0 ${objects.length + 1}\n0000000000 65535 f \n`;
 offsets.slice(1).forEach(o => { pdf += `${String(o).padStart(10, '0')} 00000 n \n`; });
 pdf += `trailer << /Size ${objects.length + 1} /Root ${catalog} 0 R >>\nstartxref\n${xref}\n%%EOF\n`;
-
-const outDir = __dirname;
-fs.writeFileSync(path.join(outDir, 'honey-poster.pdf'), pdf);
+fs.writeFileSync(path.join(__dirname, 'honey-poster.pdf'), pdf);
 
 function svgEsc(s) { return String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c])); }
 const svgY = y => PAGE_H - y;
 const svg = [];
 svg.push(`<svg xmlns="http://www.w3.org/2000/svg" width="${n(PAGE_W)}pt" height="${n(PAGE_H)}pt" viewBox="0 0 ${n(PAGE_W)} ${n(PAGE_H)}">`);
-svg.push(`<rect width="100%" height="100%" fill="#ffffff"/>`);
+svg.push('<rect width="100%" height="100%" fill="#ffffff"/>');
 svg.push(`<text x="${n(MARGIN)}" y="${n(svgY(PAGE_H - MARGIN - 46))}" font-family="Helvetica, sans-serif" font-size="48" font-weight="700" fill="#17191e">The Hoffman &amp; Reeves Family</text>`);
-families.forEach(f => {
-  if (f.busY == null) return;
-  const pcs = f.parents.map(id => people[id]);
-  const px = pcs.reduce((s, p) => s + p.cx, 0) / pcs.length;
-  const parentBottom = Math.min(...pcs.map(p => p.relBottom));
-  const xs = f.kids.map(id => people[id].cx);
-  const lo = Math.min(px, ...xs);
-  const hi = Math.max(px, ...xs);
-  const d = [`M ${n(px)} ${n(svgY(parentBottom - 8))} V ${n(svgY(f.busY))}`, `M ${n(lo)} ${n(svgY(f.busY))} H ${n(hi)}`];
-  f.kids.forEach(id => d.push(`M ${n(people[id].cx)} ${n(svgY(f.busY))} V ${n(svgY(people[id].nameTop + 10))}`));
-  svg.push(`<path d="${d.join(' ')}" fill="none" stroke="#2e2a26" stroke-width="3.5"/>`);
+segs.forEach(s => {
+  const y1 = svgY(s.h ? s.y1 : s.y2);
+  const y2 = svgY(s.h ? s.y1 : s.y1);
+  svg.push(`<path d="M ${n(s.x1)} ${n(svgY(s.h ? s.y1 : s.y2))} L ${n(s.h ? s.x2 : s.x1)} ${n(svgY(s.h ? s.y1 : s.y1))}" fill="none" stroke="${hex(s.color)}" stroke-width="${STROKE}"/>`);
 });
 rows.forEach(row => {
-  row.units.forEach(unit => {
-    for (let i = 0; i < unit.length - 1; i++) {
-      const a = people[unit[i]], b = people[unit[i + 1]];
-      if (!(G.spouses[a.id] || []).includes(b.id)) continue;
-      svg.push(`<path d="M ${n(a.cx + a.r)} ${n(svgY(row.cy))} H ${n(b.cx - b.r)}" fill="none" stroke="#2e2a26" stroke-width="4"/>`);
-    }
-  });
   row.people.forEach(p => {
     const col = BRANCH[side.people[p.id].branch] || [0.36, 0.38, 0.41];
-    const hex = '#' + col.map(v => Math.round(v * 255).toString(16).padStart(2, '0')).join('');
-    svg.push(`<circle cx="${n(p.cx)}" cy="${n(svgY(row.cy))}" r="${n(p.r)}" fill="${hex}"/>`);
+    svg.push(`<circle cx="${n(p.cx)}" cy="${n(svgY(row.cy))}" r="${n(p.r)}" fill="${hex(col)}"/>`);
     svg.push(`<text x="${n(p.cx)}" y="${n(svgY(row.cy) + 8)}" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="${n(Math.max(20, p.r * 0.38))}" font-weight="700" fill="#fff">${svgEsc(side.people[p.id].initials || '')}</text>`);
     p.nameLines.forEach((line, i) => {
       const baseline = p.nameBottom + (p.nameLines.length - 1 - i) * lineH(NAME_PT) + 4;
@@ -395,33 +732,26 @@ rows.forEach(row => {
 svg.push('</svg>');
 fs.writeFileSync('/tmp/honey-poster.svg', svg.join('\n'));
 
-const cropIds = ['harold_k', 'sayde_k', 'florence_r', 'edward_k', 'charles_r', 'minnie_c', 'william_r', 'eleanor', 'murray', 'norma_r'];
-const crop = {};
-cropIds.forEach(id => { if (people[id]) crop[id] = { x: people[id].cx, y: PAGE_H - people[people[id].id ? id : id].nameTop }; });
-rows.forEach(row => {
-  if (!row.people.some(p => p.id === 'charles_r' || p.id === 'harold_k')) return;
-  crop.row = {
-    x1: Math.min(...row.people.filter(p => ['kapstein', 'reeves', 'cohens'].includes(side.people[p.id].branch) || p.id === 'minnie_c').map(p => p.left)) - 20,
-    x2: Math.max(...row.people.filter(p => p.id === 'charles_r' || p.id === 'minnie_c' || side.people[p.id].branch === 'kapstein').map(p => p.left + p.w)) + 40,
-    y1: PAGE_H - row.namePeak - 30,
-    y2: PAGE_H - row.relFloor + 30,
-  };
-});
+const gp = rows.find(r => r.members.includes('max_kapstein') || r.members.includes('hoffman_gf'));
+const kap = rows.find(r => r.members.includes('harold_k') || r.members.includes('charles_r'));
+const focus = [gp, kap].filter(Boolean);
+const crop = focus.length ? {
+  x1: Math.min(...focus.flatMap(r => r.people.map(p => p.left))) - 30,
+  x2: Math.max(...focus.flatMap(r => r.people.map(p => p.left + p.w))) + 30,
+  y1: PAGE_H - Math.max(...focus.flatMap(r => r.people.map(p => p.nameTop))) - 40,
+  y2: PAGE_H - Math.min(...focus.flatMap(r => r.people.map(p => p.relBottom))) + 50,
+} : null;
 const meta = {
   people: ids.length,
   namePt: NAME_PT,
   relPt: REL_PT,
   smallestPt: CAPTION_PT,
-  widthIn: Math.round(widthIn * 10) / 10,
-  heightIn: Math.round(heightIn * 10) / 10,
-  widthFeet: `${Math.floor(widthIn / 12)} ft ${(widthIn % 12).toFixed(1)} in`,
-  heightFeet: `${Math.floor(heightIn / 12)} ft ${(heightIn % 12).toFixed(1)} in`,
-  mediaBox: [Math.round(PAGE_W * 100) / 100, Math.round(PAGE_H * 100) / 100],
+  widthIn: Math.round((PAGE_W / 72) * 10) / 10,
+  heightIn: Math.round((PAGE_H / 72) * 10) / 10,
+  familyGap: FAMILY_GAP,
   overlaps: hits,
-  relativeOnly: relatives.map(id => side.people[id].name),
-  sample: ['eleanor', 'murray', 'mother', 'max', 'herschel_h', 'rose_t', 'charles_r', 'minnie_c', 'william_r', 'e_reeves', 'bradley', 'eric_h'].map(id => [side.people[id].name, labels[id]]),
   crop,
   page: { w: PAGE_W, h: PAGE_H },
 };
 fs.writeFileSync('/tmp/honey-poster-meta.json', JSON.stringify(meta, null, 2));
-console.log(JSON.stringify({ ...meta, crop: undefined, sample: meta.sample }, null, 2));
+console.log(JSON.stringify({ ...meta, crop: undefined }));
