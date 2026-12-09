@@ -637,6 +637,204 @@ const CLIPPINGS = [
     "text_excerpt": "Gerson Barter, 93, passed away March 26, 2012, in Denver. He was born Nov. 19, 1918, in Denver, to Sam and Mary Barter. He served in the U.S. Army as a dental technician in World War II, married Maxine Hoffman on January 23, 1945 (she died in September 1971), and with his father established Barter Machinery and Supply Co. He is survived by his sons Dr. Bruce, Dr. Mark and Dr. Jeff Barter, and was brother-in-law of Dr. Murray (Eleanor) Hoffman.",
     "image_file": null,
     "source_url": "https://www.ijn.com/gerson-barter/"
+  },
+  {
+    "person_id": "frank_gw",
+    "name": "Frank Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1933-06-03",
+    "text_excerpt": "Marriage licenses: Frank Greenwald, 1398 Burd; Leah Weinhaus, 4639A Page.",
+    "image_file": "clippings/1933-06-03-marriage-licenses.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1933-06-03_85_271/page/n16"
+  },
+  {
+    "person_id": "leah_w",
+    "name": "Leah Weinhaus",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1933-06-03",
+    "text_excerpt": "Marriage licenses: Frank Greenwald, 1398 Burd; Leah Weinhaus, 4639A Page.",
+    "image_file": "clippings/1933-06-03-marriage-licenses.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1933-06-03_85_271/page/n16"
+  },
+  {
+    "person_id": "frank_gw",
+    "name": "Frank Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1936-10-01",
+    "text_excerpt": "GREENWALD, BEN—Wed., Sept. 30, 1936, dear father of Mrs. Ida Steinberg, Mrs. Bertha Kanter, Bluma, Samuel, Morris and Frank Greenwald. Funeral strictly private.",
+    "image_file": "clippings/1936-10-01-ben-greenwald.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1936-10-01_89_26/page/n33"
+  },
+  {
+    "person_id": "boruch_gw",
+    "name": "Boruch Greenwald (Grinwald)",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1936-10-01",
+    "text_excerpt": "GREENWALD, BEN—Wed., Sept. 30, 1936, dear father of Mrs. Ida Steinberg, Mrs. Bertha Kanter, Bluma, Samuel, Morris and Frank Greenwald. Funeral strictly private.",
+    "image_file": "clippings/1936-10-01-ben-greenwald.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1936-10-01_89_26/page/n33"
+  },
+  {
+    "person_id": "frank_gw",
+    "name": "Frank Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1939-03-09",
+    "text_excerpt": "Births: Frank and Leah Greenwald, University City.",
+    "image_file": "clippings/1939-03-09-birth-frank-leah.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1939-03-09_91_185/page/n38"
+  },
+  {
+    "person_id": "leah_w",
+    "name": "Leah Weinhaus",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1939-03-09",
+    "text_excerpt": "Births: Frank and Leah Greenwald, University City.",
+    "image_file": "clippings/1939-03-09-birth-frank-leah.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1939-03-09_91_185/page/n38"
+  },
+  {
+    "person_id": "suzanne_gw",
+    "name": "Suzanne Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1939-03-09",
+    "text_excerpt": "Births: Frank and Leah Greenwald, University City.",
+    "image_file": "clippings/1939-03-09-birth-frank-leah.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1939-03-09_91_185/page/n38"
+  },
+  {
+    "person_id": "leah_w",
+    "name": "Leah Weinhaus",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1949-04-20",
+    "text_excerpt": "GREENWALD, LEAH, April 20, 1949, beloved wife of Frank Greenwald, dear mother of Gerald and Suzann Greenwald, sister of Mrs. Esther Handsher and Dave Weinhaus. Funeral from BERGER Memorial, McPherson at Walton, to Chesed Shel Emeth Cemetery.",
+    "image_file": "clippings/1949-04-20-leah-greenwald.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1949-04-20_101_225/page/n32"
+  },
+  {
+    "person_id": "frank_gw",
+    "name": "Frank Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1949-04-20",
+    "text_excerpt": "GREENWALD, LEAH, April 20, 1949, beloved wife of Frank Greenwald, dear mother of Gerald and Suzann Greenwald, sister of Mrs. Esther Handsher and Dave Weinhaus. Funeral from BERGER Memorial, McPherson at Walton, to Chesed Shel Emeth Cemetery.",
+    "image_file": "clippings/1949-04-20-leah-greenwald.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1949-04-20_101_225/page/n32"
+  },
+  {
+    "person_id": "gerald",
+    "name": "Gerald Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1949-04-20",
+    "text_excerpt": "GREENWALD, LEAH, April 20, 1949, beloved wife of Frank Greenwald, dear mother of Gerald and Suzann Greenwald, sister of Mrs. Esther Handsher and Dave Weinhaus. Funeral from BERGER Memorial, McPherson at Walton, to Chesed Shel Emeth Cemetery.",
+    "image_file": "clippings/1949-04-20-leah-greenwald.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1949-04-20_101_225/page/n32"
+  },
+  {
+    "person_id": "gerald",
+    "name": "Gerald Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1953-05-25",
+    "text_excerpt": "Princeton Club Picks Scholarship Winners. Gerald Greenwald, son of Mr. and Mrs. Frank Greenwald, 7020 Amherst avenue, University City, University City High School, the Gale Johnston Eagle Scout scholarship of $700.",
+    "image_file": "clippings/1953-05-25-princeton-scholarship.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1953-05-25_105_236/page/n24"
+  },
+  {
+    "person_id": "frank_gw",
+    "name": "Frank Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1953-05-25",
+    "text_excerpt": "Princeton Club Picks Scholarship Winners. Gerald Greenwald, son of Mr. and Mrs. Frank Greenwald, 7020 Amherst avenue, University City, University City High School, the Gale Johnston Eagle Scout scholarship of $700.",
+    "image_file": "clippings/1953-05-25-princeton-scholarship.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1953-05-25_105_236/page/n24"
+  },
+  {
+    "person_id": "gerald",
+    "name": "Gerald Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1953-05-25",
+    "text_excerpt": "Princeton University Scholarship Winners. Kneeling, front left: Gerald Greenwald, University City High School.",
+    "image_file": "clippings/1953-05-25-princeton-winners.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1953-05-25_105_236/page/n36"
+  },
+  {
+    "person_id": "frank_gw",
+    "name": "Frank Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1953-05-25",
+    "text_excerpt": "Princeton University Scholarship Winners. Kneeling, front left: Gerald Greenwald, University City High School.",
+    "image_file": "clippings/1953-05-25-princeton-winners.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1953-05-25_105_236/page/n36"
+  },
+  {
+    "person_id": "gerald",
+    "name": "Gerald Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-01-05",
+    "text_excerpt": "Miss Glenda Gerstein to Be August Bride. Mr. and Mrs. Sidney Gerstein announced the engagement of their daughter, Miss Glenda Lee Gerstein, to Gerald Greenwald. He was graduated cum laude from Princeton University in 1957 and is in a graduate training program with the Ford Motor Co. in Detroit. He is the brother of Miss Suzann and Bruce Norman Greenwald.",
+    "image_file": "clippings/1958-01-05-engagement.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-01-05_80_4/page/n74"
+  },
+  {
+    "person_id": "gerrie",
+    "name": "Glenda (Gigi) Gerstein",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-01-05",
+    "text_excerpt": "Miss Glenda Gerstein to Be August Bride. Mr. and Mrs. Sidney Gerstein announced the engagement of their daughter, Miss Glenda Lee Gerstein, to Gerald Greenwald. He was graduated cum laude from Princeton University in 1957 and is in a graduate training program with the Ford Motor Co. in Detroit. He is the brother of Miss Suzann and Bruce Norman Greenwald.",
+    "image_file": "clippings/1958-01-05-engagement.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-01-05_80_4/page/n74"
+  },
+  {
+    "person_id": "gerald",
+    "name": "Gerald Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-07-13",
+    "text_excerpt": "Miss Gerstein Is Married at Noon Ceremony. The June 29 wedding of Miss Glenda Lee Gerstein, daughter of Mr. and Mrs. Sidney Gerstein, to Gerald Greenwald. Rabbi Ephraim Epstein performed the noon ceremony at the Chase Hotel.",
+    "image_file": "clippings/1958-07-13-wedding.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-07-13_80_191/page/n87"
+  },
+  {
+    "person_id": "gerrie",
+    "name": "Glenda (Gigi) Gerstein",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-07-13",
+    "text_excerpt": "Miss Gerstein Is Married at Noon Ceremony. The June 29 wedding of Miss Glenda Lee Gerstein, daughter of Mr. and Mrs. Sidney Gerstein, to Gerald Greenwald. Rabbi Ephraim Epstein performed the noon ceremony at the Chase Hotel.",
+    "image_file": "clippings/1958-07-13-wedding.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-07-13_80_191/page/n87"
+  },
+  {
+    "person_id": "frank_gw",
+    "name": "Frank Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1959-07-23",
+    "text_excerpt": "Funeral to be tomorrow for Samuel Greenwald, an owner of Schaeffer Produce Co. In recent years he had been in partnership with his brother, Frank Greenwald.",
+    "image_file": "clippings/1959-07-23-samuel-obituary.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1959-07-23_81_187/page/n18"
+  },
+  {
+    "person_id": "samuel_gw",
+    "name": "Samuel Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1959-07-23",
+    "text_excerpt": "Funeral to be tomorrow for Samuel Greenwald, an owner of Schaeffer Produce Co. In recent years he had been in partnership with his brother, Frank Greenwald.",
+    "image_file": "clippings/1959-07-23-samuel-obituary.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1959-07-23_81_187/page/n18"
+  },
+  {
+    "person_id": "frank_gw",
+    "name": "Frank Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1959-07-23",
+    "text_excerpt": "GREENWALD, SAMUEL, July 23, 1959, husband of the late Ray Greenwald, beloved father of Mrs. Dorothy Levison and Mrs. Marian Kling, dear brother of Mrs. Ida Steinberg, Mrs. Bertha Kantor, Bluma, Morris, and Frank Greenwald.",
+    "image_file": "clippings/1959-07-23-samuel-notice.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1959-07-23_81_187/page/n23"
+  },
+  {
+    "person_id": "samuel_gw",
+    "name": "Samuel Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1959-07-23",
+    "text_excerpt": "GREENWALD, SAMUEL, July 23, 1959, husband of the late Ray Greenwald, beloved father of Mrs. Dorothy Levison and Mrs. Marian Kling, dear brother of Mrs. Ida Steinberg, Mrs. Bertha Kantor, Bluma, Morris, and Frank Greenwald.",
+    "image_file": "clippings/1959-07-23-samuel-notice.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1959-07-23_81_187/page/n23"
   }
 ];
 

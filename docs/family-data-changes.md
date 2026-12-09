@@ -122,6 +122,19 @@ These replace the spellings in the section above where they differ. Person ids a
 - milton_c and marian_t are deleted, including every reference.
 - Face photos for Murray Hoffman (CC BY-SA 4.0), Walter Cahners and Norman Cahners. Newspaper clippings are on the person card.
 
+## St. Louis Post-Dispatch clippings, Dec 9 2026
+
+Cropped from the archive.org page scans and added to the Newspaper clippings section. The print posters were not changed.
+
+- 1933-06-03 marriage licenses: Frank Greenwald and Leah Weinhaus. On Frank and Leah.
+- 1936-10-01 death notice: Ben Greenwald, father of Ida Steinberg, Bertha Kanter, Bluma, Samuel, Morris, and Frank. On Frank and on Boruch Greenwald, the father of those children in the tree. The notice prints his name as Ben. A second wording on 1936-10-02, with the funeral from 1380 Clara, was not added again.
+- 1939-03-09 births: Frank and Leah Greenwald, University City. The line does not name the child. On Frank, Leah, and Suzanne.
+- 1949-04-20 death notice: Leah Greenwald, wife of Frank, mother of Gerald and Suzann, sister of Mrs. Esther Handsher and Dave Weinhaus. On Leah, Frank, and Jerry. Esther Handsher and Dave Weinhaus are not in the tree.
+- 1953-05-25 Princeton Club scholarship, and the winners photograph with its caption. Gerald, son of Mr. and Mrs. Frank Greenwald, 7020 Amherst, University City High, the $700 Gale Johnston Eagle Scout scholarship. On Jerry and Frank.
+- 1958-01-05 engagement: Glenda Lee Gerstein and Gerald Greenwald. On Jerry and Gigi.
+- 1958-07-13 wedding at the Chase Hotel. On Jerry and Gigi.
+- 1959-07-23 news obituary and paid notice for Samuel Greenwald of Schaeffer Produce Co., partner of his brother Frank. On Frank and Samuel.
+
 ## Corrections from Max, Dec 4 2026
 
 Names only. No birth dates or other private details. These people are living and younger.
