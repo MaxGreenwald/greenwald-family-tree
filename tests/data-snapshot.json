@@ -8,11 +8,12 @@
       "gender": "M"
     },
     "oliver": {
-      "name": "Oliver Greenwald",
-      "initials": "OG",
+      "name": "Oliver Cahners Greenwald",
+      "initials": "OCG",
       "rel": "BROTHER",
       "branch": "center",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Middle name Cahners, in memory of Norman Lee Cahners. Hebrew name Shalom Nachman."
     },
     "grace": {
       "name": "Grace Greenwald",
@@ -479,26 +480,44 @@
       "notes": "Grinwald was the family name before Ellis Island. His surname is Greenwald."
     },
     "belle_erlich": {
-      "name": "Bertha Kantor",
-      "initials": "BK",
+      "name": "Belle (Ehrlich) Greenwald",
+      "initials": "BE",
       "rel": "RELATIVE",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Maiden name Ehrlich. Morris Greenwald's wife, and the mother of Kay and Betty. Baruch names her Belle. An earlier reading called her Bertha Kantor; that name belongs to Boruch and Keila's daughter."
+    },
+    "hyman_kantor": {
+      "name": "Hyman Kantor",
+      "initials": "HK",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Bertha (Greenwald) Kantor and father of Nathan. No dates were given."
     },
     "bertha_kutep": {
-      "name": "Bertha Kantor",
+      "name": "Bertha (Greenwald) Kantor",
       "initials": "BK",
       "rel": "2ND GREAT AUNT",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Boruch and Keila's daughter, and Nathan Kantor's mother. Not the Bertha Kantor who married Morris Greenwald."
+      "notes": "Boruch and Keila's daughter, Frank's sister, and Nathan Kantor's mother. Baruch names her husband as Hyman Kantor. The 1936 notice prints Mrs. Bertha Kanter, and the 1959 notice prints Mrs. Bertha Kantor."
+    },
+    "abe_steinberg": {
+      "name": "Abe Steinberg",
+      "initials": "AS",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Chaika (Greenwald) Steinberg. No dates were given."
     },
     "chaika_steinberg": {
-      "name": "Chaika Steinberg",
+      "name": "Chaika (Greenwald) Steinberg",
       "initials": "CS",
       "rel": "2ND GREAT AUNT/UNCLE",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Boruch and Keila's daughter, and Frank's sister. Baruch names her husband as Abe Steinberg. The 1936 and 1959 notices print this sister as Mrs. Ida Steinberg. Her name in the tree stays Chaika, as Baruch gives it."
     },
     "bluma_gw": {
       "name": "Bluma Greenwald",
@@ -875,14 +894,14 @@
       "initials": "C",
       "rel": "2ND GREAT AUNT/UNCLE",
       "branch": "cohens",
-      "notes": "Child of Samuel and Celia. First name and gender unknown."
+      "notes": "Child of Samuel and Celia. First name and gender unknown. Not Norman Lee Cahners. Norman is James and Kitty's son."
     },
     "cahners_u2": {
       "name": "(first name unknown) Cahners",
       "initials": "C",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "cohens",
-      "notes": "Grandchild of Samuel and Celia. First name and gender unknown. Parent of Ruth Lauritzen."
+      "notes": "Grandchild of Samuel and Celia. First name and gender unknown. Parent of Ruth Lauritzen. Not Norman Lee Cahners."
     },
     "will_bloom": {
       "name": "William (Will) Bloom",
@@ -1244,15 +1263,20 @@
       "notes": "Descends from Samuel and Celia Cahners through two generations whose names are unknown."
     },
     "norman_c": {
-      "name": "Norman Cahners",
+      "name": "Norman Lee Cahners",
       "initials": "NC",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "cohens",
       "gender": "M",
       "born": "Jun 5, 1914, Bangor, Maine",
       "died": "Mar 14, 1986",
+      "notes": "American publisher, businessman, inventor, and philanthropist. Son of James A. Cahners and Kitty Cahners, and Minna Cahners's nephew, on Max's mother's side. He and Harvard teammate Milton Green qualified for the 1936 U.S. Olympic trials and boycotted them because the Games were in Nazi Germany. Oliver Greenwald's middle name remembers him.",
       "photo": "photos/norman_c.jpg",
       "photoSource": "https://archive.org/details/potpourri00unse_39/page/n67/mode/1up",
+      "sources": [
+        "Wikipedia",
+        "United States Holocaust Memorial Museum"
+      ],
       "links": [
         {
           "label": "Find a Grave: Norman Lee Cahners",
@@ -1269,6 +1293,10 @@
         {
           "label": "Obituary of brother Walter James Cahners (Brezniak)",
           "url": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/"
+        },
+        {
+          "label": "Milton Green on the 1936 boycott (United States Holocaust Memorial Museum)",
+          "url": "https://www.ushmm.org/exhibition/olympics/?content=american_boycotters_milton_green&lang=en"
         }
       ]
     },
@@ -1362,39 +1390,76 @@
       "gender": "M"
     },
     "dorothy_leitman": {
-      "name": "Dorothy Levison",
+      "name": "Dorothy (Greenwald) Levison",
       "initials": "DL",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Samuel Greenwald's daughter. Baruch names her husband as Jules Levison. The 1959 notice prints Mrs. Dorothy Levison."
+    },
+    "jules_levison": {
+      "name": "Jules Levison",
+      "initials": "JL",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Dorothy (Greenwald) Levison. No dates were given."
     },
     "marian_king": {
-      "name": "Marian Kling",
+      "name": "Marion (Greenwald) Kling",
       "initials": "MK",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Samuel Greenwald's daughter. Baruch spells her Marion and names her husband as Norman Kling. The 1959 notice prints Mrs. Marian Kling."
+    },
+    "norman_kling": {
+      "name": "Norman Kling",
+      "initials": "NK",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Marion (Greenwald) Kling. No dates were given."
     },
     "kay_sandeles": {
-      "name": "Kay Sandweiss",
+      "name": "Kay (Greenwald) Sandweiss",
       "initials": "KS",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Morris and Belle Greenwald's daughter. Baruch names her husband as Jerry Sandweiss and their daughter as Ellen Sandweiss."
+    },
+    "jerry_sandweiss": {
+      "name": "Jerry Sandweiss",
+      "initials": "JS",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Kay (Greenwald) Sandweiss and father of Ellen. No dates were given."
+    },
+    "ellen_sandweiss": {
+      "name": "Ellen Sandweiss",
+      "initials": "ES",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Kay (Greenwald) Sandweiss and Jerry Sandweiss. No dates were given."
     },
     "donald_siegel": {
-      "name": "Donald Siegal",
+      "name": "Donald Siegel",
       "initials": "DS",
       "rel": "RELATIVE",
       "branch": "greenwald",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Husband of Betty (Greenwald) Siegel. Baruch spells the surname Siegel. The earlier tree spelled it Siegal."
     },
     "betty_seigel": {
-      "name": "Bertha Siegal",
+      "name": "Betty (Greenwald) Siegel",
       "initials": "BS",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Morris and Belle Greenwald's daughter, and Donald Siegel's wife. Baruch names her Betty. The earlier tree called her Bertha Siegal. Their daughter Connie is already in the tree as Connie Siegal."
     },
     "nathan_accident": {
       "name": "Nathan Kantor",
@@ -1475,11 +1540,12 @@
       "gender": "M"
     },
     "odea_gw": {
-      "name": "Odea Greenwald",
+      "name": "Odeia Greenwald",
       "initials": "OG",
       "rel": "HALF 1ST COUSIN ONCE REMOVED",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Baruch and Ora's daughter. Baruch spells her name Odeia."
     },
     "sara_monasch": {
       "name": "Sarah Mosenkis",
@@ -1517,11 +1583,20 @@
       "gender": "F"
     },
     "tamar_shamep": {
-      "name": "Tamar Shamay",
+      "name": "Tamar Shamay Gorodesky",
       "initials": "TS",
       "rel": "HALF 2ND COUSIN",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Odeia's second daughter. Married to Roi Gorodesky."
+    },
+    "roi_gorodesky": {
+      "name": "Roi Gorodesky",
+      "initials": "RG",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Tamar Shamay Gorodesky. No dates were given."
     },
     "haim_shamep": {
       "name": "Haim Shamay",
@@ -1643,18 +1718,52 @@
       "gender": "M"
     },
     "tali_st": {
-      "name": "Tair Steinmetz",
-      "initials": "TS",
+      "name": "Tair Levene",
+      "initials": "TL",
       "rel": "HALF 2ND COUSIN",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Esther Greenwald's first daughter, with Avraham Steinmetz. Married to Yam Levene. The earlier tree called her Tair Steinmetz."
+    },
+    "yam_levene": {
+      "name": "Yam Levene",
+      "initials": "YL",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Tair Levene and father of Naomi. No dates were given."
+    },
+    "naomi_levene": {
+      "name": "Naomi Levene",
+      "initials": "NL",
+      "rel": "HALF 2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Tair Levene and Yam Levene. No dates were given."
     },
     "adi_st": {
-      "name": "Adi Steinmetz",
+      "name": "Adi Schwartzappel",
       "initials": "AS",
       "rel": "HALF 2ND COUSIN",
       "branch": "greenwald",
-      "gender": "M"
+      "gender": "F",
+      "notes": "Esther Greenwald's daughter, and Tair's sister. Married to Lavi Schwartzappel. Baruch gives Schwartzappel as his best guess for the married surname. The earlier tree called her Adi Steinmetz."
+    },
+    "lavi_schwartzappel": {
+      "name": "Lavi Schwartzappel",
+      "initials": "LS",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Adi Schwartzappel and father of Amalya. The surname Schwartzappel is Baruch's best guess. No dates were given."
+    },
+    "amalya_schwartzappel": {
+      "name": "Amalya Schwartzappel",
+      "initials": "AS",
+      "rel": "HALF 2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Adi and Lavi. The surname Schwartzappel is Baruch's best guess for Adi's married name. No dates were given."
     },
     "matanya_st": {
       "name": "Matanya Steinmetz",
@@ -2587,6 +2696,16 @@
       ]
     ],
     [
+      "dorothy_leitman",
+      "jules_levison",
+      []
+    ],
+    [
+      "marian_king",
+      "norman_kling",
+      []
+    ],
+    [
       "morris_gw",
       "belle_erlich",
       [
@@ -2595,15 +2714,22 @@
       ]
     ],
     [
+      "kay_sandeles",
+      "jerry_sandweiss",
+      [
+        "ellen_sandweiss"
+      ]
+    ],
+    [
       "bertha_kutep",
-      null,
+      "hyman_kantor",
       [
         "nathan_accident"
       ]
     ],
     [
       "chaika_steinberg",
-      null,
+      "abe_steinberg",
       [
         "meyer_gw",
         "sid_steinberg",
@@ -2654,6 +2780,11 @@
       ]
     ],
     [
+      "tamar_shamep",
+      "roi_gorodesky",
+      []
+    ],
+    [
       "esther_gw2",
       "avraham_st",
       [
@@ -2661,6 +2792,20 @@
         "adi_st",
         "shiri_st",
         "matanya_st"
+      ]
+    ],
+    [
+      "tali_st",
+      "yam_levene",
+      [
+        "naomi_levene"
+      ]
+    ],
+    [
+      "adi_st",
+      "lavi_schwartzappel",
+      [
+        "amalya_schwartzappel"
       ]
     ],
     [

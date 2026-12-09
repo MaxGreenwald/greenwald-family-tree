@@ -141,6 +141,35 @@ Holly Ash is Joshua Greenwald's wife and the mother of Amelia and Lila. Max call
 
 Dan Gallagher is Stacey Greenwald's partner and the father of Ruthie Mae Greenwald-Gallagher and Henry Greenwald-Gallagher. Their existing parent was Stacey, not Grace. Grace is Max's sister. Their surnames were already Greenwald-Gallagher, spelled with two Ls. Dan is on the main tree and the Jerry and Gigi tree. No dates were given. The print posters were not changed.
 
+## Names from Baruch Greenwald, Dec 9 2026
+
+Baruch Greenwald, Jerry's brother, gave these names. Person ids are unchanged. No dates or contact details were added. The print posters were not changed. The Jerry and Gigi tree reads this same data, so everyone below who is Jerry's blood family is on that tree. Norman Lee Cahners is not: he is Minna Cahners's nephew, on Max's mother's side, so he is on the main tree and on Honey's tree only.
+
+These replace earlier readings where they differ, including the Nov 30 notes that called Morris's wife Bertha Kantor and spelled the Siegel family as Siegal.
+
+### Baruch's own family
+- Odea Greenwald is Odeia Greenwald.
+- Odeia's second daughter is Tamar Shamay Gorodesky, married to Roi Gorodesky. Her sisters and brother stay Esther Shamay and Haim Shamay.
+- Esther Greenwald's first daughter is Tair Levene (was Tair Steinmetz), married to Yam Levene. Their daughter is Naomi Levene.
+- Tair's sister Adi is Adi Schwartzappel (was Adi Steinmetz), married to Lavi Schwartzappel. Their daughter is Amalya Schwartzappel. Baruch gave Schwartzappel as his best guess for the married surname, and that is noted on Adi, Lavi, and Amalya. Adi is female. The earlier record had no gender that matched a daughter.
+
+### Frank's siblings, and their children who were already in the tree
+- Bertha (Greenwald) Kantor was already Boruch and Keila's daughter and Nathan's mother, which makes her Frank's sister. Her husband is Hyman Kantor. She was not moved.
+- Chaika (Greenwald) Steinberg was already that same generation, Frank's sister, and the mother of Meyer Steinberg, Sol Steinberg, and Esther Rosen. Her husband is Abe Steinberg. The 1936 and 1959 notices print this sister as Mrs. Ida Steinberg. The tree keeps Chaika, which is the name Baruch gives.
+- Morris Greenwald's wife is Belle (Ehrlich) Greenwald. Maiden name Ehrlich. She was already his wife in the tree, under the name Bertha Kantor. That name was the other Bertha, Boruch's daughter.
+- Betty (Greenwald) Siegel was already Morris and Belle's daughter, not Frank's sister. The earlier tree called her Bertha Siegal. Her husband is Donald Siegel (was Donald Siegal). Their daughter Connie was already in the tree as Connie Siegal, married to Richard Simon, so her surname was not changed to Siegel. Judith Lynn Siegal, Bryan Keith Siegal, and Lori Siegal were not part of this note and stay spelled Siegal.
+- Kay (Greenwald) Sandweiss was already Morris and Belle's daughter. Her husband is Jerry Sandweiss. Their daughter is Ellen Sandweiss.
+- Marion (Greenwald) Kling was already Samuel Greenwald's daughter, beside Dorothy, not Frank's sister. Baruch spells her Marion. The 1959 notice prints Mrs. Marian Kling. Her husband is Norman Kling.
+- Dorothy (Greenwald) Levison was already Samuel's daughter. Her husband is Jules Levison. The 1959 notice prints Mrs. Dorothy Levison.
+
+### Debra and Moira
+Debra Farkas and Moira MacDonald are the only Debra and Moira in the tree, and they are already a couple. Their children are already Naomi Farkas and Jonah Farkas, in that order. Nothing was changed.
+
+### Cahners
+Norman Lee Cahners was already in the tree as Norman Cahners, son of James A. Cahners and Kitty Cahners, with Fulton, Charlotte, and Walter. Wikipedia describes him as the son of James A. Cahners of Bangor, and the United States Holocaust Memorial Museum describes the 1936 boycott with Harvard teammate Milton Green. That is the same person, so he was not attached to the two Cahners entries that still have no first name. Those two remain the unnamed parent and grandparent of Ruth Lauritzen. His dates were already June 5, 1914, Bangor, to March 14, 1986.
+
+Oliver Cahners Greenwald is Max's brother. The middle name Cahners is in Norman's memory. His Hebrew name is Shalom Nachman.
+
 ## Corrections from Max, Dec 4 2026
 
 Names only. No birth dates or other private details. These people are living and younger.
