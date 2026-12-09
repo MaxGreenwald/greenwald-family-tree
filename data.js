@@ -12,6 +12,7 @@ const PEOPLE = {
 
   // Bradley's siblings
   stacey_gw: { name: 'Stacey Greenwald', initials: 'SG', rel: 'AUNT', branch: 'gerald', gender: 'F' },
+  dan_gallagher: { name: 'Dan Gallagher', initials: 'DG', rel: 'UNCLE BY MARRIAGE', branch: 'gerald', gender: 'M', notes: 'Father of Ruthie and Henry. No dates were given.' },
   joshua_gw: { name: 'Joshua Greenwald', initials: 'JG', rel: 'UNCLE', branch: 'gerald', gender: 'M' },
   scott_gw: { name: 'Scott Greenwald', initials: 'SG', rel: 'UNCLE', branch: 'gerald', gender: 'M' },
   julie_gw: { name: 'Julie Greenwald', initials: 'JG', rel: 'RELATIVE', branch: 'gerald', gender: 'F' },
@@ -322,7 +323,7 @@ const COUPLES = [
   // Gen 0
   ['bradley', 'mother', ['max', 'oliver', 'grace']],
   // Gen 1
-  ['stacey_gw', null, ['ruthie_gg', 'henry_gg']],
+  ['stacey_gw', 'dan_gallagher', ['ruthie_gg', 'henry_gg']],
   ['joshua_gw', 'holly_gw', ['amelia_gw', 'lila_gw']],
   ['scott_gw', 'julie_gw', ['brandon_gw', 'carlyn_gw', 'isabella_gw']],
   ['hugh_h', null, ['emma_h', 'greta_h', 'isabella_h']], // [S3]

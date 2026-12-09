@@ -42,6 +42,14 @@
       "branch": "gerald",
       "gender": "F"
     },
+    "dan_gallagher": {
+      "name": "Dan Gallagher",
+      "initials": "DG",
+      "rel": "UNCLE BY MARRIAGE",
+      "branch": "gerald",
+      "gender": "M",
+      "notes": "Father of Ruthie and Henry. No dates were given."
+    },
     "joshua_gw": {
       "name": "Joshua Greenwald",
       "initials": "JG",
@@ -2309,7 +2317,7 @@
     ],
     [
       "stacey_gw",
-      null,
+      "dan_gallagher",
       [
         "ruthie_gg",
         "henry_gg"

@@ -139,6 +139,8 @@ Cropped from the archive.org page scans and added to the Newspaper clippings sec
 
 Holly Ash is Joshua Greenwald's wife and the mother of Amelia and Lila. Max calls her Aunt Holly. Her surname is Ash, not Greenwald. No maiden name or dates were given, so those fields are empty. She is on the main tree and on the Jerry and Gigi tree, which reads the same family data. The print posters were not changed.
 
+Dan Gallagher is Stacey Greenwald's partner and the father of Ruthie Mae Greenwald-Gallagher and Henry Greenwald-Gallagher. Their existing parent was Stacey, not Grace. Grace is Max's sister. Their surnames were already Greenwald-Gallagher, spelled with two Ls. Dan is on the main tree and the Jerry and Gigi tree. No dates were given. The print posters were not changed.
+
 ## Corrections from Max, Dec 4 2026
 
 Names only. No birth dates or other private details. These people are living and younger.
