@@ -46,7 +46,11 @@ const NODE = 112;
 const PAD = 10;
 const STROKE = 3.75;
 const MARGIN = 0.5 * 72;
-const R = id => (id === 'gerald' ? 68 : 56);
+const COUPLE_LEFT = 'gerrie';
+const COUPLE_RIGHT = 'gerald';
+const HIGHLIGHT = [0.690, 0.090, 0.320];
+const HIGHLIGHT_RING = [0.910, 0.620, 0.720];
+const R = id => (id === COUPLE_LEFT || id === COUPLE_RIGHT ? 84 : 56);
 
 function cap(s) {
   return s.replace(/(^|\s)([a-z])/g, (m, sp, ch) => sp + ch.toUpperCase());
@@ -91,11 +95,33 @@ function kinByMarriage(term, gender) {
   if (term === 'father' || term === 'mother') return pick(gender, 'stepfather', 'stepmother', 'stepparent');
   if (term === 'son' || term === 'daughter') return pick(gender, 'son-in-law', 'daughter-in-law', 'child-in-law');
   if (term === 'brother' || term === 'sister') return pick(gender, 'brother-in-law', 'sister-in-law', 'sibling-in-law');
-  if (/niece|nephew|cousin/.test(term)) return term + ' by marriage';
+  if (/niece|nephew/.test(term)) {
+    const flipped = gender === 'M' ? term.replace(/niece/g, 'nephew') : gender === 'F' ? term.replace(/nephew/g, 'niece') : term;
+    return flipped + ' by marriage';
+  }
+  if (/cousin/.test(term)) return term + ' by marriage';
   return 'relative by marriage';
 }
+function isDescendantOf(id, root) {
+  const seen = new Set();
+  const stack = [root];
+  while (stack.length) {
+    const x = stack.pop();
+    if (!x || seen.has(x)) continue;
+    seen.add(x);
+    (G.children[x] || []).forEach(c => stack.push(c));
+  }
+  return seen.has(id);
+}
+function stripInLaw(term) {
+  return String(term).replace(/-in-law/gi, '').replace(/\bin-law\b/gi, '').replace(/\s+by marriage/gi, '').replace(/\s+/g, ' ').trim();
+}
 function jerryLabel(id) {
-  if (id === 'gerald') return 'Grandpa Jerry';
+  if (id === 'gerald' || id === 'gerrie') return '';
+  const gigiBlood = F.bloodRelation(G, side.people, 'gerrie', id);
+  if (gigiBlood && !isDescendantOf(id, 'gerald') && !isDescendantOf(id, 'gerrie')) {
+    return cap(stripInLaw(gigiBlood.term));
+  }
   const direct = F.relLabel(G, side.people, 'gerald', id);
   if (direct && direct !== 'YOU' && direct !== 'not linked' && direct !== 'relative by marriage' && direct !== 'related by marriage') {
     if (direct.includes("'s ")) return cap(direct.split("'s ")[0] + ' by marriage');
@@ -120,6 +146,15 @@ const labels = {};
 ids.forEach(id => { labels[id] = jerryLabel(id); });
 const relatives = ids.filter(id => labels[id] === 'Relative' || /relative by marriage/i.test(labels[id]));
 if (relatives.length) console.log('RELATIVE', relatives.map(id => side.people[id].name + ' => ' + labels[id]).join(' | '));
+const genderBugs = ids.filter(id => {
+  const label = labels[id];
+  const g = side.people[id].gender;
+  if (!label || (g !== 'M' && g !== 'F')) return false;
+  const hasM = /(father|grandfather|son|grandson|brother|uncle|nephew|husband)/i.test(label);
+  const hasF = /(mother|grandmother|daughter|granddaughter|sister|aunt|niece|wife)/i.test(label);
+  return (g === 'F' && hasM && !hasF) || (g === 'M' && hasF && !hasM);
+});
+if (genderBugs.length) console.log('GENDER', genderBugs.map(id => side.people[id].name + ' ' + side.people[id].gender + ' => ' + labels[id]).join(' | '));
 
 function textW(s, pt) { return s.length * pt * 0.56; }
 function wrapBalanced(s) {
@@ -150,10 +185,10 @@ const genKeys = [...new Set(ids.map(id => genOf[id]))].sort((a, b) => b - a);
 const people = {};
 ids.forEach(id => {
   const nameLines = wrapBalanced(side.people[id].name);
-  const relLines = wrapBalanced(labels[id]);
+  const relLines = labels[id] ? wrapBalanced(labels[id]) : [];
   const r = R(id);
   const nameW = Math.max(...nameLines.map(l => textW(l, NAME_PT)));
-  const relW = Math.max(...relLines.map(l => textW(l, REL_PT)));
+  const relW = relLines.length ? Math.max(...relLines.map(l => textW(l, REL_PT))) : 0;
   people[id] = {
     id, r, nameLines, relLines, nameW, relW,
     nameH: nameLines.length * lineH(NAME_PT),
@@ -231,6 +266,26 @@ function packVariable(desiredReal, widths, gapsAfter) {
   return centers.map((c, i) => c - (gapsAfter[i] || 0) / 2);
 }
 
+function countBusCrossings() {
+  const fams = rawFamilies.map(fam => {
+    const parents = fam.parents.filter(id => people[id] && people[id].cx != null);
+    const kids = fam.kids.filter(id => people[id] && people[id].cx != null);
+    if (!parents.length || !kids.length) return null;
+    const pc = parents.reduce((s, id) => s + people[id].cx, 0) / parents.length;
+    const xs = kids.map(id => people[id].cx);
+    return { gen: genOf[parents[0]], lo: Math.min(pc, ...xs), hi: Math.max(pc, ...xs), xs: [pc, ...xs] };
+  }).filter(Boolean);
+  let n = 0;
+  for (let i = 0; i < fams.length; i++) {
+    for (let j = 0; j < fams.length; j++) {
+      if (i === j || fams[i].gen !== fams[j].gen) continue;
+      fams[j].xs.forEach(x => {
+        if (x > fams[i].lo + 1 && x < fams[i].hi - 1) n++;
+      });
+    }
+  }
+  return n;
+}
 function layoutTree(familyGap) {
   const bloodHome = {};
   rawFamilies.forEach(fam => fam.kids.forEach(k => { if (people[k]) bloodHome[k] = fam; }));
@@ -389,26 +444,97 @@ function layoutTree(familyGap) {
     if (!ps.length) return null;
     return ps.reduce((s, v) => s + v, 0) / ps.length;
   }
-  function placeList(list) {
-    if (!list.length) return;
-    orientList(list);
-    const widths = list.map(unitWidth);
-    const desired = list.map(u => {
-      const ds = u.members.map(parentTarget).filter(v => v != null);
-      if (!ds.length) return 0;
-      return ds.reduce((s, v) => s + v, 0) / ds.length;
+  function orderMembers(u) {
+    u.clusters.forEach(cluster => {
+      cluster.sort((a, b) => {
+        const pa = parentTarget(a);
+        const pb = parentTarget(b);
+        if (pa == null && pb == null) return 0;
+        if (pa == null) return 1;
+        if (pb == null) return -1;
+        return pa - pb;
+      });
     });
-    for (let i = 0; i < list.length - 1; i++) {
-      if (!facing(list[i], list[i + 1])) continue;
-      const mid = (desired[i] + desired[i + 1]) / 2;
-      const pairW = widths[i] + PERSON_GAP + widths[i + 1];
-      desired[i] = mid - pairW / 2 + widths[i] / 2;
-      desired[i + 1] = mid + pairW / 2 - widths[i + 1] / 2;
-    }
+    u.clusters.sort((a, b) => Math.min(...a.map(id => L.pos[id].x)) - Math.min(...b.map(id => L.pos[id].x)));
+    u.members = u.clusters.flat();
+  }
+  function shiftUnit(u, delta) {
+    u.members.forEach(id => { people[id].left += delta; people[id].cx += delta; });
+    u.cx = u.members.reduce((s, id) => s + people[id].cx, 0) / u.members.length;
+  }
+  function pin(u, id, edge) {
+    const cluster = u.clusters.find(c => c.includes(id));
+    if (!cluster) return;
+    const rest = cluster.filter(x => x !== id);
+    cluster.splice(0, cluster.length, ...(edge === 'right' ? [...rest, id] : [id, ...rest]));
+    u.clusters = u.clusters.filter(c => c !== cluster);
+    if (edge === 'right') u.clusters.push(cluster);
+    else u.clusters.unshift(cluster);
+    u.members = u.clusters.flat();
+  }
+  function glueFacing(list, desired) {
+    const unitOf = {};
+    list.forEach(u => u.members.forEach(id => { unitOf[id] = u; }));
+    const seen = new Set();
+    const pairs = [];
+    list.forEach(u => u.members.forEach(id => {
+      (G.spouses[id] || []).forEach(m => {
+        const v = unitOf[m];
+        if (!v || v === u) return;
+        const key = [id, m].sort().join('|');
+        if (seen.has(key)) return;
+        seen.add(key);
+        pairs.push([u, v]);
+      });
+    }));
+    const arr = list.slice();
+    const des = desired.slice();
+    pairs.forEach(([a, b]) => {
+      let ia = arr.indexOf(a);
+      let ib = arr.indexOf(b);
+      if (ia < 0 || ib < 0 || Math.abs(ia - ib) === 1) return;
+      if (ia > ib) { const t = ia; ia = ib; ib = t; }
+      const right = arr[ib];
+      const dRight = des[ib];
+      arr.splice(ib, 1);
+      des.splice(ib, 1);
+      arr.splice(ia + 1, 0, right);
+      des.splice(ia + 1, 0, dRight);
+    });
+    return { list: arr, desired: des };
+  }
+  function pinBridges(list) {
+    const unitOf = {};
+    list.forEach(u => u.members.forEach(id => { unitOf[id] = u; }));
+    const seen = new Set();
+    list.forEach(u => u.members.forEach(id => {
+      (G.spouses[id] || []).forEach(m => {
+        const v = unitOf[m];
+        if (!v || v === u) return;
+        const key = [id, m].sort().join('|');
+        if (seen.has(key)) return;
+        seen.add(key);
+        if (list.indexOf(u) <= list.indexOf(v)) { pin(u, id, 'right'); pin(v, m, 'left'); }
+        else { pin(u, id, 'left'); pin(v, m, 'right'); }
+      });
+    }));
+  }
+  function placeUnits(list, desiredOf) {
+    if (!list.length) return list;
+    list.forEach(orderMembers);
+    const desired = list.map(desiredOf);
+    const order = list.map((u, i) => i).sort((a, b) => desired[a] - desired[b] || minLayout(list[a]) - minLayout(list[b]));
+    let ordered = order.map(i => list[i]);
+    const glued = glueFacing(ordered, order.map(i => desired[i]));
+    ordered = glued.list;
+    const des = glued.desired;
+    ordered.forEach(orderMembers);
+    pinBridges(ordered);
+    const widths = ordered.map(unitWidth);
     const gaps = [];
-    for (let i = 0; i < list.length - 1; i++) gaps.push(facing(list[i], list[i + 1]) ? PERSON_GAP : familyGap);
-    const centers = packVariable(desired, widths, gaps);
-    list.forEach((u, i) => {
+    for (let i = 0; i < ordered.length - 1; i++) gaps.push(facing(ordered[i], ordered[i + 1]) ? PERSON_GAP : familyGap);
+    const centers = packVariable(des, widths, gaps);
+    ordered.forEach((u, i) => {
       let x = centers[i] - widths[i] / 2;
       u.members.forEach((id, k) => {
         people[id].left = x;
@@ -418,8 +544,415 @@ function layoutTree(familyGap) {
       });
       u.cx = centers[i];
     });
+    return ordered;
   }
-  genKeys.forEach(gen => placeList(byGen[gen] || []));
+  function parentCenter(u) {
+    if (u.fam) {
+      const ps = u.fam.parents.map(id => people[id] && people[id].cx).filter(v => v != null);
+      if (ps.length) return ps.reduce((s, v) => s + v, 0) / ps.length;
+    }
+    const ds = u.members.map(parentTarget).filter(v => v != null);
+    if (ds.length) return ds.reduce((s, v) => s + v, 0) / ds.length;
+    return null;
+  }
+  function childCenter(u) {
+    const xs = [];
+    u.members.forEach(id => {
+      rawFamilies.forEach(fam => {
+        if (!fam.parents.includes(id)) return;
+        fam.kids.forEach(k => { if (people[k] && people[k].cx != null) xs.push(people[k].cx); });
+      });
+    });
+    if (!xs.length) return null;
+    return xs.reduce((s, v) => s + v, 0) / xs.length;
+  }
+  function hinge() {
+    const gen = genOf[COUPLE_LEFT];
+    const list = byGen[gen];
+    if (!list) return;
+    const uL = list.find(u => u.members.includes(COUPLE_LEFT));
+    const uR = list.find(u => u.members.includes(COUPLE_RIGHT));
+    if (!uL || !uR) return;
+    pin(uL, COUPLE_LEFT, 'right');
+    pin(uR, COUPLE_RIGHT, 'left');
+    const wL = unitWidth(uL);
+    const wR = unitWidth(uR);
+    const meet = ((parentCenter(uL) != null ? parentCenter(uL) : uL.cx) + (parentCenter(uR) != null ? parentCenter(uR) : uR.cx)) / 2;
+    const wPersonL = people[COUPLE_LEFT].w;
+    const wPersonR = people[COUPLE_RIGHT].w;
+    const rightEdgeL = meet - PERSON_GAP / 2 - (wPersonR - wPersonL) / 2;
+    shiftUnit(uL, (rightEdgeL - wL) - Math.min(...uL.members.map(id => people[id].left)));
+    shiftUnit(uR, (rightEdgeL + PERSON_GAP) - Math.min(...uR.members.map(id => people[id].left)));
+    const midL = uL.cx;
+    const midR = uR.cx;
+    list.forEach(u => {
+      if (u === uL || u === uR) return;
+      if (u.cx > Math.min(midL, midR) && u.cx < Math.max(midL, midR)) {
+        const dest = u.cx < (midL + midR) / 2
+          ? Math.min(...uL.members.map(id => people[id].left)) - unitWidth(u) - familyGap
+          : Math.max(...uR.members.map(id => people[id].left + people[id].w)) + familyGap;
+        shiftUnit(u, dest - Math.min(...u.members.map(id => people[id].left)));
+      }
+    });
+    list.sort((a, b) => a.cx - b.cx);
+    const iL = list.indexOf(uL);
+    for (let i = iL - 1; i >= 0; i--) {
+      const left = list[i];
+      const right = list[i + 1];
+      const gap = facing(left, right) ? PERSON_GAP : familyGap;
+      const overlap = Math.max(...left.members.map(id => people[id].left + people[id].w)) + gap - Math.min(...right.members.map(id => people[id].left));
+      if (overlap > 0.5) shiftUnit(left, -overlap);
+    }
+    for (let i = iL + 1; i < list.length; i++) {
+      const left = list[i - 1];
+      const right = list[i];
+      const gap = facing(left, right) ? PERSON_GAP : familyGap;
+      const overlap = Math.max(...left.members.map(id => people[id].left + people[id].w)) + gap - Math.min(...right.members.map(id => people[id].left));
+      if (overlap > 0.5) shiftUnit(right, overlap);
+    }
+    byGen[gen] = list;
+  }
+  function desiredFor(u, gen, focusGen) {
+    if (gen > focusGen) {
+      const kids = childCenter(u);
+      if (kids != null) return kids;
+    }
+    const parents = parentCenter(u);
+    if (parents != null) return parents;
+    const kids = childCenter(u);
+    if (kids != null) return kids;
+    return minLayout(u);
+  }
+  const focusGen = genOf[COUPLE_LEFT];
+  function primaryParent(id) {
+    const fam = bloodHome[id];
+    if (!fam) return null;
+    const parents = fam.parents.filter(p => people[p]);
+    if (!parents.length) return null;
+    const own = side.people[id].branch;
+    return parents.find(p => side.people[p] && side.people[p].branch === own) || parents[0];
+  }
+  const kidsOf = {};
+  ids.forEach(id => { kidsOf[id] = []; });
+  ids.forEach(id => {
+    const p = primaryParent(id);
+    if (p && p !== id) kidsOf[p].push(id);
+  });
+  function leadsTo(id, target, seen = new Set()) {
+    if (id === target) return true;
+    if (seen.has(id)) return false;
+    seen.add(id);
+    return (kidsOf[id] || []).some(k => leadsTo(k, target, seen));
+  }
+  function orderedKids(id) {
+    return kidsOf[id].slice().sort((a, b) => {
+      const aL = leadsTo(a, COUPLE_LEFT);
+      const bL = leadsTo(b, COUPLE_LEFT);
+      if (aL !== bL) return aL ? 1 : -1;
+      const aR = leadsTo(a, COUPLE_RIGHT);
+      const bR = leadsTo(b, COUPLE_RIGHT);
+      if (aR !== bR) return aR ? -1 : 1;
+      return byX(a, b);
+    });
+  }
+  function rootOf(id) {
+    let cur = id;
+    const seen = new Set();
+    while (cur && primaryParent(cur) && !seen.has(cur)) {
+      seen.add(cur);
+      cur = primaryParent(cur);
+    }
+    return cur;
+  }
+  function measure(id, seen) {
+    if (seen.has(id)) return people[id]._sub || people[id].w;
+    seen.add(id);
+    const mates = sameGenMates(id).filter(m => !primaryParent(m));
+    const localW = [id, ...mates].reduce((s, m, i) => s + people[m].w + (i ? PERSON_GAP : 0), 0);
+    let kidsW = 0;
+    orderedKids(id).forEach((k, i) => { kidsW += measure(k, seen) + (i ? 56 : 0); });
+    people[id]._sub = Math.max(localW, kidsW);
+    people[id]._localW = localW;
+    people[id]._kidsW = kidsW;
+    people[id]._mates = mates;
+    return people[id]._sub;
+  }
+  const placed = new Set();
+  function place(id, left) {
+    if (placed.has(id)) return;
+    const mates = (people[id]._mates || []).slice().sort(byX);
+    const local = [...mates.filter(m => L.pos[m].x < L.pos[id].x), id, ...mates.filter(m => L.pos[m].x >= L.pos[id].x)];
+    let x = left + (people[id]._sub - people[id]._localW) / 2;
+    local.forEach(m => {
+      if (placed.has(m)) return;
+      people[m].left = x;
+      people[m].cx = x + people[m].w / 2;
+      placed.add(m);
+      x += people[m].w + PERSON_GAP;
+    });
+    placed.add(id);
+    let kx = left + (people[id]._sub - people[id]._kidsW) / 2;
+    orderedKids(id).forEach(k => {
+      place(k, kx);
+      kx += people[k]._sub + 56;
+    });
+  }
+  const leftRoot = rootOf(COUPLE_LEFT);
+  const rightRoot = rootOf(COUPLE_RIGHT);
+  const realRoots = ids.filter(id => {
+    if (primaryParent(id)) return false;
+    if (!kidsOf[id].length && sameGenMates(id).some(m => primaryParent(m) || kidsOf[m].length)) return false;
+    return true;
+  }).sort(byX);
+  const others = realRoots.filter(id => id !== leftRoot && id !== rightRoot);
+  const sequence = [
+    ...others.filter(id => L.pos[id].x <= L.pos[COUPLE_LEFT].x),
+    leftRoot,
+    rightRoot,
+    ...others.filter(id => L.pos[id].x > L.pos[COUPLE_LEFT].x)
+  ].filter((id, i, arr) => id && arr.indexOf(id) === i);
+  const seenM = new Set();
+  sequence.forEach(id => measure(id, seenM));
+  let cursor = 0;
+  sequence.forEach(id => {
+    place(id, cursor);
+    cursor += people[id]._sub + familyGap;
+  });
+  ids.filter(id => !placed.has(id)).sort(byX).forEach(id => {
+    measure(id, seenM);
+    place(id, cursor);
+    cursor += (people[id]._sub || people[id].w) + familyGap;
+  });
+  function component(root) {
+    const out = new Set();
+    const stack = [root];
+    while (stack.length) {
+      const cur = stack.pop();
+      if (!cur || out.has(cur)) continue;
+      out.add(cur);
+      (people[cur]._mates || []).forEach(m => out.add(m));
+      orderedKids(cur).forEach(k => stack.push(k));
+    }
+    return out;
+  }
+  const leftIds = component(leftRoot);
+  const rightIds = component(rightRoot);
+  let pull = people[COUPLE_RIGHT].left - (people[COUPLE_LEFT].left + people[COUPLE_LEFT].w) - PERSON_GAP;
+  genKeys.forEach(gen => {
+    const ls = [...leftIds].filter(id => genOf[id] === gen && people[id].left != null);
+    const rs = [...rightIds].filter(id => genOf[id] === gen && people[id].left != null);
+    if (!ls.length || !rs.length) return;
+    const leftMax = Math.max(...ls.map(id => people[id].left + people[id].w));
+    const rightMin = Math.min(...rs.map(id => people[id].left));
+    const gap = gen === focusGen ? PERSON_GAP : familyGap;
+    pull = Math.min(pull, rightMin - leftMax - gap);
+  });
+  if (pull > 0) {
+    rightIds.forEach(id => {
+      if (people[id].left == null) return;
+      people[id].left -= pull;
+      people[id].cx -= pull;
+    });
+  }
+  function natal(id) {
+    const set = new Set([id]);
+    (people[id]._mates || []).forEach(m => set.add(m));
+    let cur = primaryParent(id);
+    let child = id;
+    const guard = new Set([id]);
+    const addDown = p => {
+      if (!p || set.has(p)) return;
+      set.add(p);
+      (people[p]._mates || []).forEach(m => set.add(m));
+      orderedKids(p).forEach(addDown);
+    };
+    while (cur && !guard.has(cur)) {
+      guard.add(cur);
+      set.add(cur);
+      (people[cur]._mates || []).forEach(m => set.add(m));
+      orderedKids(cur).forEach(k => { if (k !== child) addDown(k); });
+      child = cur;
+      cur = primaryParent(cur);
+    }
+    return set;
+  }
+  function shiftSet(set, delta) {
+    if (!delta) return;
+    set.forEach(id => {
+      if (!people[id] || people[id].left == null) return;
+      people[id].left += delta;
+      people[id].cx += delta;
+    });
+  }
+  function joinPair(anchor, spouse) {
+    if (!people[anchor] || !people[spouse] || people[anchor].left == null || people[spouse].left == null) return;
+    const mates = (G.spouses[anchor] || []).filter(s => s !== spouse && people[s] && Math.abs(people[s].cx - people[anchor].cx) < 900);
+    const spouseOnRight = !mates.some(s => people[s].cx > people[anchor].cx);
+    const parent = primaryParent(spouse);
+    const sibs0 = (parent ? kidsOf[parent] : [spouse]).filter(id => people[id] && people[id].left != null);
+    if (sibs0.length > 1 && people[anchor].cx != null) {
+      const order = spouseOnRight ? [spouse, ...sibs0.filter(id => id !== spouse)] : [...sibs0.filter(id => id !== spouse), spouse];
+      const slots = sibs0.map(id => {
+        const members = [id, ...(people[id]._mates || [])].filter(m => people[m] && people[m].left != null);
+        const left = Math.min(...members.map(m => people[m].left));
+        const right = Math.max(...members.map(m => people[m].left + people[m].w));
+        return { id, left, width: right - left };
+      });
+      let x = Math.min(...slots.map(s => s.left));
+      order.forEach(id => {
+        const slot = slots.find(s => s.id === id);
+        const tree = new Set();
+        const add = p => {
+          if (!p || tree.has(p)) return;
+          tree.add(p);
+          (people[p]._mates || []).forEach(m => tree.add(m));
+          orderedKids(p).forEach(add);
+        };
+        add(id);
+        shiftSet(tree, x - slot.left);
+        x += slot.width + PERSON_GAP;
+      });
+    }
+    const moving = natal(spouse);
+    moving.delete(anchor);
+    const gen = genOf[spouse];
+    const sibs = [...moving].filter(id => genOf[id] === gen && people[id].left != null);
+    if (!sibs.length) return;
+    const span = Math.max(...sibs.map(id => people[id].left + people[id].w)) - Math.min(...sibs.map(id => people[id].left));
+    const extra = span + familyGap;
+    ids.forEach(id => {
+      if (moving.has(id) || people[id].left == null) return;
+      if (spouseOnRight && people[id].cx > people[anchor].cx) { people[id].left += extra; people[id].cx += extra; }
+      if (!spouseOnRight && people[id].cx < people[anchor].cx) { people[id].left -= extra; people[id].cx -= extra; }
+    });
+    const destLeft = spouseOnRight
+      ? people[anchor].left + people[anchor].w + PERSON_GAP
+      : people[anchor].left - PERSON_GAP - span;
+    shiftSet(moving, destLeft - Math.min(...sibs.map(id => people[id].left)));
+  }
+  const joined = new Set();
+  ids.forEach(id => {
+    (G.spouses[id] || []).forEach(m => {
+      const key = [id, m].sort().join('|');
+      if (joined.has(key) || !bloodHome[id] || !bloodHome[m]) return;
+      joined.add(key);
+      const fam = rawFamilies.find(f => f.parents.includes(id) && f.parents.includes(m));
+      const child = fam && fam.kids.find(k => people[k]);
+      const anchor = child ? primaryParent(child) : id;
+      const spouse = anchor === id ? m : anchor === m ? id : null;
+      if (!spouse || spouse === anchor) return;
+      joinPair(anchor, spouse);
+    });
+  });
+  for (let sweep = 0; sweep < 2; sweep++) ids.forEach(id => (G.spouses[id] || []).forEach(m => {
+    if (people[id].cx == null || people[m].cx == null) return;
+    const leftId = people[id].cx <= people[m].cx ? id : m;
+    const rightId = leftId === id ? m : id;
+    let park = people[leftId].left;
+    ids.filter(p => genOf[p] === genOf[leftId] && people[p].cx > people[leftId].cx && people[p].cx < people[rightId].cx).forEach(p => {
+      const tree = new Set();
+      const add = q => {
+        if (!q || tree.has(q)) return;
+        tree.add(q);
+        (people[q]._mates || []).forEach(x => tree.add(x));
+        orderedKids(q).forEach(add);
+      };
+      add(p);
+      tree.delete(leftId);
+      tree.delete(rightId);
+      let dest = park - PERSON_GAP - people[p].w;
+      for (let guard = 0; guard < 12; guard++) {
+        const hit = ids.some(q => {
+          if (q === p || tree.has(q) || genOf[q] !== genOf[p]) return false;
+          const mate = (G.spouses[q] || []).find(s => people[s] && genOf[s] === genOf[q] && people[s].cx > people[q].cx);
+          if (!mate) return false;
+          return dest + people[p].w > people[q].left && dest < people[mate].left + people[mate].w;
+        });
+        if (!hit) break;
+        dest -= people[p].w + PERSON_GAP;
+      }
+      shiftSet(tree, dest - people[p].left);
+      park = Math.min(park, people[p].left);
+    });
+  }));
+  const tightened = new Set();
+  if (false) ids.forEach(id => (G.spouses[id] || []).forEach(m => {
+    const key = [id, m].sort().join('|');
+    if (tightened.has(key) || people[id].cx == null || people[m].cx == null) return;
+    tightened.add(key);
+    const left = people[id].cx <= people[m].cx ? id : m;
+    const right = left === id ? m : id;
+    const blocked = ids.some(p => p !== left && p !== right && genOf[p] === genOf[left] && people[p].cx > people[left].cx && people[p].cx < people[right].cx);
+    if (blocked) return;
+    const gap = people[right].left - (people[left].left + people[left].w);
+    const delta = gap - PERSON_GAP;
+    if (delta > 1) {
+      const tree = new Set();
+      const add = q => {
+        if (!q || tree.has(q) || q === left) return;
+        tree.add(q);
+        (people[q]._mates || []).forEach(x => tree.add(x));
+        orderedKids(q).forEach(add);
+      };
+      add(right);
+      tree.delete(left);
+      shiftSet(tree, -delta);
+    }
+  }));
+  if (false) for (let pass = 0; pass < 8; pass++) {
+    genKeys.forEach(gen => {
+      const row = ids.filter(id => genOf[id] === gen && people[id].left != null).sort((a, b) => people[a].left - people[b].left);
+      for (let i = 1; i < row.length; i++) {
+        const prev = people[row[i - 1]];
+        const cur = people[row[i]];
+        const gap = cur.left - (prev.left + prev.w);
+        const minGap = (G.spouses[row[i - 1]] || []).includes(row[i]) ? PERSON_GAP : 18 * 72;
+        const delta = gap - minGap;
+        if (delta > 2) ids.forEach(id => {
+          if (people[id].left != null && people[id].left >= cur.left - 0.1) {
+            people[id].left -= delta;
+            people[id].cx -= delta;
+          }
+        });
+      }
+    });
+  }
+  function swapAdjacent(u, i) {
+    const tmp = u.members[i];
+    u.members[i] = u.members[i + 1];
+    u.members[i + 1] = tmp;
+    u.clusters.forEach(c => {
+      const ia = c.indexOf(u.members[i + 1]);
+      const ib = c.indexOf(u.members[i]);
+      if (ia >= 0 && ib >= 0) { const t = c[ia]; c[ia] = c[ib]; c[ib] = t; }
+    });
+    const left = Math.min(...u.members.map(id => people[id].left));
+    let x = left;
+    u.members.forEach((id, k) => {
+      people[id].left = x;
+      people[id].cx = x + people[id].w / 2;
+      x += people[id].w + (k < u.members.length - 1 ? PERSON_GAP : 0);
+    });
+    u.cx = u.members.reduce((s, id) => s + people[id].cx, 0) / u.members.length;
+  }
+  const crossAtOpt = countBusCrossings();
+  const couples = [];
+  Object.values(byGen).forEach(list => list.forEach(u => {
+    for (let i = 0; i < u.members.length - 1; i++) {
+      if ((G.spouses[u.members[i]] || []).includes(u.members[i + 1])) couples.push([u, i]);
+    }
+  }));
+  for (let guard = 0; guard < 0; guard++) {
+    let improved = false;
+    couples.forEach(([u, i]) => {
+      const before = countBusCrossings();
+      swapAdjacent(u, i);
+      if (countBusCrossings() < before) improved = true;
+      else swapAdjacent(u, i);
+    });
+    if (!improved) break;
+  }
+  console.log('CROSS after', countBusCrossings(), 'at-opt', crossAtOpt);
   const minLeft = Math.min(...ids.map(id => people[id].left));
   const maxRight = Math.max(...ids.map(id => people[id].left + people[id].w));
   return { width: maxRight - minLeft, units };
@@ -632,7 +1165,7 @@ function openCorridor(cut) {
 }
 let fit = Math.min(usableW / PAGE_W, usableH / PAGE_H);
 let originX = TRIM;
-for (let iter = 0; iter < 4; iter++) {
+for (let iter = 0; iter < 16; iter++) {
   panelCount = chooseCount(contentWidth());
   usableW = panelCount * PANEL_W - 2 * TRIM;
   fit = Math.min(usableW / contentWidth(), usableH / PAGE_H);
@@ -654,7 +1187,7 @@ if (seamNames.length) console.log('SEAM', seamNames.join(' | '));
 fill(BG);
 rect(0, 0, PAGE_W, PAGE_H);
 fill(INK);
-textAt('F2', 48, MARGIN, PAGE_H - MARGIN - 46, 'The Greenwald Family', false);
+textAt('F2', 48, MARGIN, PAGE_H - MARGIN - 46, 'The Family of Jerry & Gigi', false);
 fill(MUTED);
 const widthIn = PAGE_W / 72;
 const heightIn = PAGE_H / 72;
@@ -671,6 +1204,7 @@ legendOrder.forEach(key => {
   legendSeen.add(label);
   legend.push({ label, color: BRANCH[key] });
 });
+legend.unshift({ label: 'Jerry & Gigi', color: HIGHLIGHT });
 if (grayPeople.length) legend.push({ label: 'Married in', color: GRAY });
 {
   let lx = MARGIN;
@@ -826,7 +1360,9 @@ if (failures.length) {
 
 rows.forEach(row => {
   row.people.forEach(p => {
-    const col = BRANCH[displayBranch(p.id)] || GRAY;
+    const focus = p.id === COUPLE_LEFT || p.id === COUPLE_RIGHT;
+    const col = focus ? HIGHLIGHT : (BRANCH[displayBranch(p.id)] || GRAY);
+    if (focus) { fill(HIGHLIGHT_RING); circle(p.cx, row.cy, p.r + 8); }
     fill(col);
     circle(p.cx, row.cy, p.r);
     fill([1, 1, 1]);
@@ -913,7 +1449,7 @@ const svgY = y => PAGE_H - y;
 const svg = [];
 svg.push(`<svg xmlns="http://www.w3.org/2000/svg" width="${n(PAGE_W)}pt" height="${n(PAGE_H)}pt" viewBox="0 0 ${n(PAGE_W)} ${n(PAGE_H)}">`);
 svg.push('<rect width="100%" height="100%" fill="#ffffff"/>');
-svg.push(`<text x="${n(MARGIN)}" y="${n(svgY(PAGE_H - MARGIN - 46))}" font-family="Helvetica, sans-serif" font-size="48" font-weight="700" fill="#17191e">The Greenwald Family</text>`);
+svg.push(`<text x="${n(MARGIN)}" y="${n(svgY(PAGE_H - MARGIN - 46))}" font-family="Helvetica, sans-serif" font-size="48" font-weight="700" fill="#17191e">The Family of Jerry &amp; Gigi</text>`);
 segs.forEach(s => {
   const y1 = svgY(s.h ? s.y1 : s.y2);
   const y2 = svgY(s.h ? s.y1 : s.y1);
@@ -921,7 +1457,9 @@ segs.forEach(s => {
 });
 rows.forEach(row => {
   row.people.forEach(p => {
-    const col = BRANCH[displayBranch(p.id)] || GRAY;
+    const focus = p.id === COUPLE_LEFT || p.id === COUPLE_RIGHT;
+    const col = focus ? HIGHLIGHT : (BRANCH[displayBranch(p.id)] || GRAY);
+    if (focus) svg.push(`<circle cx="${n(p.cx)}" cy="${n(svgY(row.cy))}" r="${n(p.r + 8)}" fill="${hex(HIGHLIGHT_RING)}"/>`);
     svg.push(`<circle cx="${n(p.cx)}" cy="${n(svgY(row.cy))}" r="${n(p.r)}" fill="${hex(col)}"/>`);
     svg.push(`<text x="${n(p.cx)}" y="${n(svgY(row.cy) + 8)}" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="${n(Math.max(20, p.r * 0.38))}" font-weight="700" fill="#fff">${svgEsc(side.people[p.id].initials || '')}</text>`);
     p.nameLines.forEach((line, i) => {

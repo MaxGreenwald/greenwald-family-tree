@@ -141,7 +141,7 @@ const PEOPLE = {
   chaim_tish: { name: 'Chaim Tzvi', initials: 'CT', rel: '3RD GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M' },
   chaim_furer: { name: 'Chaim Furer', initials: 'CF', rel: '3RD GREAT AUNT/UNCLE', branch: 'greenwald', gender: 'M' },
   israel_w: { name: 'Israel Weinhaus', initials: 'IW', rel: '3RD GREAT-GRANDFATHER', branch: 'weinhaus', gender: 'M' },
-  mamceia_r: { name: 'Maminta Rondereva', initials: 'MR', rel: '3RD GREAT-GRANDFATHER', branch: 'weinhaus', gender: 'M', notes: 'Max reads him as male. He stays the parent of Gedalyah with Israel Weinhaus. Soszia Kazdan stays Gedalyah\'s wife, matching the Weinhaus obituary.' },
+  mamceia_r: { name: 'Maminta Rondereva', initials: 'MR', rel: '3RD GREAT-GRANDMOTHER', branch: 'weinhaus', gender: 'F', notes: 'Mother of Gedalyah with Israel Weinhaus. Soszia Kazdan stays Gedalyah\'s wife, matching the Weinhaus obituary.' },
   abraham_k: { name: 'Abraham Kapstein', initials: 'AK', rel: '3RD GREAT-GRANDPARENT', branch: 'kapstein', gender: 'M' },
   dora_l: { name: 'Dora Lieberman', initials: 'DL', rel: '3RD GREAT-GRANDMOTHER', branch: 'kapstein', gender: 'F' },
 

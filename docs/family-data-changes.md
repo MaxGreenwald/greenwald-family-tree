@@ -96,7 +96,7 @@ Names and links below replace the earlier 23andMe readings where Max has now sai
 These replace the spellings in the section above where they differ. Person ids are unchanged.
 
 - Chaim Tish is Chaim Tzvi. Chaim Furer is unchanged.
-- Maminta Rondereva (was Mamceia Rushenson) is male. Soszia Kazdan replaces Sossia Kazdan and Sonya Kaplan. She stays Gedalyah Weinhaus's wife, and Maminta stays paired with Israel Weinhaus as Gedalyah's parent. Max called Soszia Maminta's wife; that couple was not rewired, because David Weinhaus's obituary names Gdalia and Sosia as the parents.
+- Maminta Rondereva (was Mamceia Rushenson) is female, Gedalyah's mother with Israel Weinhaus. An earlier note called her male; Max corrected that. Soszia Kazdan replaces Sossia Kazdan and Sonya Kaplan. She stays Gedalyah Weinhaus's wife, and Maminta stays paired with Israel Weinhaus as Gedalyah's parent. Max called Soszia Maminta's wife; that couple was not rewired, because David Weinhaus's obituary names Gdalia and Sosia as the parents.
 - Morris is Morris (Moine) Greenwald (Grinwald). His wife is Bertha Kantor (was Belle Erlich). Their children are still Kay and Bertha Siegal. Nathan Kantor is unchanged.
 - Dorothy Levison and Marian Kling stay spelled that way. Not Levinson, not Marion King. The data had Leitman and King; those are now Levison and Kling.
 - Kay Sandweiss (was Kay Sandeles).

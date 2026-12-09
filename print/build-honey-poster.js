@@ -46,7 +46,11 @@ const NODE = 112;
 const PAD = 10;
 const STROKE = 3.75;
 const MARGIN = 0.5 * 72;
-const R = id => (id === 'eleanor' ? 68 : 56);
+const COUPLE_LEFT = 'eleanor';
+const COUPLE_RIGHT = 'murray';
+const HIGHLIGHT = [0.690, 0.090, 0.320];
+const HIGHLIGHT_RING = [0.910, 0.620, 0.720];
+const R = id => (id === COUPLE_LEFT || id === COUPLE_RIGHT ? 84 : 56);
 
 function cap(s) {
   return s.replace(/(^|\s)([a-z])/g, (m, sp, ch) => sp + ch.toUpperCase());
@@ -106,6 +110,17 @@ function honeyLabel(id) {
 
 const labels = {};
 ids.forEach(id => { labels[id] = honeyLabel(id); });
+const genderBugs = ids.filter(id => {
+  const g = side.people[id].gender;
+  const label = labels[id] || '';
+  if (!g || !label) return false;
+  const male = /\b(grandfather|father|uncle|nephew|brother|husband|son|grandson|great-grandfather|grandpa)\b/i.test(label);
+  const female = /\b(grandmother|mother|aunt|niece|sister|wife|daughter|granddaughter|great-grandmother|grandma)\b/i.test(label);
+  if (g === 'M' && female && !male) return true;
+  if (g === 'F' && male && !female) return true;
+  return false;
+});
+if (genderBugs.length) console.log('GENDER', genderBugs.map(id => side.people[id].name + ' ' + side.people[id].gender + ' => ' + labels[id]).join(' | '));
 const relatives = ids.filter(id => labels[id] === 'Relative' || /relative by marriage/i.test(labels[id]));
 if (relatives.length) console.log('RELATIVE', relatives.map(id => side.people[id].name + ' => ' + labels[id]).join(' | '));
 
@@ -379,22 +394,33 @@ function layoutTree(familyGap) {
     if (!ps.length) return null;
     return ps.reduce((s, v) => s + v, 0) / ps.length;
   }
+  function countBusCrossings() {
+    const fams = rawFamilies.map(fam => {
+      const parents = fam.parents.filter(id => people[id] && people[id].cx != null);
+      const kids = fam.kids.filter(id => people[id] && people[id].cx != null);
+      if (!parents.length || !kids.length) return null;
+      const pc = parents.reduce((s, id) => s + people[id].cx, 0) / parents.length;
+      const xs = kids.map(id => people[id].cx);
+      return { gen: genOf[parents[0]], lo: Math.min(pc, ...xs), hi: Math.max(pc, ...xs), xs: [pc, ...xs] };
+    }).filter(Boolean);
+    let n = 0;
+    for (let i = 0; i < fams.length; i++) {
+      for (let j = 0; j < fams.length; j++) {
+        if (i === j || fams[i].gen !== fams[j].gen) continue;
+        fams[j].xs.forEach(x => { if (x > fams[i].lo + 1 && x < fams[i].hi - 1) n++; });
+      }
+    }
+    return n;
+  }
   function placeList(list) {
-    if (!list.length) return;
+    if (!list.length) return list;
     orientList(list);
     const widths = list.map(unitWidth);
     const desired = list.map(u => {
       const ds = u.members.map(parentTarget).filter(v => v != null);
-      if (!ds.length) return 0;
+      if (!ds.length) return u.cx || 0;
       return ds.reduce((s, v) => s + v, 0) / ds.length;
     });
-    for (let i = 0; i < list.length - 1; i++) {
-      if (!facing(list[i], list[i + 1])) continue;
-      const mid = (desired[i] + desired[i + 1]) / 2;
-      const pairW = widths[i] + PERSON_GAP + widths[i + 1];
-      desired[i] = mid - pairW / 2 + widths[i] / 2;
-      desired[i + 1] = mid + pairW / 2 - widths[i + 1] / 2;
-    }
     const gaps = [];
     for (let i = 0; i < list.length - 1; i++) gaps.push(facing(list[i], list[i + 1]) ? PERSON_GAP : familyGap);
     const centers = packVariable(desired, widths, gaps);
@@ -408,8 +434,51 @@ function layoutTree(familyGap) {
       });
       u.cx = centers[i];
     });
+    return list;
   }
-  genKeys.forEach(gen => placeList(byGen[gen] || []));
+  for (let iter = 0; iter < 6; iter++) {
+    genKeys.forEach(gen => { byGen[gen] = placeList(byGen[gen] || []); });
+  }
+  const crossBeforeSwap = countBusCrossings();
+  for (let guard = 0; guard < 5; guard++) {
+    let improved = false;
+    genKeys.forEach(gen => {
+      const list = byGen[gen] || [];
+      list.forEach((u, ui) => {
+        for (let i = 0; i < u.members.length - 1; i++) {
+          const a = u.members[i];
+          const b = u.members[i + 1];
+          if (!(G.spouses[a] || []).includes(b)) continue;
+          const facesLeft = ui > 0 && facing(list[ui - 1], u);
+          const facesRight = ui < list.length - 1 && facing(u, list[ui + 1]);
+          if ((facesLeft && i === 0) || (facesRight && i + 1 === u.members.length - 1)) continue;
+          const before = countBusCrossings();
+          const origin = Math.min(...u.members.map(id => people[id].left));
+          u.members[i] = b;
+          u.members[i + 1] = a;
+          let x = origin;
+          u.members.forEach((id, k) => {
+            people[id].left = x;
+            people[id].cx = x + people[id].w / 2;
+            x += people[id].w + (k < u.members.length - 1 ? PERSON_GAP : 0);
+          });
+          if (countBusCrossings() < before) improved = true;
+          else {
+            u.members[i] = a;
+            u.members[i + 1] = b;
+            x = origin;
+            u.members.forEach((id, k) => {
+              people[id].left = x;
+              people[id].cx = x + people[id].w / 2;
+              x += people[id].w + (k < u.members.length - 1 ? PERSON_GAP : 0);
+            });
+          }
+        }
+      });
+    });
+    if (!improved) break;
+  }
+  console.log('CROSS after', countBusCrossings(), 'at-opt', crossBeforeSwap);
   const minLeft = Math.min(...ids.map(id => people[id].left));
   const maxRight = Math.max(...ids.map(id => people[id].left + people[id].w));
   return { width: maxRight - minLeft, units };
@@ -607,7 +676,7 @@ function openCorridor(cut) {
 }
 let fit = Math.min(usableW / PAGE_W, usableH / PAGE_H);
 let originX = TRIM;
-for (let iter = 0; iter < 3; iter++) {
+for (let iter = 0; iter < 16; iter++) {
   if (!seamHits(originX, fit).length) break;
   [PANEL_W, PANEL_W * 2].forEach(seam => openCorridor((seam - originX) / fit));
   let lo = Math.min(...ids.map(id => people[id].left));
@@ -642,6 +711,7 @@ legendOrder.forEach(key => {
   legendSeen.add(label);
   legend.push({ label, color: BRANCH[key] });
 });
+legend.unshift({ label: 'Honey & Murray', color: HIGHLIGHT });
 if (grayPeople.length) legend.push({ label: 'Married in', color: GRAY });
 {
   let lx = MARGIN;
@@ -797,7 +867,9 @@ if (failures.length) {
 
 rows.forEach(row => {
   row.people.forEach(p => {
-    const col = BRANCH[displayBranch(p.id)] || GRAY;
+    const focus = p.id === COUPLE_LEFT || p.id === COUPLE_RIGHT;
+    const col = focus ? HIGHLIGHT : (BRANCH[displayBranch(p.id)] || GRAY);
+    if (focus) { fill(HIGHLIGHT_RING); circle(p.cx, row.cy, p.r + 8); }
     fill(col);
     circle(p.cx, row.cy, p.r);
     fill([1, 1, 1]);
@@ -892,7 +964,9 @@ segs.forEach(s => {
 });
 rows.forEach(row => {
   row.people.forEach(p => {
-    const col = BRANCH[displayBranch(p.id)] || GRAY;
+    const focus = p.id === COUPLE_LEFT || p.id === COUPLE_RIGHT;
+    const col = focus ? HIGHLIGHT : (BRANCH[displayBranch(p.id)] || GRAY);
+    if (focus) svg.push(`<circle cx="${n(p.cx)}" cy="${n(svgY(row.cy))}" r="${n(p.r + 8)}" fill="${hex(HIGHLIGHT_RING)}"/>`);
     svg.push(`<circle cx="${n(p.cx)}" cy="${n(svgY(row.cy))}" r="${n(p.r)}" fill="${hex(col)}"/>`);
     svg.push(`<text x="${n(p.cx)}" y="${n(svgY(row.cy) + 8)}" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="${n(Math.max(20, p.r * 0.38))}" font-weight="700" fill="#fff">${svgEsc(side.people[p.id].initials || '')}</text>`);
     p.nameLines.forEach((line, i) => {
