@@ -12,23 +12,40 @@ const L = F.layout(side.people, side.couples, { slot: 160, row: 240, gap: 34, ro
 const G = F.buildGraph(side.people, side.couples);
 const ids = Object.keys(side.people).filter(id => L.pos[id]);
 
+// Distinct hues so neighboring branches do not read as one family.
+// White initials need a mid-to-dark swatch. Lines use a darker shade of the same hue.
 const BRANCH = {
-  greenwald: [0.184, 0.561, 0.357], weinhaus: [0.290, 0.525, 0.847], gerald: [0.184, 0.561, 0.357],
-  center: [0.184, 0.561, 0.357], hoffman: [0.827, 0.329, 0.000], tolarsky: [0.753, 0.224, 0.169],
-  reeves: [0.690, 0.341, 0.247], cohens: [0.557, 0.231, 0.165], bloom: [0.769, 0.416, 0.416],
-  kapstein: [0.639, 0.255, 0.420], eisenberg: [0.427, 0.173, 0.333],
+  hoffman: [0.855, 0.396, 0.000],
+  reeves: [0.102, 0.404, 0.710],
+  kapstein: [0.416, 0.165, 0.576],
+  cohens: [0.102, 0.541, 0.278],
+  tolarsky: [0.769, 0.133, 0.153],
+  bloom: [0.000, 0.478, 0.518],
+  eisenberg: [0.545, 0.420, 0.039],
+  gerstein: [0.478, 0.298, 0.133],
+  greenwald: [0.063, 0.345, 0.208],
+  gerald: [0.063, 0.345, 0.208],
+  center: [0.063, 0.345, 0.208],
+  weinhaus: [0.275, 0.435, 0.710],
 };
+const BRANCH_LABEL = {
+  hoffman: 'Hoffman', reeves: 'Reeves', kapstein: 'Kapstein', cohens: 'Cahners',
+  tolarsky: 'Tokarsky', bloom: 'Bloom', eisenberg: 'Eisenberg', gerstein: 'Gerstein',
+  greenwald: 'Greenwald', gerald: 'Greenwald', center: 'Greenwald', weinhaus: 'Weinhaus',
+};
+const GRAY = [0.431, 0.451, 0.478];
 const BG = [1, 1, 1];
 const INK = [0.09, 0.10, 0.12];
 const MUTED = [0.16, 0.17, 0.20];
-const NODE_D = 112;
 const NAME_PT = 28;
 const REL_PT = 28;
 const CAPTION_PT = 18;
+const KEY_PT = 26;
 const PERSON_GAP = 14;
 const NODE = 112;
 const PAD = 10;
 const STROKE = 3.75;
+const MARGIN = 0.5 * 72;
 const R = id => (id === 'eleanor' ? 68 : 56);
 
 function cap(s) {
@@ -138,6 +155,60 @@ const rawFamilies = G.families.filter(f => people[f.a] && (f.kids || []).some(k 
   kids: (f.kids || []).filter(id => people[id]),
 }));
 
+const birthFam = {};
+rawFamilies.forEach(fam => fam.kids.forEach(k => { if (!birthFam[k]) birthFam[k] = fam; }));
+const branchMemo = {};
+function displayBranch(id, stack) {
+  if (id in branchMemo) return branchMemo[id];
+  const seen = stack || new Set();
+  if (seen.has(id)) return side.people[id].branch;
+  seen.add(id);
+  const own = side.people[id].branch;
+  const fam = birthFam[id];
+  let result;
+  if (fam) {
+    const parentBranches = fam.parents.map(p => displayBranch(p, seen)).filter(Boolean);
+    if (parentBranches.includes(own)) result = own;
+    else {
+      const kidBranches = rawFamilies.filter(f => f.parents.includes(id)).flatMap(f => f.kids).map(k => side.people[k].branch);
+      if (own && own !== 'gerstein' && kidBranches.includes(own)) result = own;
+      else {
+        const counts = {};
+        fam.kids.forEach(k => {
+          const b = side.people[k].branch;
+          if (!b || b === 'gerstein') return;
+          counts[b] = (counts[b] || 0) + 1;
+        });
+        const best = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
+        result = (best && best[0]) || parentBranches[0] || own;
+      }
+    }
+  } else {
+    const spouses = (G.spouses[id] || []).filter(s => side.people[s]);
+    const spouseBranches = spouses.map(s => side.people[s].branch);
+    const marriedIntoBlood = spouses.some(s => birthFam[s]);
+    if (own && spouseBranches.length && !spouseBranches.includes(own)) result = own;
+    else if (own && !marriedIntoBlood) result = own;
+    else result = null;
+  }
+  branchMemo[id] = result;
+  return result;
+}
+const grayPeople = [];
+const recolored = [];
+ids.forEach(id => {
+  const shown = displayBranch(id);
+  const own = side.people[id].branch;
+  if (!shown) {
+    const spouses = (G.spouses[id] || []).filter(s => side.people[s]).map(s => side.people[s].name);
+    grayPeople.push({ id, name: side.people[id].name, spouses });
+  } else if (shown !== own) {
+    recolored.push({ name: side.people[id].name, from: own, to: shown });
+  }
+});
+console.log('GRAY', grayPeople.map(p => p.name + ' (married ' + (p.spouses.join(' & ') || 'in') + '; birth family not recorded)').join('\n'));
+console.log('RECOLORED', recolored.map(p => p.name + ' ' + p.from + ' -> ' + p.to).join(' | '));
+
 function sameGenMates(id) {
   return (G.spouses[id] || []).filter(s => people[s] && genOf[s] === genOf[id]);
 }
@@ -150,7 +221,7 @@ function packVariable(desiredReal, widths, gapsAfter) {
   return centers.map((c, i) => c - (gapsAfter[i] || 0) / 2);
 }
 
-function buildForest(familyGap) {
+function layoutTree(familyGap) {
   const bloodHome = {};
   rawFamilies.forEach(fam => fam.kids.forEach(k => { if (people[k]) bloodHome[k] = fam; }));
   const assigned = new Set();
@@ -346,12 +417,12 @@ function buildForest(familyGap) {
 
 function layoutAt(familyGap) {
   ids.forEach(id => { delete people[id].cx; delete people[id].left; delete people[id].group; delete people[id].unit; });
-  return buildForest(familyGap);
+  return layoutTree(familyGap);
 }
 
 let FAMILY_GAP = NODE * 1.5;
 let laid = layoutAt(FAMILY_GAP);
-if ((laid.width + 1.5 * 72) / 72 > 16 * 12) {
+if ((laid.width + 1.5 * 72) / 72 > 20 * 12) {
   FAMILY_GAP = NODE;
   laid = layoutAt(FAMILY_GAP);
 }
@@ -405,8 +476,9 @@ rows.forEach((row, i) => {
   spans.forEach(s => buses.push(s.fam));
 });
 
-const MARGIN = 0.75 * 72;
-const TITLE_H = 100;
+// Inner padding around the artwork. The 0.5 in trim margin is applied when the
+// artwork is placed on the three panels.
+const TITLE_H = 168;
 const minX = Math.min(...ids.map(id => people[id].left));
 const maxX = Math.max(...ids.map(id => people[id].left + people[id].w));
 ids.forEach(id => { people[id].cx += MARGIN - minX; people[id].left += MARGIN - minX; });
@@ -478,10 +550,12 @@ function addTextBox(cx, baseline, pt, s) {
   textBoxes.push({ x1: cx - w / 2 - 1, y1: baseline - pt * 0.28, x2: cx + w / 2 + 1, y2: baseline + pt * 0.92 });
 }
 function lineColor(parents, kids) {
-  const branches = kids.map(id => side.people[id] && side.people[id].branch).filter(Boolean);
-  const score = id => branches.filter(b => b === side.people[id].branch).length * 10 + (G.parents[id] || []).filter(p => people[p]).length;
-  const id = parents.slice().sort((a, b) => score(b) - score(a) || String(a).localeCompare(String(b)))[0];
-  return darker(BRANCH[side.people[id].branch] || [0.25, 0.25, 0.25]);
+  const branches = kids.map(id => displayBranch(id)).filter(Boolean);
+  const score = id => branches.filter(b => b === displayBranch(id)).length * 10 + (birthFam[id] ? 2 : 0) + (displayBranch(id) ? 1 : 0);
+  const ranked = parents.slice().sort((a, b) => score(b) - score(a) || String(a).localeCompare(String(b)));
+  const id = ranked.find(p => displayBranch(p)) || ranked[0];
+  const branch = displayBranch(id);
+  return darker(BRANCH[branch] || GRAY);
 }
 function coupleDropX(left, right) {
   const x1 = left.cx + left.r;
@@ -496,6 +570,58 @@ function coupleDropX(left, right) {
   return { x1, x2, dropX: (x1 + x2) / 2 };
 }
 
+const TRIM = 0.5 * 72;
+const PANEL_W = 36 * 72;
+const PANEL_H = 24 * 72;
+const usableW = PANEL_W * 3 - 2 * TRIM;
+const usableH = PANEL_H - 2 * TRIM;
+function seamHits(ox, sc) {
+  const names = [];
+  ids.forEach(id => {
+    const p = people[id];
+    const a1 = p.left * sc + ox;
+    const a2 = (p.left + p.w) * sc + ox;
+    if ([PANEL_W, PANEL_W * 2].some(seam => a1 < seam - 0.4 && a2 > seam + 0.4)) names.push(side.people[id].name);
+  });
+  return names;
+}
+function contentWidth() {
+  let hi = 0;
+  ids.forEach(id => { hi = Math.max(hi, people[id].left + people[id].w); });
+  return Math.max(hi + MARGIN, PAGE_W);
+}
+function openCorridor(cut) {
+  const pad = 8;
+  let pull = 0;
+  ids.forEach(id => {
+    const p = people[id];
+    if (p.cx < cut && p.left + p.w > cut - pad) pull = Math.max(pull, p.left + p.w - (cut - pad));
+  });
+  if (pull) ids.forEach(id => { if (people[id].cx < cut) { people[id].left -= pull; people[id].cx -= pull; } });
+  let push = 0;
+  ids.forEach(id => {
+    const p = people[id];
+    if (p.cx >= cut && p.left < cut + pad) push = Math.max(push, cut + pad - p.left);
+  });
+  if (push) ids.forEach(id => { if (people[id].cx >= cut) { people[id].left += push; people[id].cx += push; } });
+}
+let fit = Math.min(usableW / PAGE_W, usableH / PAGE_H);
+let originX = TRIM;
+for (let iter = 0; iter < 3; iter++) {
+  if (!seamHits(originX, fit).length) break;
+  [PANEL_W, PANEL_W * 2].forEach(seam => openCorridor((seam - originX) / fit));
+  let lo = Math.min(...ids.map(id => people[id].left));
+  if (lo < MARGIN) {
+    const d = MARGIN - lo;
+    ids.forEach(id => { people[id].left += d; people[id].cx += d; });
+  }
+  fit = Math.min(usableW / contentWidth(), usableH / PAGE_H);
+  originX = TRIM;
+}
+const originY = TRIM + Math.max(0, (usableH - PAGE_H * fit) / 2);
+const seamNames = seamHits(originX, fit);
+if (seamNames.length) console.log('SEAM', seamNames.join(' | '));
+
 fill(BG);
 rect(0, 0, PAGE_W, PAGE_H);
 fill(INK);
@@ -503,8 +629,32 @@ textAt('F2', 48, MARGIN, PAGE_H - MARGIN - 46, 'The Hoffman & Reeves Family', fa
 fill(MUTED);
 const widthIn = PAGE_W / 72;
 const heightIn = PAGE_H / 72;
-const sizeLine = `${ids.length} people  ·  ${heightIn.toFixed(1)} in high  ·  ${widthIn.toFixed(1)} in wide  ·  names ${NAME_PT} pt`;
-textAt('F1', CAPTION_PT, MARGIN, PAGE_H - MARGIN - 80, sizeLine, false);
+const sizeLine = `${ids.length} people  ·  names ${NAME_PT} pt`;
+textAt('F1', CAPTION_PT, MARGIN, PAGE_H - MARGIN - 78, sizeLine, false);
+
+const legend = [];
+const legendSeen = new Set();
+const legendOrder = ['hoffman', 'tolarsky', 'bloom', 'reeves', 'cohens', 'kapstein', 'eisenberg', 'greenwald', 'gerstein', 'weinhaus'];
+legendOrder.forEach(key => {
+  const label = BRANCH_LABEL[key];
+  if (!label || legendSeen.has(label)) return;
+  if (!ids.some(id => displayBranch(id) === key || (key === 'greenwald' && ['gerald', 'center', 'greenwald'].includes(displayBranch(id))))) return;
+  legendSeen.add(label);
+  legend.push({ label, color: BRANCH[key] });
+});
+if (grayPeople.length) legend.push({ label: 'Married in', color: GRAY });
+{
+  let lx = MARGIN;
+  const keyY = PAGE_H - MARGIN - 118;
+  legend.forEach(item => {
+    fill(item.color);
+    circle(lx + 9, keyY + 4, 9);
+    fill(INK);
+    textAt('F2', KEY_PT, lx + 24, keyY, item.label, false);
+    textBoxes.push({ x1: lx, y1: keyY - 6, x2: lx + 24 + textW(item.label, KEY_PT), y2: keyY + KEY_PT });
+    lx += 24 + textW(item.label, KEY_PT) + 22;
+  });
+}
 
 const drawn = [];
 rawFamilies.forEach(fam => {
@@ -647,7 +797,7 @@ if (failures.length) {
 
 rows.forEach(row => {
   row.people.forEach(p => {
-    const col = BRANCH[side.people[p.id].branch] || [0.36, 0.38, 0.41];
+    const col = BRANCH[displayBranch(p.id)] || GRAY;
     fill(col);
     circle(p.cx, row.cy, p.r);
     fill([1, 1, 1]);
@@ -682,26 +832,52 @@ if (hits) {
   process.exit(1);
 }
 
-const stream = cmds.join('\n');
-const objects = [];
-function add(body) { objects.push(body); return objects.length; }
-const font1 = add('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>');
-const font2 = add('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>');
-const content = add(`<< /Length ${Buffer.byteLength(stream)} >>\nstream\n${stream}\nendstream`);
-const page = add(`<< /Type /Page /Parent PAGES 0 R /MediaBox [0 0 ${n(PAGE_W)} ${n(PAGE_H)}] /Contents ${content} 0 R /Resources << /Font << /F1 ${font1} 0 R /F2 ${font2} 0 R >> >> >>`);
-const pagesId = add(`<< /Type /Pages /Count 1 /Kids [${page} 0 R] >>`);
-const catalog = add(`<< /Type /Catalog /Pages ${pagesId} 0 R >>`);
-let pdf = '%PDF-1.6\n';
-const offsets = [0];
-objects.forEach((body, i) => {
-  offsets.push(Buffer.byteLength(pdf));
-  pdf += `${i + 1} 0 obj\n${body.replace('Parent PAGES 0 R', `Parent ${pagesId} 0 R`)}\nendobj\n`;
+const tree = cmds.join('\n');
+const namePt = Math.round(NAME_PT * fit * 10) / 10;
+const panelStreams = [0, 1, 2].map(i => {
+  const tx = originX - i * PANEL_W;
+  const label = `${i + 1} of 3`;
+  return [
+    '1 1 1 rg',
+    `0 0 ${n(PANEL_W)} ${n(PANEL_H)} re f`,
+    'q',
+    `0 0 ${n(PANEL_W)} ${n(PANEL_H)} re W n`,
+    `${n(fit)} 0 0 ${n(fit)} ${n(tx)} ${n(originY)} cm`,
+    tree,
+    'Q',
+    '0.62 0.63 0.66 rg',
+    'BT',
+    '/F1 12 Tf',
+    `16 16 Td (${label}) Tj`,
+    'ET',
+  ].join('\n');
 });
-const xref = Buffer.byteLength(pdf);
-pdf += `xref\n0 ${objects.length + 1}\n0000000000 65535 f \n`;
-offsets.slice(1).forEach(o => { pdf += `${String(o).padStart(10, '0')} 00000 n \n`; });
-pdf += `trailer << /Size ${objects.length + 1} /Root ${catalog} 0 R >>\nstartxref\n${xref}\n%%EOF\n`;
-fs.writeFileSync(path.join(__dirname, 'honey-poster.pdf'), pdf);
+
+function writePdf(file, pages) {
+  const objects = [];
+  const add = body => { objects.push(body); return objects.length; };
+  const font1 = add('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>');
+  const font2 = add('<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>');
+  const kids = pages.map(stream => {
+    const content = add(`<< /Length ${Buffer.byteLength(stream)} >>\nstream\n${stream}\nendstream`);
+    return add(`<< /Type /Page /Parent PAGES 0 R /MediaBox [0 0 ${n(PANEL_W)} ${n(PANEL_H)}] /Contents ${content} 0 R /Resources << /Font << /F1 ${font1} 0 R /F2 ${font2} 0 R >> >> >>`);
+  });
+  const pagesId = add(`<< /Type /Pages /Count ${kids.length} /Kids [${kids.map(id => `${id} 0 R`).join(' ')}] >>`);
+  const catalog = add(`<< /Type /Catalog /Pages ${pagesId} 0 R >>`);
+  let pdf = '%PDF-1.6\n';
+  const offsets = [0];
+  objects.forEach(body => {
+    offsets.push(Buffer.byteLength(pdf));
+    pdf += `${offsets.length - 1} 0 obj\n${body.replace(/Parent PAGES 0 R/g, `Parent ${pagesId} 0 R`)}\nendobj\n`;
+  });
+  const xref = Buffer.byteLength(pdf);
+  pdf += `xref\n0 ${objects.length + 1}\n0000000000 65535 f \n`;
+  offsets.slice(1).forEach(o => { pdf += `${String(o).padStart(10, '0')} 00000 n \n`; });
+  pdf += `trailer << /Size ${objects.length + 1} /Root ${catalog} 0 R >>\nstartxref\n${xref}\n%%EOF\n`;
+  fs.writeFileSync(file, pdf);
+}
+const pdfPath = path.join(__dirname, 'honey-panels-24x36.pdf');
+writePdf(pdfPath, panelStreams);
 
 function svgEsc(s) { return String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c])); }
 const svgY = y => PAGE_H - y;
@@ -716,7 +892,7 @@ segs.forEach(s => {
 });
 rows.forEach(row => {
   row.people.forEach(p => {
-    const col = BRANCH[side.people[p.id].branch] || [0.36, 0.38, 0.41];
+    const col = BRANCH[displayBranch(p.id)] || GRAY;
     svg.push(`<circle cx="${n(p.cx)}" cy="${n(svgY(row.cy))}" r="${n(p.r)}" fill="${hex(col)}"/>`);
     svg.push(`<text x="${n(p.cx)}" y="${n(svgY(row.cy) + 8)}" text-anchor="middle" font-family="Helvetica, sans-serif" font-size="${n(Math.max(20, p.r * 0.38))}" font-weight="700" fill="#fff">${svgEsc(side.people[p.id].initials || '')}</text>`);
     p.nameLines.forEach((line, i) => {
@@ -754,4 +930,12 @@ const meta = {
   page: { w: PAGE_W, h: PAGE_H },
 };
 fs.writeFileSync('/tmp/honey-poster-meta.json', JSON.stringify(meta, null, 2));
-console.log(JSON.stringify({ ...meta, crop: undefined }));
+console.log(JSON.stringify({
+  ...meta,
+  crop: undefined,
+  fit: Math.round(fit * 1000) / 1000,
+  namePtFinal: namePt,
+  keyPt: Math.round(KEY_PT * fit * 10) / 10,
+  panelIn: { w: 36, h: 24 },
+  assemblyIn: { w: 108, h: 24 },
+}));
