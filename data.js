@@ -15,7 +15,7 @@ const PEOPLE = {
   joshua_gw: { name: 'Joshua Greenwald', initials: 'JG', rel: 'UNCLE', branch: 'gerald', gender: 'M' },
   scott_gw: { name: 'Scott Greenwald', initials: 'SG', rel: 'UNCLE', branch: 'gerald', gender: 'M' },
   julie_gw: { name: 'Julie Greenwald', initials: 'JG', rel: 'RELATIVE', branch: 'gerald', gender: 'F' },
-  holly_gw: { name: 'Holly Greenwald', initials: 'HG', rel: 'AUNT BY MARRIAGE', branch: 'gerald', gender: 'F', notes: 'Max calls her Aunt Holly. No maiden name or dates were given.' },
+  holly_gw: { name: 'Holly Ash', initials: 'HA', rel: 'AUNT BY MARRIAGE', branch: 'gerald', gender: 'F', notes: 'Max calls her Aunt Holly. Her name is Holly Ash. No dates were given.' },
 
   // Mother's siblings
   hugh_h: { name: 'Hugh Hoffman', initials: 'HH', rel: 'AUNT/UNCLE', branch: 'hoffman', gender: 'M' },

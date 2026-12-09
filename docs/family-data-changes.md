@@ -137,7 +137,7 @@ Cropped from the archive.org page scans and added to the Newspaper clippings sec
 
 ## Aunt Holly, Dec 9 2026
 
-Holly Greenwald is Joshua Greenwald's wife and the mother of Amelia and Lila. Max calls her Aunt Holly and gave no maiden name or dates, so those fields are empty. She is named the same way as Julie Greenwald, Scott's wife. The print posters were not changed.
+Holly Ash is Joshua Greenwald's wife and the mother of Amelia and Lila. Max calls her Aunt Holly. Her surname is Ash, not Greenwald. No maiden name or dates were given, so those fields are empty. She is on the main tree and on the Jerry and Gigi tree, which reads the same family data. The print posters were not changed.
 
 ## Corrections from Max, Dec 4 2026
 
