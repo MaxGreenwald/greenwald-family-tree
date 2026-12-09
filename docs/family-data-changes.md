@@ -135,6 +135,10 @@ Cropped from the archive.org page scans and added to the Newspaper clippings sec
 - 1958-07-13 wedding at the Chase Hotel. On Jerry and Gigi.
 - 1959-07-23 news obituary and paid notice for Samuel Greenwald of Schaeffer Produce Co., partner of his brother Frank. On Frank and Samuel.
 
+## Aunt Holly, Dec 9 2026
+
+Holly Greenwald is Joshua Greenwald's wife and the mother of Amelia and Lila. Max calls her Aunt Holly and gave no maiden name or dates, so those fields are empty. She is named the same way as Julie Greenwald, Scott's wife. The print posters were not changed.
+
 ## Corrections from Max, Dec 4 2026
 
 Names only. No birth dates or other private details. These people are living and younger.

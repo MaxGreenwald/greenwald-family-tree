@@ -15,6 +15,7 @@ const PEOPLE = {
   joshua_gw: { name: 'Joshua Greenwald', initials: 'JG', rel: 'UNCLE', branch: 'gerald', gender: 'M' },
   scott_gw: { name: 'Scott Greenwald', initials: 'SG', rel: 'UNCLE', branch: 'gerald', gender: 'M' },
   julie_gw: { name: 'Julie Greenwald', initials: 'JG', rel: 'RELATIVE', branch: 'gerald', gender: 'F' },
+  holly_gw: { name: 'Holly Greenwald', initials: 'HG', rel: 'AUNT BY MARRIAGE', branch: 'gerald', gender: 'F', notes: 'Max calls her Aunt Holly. No maiden name or dates were given.' },
 
   // Mother's siblings
   hugh_h: { name: 'Hugh Hoffman', initials: 'HH', rel: 'AUNT/UNCLE', branch: 'hoffman', gender: 'M' },
@@ -322,7 +323,7 @@ const COUPLES = [
   ['bradley', 'mother', ['max', 'oliver', 'grace']],
   // Gen 1
   ['stacey_gw', null, ['ruthie_gg', 'henry_gg']],
-  ['joshua_gw', null, ['amelia_gw', 'lila_gw']],
+  ['joshua_gw', 'holly_gw', ['amelia_gw', 'lila_gw']],
   ['scott_gw', 'julie_gw', ['brandon_gw', 'carlyn_gw', 'isabella_gw']],
   ['hugh_h', null, ['emma_h', 'greta_h', 'isabella_h']], // [S3]
   ['eric_h', null, ['elana_h']], // [S3]

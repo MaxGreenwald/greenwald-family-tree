@@ -63,6 +63,14 @@
       "branch": "gerald",
       "gender": "F"
     },
+    "holly_gw": {
+      "name": "Holly Greenwald",
+      "initials": "HG",
+      "rel": "AUNT BY MARRIAGE",
+      "branch": "gerald",
+      "gender": "F",
+      "notes": "Max calls her Aunt Holly. No maiden name or dates were given."
+    },
     "hugh_h": {
       "name": "Hugh Hoffman",
       "initials": "HH",
@@ -2309,7 +2317,7 @@
     ],
     [
       "joshua_gw",
-      null,
+      "holly_gw",
       [
         "amelia_gw",
         "lila_gw"
