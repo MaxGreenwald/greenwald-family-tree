@@ -96,7 +96,7 @@ Names and links below replace the earlier 23andMe readings where Max has now sai
 These replace the spellings in the section above where they differ. Person ids are unchanged.
 
 - Chaim Tish is Chaim Tzvi. Chaim Furer is unchanged.
-- Maminta Rondereva (was Mamceia Rushenson) is male. Soszia Kazdan replaces Sossia Kazdan and Sonya Kaplan. She stays Gedalyah Weinhaus's wife, and Maminta stays paired with Israel Weinhaus as Gedalyah's parent. Max called Soszia Maminta's wife; that couple was not rewired, because David Weinhaus's obituary names Gdalia and Sosia as the parents.
+- Maminta Rondereva (was Mamceia Rushenson) is female, Gedalyah's mother with Israel Weinhaus. An earlier note called her male; Max corrected that. Soszia Kazdan replaces Sossia Kazdan and Sonya Kaplan. She stays Gedalyah Weinhaus's wife, and Maminta stays paired with Israel Weinhaus as Gedalyah's parent. Max called Soszia Maminta's wife; that couple was not rewired, because David Weinhaus's obituary names Gdalia and Sosia as the parents.
 - Morris is Morris (Moine) Greenwald (Grinwald). His wife is Bertha Kantor (was Belle Erlich). Their children are still Kay and Bertha Siegal. Nathan Kantor is unchanged.
 - Dorothy Levison and Marian Kling stay spelled that way. Not Levinson, not Marion King. The data had Leitman and King; those are now Levison and Kling.
 - Kay Sandweiss (was Kay Sandeles).
@@ -121,3 +121,31 @@ These replace the spellings in the section above where they differ. Person ids a
 - Gardenswartz: Nathan "Dempsey" is one person. Lee, Beth, Mark, Ian, Jill and Wes are Rosyne and Nathan's children. Marsha (Benjamin) Gardenswartz is Ian's wife. William (Bill) Archenhold is Bernita Bloom's husband. Broome Bloom was a misreading of Rosyne and is removed.
 - milton_c and marian_t are deleted, including every reference.
 - Face photos for Murray Hoffman (CC BY-SA 4.0), Walter Cahners and Norman Cahners. Newspaper clippings are on the person card.
+
+## St. Louis Post-Dispatch clippings, Dec 9 2026
+
+Cropped from the archive.org page scans and added to the Newspaper clippings section. The print posters were not changed.
+
+- 1933-06-03 marriage licenses: Frank Greenwald and Leah Weinhaus. On Frank and Leah.
+- 1936-10-01 death notice: Ben Greenwald, father of Ida Steinberg, Bertha Kanter, Bluma, Samuel, Morris, and Frank. On Frank and on Boruch Greenwald, the father of those children in the tree. The notice prints his name as Ben. A second wording on 1936-10-02, with the funeral from 1380 Clara, was not added again.
+- 1939-03-09 births: Frank and Leah Greenwald, University City. The line does not name the child. On Frank, Leah, and Suzanne.
+- 1949-04-20 death notice: Leah Greenwald, wife of Frank, mother of Gerald and Suzann, sister of Mrs. Esther Handsher and Dave Weinhaus. On Leah, Frank, and Jerry. Esther Handsher and Dave Weinhaus are not in the tree.
+- 1953-05-25 Princeton Club scholarship, and the winners photograph with its caption. Gerald, son of Mr. and Mrs. Frank Greenwald, 7020 Amherst, University City High, the $700 Gale Johnston Eagle Scout scholarship. On Jerry and Frank.
+- 1958-01-05 engagement: Glenda Lee Gerstein and Gerald Greenwald. On Jerry and Gigi.
+- 1958-07-13 wedding at the Chase Hotel. On Jerry and Gigi.
+- 1959-07-23 news obituary and paid notice for Samuel Greenwald of Schaeffer Produce Co., partner of his brother Frank. On Frank and Samuel.
+
+## Aunt Holly, Dec 9 2026
+
+Holly Ash is Joshua Greenwald's wife and the mother of Amelia and Lila. Max calls her Aunt Holly. Her surname is Ash, not Greenwald. No maiden name or dates were given, so those fields are empty. She is on the main tree and on the Jerry and Gigi tree, which reads the same family data. The print posters were not changed.
+
+Dan Gallagher is Stacey Greenwald's partner and the father of Ruthie Mae Greenwald-Gallagher and Henry Greenwald-Gallagher. Their existing parent was Stacey, not Grace. Grace is Max's sister. Their surnames were already Greenwald-Gallagher, spelled with two Ls. Dan is on the main tree and the Jerry and Gigi tree. No dates were given. The print posters were not changed.
+
+## Corrections from Max, Dec 4 2026
+
+Names only. No birth dates or other private details. These people are living and younger.
+
+- Debra Farkas (was Debbie) and Moira MacDonald (was Moira McDonald) stay a couple. Their children are Naomi Farkas and Jonah Farkas, in that order. Max did not give a surname; it follows the Farkas children already in the tree (Jacob, Shayna, Amanda, Andrew), from Debra's side. They are on the main tree and on Jerry's tree. They are not on Honey's.
+- E. Reeves is Elizabeth Reeves. She was already Abbott Reeves's daughter, with Alex, Catherine, and Johnny, and stays there.
+- Pamela Reeves is William (Billy) and Joan Reeves's youngest daughter, after Ellen and Caroline.
+- Elizabeth and Pamela are on the main tree and on Honey's tree.

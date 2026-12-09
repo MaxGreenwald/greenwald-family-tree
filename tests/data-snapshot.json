@@ -42,6 +42,14 @@
       "branch": "gerald",
       "gender": "F"
     },
+    "dan_gallagher": {
+      "name": "Dan Gallagher",
+      "initials": "DG",
+      "rel": "UNCLE BY MARRIAGE",
+      "branch": "gerald",
+      "gender": "M",
+      "notes": "Father of Ruthie and Henry. No dates were given."
+    },
     "joshua_gw": {
       "name": "Joshua Greenwald",
       "initials": "JG",
@@ -62,6 +70,14 @@
       "rel": "RELATIVE",
       "branch": "gerald",
       "gender": "F"
+    },
+    "holly_gw": {
+      "name": "Holly Ash",
+      "initials": "HA",
+      "rel": "AUNT BY MARRIAGE",
+      "branch": "gerald",
+      "gender": "F",
+      "notes": "Max calls her Aunt Holly. Her name is Holly Ash. No dates were given."
     },
     "hugh_h": {
       "name": "Hugh Hoffman",
@@ -938,10 +954,10 @@
     "mamceia_r": {
       "name": "Maminta Rondereva",
       "initials": "MR",
-      "rel": "3RD GREAT-GRANDFATHER",
+      "rel": "3RD GREAT-GRANDMOTHER",
       "branch": "weinhaus",
-      "gender": "M",
-      "notes": "Max reads him as male. He stays the parent of Gedalyah with Israel Weinhaus. Soszia Kazdan stays Gedalyah's wife, matching the Weinhaus obituary."
+      "gender": "F",
+      "notes": "Mother of Gedalyah with Israel Weinhaus. Soszia Kazdan stays Gedalyah's wife, matching the Weinhaus obituary."
     },
     "abraham_k": {
       "name": "Abraham Kapstein",
@@ -1206,8 +1222,15 @@
       "gender": "M"
     },
     "e_reeves": {
-      "name": "E. Reeves",
+      "name": "Elizabeth Reeves",
       "initials": "ER",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F"
+    },
+    "pamela_r": {
+      "name": "Pamela Reeves",
+      "initials": "PR",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "F"
@@ -1515,7 +1538,7 @@
       "gender": "M"
     },
     "debbie_farkas": {
-      "name": "Debbie Farkas",
+      "name": "Debra Farkas",
       "initials": "DF",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "greenwald",
@@ -1571,11 +1594,25 @@
       "gender": "F"
     },
     "mona_mcdonald": {
-      "name": "Moira McDonald",
+      "name": "Moira MacDonald",
       "initials": "MM",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "F"
+    },
+    "naomi_gw": {
+      "name": "Naomi Farkas",
+      "initials": "NF",
+      "rel": "2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "F"
+    },
+    "jonah_gw": {
+      "name": "Jonah Farkas",
+      "initials": "JF",
+      "rel": "2ND COUSIN",
+      "branch": "greenwald",
+      "gender": "M"
     },
     "jacob_farkas": {
       "name": "Jacob Farkas",
@@ -2280,7 +2317,7 @@
     ],
     [
       "stacey_gw",
-      null,
+      "dan_gallagher",
       [
         "ruthie_gg",
         "henry_gg"
@@ -2288,7 +2325,7 @@
     ],
     [
       "joshua_gw",
-      null,
+      "holly_gw",
       [
         "amelia_gw",
         "lila_gw"
@@ -2654,7 +2691,10 @@
     [
       "debbie_farkas",
       "mona_mcdonald",
-      []
+      [
+        "naomi_gw",
+        "jonah_gw"
+      ]
     ],
     [
       "harold_k",
@@ -2676,7 +2716,8 @@
       "ann_r",
       [
         "ellen_reeves",
-        "caroline_r2"
+        "caroline_r2",
+        "pamela_r"
       ]
     ],
     [
