@@ -178,3 +178,18 @@ Names only. No birth dates or other private details. These people are living and
 - E. Reeves is Elizabeth Reeves. She was already Abbott Reeves's daughter, with Alex, Catherine, and Johnny, and stays there.
 - Pamela Reeves is William (Billy) and Joan Reeves's youngest daughter, after Ellen and Caroline.
 - Elizabeth and Pamela are on the main tree and on Honey's tree.
+
+## Updates from Max, Dec 14 2026
+
+Person ids are unchanged. No dates or contact details were added. The print posters were not changed. The main tree and the Jerry and Gigi tree read this same data. Everyone below is on Jerry's side, so they show on both. They are not on Honey's.
+
+### Naomi and Jonah
+Debra Farkas and Moira MacDonald's children, `naomi_gw` and `jonah_gw`, are Naomi MacDonald and Jonah MacDonald. They were Naomi Farkas and Jonah Farkas. Naomi Levene is a different person and is unchanged. The surname is unconfirmed. Both notes say to check it with Aunt Suzanne.
+
+### Boruch Greenwald
+Two people share this name. The note is about the older one, `boruch_gw`, Boruch Greenwald (Grinwald), Max's 2nd great-grandfather and the father of Frank, Samuel, Morris, Bertha, Chaika, and Bluma. It is not `baruch_gw2`, Baruch Greenwald, Jerry's half-brother (Max's half great uncle). The data has no birth year for that uncle.
+
+His father was already in the tree: `max_shamep`, paired with S. Shapira, and already the parent of `boruch_gw`. The father's name was Meir Zelig Shapira. It is now Meir Zelig Shapiro, matching this note. S. Shapira is unchanged. Boruch's note says he changed his last name from Shapiro to Greenwald to avoid being drafted into the Czar's army. The card lists Né Shapiro. The name still includes (Grinwald), the spelling already on this record.
+
+### Nahariya (Judith Lynn) Siegel
+One Judith Lynn is in the tree: `judith_siegel`, daughter of Betty (Greenwald) Siegel and Donald Siegel, and wife of David Mosenkis. Her name was Judith Lynn Siegal. The display name had no married surname, so it stays a Siegel name rather than Mosenkis. She is now Nahariya (Judith Lynn) Siegel. Connie, Bryan, and Lori stay spelled Siegal. The note says Nahariya means God's river in Hebrew, that she changed her first name after a vision in a dream about 40 years ago, and that she is a rabbi.

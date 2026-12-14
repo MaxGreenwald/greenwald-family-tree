@@ -117,7 +117,7 @@ const PEOPLE = {
   ruth_c: { name: 'Ruth Cahners', initials: 'RC', rel: '2ND GREAT AUNT', branch: 'cohens', gender: 'F' },
 
   // === GEN 4 - 2nd Great-Grandparents ===
-  boruch_gw: { name: 'Boruch Greenwald (Grinwald)', initials: 'BG', rel: '2ND GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M' },
+  boruch_gw: { name: 'Boruch Greenwald (Grinwald)', initials: 'BG', rel: '2ND GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M', former: 'Shapiro', notes: 'He changed his last name from Shapiro to Greenwald to avoid being drafted into the Czar\'s army.' },
   keila_f: { name: 'Keila \'Kala\' Furer', initials: 'KF', rel: '2ND GREAT-GRANDMOTHER', branch: 'greenwald', gender: 'F', notes: 'Nickname Kala.' },
   gedalyah_w: { name: 'Gedalyah Weinhaus', initials: 'GW', rel: '2ND GREAT-GRANDFATHER', branch: 'weinhaus', gender: 'M', notes: 'Philadelphia Cantor', links: [{ label: 'Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }] },
   sonya_k: { name: 'Soszia Kazdan', initials: 'SK', rel: '2ND GREAT-GRANDPARENT', branch: 'weinhaus', gender: 'F', links: [{ label: 'Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }] },
@@ -139,7 +139,7 @@ const PEOPLE = {
   shirley_t: { name: 'Shirley (Sarah) Irene Bloom', initials: 'SB', rel: '2ND GREAT AUNT', branch: 'tolarsky', gender: 'F', born: 'Sep 6, 1901, Denver, Colorado', died: 'Jan 5, 1986, Denver, Colorado', notes: 'Born Tokarsky. The earlier tree called her Shirley Toursley.', sources: ['MyHeritage family site'] },
 
   // === GEN 5 - 3rd Great-Grandparents ===
-  max_shamep: { name: 'Meir Zelig Shapira', initials: 'MS', rel: '3RD GREAT-GRANDPARENT', branch: 'greenwald', gender: 'M' },
+  max_shamep: { name: 'Meir Zelig Shapiro', initials: 'MS', rel: '3RD GREAT-GRANDPARENT', branch: 'greenwald', gender: 'M' },
   s_shapira: { name: 'S. Shapira', initials: 'S', rel: '3RD GREAT-GRANDPARENT', branch: 'greenwald', gender: 'F' },
   pinchas_f: { name: 'Pinckos Furer', initials: 'PF', rel: '3RD GREAT-GRANDPARENT', branch: 'greenwald', gender: 'M' },
   chaim_tish: { name: 'Chaim Tzvi', initials: 'CT', rel: '3RD GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M' },
@@ -217,7 +217,7 @@ const PEOPLE = {
 
   // Morris descendants - next gen
   david_monasch: { name: 'David Mosenkis', initials: 'DM', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
-  judith_siegel: { name: 'Judith Lynn Siegal', initials: 'JS', rel: '2ND COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
+  judith_siegel: { name: 'Nahariya (Judith Lynn) Siegel', initials: 'NS', rel: '2ND COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F', notes: 'Nahariya means God\'s river in Hebrew. She changed her first name from Judith Lynn after a vision in a dream about 40 years ago. She is also a rabbi.' },
   richard_simon: { name: 'Richard Simon', initials: 'RS', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
   connie_singer: { name: 'Connie Siegal', initials: 'CS', rel: '2ND COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
   bryan_seigel: { name: 'Bryan Keith Siegal', initials: 'BS', rel: '2ND COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'M' },
@@ -246,8 +246,8 @@ const PEOPLE = {
   esther_gw2: { name: 'Esther Greenwald', initials: 'EG', rel: 'HALF 1ST COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
   mary_squires: { name: 'Mary Syzumio', initials: 'MS', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
   mona_mcdonald: { name: 'Moira MacDonald', initials: 'MM', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
-  naomi_gw: { name: 'Naomi Farkas', initials: 'NF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
-  jonah_gw: { name: 'Jonah Farkas', initials: 'JF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'M' },
+  naomi_gw: { name: 'Naomi MacDonald', initials: 'NM', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F', notes: 'The surname MacDonald is unconfirmed and should be checked with Aunt Suzanne.' },
+  jonah_gw: { name: 'Jonah MacDonald', initials: 'JM', rel: '2ND COUSIN', branch: 'greenwald', gender: 'M', notes: 'The surname MacDonald is unconfirmed and should be checked with Aunt Suzanne.' },
   jacob_farkas: { name: 'Jacob Farkas', initials: 'JF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'M' },
   shaina_ember: { name: 'Shayna Farkas', initials: 'SF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
   amanda_farkas: { name: 'Amanda Farkas', initials: 'AF', rel: '2ND COUSIN', branch: 'greenwald', gender: 'F' },
