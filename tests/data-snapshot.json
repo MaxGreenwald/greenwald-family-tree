@@ -768,7 +768,9 @@
       "initials": "BG",
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "greenwald",
-      "gender": "M"
+      "gender": "M",
+      "former": "Shapiro",
+      "notes": "He changed his last name from Shapiro to Greenwald to avoid being drafted into the Czar's army."
     },
     "keila_f": {
       "name": "Keila 'Kala' Furer",
@@ -929,7 +931,7 @@
       ]
     },
     "max_shamep": {
-      "name": "Meir Zelig Shapira",
+      "name": "Meir Zelig Shapiro",
       "initials": "MS",
       "rel": "3RD GREAT-GRANDPARENT",
       "branch": "greenwald",
@@ -1498,11 +1500,12 @@
       "gender": "M"
     },
     "judith_siegel": {
-      "name": "Judith Lynn Siegal",
-      "initials": "JS",
+      "name": "Nahariya (Judith Lynn) Siegel",
+      "initials": "NS",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Nahariya means God's river in Hebrew. She changed her first name from Judith Lynn after a vision in a dream about 40 years ago. She is also a rabbi."
     },
     "richard_simon": {
       "name": "Richard Simon",
@@ -1676,18 +1679,20 @@
       "gender": "F"
     },
     "naomi_gw": {
-      "name": "Naomi Farkas",
-      "initials": "NF",
+      "name": "Naomi MacDonald",
+      "initials": "NM",
       "rel": "2ND COUSIN",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "The surname MacDonald is unconfirmed and should be checked with Aunt Suzanne."
     },
     "jonah_gw": {
-      "name": "Jonah Farkas",
-      "initials": "JF",
+      "name": "Jonah MacDonald",
+      "initials": "JM",
       "rel": "2ND COUSIN",
       "branch": "greenwald",
-      "gender": "M"
+      "gender": "M",
+      "notes": "The surname MacDonald is unconfirmed and should be checked with Aunt Suzanne."
     },
     "jacob_farkas": {
       "name": "Jacob Farkas",
