@@ -193,3 +193,21 @@ His father was already in the tree: `max_shamep`, paired with S. Shapira, and al
 
 ### Nahariya (Judith Lynn) Siegel
 One Judith Lynn is in the tree: `judith_siegel`, daughter of Betty (Greenwald) Siegel and Donald Siegel, and wife of David Mosenkis. Her name was Judith Lynn Siegal. The display name had no married surname, so it stays a Siegel name rather than Mosenkis. She is now Nahariya (Judith Lynn) Siegel. Connie, Bryan, and Lori stay spelled Siegal. The note says Nahariya means God's river in Hebrew, that she changed her first name after a vision in a dream about 40 years ago, and that she is a rabbi.
+
+## Notes from Connie Siegel Simon, Dec 16 2026
+
+Connie Siegel Simon wrote on Dec 16, 2026. Person ids already in the tree are unchanged. No birth dates, death dates, emails, or other contact details were added. The print posters were not changed. These people are on Jerry's side, so they show on the main tree and on the Jerry and Gigi tree. They are not on Honey's.
+
+### Siegel spelling
+Connie says the family name is Siegel. Connie Siegal is now Connie Siegel. Bryan Keith Siegal is now Brian Keith Siegel (Brian with an i, Keith kept). Lori Siegal is now Lori Siegel. Each note keeps the earlier spelling, Siegal. Betty's note, which said Connie was already in the tree as Connie Siegal, now says Connie Siegel and keeps that earlier spelling. Donald's note already said the earlier tree spelled the surname Siegal, and it is unchanged. Nahariya was already spelled Siegel.
+
+### Kay and Jerry Sandweiss
+The names stay Kay (Greenwald) Sandweiss and Jerry Sandweiss. Kay's note says Connie calls her Kay Sue. Jerry's note says Connie calls him Gerald. Their children, in Connie's order, are Charla, David, Brent, Ellen, and Barry Sandweiss. Ellen was already their child. Charla, Brent, and Barry are added beside her. David Sandweiss is marked deceased because Connie wrote "of blessed memory." The died line says the date is unknown. No death date was added. Genders follow the names: Charla female, David, Brent, and Barry male.
+
+### Nahariya's children
+Nahariya stays Nahariya. Connie wrote Nahariyah. The note records that spelling and says the tree keeps Nahariya, the spelling Max chose on Dec 14. Sarah Mosenkis stays Sarah. Her note says Connie spells it Sara. Her partner Joel is added with no surname. He is marked `partner`, not a spouse, because Connie says they have never officially married. They have no children. The relationship label calls him a partner rather than a husband.
+
+Eitan Noach Mosenkis's wife is Leah, with no surname. Their children, in Connie's order, are Yocheved, Aviel, Yonati, and Hananel. The surname Mosenkis follows their father, the same way Sarah Mosenkis, Eitan Noach Mosenkis, and Ellen Sandweiss take their father's surname. Leah's surname was not given. Yocheved is female. Aviel and Hananel are male. Yonati has no gender, because Connie did not say whether Yonati is a son or a daughter and the name is used for both.
+
+### Connie's own family
+Brian's note says he has never married. Lori's note says she has never married. Benjamin Micah Simon's note says he has not married. Eliana Belle Simon's husband is Samuel Herman. Their notes say they married in August 2026 and do not have children yet. Connie was already married to Richard Simon, with Eliana and Benjamin, and that couple is unchanged apart from Connie's spelling.
