@@ -359,14 +359,14 @@
   }
 
   // Spouse / in-law of someone whose blood term to the root is `blood`.
-  function inLawFromKin(blood, gender) {
+  function inLawFromKin(blood, gender, asPartner) {
     const pick = (m, f, x) => gender === 'M' ? m : gender === 'F' ? f : x;
     if (blood.up === 0 && blood.down === 1) return pick('son-in-law', 'daughter-in-law', 'child-in-law');
     if (blood.up === 0 && blood.down > 1) return greats(blood.down - 2) + pick('grandson-in-law', 'granddaughter-in-law', 'grandchild-in-law');
     if (blood.up === 1 && blood.down === 1) return pick('brother-in-law', 'sister-in-law', 'sibling-in-law');
     if (blood.down === 1) return greats(blood.up - 2) + pick('uncle by marriage', 'aunt by marriage', 'relative by marriage');
-    if (blood.up > 1 && blood.down > 1) return blood.term + "'s " + pick('husband', 'wife', 'spouse');
-    return 'relative by marriage';
+    if (blood.up > 1 && blood.down > 1) return blood.term + "'s " + (asPartner ? 'partner' : pick('husband', 'wife', 'spouse'));
+    return asPartner ? 'partner' : 'relative by marriage';
   }
 
   // Kinship of id as seen from root. Blood terms match describe(); spouses and
@@ -379,10 +379,11 @@
     const g = PEOPLE[id].gender;
     const pick = (m, f, x) => g === 'M' ? m : g === 'F' ? f : x;
     const rootSpouses = G.spouses[root] || [];
-    if (rootSpouses.includes(id)) return pick('husband', 'wife', 'spouse');
+    const asPartner = !!PEOPLE[id].partner;
+    if (rootSpouses.includes(id)) return asPartner ? 'partner' : pick('husband', 'wife', 'spouse');
     for (const s of (G.spouses[id] || [])) {
       const b = bloodRelation(G, PEOPLE, root, s);
-      if (b) return inLawFromKin(b, g);
+      if (b) return inLawFromKin(b, g, asPartner);
     }
     for (const sib of (G.siblings[id] || [])) {
       if (sib === root || rootSpouses.includes(sib)) return pick('brother-in-law', 'sister-in-law', 'sibling-in-law');
