@@ -136,23 +136,6 @@
     if (r.kids && r.kids.d) parts.push(el('path', { class: 'edge', d: r.kids.d }, grp));
     famEls[r.i] = parts;
   });
-  const likelyEls = [];
-  (G.likelyFamilies || []).forEach(f => {
-    const anchor = pos[f.a];
-    const kids = (f.kids || []).filter(id => pos[id]);
-    if (!anchor || !kids.length) return;
-    const spouse = (G.spouses[f.a] || []).find(id => pos[id] && Math.abs(pos[id].y - anchor.y) < 1);
-    const stemX = spouse ? (anchor.x + pos[spouse].x) / 2 : anchor.x;
-    const bus = anchor.y + 132;
-    const xs = kids.map(id => pos[id].x);
-    const lo = Math.min(stemX, ...xs), hi = Math.max(stemX, ...xs);
-    let d = `M${stemX},${anchor.y} V${bus} M${lo},${bus} H${hi}`;
-    kids.forEach(id => { d += ` M${pos[id].x},${bus} V${pos[id].y - nodeR(id)}`; });
-    const path = el('path', { class: 'edge likely', d, 'stroke-dasharray': '7 6' }, edgesG);
-    const tip = el('title', {}, path);
-    tip.textContent = 'Likely relative (unconfirmed archival lead)';
-    likelyEls.push({ anchor: f.a, kids, el: path });
-  });
 
   const clipIds = new Set((typeof CLIPPINGS === 'undefined' ? [] : CLIPPINGS).map(c => c.person_id));
   const hasObit = p => (p && p.links || []).some(l => /obituar/i.test(l.label || ''));
@@ -284,8 +267,6 @@
     const up = x => G.parents[x].forEach(p => { if (!s.has(p)) { s.add(p); up(p); } });
     const down = x => G.children[x].forEach(c => { if (!s.has(c)) { s.add(c); down(c); } });
     up(id); down(id); G.spouses[id].forEach(p => s.add(p));
-    if (G.likelyOf[id]) { s.add(G.likelyOf[id]); up(G.likelyOf[id]); }
-    (G.likelyKids[id] || []).forEach(k => s.add(k));
     return s;
   };
   const clearHL = () => { svg.classList.remove('dimmed'); svg.querySelectorAll('.hl,.path,.sel').forEach(e => e.classList.remove('hl', 'path', 'sel')); legendBtns.forEach(b => b.setAttribute('aria-pressed', 'false')); };
@@ -298,9 +279,6 @@
       if (lit) famEls[f.i].forEach(e => e.classList.add('hl'));
       if (pathPairs && pathPairs.some(([u, v]) => (ps.includes(u) && (f.kids.includes(v) || ps.includes(v))) || (ps.includes(v) && (f.kids.includes(u) || ps.includes(u)))))
         famEls[f.i].forEach(e => e.classList.add('path'));
-    });
-    likelyEls.forEach(item => {
-      if (set.has(item.anchor) || item.kids.some(k => set.has(k))) item.el.classList.add('hl');
     });
   };
 
@@ -376,7 +354,6 @@
       <dl class="facts">${facts.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
       ${group('Parents', G.parents[id])}${group(G.spouses[id].length > 1 ? 'Partners' : 'Partner', G.spouses[id])}
       ${group('Siblings', G.siblings[id])}${group('Children', G.children[id])}
-      ${G.likelyOf[id] ? group('Likely connection (unconfirmed)', [G.likelyOf[id]]) : ''}${group('Likely relatives (unconfirmed)', G.likelyKids[id] || [])}
       ${linksSection(p)}
       ${!G.parents[id].length && !G.children[id].length && !G.spouses[id].length && !G.siblings[id].length ? '<p class="muted small">Not yet connected to anyone else in the tree.</p>' : ''}
       <div class="row">${!isYou(id) ? `<button class="btn primary small" data-rel="${id}">How is ${esc(p.name.split(' ')[0])} related to ${esc(focusName())}?</button><button class="btn small" data-root="${id}">Center on this person</button>` : ''}<button class="btn small" data-share="${id}">Share</button></div>`;
@@ -436,8 +413,6 @@
   const stray = [...new Set(ids.map(i => FAM[i].branch))].filter(k => !BRANCH_GROUPS.some(g => g.keys.includes(k)));
   stray.forEach(k => branchGroups.push({ id: k, label: k, keys: [k], swatch: k }));
   $('#legendItems').innerHTML = branchGroups.map(g => `<button data-branch="${g.id}" aria-pressed="false"><span class="sw" style="background:var(--b-${g.swatch})"></span>${esc(g.label)}<span class="n">${ids.filter(i => g.keys.includes(FAM[i].branch)).length}</span></button>`).join('');
-  const likelyNote = document.querySelector('.legend-likely');
-  if (likelyNote && !(G.likelyFamilies || []).some(f => f.kids.some(k => FAM[k]))) likelyNote.hidden = true;
   const legendBtns = [...document.querySelectorAll('#legendItems button')];
   legendBtns.forEach(btn => btn.onclick = () => {
     const on = btn.getAttribute('aria-pressed') === 'true';

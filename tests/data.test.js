@@ -279,41 +279,47 @@ test('newspaper clippings point at real people', () => {
   });
 });
 
-test('likely Lomza relatives stay unconfirmed and use a separate link', () => {
-  const ids = ['frume_tok_yv', 'shmuel_tok_yv', 'bela_tok_yv', 'rouz_ribak_yv', 'ades_richmond_yv'];
-  const G = F.buildGraph(PEOPLE, COUPLES);
-  const L = F.layout(PEOPLE, COUPLES, { slot: 160, row: 240, gap: 34 });
-  ids.forEach(id => {
-    assert.strictEqual(PEOPLE[id].likelyOf, 'bendet_tok');
-    assert.strictEqual(PEOPLE[id].rel, 'LIKELY RELATIVE (UNCONFIRMED)');
-    assert.match(PEOPLE[id].notes, /Likely relative \(unconfirmed\)/);
-    assert.match(PEOPLE[id].notes, /exact link to Benjamin Tokarsky is not yet proven/);
-    assert.ok(PEOPLE[id].links.some(l => /^https:\/\/collections\.yadvashem\.org\/en\/names\//.test(l.url)));
-    assert.deepStrictEqual(G.parents[id], []);
-    assert.strictEqual(F.relLabel(G, PEOPLE, 'max', id), 'Likely relative (unconfirmed)');
-    assert.ok(F.findPath(G, 'max', id));
-    assert.strictEqual(L.pos[id].y - L.pos.bendet_tok.y, 240);
-    assert.ok(Math.abs(L.pos[id].x - L.pos.bendet_tok.x) < 2200, id + ' should sit near Bendet');
+test('Lomza memorial links stay on the existing Tokarski profiles', () => {
+  ['frume_tok_yv', 'shmuel_tok_yv', 'bela_tok_yv', 'rouz_ribak_yv', 'ades_richmond_yv'].forEach(id => {
+    assert.ok(!PEOPLE[id], id + ' should not be a separate person');
   });
-  assert.strictEqual(PEOPLE.frume_tok_yv.name, 'Frume Tokarski');
-  assert.strictEqual(PEOPLE.shmuel_tok_yv.name, 'Shmuel Tokarski');
-  assert.strictEqual(PEOPLE.bela_tok_yv.name, 'Bela Tokarski (nee Tokarski)');
-  assert.strictEqual(PEOPLE.rouz_ribak_yv.name, 'Rouz Ribak (nee Tokarski)');
-  assert.strictEqual(PEOPLE.ades_richmond_yv.name, 'Ades Richmond (nee Tokarski)');
-  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  assert.strictEqual(PEOPLE.szmul_tok.died, 'Oct 7, 1935, Łomża, Poland');
+  assert.strictEqual(PEOPLE.frieda_tok.died, 'Aug 27, 1953, Buffalo, New York');
+  assert.strictEqual(PEOPLE.eliz_melnick.died, '1925, Brooklyn, New York');
+  assert.strictEqual(PEOPLE.ida_richmond.died, '1954, Chicago, Illinois');
+  assert.ok(!PEOPLE.rose_reback.died);
+  const yizkor = 'https://archive.org/details/nybc313861/page/n378/mode/1up';
+  const has = (id, url) => PEOPLE[id].links.some(l => l.url === url);
+  ['szmul_tok', 'frieda_tok'].forEach(id => {
+    assert.ok(has(id, 'https://collections.yadvashem.org/en/names/10915940'));
+    assert.ok(has(id, 'https://collections.yadvashem.org/en/names/10909844'));
+    assert.ok(has(id, yizkor));
+    assert.match(PEOPLE[id].notes, /memorialized as possible WWII \/ Holocaust or Eastern European pogrom victims/);
+    assert.match(PEOPLE[id].notes, /Holocaust death is unconfirmed/);
+  });
+  assert.ok(has('eliz_melnick', 'https://collections.yadvashem.org/en/names/10909845') && has('eliz_melnick', yizkor));
+  assert.match(PEOPLE.eliz_melnick.notes, /David Melnik/);
+  assert.match(PEOPLE.eliz_melnick.notes, /1925 in Brooklyn/);
+  assert.ok(has('rose_reback', 'https://collections.yadvashem.org/en/names/10909849') && has('rose_reback', yizkor));
+  assert.match(PEOPLE.rose_reback.notes, /Srulke Ribar/);
+  assert.match(PEOPLE.rose_reback.notes, /no death date/);
+  assert.ok(has('ida_richmond', 'https://collections.yadvashem.org/en/names/10909850') && has('ida_richmond', yizkor));
+  assert.match(PEOPLE.ida_richmond.notes, /Dave Richmond/);
+  assert.match(PEOPLE.ida_richmond.notes, /1954 in Chicago/);
+  ['eliz_melnick', 'rose_reback', 'ida_richmond'].forEach(id => {
+    assert.match(PEOPLE[id].notes, /memorialized as a possible WWII \/ Holocaust or Eastern European pogrom victim/);
+  });
+  assert.match(PEOPLE.herschel_h.notes, /Possible \/ Unconfirmed Research Leads/);
+  assert.match(PEOPLE.herschel_h.notes, /none confirmed to be Harry/);
+  assert.ok(PEOPLE.herschel_h.links.some(l => l.url === 'https://archive.org/details/baltimorecitydir1915rlpo'));
+  ['boruch_gw', 'max_shamep', 's_shapira'].forEach(id => {
+    assert.match(PEOPLE[id].notes, /Family origin Shepetovka, Ukraine/);
+    assert.match(PEOPLE[id].notes, /Wartime Town History \(Community Context\): Shepetovka/);
+    assert.ok(!(PEOPLE[id].links || []).some(l => /yadvashem/i.test(l.url)));
+  });
   const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
-  ids.forEach(id => {
-    assert.ok(honey.people[id], id + ' missing from Honey view');
-    assert.ok(!jerry.people[id], id + ' should stay off the Jerry view');
-  });
-  const honeyLayout = F.layout(honey.people, honey.couples, { slot: 160, row: 240, gap: 34, root: 'eleanor' });
-  ids.forEach(id => assert.ok(honeyLayout.pos[id], id + ' not placed on Honey view'));
-  assert.ok(PEOPLE.unknown_brother3);
-  assert.match(PEOPLE.herschel_h.born, /Bereznitsa/);
-  assert.match(PEOPLE.herschel_h.notes, /three older brothers/);
-  assert.match(PEOPLE.herschel_h.notes, /Wartime Town History \(Community Context\)/);
-  assert.match(PEOPLE.benjamin_t.notes, /Wartime Town History \(Community Context\)/);
-  const blob = JSON.stringify({ PEOPLE, COUPLES });
+  assert.ok(jerry.people.boruch_gw && jerry.people.max_shamep && jerry.people.s_shapira);
+  const blob = JSON.stringify({ PEOPLE, COUPLES, CLIPPINGS });
   assert.doesNotMatch(blob, /\u2014/);
 });
 

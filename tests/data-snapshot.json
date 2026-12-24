@@ -515,18 +515,23 @@
       "gender": "M",
       "born": "Mar 17, 1894, Bereznitsa (Bereżnica), Sarny district, Volhynia",
       "died": "Dec 26, 1963, Denver, Colorado",
-      "notes": "Harry (Herschel Wolf) Hoffman, born Hoch-Roch. Birthplace is Bereznitsa (Bereżnica), Sarny district, Volhynia, in interwar Poland, now Berezhnytsya, Ukraine. Family memory calls the town \"Berz-Niche, Belarus,\" from the pre-1917 Russian Empire. Dr. Murray Hoffman's 2004 memoir names three older brothers. Buried Mount Nebo Cemetery, Aurora, Colorado. Middle initial W. is on a JewishGen plaque for Harry W. Hoffman, died 1963. Wartime Town History (Community Context): Bereznitsa had an open ghetto of about 1,000 Jews established in May 1942. On August 26, 1942 residents were marched to Sarny and shot in forest pits near Tutowicze on August 27-28, 1942. If \"Berz-Niche\" was near Stolin, about 6,500 Jews of Stolin were murdered on September 11, 1942. Two surviving nephews wrote to Harry from a German DP camp after the war saying none of the rest of the family survived. Murray's memoir parenthetically guessed Auschwitz, though the August 1942 Sarny shootings are more likely if they remained in Bereznitsa.",
+      "notes": "Harry (Herschel Wolf) Hoffman, born Hoch-Roch. Birthplace is Bereznitsa (Bereżnica), Sarny district, Volhynia, in interwar Poland, now Berezhnytsya, Ukraine. Family memory calls the town \"Berz-Niche, Belarus,\" from the pre-1917 Russian Empire. Dr. Murray Hoffman's 2004 memoir names three older brothers. Buried Mount Nebo Cemetery, Aurora, Colorado. Middle initial W. is on a JewishGen plaque for Harry W. Hoffman, died 1963. Wartime Town History (Community Context): Bereznitsa had an open ghetto of about 1,000 Jews established in May 1942. On August 26, 1942 residents were marched to Sarny and shot in forest pits near Tutowicze on August 27-28, 1942. If \"Berz-Niche\" was near Stolin, about 6,500 Jews of Stolin were murdered on September 11, 1942. Two surviving nephews wrote to Harry from a German DP camp after the war saying none of the rest of the family survived. Murray's memoir parenthetically guessed Auschwitz, though the August 1942 Sarny shootings are more likely if they remained in Bereznitsa. Possible / Unconfirmed Research Leads: Baltimore city directories (1908-1923) list a Kopilnick family (including Meyer Kopilnick, confectioner, at 918 E Pratt St in 1909 near the harbor), a rare Gochrach family (a plausible transliteration of Hoch-Roch) including 'Gochrach Harry' (1908) and 'Gochrach Henry, tailor' (1909) at 110 N Caroline St in East Baltimore who disappears from Gochrach listings after 1909, and 'Hoffman Harry, notions, 825 E Pratt St' in the 1915 Baltimore directory (https://archive.org/details/baltimorecitydir1915rlpo, gone by 1917). All are plausible leads, none confirmed to be Harry.",
       "sources": [
         "MyHeritage family site",
         "BillionGraves",
         "JewishGen Memorial Plaques Database",
         "Murray Hoffman memoir, 2004",
-        "Yad Vashem"
+        "Yad Vashem",
+        "Baltimore city directories"
       ],
       "links": [
         {
           "label": "Yad Vashem killing site: Bereznitsa, Sarny, Tutowicze",
           "url": "https://collections.yadvashem.org/en/untold-stories/killing-site/14679773"
+        },
+        {
+          "label": "Baltimore city directory, 1915",
+          "url": "https://archive.org/details/baltimorecitydir1915rlpo"
         }
       ]
     },
@@ -1003,9 +1008,10 @@
       "gender": "M",
       "former": "Shapiro",
       "died": "Sep 30, 1936",
-      "notes": "He changed his last name from Shapiro to Greenwald to avoid being drafted into the Czar's army. Died Wednesday, September 30, 1936. The Post-Dispatch printed his name as Ben Greenwald. Father of Mrs. Ida Steinberg, Mrs. Bertha Kanter, Bluma, Samuel, Morris, and Frank. Funeral from the residence, 1380 Clara.",
+      "notes": "He changed his last name from Shapiro to Greenwald to avoid being drafted into the Czar's army. Died Wednesday, September 30, 1936. The Post-Dispatch printed his name as Ben Greenwald. Father of Mrs. Ida Steinberg, Mrs. Bertha Kanter, Bluma, Samuel, Morris, and Frank. Funeral from the residence, 1380 Clara. Family origin Shepetovka, Ukraine (originally Shapira / Shapiro), per Max Greenwald (Dec 2026). Wartime Town History (Community Context): Shepetovka had about 4,844 Jewish residents in 1939. German forces entered on July 5, 1941, carried out the first mass shooting on July 28, 1941 (more than 800 Jews), formed a ghetto by December 1941, and destroyed it in mass shootings on September 6 and 10, 1942. More than 6,000 Jews of Shepetovka were killed during the occupation.",
       "sources": [
-        "St. Louis Post-Dispatch"
+        "St. Louis Post-Dispatch",
+        "Max Greenwald"
       ],
       "links": [
         {
@@ -1243,14 +1249,22 @@
       "initials": "MS",
       "rel": "3RD GREAT-GRANDPARENT",
       "branch": "greenwald",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Family origin Shepetovka, Ukraine (originally Shapira / Shapiro), per Max Greenwald (Dec 2026). Wartime Town History (Community Context): Shepetovka had about 4,844 Jewish residents in 1939. German forces entered on July 5, 1941, carried out the first mass shooting on July 28, 1941 (more than 800 Jews), formed a ghetto by December 1941, and destroyed it in mass shootings on September 6 and 10, 1942. More than 6,000 Jews of Shepetovka were killed during the occupation.",
+      "sources": [
+        "Max Greenwald"
+      ]
     },
     "s_shapira": {
       "name": "S. Shapira",
       "initials": "S",
       "rel": "3RD GREAT-GRANDPARENT",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Family origin Shepetovka, Ukraine (originally Shapira / Shapiro), per Max Greenwald (Dec 2026). Wartime Town History (Community Context): Shepetovka had about 4,844 Jewish residents in 1939. German forces entered on July 5, 1941, carried out the first mass shooting on July 28, 1941 (more than 800 Jews), formed a ghetto by December 1941, and destroyed it in mass shootings on September 6 and 10, 1942. More than 6,000 Jews of Shepetovka were killed during the occupation.",
+      "sources": [
+        "Max Greenwald"
+      ]
     },
     "pinchas_f": {
       "name": "Pinckos Furer",
@@ -2487,10 +2501,9 @@
       "gender": "M",
       "born": "Circa 1830, Suwalki, Poland",
       "died": "1904, Łomża, Poland",
-      "notes": "Father of Benjamin Tokarsky. Five Łomża names from the Yad Vashem memorial book are shown on a dotted line as likely relatives (unconfirmed). The memorial list gives no parent names or birth years, so the exact link is not yet proven.",
+      "notes": "Father of Benjamin Tokarsky.",
       "sources": [
-        "MyHeritage family site",
-        "Yad Vashem"
+        "MyHeritage family site"
       ]
     },
     "raszka_tok": {
@@ -2515,8 +2528,25 @@
       "gender": "M",
       "born": "Mar 24, 1856, Łomża, Poland",
       "died": "Oct 7, 1935, Łomża, Poland",
+      "notes": "Remembered with their daughters on a memorial page placed by their surviving children (Ralph Tucker, Charlie Tucker, Jennie Bookbinder, and Sarah Grossman) in the 1957 Lomza Yizkor book (p. 353). They are memorialized as possible WWII / Holocaust or Eastern European pogrom victims, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes them as murdered, but family tree dates give Szmul's death as 1935 in Lomza and Frumi's as 1953 in Buffalo, so Holocaust death is unconfirmed.",
       "sources": [
-        "MyHeritage family site"
+        "MyHeritage family site",
+        "Yad Vashem",
+        "Lomza Yizkor book, 1957"
+      ],
+      "links": [
+        {
+          "label": "Yad Vashem: Shmuel Tokarski",
+          "url": "https://collections.yadvashem.org/en/names/10915940"
+        },
+        {
+          "label": "Yad Vashem: Frume Tokarski",
+          "url": "https://collections.yadvashem.org/en/names/10909844"
+        },
+        {
+          "label": "1957 Lomza Yizkor book, memorial page 353",
+          "url": "https://archive.org/details/nybc313861/page/n378/mode/1up"
+        }
       ]
     },
     "frieda_tok": {
@@ -2527,11 +2557,27 @@
       "gender": "F",
       "born": "Jan 7, 1862, Wizna, Poland",
       "died": "Aug 27, 1953, Buffalo, New York",
-      "notes": "Born Buchbinder, also written Bookbinder. The family site also writes Frumi <Frona-Dnew>. Wife of Szmul, not a blood aunt.",
+      "notes": "Born Buchbinder, also written Bookbinder. The family site also writes Frumi <Frona-Dnew>. Wife of Szmul, not a blood aunt. Remembered with their daughters on a memorial page placed by their surviving children (Ralph Tucker, Charlie Tucker, Jennie Bookbinder, and Sarah Grossman) in the 1957 Lomza Yizkor book (p. 353). They are memorialized as possible WWII / Holocaust or Eastern European pogrom victims, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes them as murdered, but family tree dates give Szmul's death as 1935 in Lomza and Frumi's as 1953 in Buffalo, so Holocaust death is unconfirmed.",
       "sources": [
         "MyHeritage family site",
         "Geni World Family Tree",
-        "Brenner Web Site"
+        "Brenner Web Site",
+        "Yad Vashem",
+        "Lomza Yizkor book, 1957"
+      ],
+      "links": [
+        {
+          "label": "Yad Vashem: Shmuel Tokarski",
+          "url": "https://collections.yadvashem.org/en/names/10915940"
+        },
+        {
+          "label": "Yad Vashem: Frume Tokarski",
+          "url": "https://collections.yadvashem.org/en/names/10909844"
+        },
+        {
+          "label": "1957 Lomza Yizkor book, memorial page 353",
+          "url": "https://archive.org/details/nybc313861/page/n378/mode/1up"
+        }
       ]
     },
     "leah_levinsky": {
@@ -2633,9 +2679,21 @@
       "gender": "F",
       "born": "Mar 10, 1879, Lomza, Poland",
       "died": "1925, Brooklyn, New York",
-      "notes": "Born Tokarski. A New York City death index entry for Bella Melnick says 1928; the family site says 1925.",
+      "notes": "Born Tokarski. A New York City death index entry for Bella Melnick says 1928; the family site says 1925. The memorial gives her married name as Bela, married to David Melnik. She is memorialized as a possible WWII / Holocaust or Eastern European pogrom victim, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes her as murdered from the Yizkor book, conflicting with the tree death date (1925 in Brooklyn).",
       "sources": [
-        "MyHeritage family site"
+        "MyHeritage family site",
+        "Yad Vashem",
+        "Lomza Yizkor book, 1957"
+      ],
+      "links": [
+        {
+          "label": "Yad Vashem: Bela Tokarski",
+          "url": "https://collections.yadvashem.org/en/names/10909845"
+        },
+        {
+          "label": "1957 Lomza Yizkor book, memorial page 353",
+          "url": "https://archive.org/details/nybc313861/page/n378/mode/1up"
+        }
       ]
     },
     "gittel_book": {
@@ -2658,9 +2716,21 @@
       "branch": "tolarsky",
       "gender": "F",
       "born": "June 8, 1884, Lomza, Poland",
-      "notes": "Born Tokarski. No death date on the family site.",
+      "notes": "Born Tokarski. No death date on the family site. The memorial gives her married name as Rouz, married to Srulke Ribar. She is memorialized as a possible WWII / Holocaust or Eastern European pogrom victim, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes her as murdered from the Yizkor book. The tree has no death date.",
       "sources": [
-        "MyHeritage family site"
+        "MyHeritage family site",
+        "Yad Vashem",
+        "Lomza Yizkor book, 1957"
+      ],
+      "links": [
+        {
+          "label": "Yad Vashem: Rouz Ribak (nee Tokarski)",
+          "url": "https://collections.yadvashem.org/en/names/10909849"
+        },
+        {
+          "label": "1957 Lomza Yizkor book, memorial page 353",
+          "url": "https://archive.org/details/nybc313861/page/n378/mode/1up"
+        }
       ]
     },
     "ida_richmond": {
@@ -2671,9 +2741,21 @@
       "gender": "F",
       "born": "Circa 1888, Lomza, Poland",
       "died": "1954, Chicago, Illinois",
-      "notes": "Born Tokarski.",
+      "notes": "Born Tokarski. The memorial gives her married name as Ades, married to Dave Richmond. She is memorialized as a possible WWII / Holocaust or Eastern European pogrom victim, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes her as murdered from the Yizkor book, conflicting with the tree death date (1954 in Chicago).",
       "sources": [
-        "MyHeritage family site"
+        "MyHeritage family site",
+        "Yad Vashem",
+        "Lomza Yizkor book, 1957"
+      ],
+      "links": [
+        {
+          "label": "Yad Vashem: Ades Richmond (nee Tokarski)",
+          "url": "https://collections.yadvashem.org/en/names/10909850"
+        },
+        {
+          "label": "1957 Lomza Yizkor book, memorial page 353",
+          "url": "https://archive.org/details/nybc313861/page/n378/mode/1up"
+        }
       ]
     },
     "charlie_tucker": {
@@ -2726,106 +2808,6 @@
       "died": "Circa 1905, Lomza, Poland",
       "sources": [
         "MyHeritage family site"
-      ]
-    },
-    "frume_tok_yv": {
-      "name": "Frume Tokarski",
-      "initials": "FT",
-      "rel": "LIKELY RELATIVE (UNCONFIRMED)",
-      "branch": "tolarsky",
-      "gender": "F",
-      "born": "Łomża, Poland",
-      "died": "Murdered in the Holocaust",
-      "likelyOf": "bendet_tok",
-      "notes": "Likely relative (unconfirmed). Łomża, Poland; murdered in the Holocaust. Appears in the Yad Vashem Łomża Yizkor (memorial) book list of murdered Jews without parent names or birth years, so the exact link to Benjamin Tokarsky is not yet proven. The name echoes the Łomża-born relative Frumi Tokarski of Buffalo in the tree.",
-      "sources": [
-        "Yad Vashem"
-      ],
-      "links": [
-        {
-          "label": "Yad Vashem: Frume Tokarski",
-          "url": "https://collections.yadvashem.org/en/names/10909844"
-        }
-      ]
-    },
-    "shmuel_tok_yv": {
-      "name": "Shmuel Tokarski",
-      "initials": "ST",
-      "rel": "LIKELY RELATIVE (UNCONFIRMED)",
-      "branch": "tolarsky",
-      "gender": "M",
-      "born": "Łomża, Poland",
-      "died": "Murdered in the Holocaust",
-      "likelyOf": "bendet_tok",
-      "notes": "Likely relative (unconfirmed). Łomża, Poland; murdered in the Holocaust. Appears in the Yad Vashem Łomża Yizkor (memorial) book list of murdered Jews without parent names or birth years, so the exact link to Benjamin Tokarsky is not yet proven.",
-      "sources": [
-        "Yad Vashem"
-      ],
-      "links": [
-        {
-          "label": "Yad Vashem: Shmuel Tokarski",
-          "url": "https://collections.yadvashem.org/en/names/10915940"
-        }
-      ]
-    },
-    "bela_tok_yv": {
-      "name": "Bela Tokarski (nee Tokarski)",
-      "initials": "BT",
-      "rel": "LIKELY RELATIVE (UNCONFIRMED)",
-      "branch": "tolarsky",
-      "gender": "F",
-      "born": "Łomża, Poland",
-      "died": "Murdered in the Holocaust",
-      "likelyOf": "bendet_tok",
-      "notes": "Likely relative (unconfirmed). Łomża, Poland; murdered in the Holocaust. Appears in the Yad Vashem Łomża Yizkor (memorial) book list of murdered Jews without parent names or birth years, so the exact link to Benjamin Tokarsky is not yet proven.",
-      "sources": [
-        "Yad Vashem"
-      ],
-      "links": [
-        {
-          "label": "Yad Vashem: Bela Tokarski",
-          "url": "https://collections.yadvashem.org/en/names/10909845"
-        }
-      ]
-    },
-    "rouz_ribak_yv": {
-      "name": "Rouz Ribak (nee Tokarski)",
-      "initials": "RR",
-      "rel": "LIKELY RELATIVE (UNCONFIRMED)",
-      "branch": "tolarsky",
-      "gender": "F",
-      "born": "Łomża, Poland",
-      "died": "Murdered in the Holocaust",
-      "likelyOf": "bendet_tok",
-      "notes": "Likely relative (unconfirmed). Łomża, Poland; murdered in the Holocaust. Appears in the Yad Vashem Łomża Yizkor (memorial) book list of murdered Jews without parent names or birth years, so the exact link to Benjamin Tokarsky is not yet proven.",
-      "sources": [
-        "Yad Vashem"
-      ],
-      "links": [
-        {
-          "label": "Yad Vashem: Rouz Ribak (nee Tokarski)",
-          "url": "https://collections.yadvashem.org/en/names/10909849"
-        }
-      ]
-    },
-    "ades_richmond_yv": {
-      "name": "Ades Richmond (nee Tokarski)",
-      "initials": "AR",
-      "rel": "LIKELY RELATIVE (UNCONFIRMED)",
-      "branch": "tolarsky",
-      "gender": "F",
-      "born": "Łomża, Poland",
-      "died": "Murdered in the Holocaust",
-      "likelyOf": "bendet_tok",
-      "notes": "Likely relative (unconfirmed). Łomża, Poland; murdered in the Holocaust. Appears in the Yad Vashem Łomża Yizkor (memorial) book list of murdered Jews without parent names or birth years, so the exact link to Benjamin Tokarsky is not yet proven.",
-      "sources": [
-        "Yad Vashem"
-      ],
-      "links": [
-        {
-          "label": "Yad Vashem: Ades Richmond (nee Tokarski)",
-          "url": "https://collections.yadvashem.org/en/names/10909850"
-        }
       ]
     },
     "jennie_diamond": {

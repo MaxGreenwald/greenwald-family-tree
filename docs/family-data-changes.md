@@ -283,3 +283,10 @@ The Phase 2 clipping crops and Gigi's two 1958 portraits are now in `clippings/`
 - Harry (Herschel Wolf) Hoffman, born Hoch-Roch: birthplace is now Bereznitsa (Bereżnica), Sarny district, Volhynia. Family memory calls it "Berz-Niche, Belarus." Murray Hoffman's 2004 memoir names three older brothers, so a third unnamed brother is on the tree. His note includes the Bereznitsa wartime town history and the Yad Vashem killing-site link.
 - Benjamin Tokarsky: birthplace and hometown Łomża, Poland. Married Esther Silverman in Vilnius. In New York by 1889. Notes include the Łomża ghetto and the Ponary killings in Vilnius.
 - Five Yad Vashem Łomża memorial-book names are shown with a dotted line from Bendet Baruch Tokarski and labeled Likely relative (unconfirmed). They are not recorded as his children. The print posters were not changed.
+
+## Round 2 Holocaust archive notes, Dec 24 2026
+
+- The separate dotted-line group is removed. The five Yad Vashem names match Szmul and Frumi Tokarski and three of their daughters already in the tree: Elizabeth (Bejla) Melnick, Rose Reback, and Ida (Odis) Richmond.
+- Those five profiles now link the Yad Vashem pages and the 1957 Lomza Yizkor book, page 353. The notes say they are memorialized as possible WWII, Holocaust, or Eastern European pogrom victims. Death dates are unchanged. Yad Vashem's murdered index conflicts with the tree dates for Szmul (1935 in Lomza), Frumi (1953 in Buffalo), Bejla (1925 in Brooklyn), and Ida (1954 in Chicago). Rose has no death date.
+- Boruch Greenwald, Meir Zelig Shapiro, and S. Shapira now note family origin in Shepetovka, Ukraine, and the Shepetovka wartime town history. No unrelated Shepetovka Shapiro Yad Vashem records are linked. The print posters were not changed.
+- Herschel (Harry W.) Hoffman now has a Possible / Unconfirmed Research Leads note for Baltimore city directory listings from 1908 to 1923. None of those listings is confirmed to be Harry.
