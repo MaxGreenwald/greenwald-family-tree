@@ -256,3 +256,24 @@ Max approved these verified Newspapers.com findings. Clipping images for this ba
 - Fanny Eisenberg: died January 19, 1969; buried at Chesed Shel Emeth. Notice names Sarah (Sidney) Gerstein and Steven (Helen) Eisenberg. Sarah's 1958 notice still names brother Adam.
 - Samuel Greenwald: the tree keeps July 23, 1959. The July 23 notice prints that date, and the same day's obituary says he died today. Newspapers.com citation, Schaeffer Produce from about 1924, and daughters Dorothy and Marion added.
 - Esther (Weinhaus) Handsher and David Handsher: both died March 20, 1973; buried at Chesed Shel Emeth. Added as Leah's sister and her husband. Children Sandra and David Handsher are named in notes only.
+
+## Newspapers.com clipping images and Sam Gerstein, Dec 24 2026
+
+The Phase 2 clipping crops and Gigi's two 1958 portraits are now in `clippings/` and wired to the matching clippings. The print posters were not changed.
+
+- **Sam Gerstein** is added as Sidney Gerstein's father. The January 5, 1958 Post-Dispatch engagement notice names him as the late Sam Gerstein. Sol Hoffman stays Sidney's stepfather, and that parent link is unchanged.
+- The January 5, 1958 engagement notice: cocktail party at 7427 Chamberlain Ave, University City, on December 28, 1957. Glenda Lee Gerstein was a University City High School graduate and a Smith College sophomore. Gerald Greenwald had graduated cum laude from Princeton in 1957. The wedding was tentatively planned for August.
+- The July 13, 1958 Post-Dispatch printed Gigi's bridal portrait as Mrs. Gerald Greenwald, the former Miss Glenda Lee Gerstein.
+- The March 21, 1973 Post-Dispatch crop filed as David Handsher is Esther Handsher's notice. It names children Gary, Sandra, and David Handsher. It does not give David Handsher's death date, so that date is no longer asserted.
+
+### New clipping images
+- `clippings/1958-01-05-glenda-gerstein-engagement.png`
+- `clippings/1958-07-13-mrs-gerald-greenwald-wedding-portrait.png`
+- `clippings/1990-12-09-frank-greenwald-obit.png`
+- `clippings/1973-04-15-sidney-gerstein-obit.png`
+- `clippings/1973-04-25-sidney-gerstein-jewish-light.png`
+- `clippings/1967-02-01-feiga-gerstein-hoffman-obit.png`
+- `clippings/1959-07-23-samuel-greenwald-obit.png`
+- `clippings/1950-05-26-frank-bertha-marriage-license.png`
+- `clippings/1973-03-21-david-handsher-obit.png`
+- `clippings/1973-04-04-esther-handsher-obit.png`

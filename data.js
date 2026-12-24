@@ -36,8 +36,8 @@ const PEOPLE = {
   elana_h: { name: 'Elana Hoffman', initials: 'EH', rel: 'HALF 1ST COUSIN', branch: 'hoffman', gender: 'F' },
 
   // === GEN 2 - Grandparents ===
-  gerald: { name: 'Gerald Greenwald', initials: 'GG', rel: 'GRANDFATHER', branch: 'gerald', gender: 'M', born: 'Sep 11, 1935, St. Louis, Missouri', notes: 'Princeton Club scholarship winner from University City High School in May 1953. Graduated cum laude from Princeton University in 1957 and entered Ford Motor Co. graduate training in Detroit in January 1958. Married Glenda Lee Gerstein on June 29, 1958, at the Chase Hotel, with Rabbi Ephraim Epstein officiating. After a wedding trip to Mackinac Island they lived in Detroit.', sources: ['MyHeritage family site', 'Prabook', 'St. Louis Post-Dispatch'], links: [{ label: 'Profile (NNDB)', url: 'https://www.nndb.com/people/846/000127465/' }, { label: 'Profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }, { label: 'Bio (Greenbriar Equity Group)', url: 'https://www.greenbriar.com/team-member/gerald-greenwald-chair/' }, { label: 'Engagement notice, St. Louis Post-Dispatch, Jan 5, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-01-05_80_4/page/n74' }, { label: 'Wedding report, St. Louis Post-Dispatch, Jul 13, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-07-13_80_191/page/n87' }] },
-  gerrie: { name: 'Glenda (Gigi) Gerstein', initials: 'GG', rel: 'GRANDMOTHER', branch: 'gerald', gender: 'F', born: '1933, USA', notes: 'MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are Sidney Gerstein and Sarah Eisenberg. The January 1958 engagement notice gives her full name as Glenda Lee Gerstein, a University City High School graduate and a sophomore at Smith College. The family lived at 7427 Chamberlain Ave, University City. Her sister Sally Ann Gerstein was maid of honor at the June 1958 wedding.', sources: ['MyHeritage family site', 'Prabook', 'St. Louis Post-Dispatch'] },
+  gerald: { name: 'Gerald Greenwald', initials: 'GG', rel: 'GRANDFATHER', branch: 'gerald', gender: 'M', born: 'Sep 11, 1935, St. Louis, Missouri', notes: 'Princeton Club scholarship winner from University City High School in May 1953. Graduated cum laude from Princeton University in 1957 and entered Ford Motor Co. graduate training in Detroit in January 1958. The January 5, 1958 engagement notice says the wedding is tentatively planned for August. Married Glenda Lee Gerstein on June 29, 1958, at the Chase Hotel, with Rabbi Ephraim Epstein officiating. After a wedding trip to Mackinac Island they lived in Detroit. The July 13, 1958 Post-Dispatch printed her bridal portrait as Mrs. Gerald Greenwald, the former Miss Glenda Lee Gerstein.', sources: ['MyHeritage family site', 'Prabook', 'St. Louis Post-Dispatch'], links: [{ label: 'Profile (NNDB)', url: 'https://www.nndb.com/people/846/000127465/' }, { label: 'Profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }, { label: 'Bio (Greenbriar Equity Group)', url: 'https://www.greenbriar.com/team-member/gerald-greenwald-chair/' }, { label: 'Engagement notice, St. Louis Post-Dispatch, Jan 5, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-01-05_80_4/page/n74' }, { label: 'Engagement notice and portrait, St. Louis Post-Dispatch, Jan 5, 1958 (Newspapers.com)', url: 'https://www.newspapers.com/image/140165582/' }, { label: 'Wedding report, St. Louis Post-Dispatch, Jul 13, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-07-13_80_191/page/n87' }, { label: 'Bridal portrait, St. Louis Post-Dispatch, Jul 13, 1958', url: 'https://www.newspapers.com/image/141996460/' }] },
+  gerrie: { name: 'Glenda (Gigi) Gerstein', initials: 'GG', rel: 'GRANDMOTHER', branch: 'gerald', gender: 'F', born: '1933, USA', notes: 'MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are Sidney Gerstein and Sarah Eisenberg. The January 5, 1958 engagement notice gives her full name as Glenda Lee Gerstein, a University City High School graduate and a sophomore at Smith College. The engagement was announced at a cocktail party at 7427 Chamberlain Ave, University City, on December 28, 1957. The notice names her grandparents Mrs. Joseph Eisenberg, Mr. Eisenberg, Mrs. Sol Hoffman, and the late Sam Gerstein. Her sister Sally Ann Gerstein was maid of honor at the June 1958 wedding. The July 13, 1958 Post-Dispatch printed her bridal portrait as Mrs. Gerald Greenwald, the former Miss Glenda Lee Gerstein.', sources: ['MyHeritage family site', 'Prabook', 'St. Louis Post-Dispatch'], links: [{ label: 'Engagement notice and portrait, St. Louis Post-Dispatch, Jan 5, 1958', url: 'https://www.newspapers.com/image/140165582/' }, { label: 'Bridal portrait, St. Louis Post-Dispatch, Jul 13, 1958', url: 'https://www.newspapers.com/image/141996460/' }] },
   // Eleanor is listed before Murray so a person with two partners sits between them on the row.
   eleanor: { name: 'Eleanor Reeves', initials: 'ER', rel: 'GRANDMOTHER', branch: 'reeves', gender: 'F', born: '1932, USA', sources: ['MyHeritage family site'], links: [{ label: 'Wedding notice: "Eleanor Reeves Wed To Dr. M. S. Hoffman", IJN, Dec 28, 1962', url: 'https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75' }, { label: 'Obituary (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
   murray: { name: 'Murray Stanley Hoffman', initials: 'MH', rel: 'GRANDFATHER', branch: 'hoffman', gender: 'M', born: '1922, USA', died: 'Mar 23, 2018, Denver', notes: 'Born 1922. Died March 23, 2018, in Denver. Service March 26, 2018, at Temple Emanuel, with interment at Emanuel Cemetery. Middle name Stanley is on the gravestone. The 2018 obituaries print April 15, 1924. The tree keeps 1922, the year Max confirmed. Attended East High School, earned a B.S. from the University of Denver in 1943, and an M.D. from the University of Colorado School of Medicine in 1947, first in his class. Residency at the University of Cincinnati, then a fellowship in cardiology and internal medicine at the Mayo Clinic. Served with the U.S. Public Health Service during the Korean War. Chief of cardiology at National Jewish Hospital. Closed his practice in 1992 and joined the University of Colorado School of Medicine as a professor of medicine and cardiology.', photo: 'photos/murray.jpg', photoSource: 'https://commons.wikimedia.org/wiki/File:Murray_S_Hoffman,_MD.jpg', photoCredit: 'Photo by Eric Hoffman, CC BY-SA 4.0, via Wikimedia Commons', sources: ['MyHeritage family site', 'BillionGraves', 'Feldman Mortuary', 'Intermountain Jewish News'], links: [{ label: 'Obituary (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }, { label: 'Obituary (Intermountain Jewish News)', url: 'https://www.ijn.com/dr-murray-hoffman/' }, { label: 'Wedding notice: "Eleanor Reeves Wed To Dr. M. S. Hoffman", IJN, Dec 28, 1962', url: 'https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75' }] },
@@ -57,9 +57,9 @@ const PEOPLE = {
 
   // === GEN 3 - Great-Grandparents ===
   bertha_ketay: { name: 'Bertha Ketay', initials: 'BK', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
-  frank_gw: { name: 'Frank Greenwald', initials: 'FG', rel: 'GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M', died: 'Dec 7, 1990', notes: 'Marriage license June 3, 1933, address 1398 Burd. Living in University City by 1939. Address 7020 Amherst Ave, University City, in 1953, and 7340 Amherst Ave in 1958. Partner with his brother Samuel in Schaeffer Produce Co. A marriage license published May 26, 1950 names Mrs. Bertha B. Raich, 5885A Wabada. The tree keeps Bertha Ketay as Baruch\'s mother and does not treat Raich as a confirmed second name for her. Died December 7, 1990. Funeral December 9, 1990, via Berger Memorial. Buried at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. Contributions to Shaare Zedek Synagogue. The obituary names children Gerald (Glenda) Greenwald, Susan Farkas, and Baruch (Ora) Greenwald, and 10 grandchildren. It names siblings Chaika Steinberg, Bertha Kantor, Bluma Greenwald, Samuel Greenwald, and Morris Greenwald, all late by December 1990.', sources: ['St. Louis Post-Dispatch', 'St. Louis Jewish Light'], links: [{ label: 'Obituary of brother-in-law David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }, { label: 'Son Gerald Greenwald profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }, { label: 'Marriage licenses, St. Louis Post-Dispatch, Jun 3, 1933', url: 'https://archive.org/details/per_st-louis-post-dispatch_1933-06-03_85_271/page/n16' }, { label: 'Obituary, St. Louis Post-Dispatch, Dec 9, 1990', url: 'https://www.newspapers.com/image/141281653/' }, { label: 'Obituary, St. Louis Jewish Light, Dec 12, 1990', url: 'https://www.newspapers.com/image/303432732/' }, { label: 'Marriage license, St. Louis Post-Dispatch, May 26, 1950', url: 'https://www.newspapers.com/image/138174542/' }] },
+  frank_gw: { name: 'Frank Greenwald', initials: 'FG', rel: 'GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M', died: 'Dec 7, 1990', notes: 'Marriage license June 3, 1933, address 1398 Burd. Living in University City by 1939. Address 7020 Amherst Ave, University City, in 1953, and 7340 Amherst Ave in 1958. Partner with his brother Samuel in Schaeffer Produce Co. A marriage license published May 26, 1950 names Mrs. Bertha B. Raich, 5885A Wabada. The December 1990 notice names his wife as Bertha Greenwald. The tree keeps Bertha Ketay as Baruch\'s mother and does not treat Raich or Bertha Greenwald as a confirmed second name for her. Died December 7, 1990. Funeral December 9, 1990, via Berger Memorial. Buried at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. Contributions to Shaare Zedek Synagogue. The obituary names children Gerald (Glenda) Greenwald, Susan Farkas, and Baruch (Ora) Greenwald, and 10 grandchildren. It names siblings Chaika Steinberg, Bertha Kantor, Bluma Greenwald, Samuel Greenwald, and Morris Greenwald, all late by December 1990.', sources: ['St. Louis Post-Dispatch', 'St. Louis Jewish Light'], links: [{ label: 'Obituary of brother-in-law David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }, { label: 'Son Gerald Greenwald profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }, { label: 'Marriage licenses, St. Louis Post-Dispatch, Jun 3, 1933', url: 'https://archive.org/details/per_st-louis-post-dispatch_1933-06-03_85_271/page/n16' }, { label: 'Obituary, St. Louis Post-Dispatch, Dec 9, 1990', url: 'https://www.newspapers.com/image/141281653/' }, { label: 'Obituary, St. Louis Jewish Light, Dec 12, 1990', url: 'https://www.newspapers.com/image/303432732/' }, { label: 'Marriage license, St. Louis Post-Dispatch, May 26, 1950', url: 'https://www.newspapers.com/image/138174542/' }] },
   leah_w: { name: 'Leah Weinhaus', initials: 'LW', rel: 'GREAT-GRANDMOTHER', branch: 'weinhaus', gender: 'F', died: 'Apr 20, 1949', notes: 'Wife of Frank Greenwald and mother of Gerald and Suzann. Sister of Mrs. Esther Handsher and Dave Weinhaus. Esther is in the tree as Esther (Weinhaus) Handsher. Funeral from Berger Memorial. Buried at Chesed Shel Emeth Cemetery. Marriage license June 3, 1933, address 4639A Page.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Obituary of brother David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }, { label: 'Son Gerald Greenwald profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }, { label: 'Death notice, St. Louis Post-Dispatch, Apr 20, 1949', url: 'https://archive.org/details/per_st-louis-post-dispatch_1949-04-20_101_225/page/n32' }] },
-  sidney_g: { name: 'Sidney Gerstein', initials: 'SG', rel: 'GREAT-GRANDFATHER', branch: 'gerstein', gender: 'M', born: 'Circa 1909', died: 'Apr 13, 1973', notes: 'Named as Sarah Gerstein\'s husband and living in the November 4, 1958, Post-Dispatch notice. Died April 13, 1973, age 64. Lived at 7427 Chamberlain, University City. Buried at Chesed Shel Emeth Cemetery on April 15, 1973, with Rindskopf service. The notice names daughters Glenda Lee (Mrs. Gerald) Greenwald and Sally Ann (Mrs. Marc) Helfer. This is the University City Sidney Gerstein.', sources: ['St. Louis Post-Dispatch', 'St. Louis Jewish Light'], links: [{ label: 'Death notice of wife Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17' }, { label: 'Death notice, St. Louis Post-Dispatch, Apr 15, 1973', url: 'https://www.newspapers.com/image/140681369/' }, { label: 'Obituary, St. Louis Jewish Light, Apr 25, 1973', url: 'https://www.newspapers.com/image/303654108/' }] },
+  sidney_g: { name: 'Sidney Gerstein', initials: 'SG', rel: 'GREAT-GRANDFATHER', branch: 'gerstein', gender: 'M', born: 'Circa 1909', died: 'Apr 13, 1973', notes: 'Named as Sarah Gerstein\'s husband and living in the November 4, 1958, Post-Dispatch notice. The January 5, 1958 engagement notice names his father as the late Sam Gerstein. Died April 13, 1973, age 64. Lived at 7427 Chamberlain, University City. Buried at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. The notices name daughters Glenda Lee (Mrs. Gerald) Greenwald and Sally Ann (Mrs. Marc) Helfer. This is the University City Sidney Gerstein.', sources: ['St. Louis Post-Dispatch', 'St. Louis Jewish Light'], links: [{ label: 'Death notice of wife Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17' }, { label: 'Death notice, St. Louis Post-Dispatch, Apr 15, 1973', url: 'https://www.newspapers.com/image/140681369/' }, { label: 'Obituary, St. Louis Jewish Light, Apr 25, 1973', url: 'https://www.newspapers.com/image/303654108/' }] },
   sarah_e: { name: 'Sarah Eisenberg', initials: 'SE', rel: 'GREAT-GRANDMOTHER', branch: 'eisenberg', gender: 'F', died: 'Nov 3, 1958', notes: 'Beloved wife of Sidney Gerstein, mother of Sally Gerstein and Mrs. Glenda Greenwald, daughter of Fannie and the late Joseph Eisenberg, and sister of Adam Eisenberg. Funeral from Rindskopf Chapel, 5212 Delmar Blvd. Buried at Chesed Shel Emeth Cemetery, St. Louis.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Death notice, St. Louis Post-Dispatch, Nov 4, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17' }, { label: 'Death notice, St. Louis Post-Dispatch, Nov 4, 1958 (Newspapers.com)', url: 'https://www.newspapers.com/image/139877346/' }] },
   hoffman_gf: { name: 'Mr. Hoffman', initials: 'H', rel: '2ND GREAT-GRANDFATHER', branch: 'hoffman', gender: 'M', notes: 'First name unknown. Father of Herschel and his two brothers.' },
   hoffman_gm: { name: 'Mrs. Hoffman', initials: 'H', rel: '2ND GREAT-GRANDMOTHER', branch: 'hoffman', gender: 'F', notes: 'First name unknown. Mother of Herschel and his two brothers.' },
@@ -80,8 +80,8 @@ const PEOPLE = {
 
   // Siblings of Leah Weinhaus (children of Gedalyah & Sonya)
   chaika_goldberg: { name: 'Chaika Goldberg', initials: 'CG', rel: '2ND GREAT AUNT/UNCLE', branch: 'weinhaus', gender: 'F' },
-  esther_handsher: { name: 'Esther (Weinhaus) Handsher', initials: 'EH', rel: '2ND GREAT AUNT', branch: 'weinhaus', gender: 'F', born: 'Circa 1913', died: 'Mar 20, 1973', notes: 'Leah Weinhaus Greenwald\'s sister, named Mrs. Esther Handsher in Leah\'s April 20, 1949 notice. Died March 20, 1973, age 59. Buried at Chesed Shel Emeth Cemetery. The notices confirm she was a Weinhaus by birth and a sister of Dave Weinhaus. Children Sandra and David Handsher, and 4 grandchildren. Dave Weinhaus, Sandra, and the younger David Handsher are not added as separate people here.', sources: ['St. Louis Post-Dispatch', 'St. Louis Jewish Light'], links: [{ label: 'Death notice, St. Louis Post-Dispatch, Mar 21, 1973', url: 'https://www.newspapers.com/image/140227068/' }, { label: 'Obituary, St. Louis Jewish Light, Apr 4, 1973', url: 'https://www.newspapers.com/image/303650524/' }] },
-  david_handsher: { name: 'David Handsher', initials: 'DH', rel: 'RELATIVE', branch: 'weinhaus', gender: 'M', died: 'Mar 20, 1973', notes: 'Husband of Esther (Weinhaus) Handsher. Died March 20, 1973. Buried at Chesed Shel Emeth Cemetery.', sources: ['St. Louis Post-Dispatch', 'St. Louis Jewish Light'], links: [{ label: 'Death notice, St. Louis Post-Dispatch, Mar 21, 1973', url: 'https://www.newspapers.com/image/140227068/' }, { label: 'Obituary, St. Louis Jewish Light, Apr 4, 1973', url: 'https://www.newspapers.com/image/303650524/' }] },
+  esther_handsher: { name: 'Esther (Weinhaus) Handsher', initials: 'EH', rel: '2ND GREAT AUNT', branch: 'weinhaus', gender: 'F', born: 'Circa 1913', died: 'Mar 20, 1973', notes: 'Leah Weinhaus Greenwald\'s sister, named Mrs. Esther Handsher in Leah\'s April 20, 1949 notice. Died March 20, 1973, age 59. The April 1973 notice gives 633A Canterbury. Graveside service March 22 at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. The notices confirm she was a Weinhaus by birth and a sister of Dave Weinhaus. Children Gary, Sandra, and David Handsher. Dave Weinhaus, Gary, Sandra, and the younger David Handsher are not added as separate people here.', sources: ['St. Louis Post-Dispatch', 'St. Louis Jewish Light'], links: [{ label: 'Death notice, St. Louis Post-Dispatch, Mar 21, 1973', url: 'https://www.newspapers.com/image/140227068/' }, { label: 'Obituary, St. Louis Jewish Light, Apr 4, 1973', url: 'https://www.newspapers.com/image/303650524/' }] },
+  david_handsher: { name: 'David Handsher', initials: 'DH', rel: 'RELATIVE', branch: 'weinhaus', gender: 'M', notes: 'Husband of Esther (Weinhaus) Handsher. The March 21, 1973 Post-Dispatch notice and the April 4, 1973 Jewish Light notice are Esther\'s notices. They do not give David Handsher\'s death date.', sources: ['St. Louis Post-Dispatch', 'St. Louis Jewish Light'], links: [{ label: 'Death notice of wife Esther Handsher, St. Louis Post-Dispatch, Mar 21, 1973', url: 'https://www.newspapers.com/image/140227068/' }, { label: 'Obituary of wife Esther Handsher, St. Louis Jewish Light, Apr 4, 1973', url: 'https://www.newspapers.com/image/303650524/' }] },
 
   // Children of Max Kapstein & Rose Kapstein (siblings of Charles Moses Reeves)
   harold_k: { name: 'Harold Kapstein', initials: 'HK', rel: '2ND GREAT AUNT/UNCLE', branch: 'gerstein', gender: 'M' },
@@ -123,8 +123,10 @@ const PEOPLE = {
   keila_f: { name: 'Keila \'Kala\' Furer', initials: 'KF', rel: '2ND GREAT-GRANDMOTHER', branch: 'greenwald', gender: 'F', notes: 'Nickname Kala.' },
   gedalyah_w: { name: 'Gedalyah Weinhaus', initials: 'GW', rel: '2ND GREAT-GRANDFATHER', branch: 'weinhaus', gender: 'M', notes: 'Philadelphia Cantor', links: [{ label: 'Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }] },
   sonya_k: { name: 'Soszia Kazdan', initials: 'SK', rel: '2ND GREAT-GRANDPARENT', branch: 'weinhaus', gender: 'F', links: [{ label: 'Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }] },
-  sol: { name: 'Sol Hoffman', initials: 'SH', rel: '2ND GREAT-GRANDFATHER', branch: 'gerstein', gender: 'M', died: 'Before Jan 1, 1967', notes: 'Stepfather of Sidney. The February 1, 1967, Jewish Light notice calls Feiga Gerstein Hoffman his widow.', sources: ['St. Louis Jewish Light'] },
-  fanny_sol: { name: 'Fanny Gerstein', initials: 'FG', rel: '2ND GREAT-GRANDMOTHER', branch: 'gerstein', gender: 'F', died: 'Jan 1, 1967', notes: 'The February 1, 1967, Jewish Light notice names her Feiga Gerstein Hoffman, age 74, of Delmar Gardens, St. Louis. The tree keeps Fanny, the name Max confirmed. Widow of Sol Hoffman. Mother of Sidney Gerstein. Grandmother of Sally Ann Gerstein and Mrs. Glenda Lee Greenwald. Stepmother of Estelle Fischer, Gloria Bohrer, Harold, Morris, Manuel, and Herman Hoffman.', sources: ['St. Louis Jewish Light'], links: [{ label: 'Obituary: Feiga Gerstein Hoffman, St. Louis Jewish Light, Feb 1, 1967', url: 'https://www.newspapers.com/image/303757847/' }] },
+  // Fanny is listed before Sol and Sam so a person with two partners sits between them on the row.
+  fanny_sol: { name: 'Fanny Gerstein', initials: 'FG', rel: '2ND GREAT-GRANDMOTHER', branch: 'gerstein', gender: 'F', died: 'Jan 1, 1967', notes: 'The February 1, 1967, Jewish Light notice names her Feiga Gerstein Hoffman, age 74, of Delmar Gardens, St. Louis. The tree keeps Fanny, the name Max confirmed. Widow of the late Sol Hoffman. Mother of Sidney Gerstein. The January 5, 1958 engagement notice names the late Sam Gerstein, Sidney\'s father. Grandmother of Sally Ann Gerstein and Mrs. Glenda Lee Greenwald. Stepmother of Estelle Fischer, Gloria Bohrer, Harold, Morris, Manuel, and Herman Hoffman.', sources: ['St. Louis Jewish Light'], links: [{ label: 'Obituary: Feiga Gerstein Hoffman, St. Louis Jewish Light, Feb 1, 1967', url: 'https://www.newspapers.com/image/303757847/' }] },
+  sol: { name: 'Sol Hoffman', initials: 'SH', rel: '2ND GREAT-GRANDFATHER', branch: 'gerstein', gender: 'M', died: 'Before Jan 1, 1967', notes: 'Stepfather of Sidney. The January 5, 1958 engagement notice names Mrs. Sol Hoffman among Glenda Lee Gerstein\'s grandparents. The February 1, 1967, Jewish Light notice calls Feiga Gerstein Hoffman his widow.', sources: ['St. Louis Post-Dispatch', 'St. Louis Jewish Light'] },
+  sam_gerstein: { name: 'Sam Gerstein', initials: 'SG', rel: '2ND GREAT-GRANDFATHER', branch: 'gerstein', gender: 'M', died: 'Before Jan 5, 1958', notes: 'Father of Sidney Gerstein. The January 5, 1958 Post-Dispatch engagement notice of Glenda Lee Gerstein and Gerald Greenwald names him as the late Sam Gerstein.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Engagement notice, St. Louis Post-Dispatch, Jan 5, 1958', url: 'https://www.newspapers.com/image/140165582/' }] },
   joseph_e: { name: 'Joseph Eisenberg', initials: 'JE', rel: '2ND GREAT-GRANDFATHER', branch: 'eisenberg', gender: 'M', died: 'Before Nov 3, 1958', notes: 'Named as the late Joseph Eisenberg in Sarah Gerstein\'s November 4, 1958, death notice. Fannie Eisenberg\'s January 1969 notice calls her his widow.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Death notice of daughter Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17' }, { label: 'Death notice of daughter Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958 (Newspapers.com)', url: 'https://www.newspapers.com/image/139877346/' }] },
   fanny_e: { name: 'Fanny Eisenberg', initials: 'FE', rel: '2ND GREAT-GRANDMOTHER', branch: 'eisenberg', gender: 'F', died: 'Jan 19, 1969', notes: 'Named without late in Sarah Gerstein\'s November 4, 1958, death notice, so living on November 3, 1958. The notice spells her Fannie. Died January 19, 1969, widow of Joseph Eisenberg. Buried at Chesed Shel Emeth Cemetery on January 20, 1969. The 1969 notice names daughter Sally/Sarah (Sidney) Gerstein and son Steven (Helen) Eisenberg of Kansas City. Sarah\'s 1958 notice also names brother Adam Eisenberg.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Death notice of daughter Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17' }, { label: 'Death notice, St. Louis Post-Dispatch, Jan 20, 1969', url: 'https://www.newspapers.com/image/140143166/' }] },
   max_kapstein: { name: 'Max Kapstein', initials: 'MK', rel: '2ND GREAT-GRANDFATHER', branch: 'eisenberg', gender: 'M' },
@@ -367,7 +369,8 @@ const COUPLES = [
   ['boruch_gw', 'keila_f', ['samuel_gw', 'morris_gw', 'frank_gw', 'bertha_kutep', 'chaika_steinberg', 'bluma_gw']], // [S4][S5]
   ['gedalyah_w', 'sonya_k', ['chaika_goldberg', 'leah_w', 'esther_handsher']],
   ['esther_handsher', 'david_handsher', []],
-  ['sol', 'fanny_sol', ['sidney_g']], // [S2]
+  ['sam_gerstein', 'fanny_sol', ['sidney_g']], // Sam is named as the late Sam Gerstein in the Jan 5, 1958 engagement notice
+  ['sol', 'fanny_sol', ['sidney_g']], // [S2] Sol is Sidney's stepfather; the parent link is unchanged
   ['joseph_e', 'fanny_e', ['sarah_e']], // [S2]
   ['max_kapstein', 'rose_kapstein', ['harold_k', 'sophie_k', 'florence_r', 'edward_k', 'daniel_k', 'evelyn_k', 'milton_k', 'irving_k', 'sidney_k', 'dorothy_k', 'stevens_k', 'charles_r']], // [S2][S6]
   ['benjamin_t', 'esther_s', ['jennie_diamond', 'gussie_t', 'becky_t', 'harry_t', 'sam_t', 'minnie_t', 'rose_t', 'shirley_t']], // MyHeritage: five daughters are Jennie, Becky, Rose, Minnie, Shirley. Gussie, Harry and Sam stay from the earlier tree; a 1940 notice names Sam
@@ -1076,8 +1079,8 @@ const CLIPPINGS = [
     "name": "Frank Greenwald",
     "publication": "St. Louis Post-Dispatch",
     "date": "1990-12-09",
-    "text_excerpt": "Frank Greenwald died December 7, 1990. Funeral December 9 via Berger Memorial. Buried at Chesed Shel Emeth Cemetery. Children Gerald (Glenda) Greenwald, Susan Farkas, and Baruch (Ora) Greenwald.",
-    "image_file": null,
+    "text_excerpt": "GREENWALD, FRANK, Dec. 7, 1990, beloved husband of Bertha Greenwald, dear father of Gerald (Glenda) Greenwald, Susan Farkas and Baruch (Ora) Greenwald, grandfather of 10. Funeral from BERGER Memorial. Interment Chesed Shel Emeth Cemetery, 7500 Olive Street Road.",
+    "image_file": "clippings/1990-12-09-frank-greenwald-obit.png",
     "source_url": "https://www.newspapers.com/image/141281653/"
   },
   {
@@ -1095,7 +1098,7 @@ const CLIPPINGS = [
     "publication": "St. Louis Post-Dispatch",
     "date": "1950-05-26",
     "text_excerpt": "Marriage license: Frank Greenwald and Mrs. Bertha B. Raich, 5885A Wabada.",
-    "image_file": null,
+    "image_file": "clippings/1950-05-26-frank-bertha-marriage-license.png",
     "source_url": "https://www.newspapers.com/image/138174542/"
   },
   {
@@ -1130,8 +1133,8 @@ const CLIPPINGS = [
     "name": "Sidney Gerstein",
     "publication": "St. Louis Post-Dispatch",
     "date": "1973-04-15",
-    "text_excerpt": "Sidney Gerstein died April 13, 1973, age 64, of 7427 Chamberlain, University City. Buried at Chesed Shel Emeth Cemetery. Daughters Glenda Lee (Mrs. Gerald) Greenwald and Sally Ann (Mrs. Marc) Helfer.",
-    "image_file": null,
+    "text_excerpt": "GERSTEIN, SIDNEY, Fri., April 13, 1973, beloved husband of the late Sarah Gerstein, dear father of Mrs. Marc (Sally) Helfer and Mrs. Gerald (Glenda) Greenwald. Graveside service at Chesed Shel Emeth Cemetery, 7500 Olive St. Rd.",
+    "image_file": "clippings/1973-04-15-sidney-gerstein-obit.png",
     "source_url": "https://www.newspapers.com/image/140681369/"
   },
   {
@@ -1139,8 +1142,8 @@ const CLIPPINGS = [
     "name": "Sidney Gerstein",
     "publication": "St. Louis Jewish Light",
     "date": "1973-04-25",
-    "text_excerpt": "Sidney Gerstein died April 13, 1973. Daughters Glenda Lee Greenwald and Sally Ann Helfer.",
-    "image_file": null,
+    "text_excerpt": "SIDNEY GERSTEIN, 64, 7427 Chamberlain, died April 13. Husband of the late Sarah Gerstein; father of Sally Helfer (Mrs. Marc) and Glenda Greenwald.",
+    "image_file": "clippings/1973-04-25-sidney-gerstein-jewish-light.png",
     "source_url": "https://www.newspapers.com/image/303654108/"
   },
   {
@@ -1166,8 +1169,8 @@ const CLIPPINGS = [
     "name": "Fanny Gerstein",
     "publication": "St. Louis Jewish Light",
     "date": "1967-02-01",
-    "text_excerpt": "Feiga Gerstein Hoffman died January 1, 1967, age 74, of Delmar Gardens. Widow of Sol Hoffman. Mother of Sidney Gerstein. Grandmother of Sally Ann Gerstein and Mrs. Glenda Lee Greenwald.",
-    "image_file": null,
+    "text_excerpt": "FEIGA GERSTEIN HOFFMAN, 74, Delmar Gardens, died January 1. Widow of the late Sol Hoffman; mother of Sidney Gerstein; grandmother of Sally Ann Gerstein and Mrs. Glenda Lee Greenwald.",
+    "image_file": "clippings/1967-02-01-feiga-gerstein-hoffman-obit.png",
     "source_url": "https://www.newspapers.com/image/303757847/"
   },
   {
@@ -1220,8 +1223,8 @@ const CLIPPINGS = [
     "name": "Samuel Greenwald",
     "publication": "St. Louis Post-Dispatch",
     "date": "1959-07-23",
-    "text_excerpt": "Samuel Greenwald, 62, of 5904 Enright Ave., died of a heart ailment at Jewish Hospital. He bought Schaeffer Produce Co. about 35 years earlier and later ran it with his brother Frank. Daughters Mrs. Jules Levison and Mrs. Norman Kling.",
-    "image_file": null,
+    "text_excerpt": "FUNERAL TO BE TOMORROW FOR SAMUEL GREENWALD. Funeral services for Samuel Greenwald, an owner of Schaeffer Produce Co., will be held tomorrow at 10 a.m. at Berger Memorial. Burial will be at Chesed Shel Emeth Cemetery. Mr. Greenwald, 62 years old, lived at 5904 Enright avenue. He died today of a heart ailment.",
+    "image_file": "clippings/1959-07-23-samuel-greenwald-obit.png",
     "source_url": "https://www.newspapers.com/image/140478790/"
   },
   {
@@ -1229,8 +1232,8 @@ const CLIPPINGS = [
     "name": "Esther (Weinhaus) Handsher",
     "publication": "St. Louis Post-Dispatch",
     "date": "1973-03-21",
-    "text_excerpt": "Esther Handsher died March 20, 1973, age 59. Buried at Chesed Shel Emeth Cemetery. Sister of Dave Weinhaus. Children Sandra and David Handsher.",
-    "image_file": null,
+    "text_excerpt": "HANDSHER, ESTHER, March 20, 1973, beloved mother of Gary, Sandra and David Handsher, dear sister of Dave Weinhaus. Graveside service at Chesed Shel Emeth Cemetery, 7500 Olive St. Rd.",
+    "image_file": "clippings/1973-03-21-david-handsher-obit.png",
     "source_url": "https://www.newspapers.com/image/140227068/"
   },
   {
@@ -1238,8 +1241,8 @@ const CLIPPINGS = [
     "name": "David Handsher",
     "publication": "St. Louis Post-Dispatch",
     "date": "1973-03-21",
-    "text_excerpt": "David Handsher died March 20, 1973. Buried at Chesed Shel Emeth Cemetery.",
-    "image_file": null,
+    "text_excerpt": "HANDSHER, ESTHER, March 20, 1973, beloved mother of Gary, Sandra and David Handsher, dear sister of Dave Weinhaus.",
+    "image_file": "clippings/1973-03-21-david-handsher-obit.png",
     "source_url": "https://www.newspapers.com/image/140227068/"
   },
   {
@@ -1247,8 +1250,8 @@ const CLIPPINGS = [
     "name": "Esther (Weinhaus) Handsher",
     "publication": "St. Louis Jewish Light",
     "date": "1973-04-04",
-    "text_excerpt": "Esther (Weinhaus) Handsher died March 20, 1973. Children Sandra and David Handsher, and 4 grandchildren.",
-    "image_file": null,
+    "text_excerpt": "ESTHER HANDSHER, 59, 633A Canterbury, died March 20. Mother of Gary, Sandra and David Handsher; sister of Dave Weinhaus.",
+    "image_file": "clippings/1973-04-04-esther-handsher-obit.png",
     "source_url": "https://www.newspapers.com/image/303650524/"
   },
   {
@@ -1259,6 +1262,61 @@ const CLIPPINGS = [
     "text_excerpt": "Esther Handsher, sister of Dave Weinhaus, died March 20, 1973. Leah Greenwald's 1949 notice named her sister Mrs. Esther Handsher.",
     "image_file": null,
     "source_url": "https://www.newspapers.com/image/140227068/"
+  },
+
+  {
+    "person_id": "gerrie",
+    "name": "Glenda (Gigi) Gerstein",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-01-05",
+    "text_excerpt": "Miss Glenda Gerstein to Be August Bride. Engagement announced at a cocktail party at 7427 Chamberlain avenue, University City, Dec. 28. University City High School graduate and Smith College sophomore. Granddaughter of the late Sam Gerstein.",
+    "image_file": "clippings/1958-01-05-glenda-gerstein-engagement.png",
+    "source_url": "https://www.newspapers.com/image/140165582/"
+  },
+  {
+    "person_id": "gerald",
+    "name": "Gerald Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-01-05",
+    "text_excerpt": "Gerald Greenwald, graduated cum laude from Princeton University in 1957, engaged to Miss Glenda Lee Gerstein.",
+    "image_file": "clippings/1958-01-05-glenda-gerstein-engagement.png",
+    "source_url": "https://www.newspapers.com/image/140165582/"
+  },
+  {
+    "person_id": "sam_gerstein",
+    "name": "Sam Gerstein",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-01-05",
+    "text_excerpt": "Miss Glenda Lee Gerstein is a granddaughter of Mrs. Joseph Eisenberg and the Mr. Eisenberg and Mrs. Sol Hoffman and the late Sam Gerstein.",
+    "image_file": "clippings/1958-01-05-glenda-gerstein-engagement.png",
+    "source_url": "https://www.newspapers.com/image/140165582/"
+  },
+  {
+    "person_id": "sidney_g",
+    "name": "Sidney Gerstein",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-01-05",
+    "text_excerpt": "Mr. and Mrs. Sidney Gerstein announced the engagement of their daughter, Miss Glenda Lee Gerstein. The notice names the late Sam Gerstein.",
+    "image_file": "clippings/1958-01-05-glenda-gerstein-engagement.png",
+    "source_url": "https://www.newspapers.com/image/140165582/"
+  },
+  {
+    "person_id": "gerrie",
+    "name": "Glenda (Gigi) Gerstein",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-07-13",
+    "text_excerpt": "MRS. GERALD GREENWALD, the former Miss Glenda Lee Gerstein.",
+    "image_file": "clippings/1958-07-13-mrs-gerald-greenwald-wedding-portrait.png",
+    "source_url": "https://www.newspapers.com/image/141996460/"
+  },
+  {
+    "person_id": "gerald",
+    "name": "Gerald Greenwald",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-07-13",
+    "text_excerpt": "MRS. GERALD GREENWALD, the former Miss Glenda Lee Gerstein.",
+    "image_file": "clippings/1958-07-13-mrs-gerald-greenwald-wedding-portrait.png",
+    "source_url": "https://www.newspapers.com/image/141996460/"
   },
 ];
 
