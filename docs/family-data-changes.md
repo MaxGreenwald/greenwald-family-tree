@@ -290,3 +290,13 @@ The Phase 2 clipping crops and Gigi's two 1958 portraits are now in `clippings/`
 - Those five profiles now link the Yad Vashem pages and the 1957 Lomza Yizkor book, page 353. The notes say they are memorialized as possible WWII, Holocaust, or Eastern European pogrom victims. Death dates are unchanged. Yad Vashem's murdered index conflicts with the tree dates for Szmul (1935 in Lomza), Frumi (1953 in Buffalo), Bejla (1925 in Brooklyn), and Ida (1954 in Chicago). Rose has no death date.
 - Boruch Greenwald, Meir Zelig Shapiro, and S. Shapira now note family origin in Shepetovka, Ukraine, and the Shepetovka wartime town history. No unrelated Shepetovka Shapiro Yad Vashem records are linked. The print posters were not changed.
 - Herschel (Harry W.) Hoffman now has a Possible / Unconfirmed Research Leads note for Baltimore city directory listings from 1908 to 1923. None of those listings is confirmed to be Harry.
+
+## Vital, immigration, business, and military records, Dec 24 2026
+
+- Harry Hoffman: Denver naturalization petitions name him Herch Gochroch and record the SS Rhein arrival in Baltimore on October 24, 1910. The petitions print birth as March 21, 1891. The tree keeps March 17, 1894. His 1917 draft registration is noted, and the 1930 census veteran columns are blank, so the note says registration only.
+- Frank Greenwald: 1928 naturalization petition gives birth January 6, 1905 in Shepetovka, the name Froem Grunwald, and arrival on the SS Kroonland on March 27, 1921. Business note adds Schaeffer Produce until 1961 and a Peoria delicatessen until 1974.
+- Samuel Greenwald: 1959 death certificate marks WWI armed forces service. American Legion membership was already on the profile.
+- Boruch and Keila Greenwald: 1936 and 1933 Missouri death certificates added. Keila's death date is January 30, 1933.
+- Frumi Tokarski: New York death index confirms August 27, 1953 in Buffalo. Bejla Melnick's death date is corrected to April 13, 1928. Rose Reback has two unconfirmed U.S. death leads and still no tree death date. Ida Richmond's note adds husband David Richmond's 1944 Chicago death record.
+- Military notes added for Charles Reeves, Sherwin Kapstein, Edward and Sidney Kapstein (unconfirmed leads), Harry and Sam Tokarsky (memoir testimony, official records not located), Murray Hoffman (Navy V-12), Gerson Barter, Norman Cahners, Paul Primock, and Edward Diamond. Murray's birth year stays 1922. No new people were added.
+- Charles Reeves is a confirmed WWI U.S. Army veteran. His Rhode Island service card shows Kapstein with Reeves handwritten above the name, serial 4,144,686, birth May 7, 1894 in Fall River, induction August 26, 1918, and honorable discharge December 30, 1918.

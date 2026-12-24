@@ -272,7 +272,7 @@
       "gender": "M",
       "born": "1922, USA",
       "died": "Mar 23, 2018, Denver",
-      "notes": "Born 1922. Died March 23, 2018, in Denver. Service March 26, 2018, at Temple Emanuel, with interment at Emanuel Cemetery. Middle name Stanley is on the gravestone. The 2018 obituaries print April 15, 1924. The tree keeps 1922, the year Max confirmed. Attended East High School, earned a B.S. from the University of Denver in 1943, and an M.D. from the University of Colorado School of Medicine in 1947, first in his class. Residency at the University of Cincinnati, then a fellowship in cardiology and internal medicine at the Mayo Clinic. Served with the U.S. Public Health Service during the Korean War. Chief of cardiology at National Jewish Hospital. Closed his practice in 1992 and joined the University of Colorado School of Medicine as a professor of medicine and cardiology.",
+      "notes": "Born 1922. Died March 23, 2018, in Denver. Service March 26, 2018, at Temple Emanuel, with interment at Emanuel Cemetery. Middle name Stanley is on the gravestone. The 2018 obituaries print April 15, 1924. The tree keeps 1922, the year Max confirmed. Attended East High School, earned a B.S. from the University of Denver in 1943, and an M.D. from the University of Colorado School of Medicine in 1947, first in his class. Residency at the University of Cincinnati, then a fellowship in cardiology and internal medicine at the Mayo Clinic. Served with the U.S. Public Health Service during the Korean War. Chief of cardiology at National Jewish Hospital. Closed his practice in 1992 and joined the University of Colorado School of Medicine as a professor of medicine and cardiology. He served in the Navy V-12 program in 1944-1945, and with the U.S. Public Health Service during the Korean War. Harry Hoffman's 1929 naturalization petition prints Murray's birth as April 15, 1924. The tree keeps 1922, the year Max confirmed.",
       "photo": "photos/murray.jpg",
       "photoSource": "https://commons.wikimedia.org/wiki/File:Murray_S_Hoffman,_MD.jpg",
       "photoCredit": "Photo by Eric Hoffman, CC BY-SA 4.0, via Wikimedia Commons",
@@ -355,9 +355,12 @@
       "gender": "M",
       "born": "Nov 19, 1918, Denver",
       "died": "Mar 26, 2012",
-      "notes": "Earlier tree said George Barber. Obituaries and 23andMe use Barter.",
+      "notes": "Earlier tree said George Barber. Obituaries and 23andMe use Barter. Confirmed WWII U.S. Army dental technician.",
       "photo": "photos/george_barber.jpg",
       "photoSource": "https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html",
+      "sources": [
+        "Intermountain Jewish News"
+      ],
       "links": [
         {
           "label": "Obituary of Gerson Barter (Feldman Mortuary)",
@@ -382,13 +385,23 @@
       "rel": "GREAT-GRANDFATHER",
       "branch": "greenwald",
       "gender": "M",
+      "born": "Jan 6, 1905, Shepetovka",
       "died": "Dec 7, 1990",
-      "notes": "Marriage license June 3, 1933, address 1398 Burd. Living in University City by 1939. Address 7020 Amherst Ave, University City, in 1953, and 7340 Amherst Ave in 1958. Partner with his brother Samuel in Schaeffer Produce Co. A marriage license published May 26, 1950 names Mrs. Bertha B. Raich, 5885A Wabada. The December 1990 notice names his wife as Bertha Greenwald. The tree keeps Bertha Ketay as Baruch's mother and does not treat Raich or Bertha Greenwald as a confirmed second name for her. Died December 7, 1990. Funeral December 9, 1990, via Berger Memorial. Buried at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. Contributions to Shaare Zedek Synagogue. The obituary names children Gerald (Glenda) Greenwald, Susan Farkas, and Baruch (Ora) Greenwald, and 10 grandchildren. It names siblings Chaika Steinberg, Bertha Kantor, Bluma Greenwald, Samuel Greenwald, and Morris Greenwald, all late by December 1990.",
+      "notes": "Marriage license June 3, 1933, address 1398 Burd. Living in University City by 1939. Address 7020 Amherst Ave, University City, in 1953, and 7340 Amherst Ave in 1958. Partner with his brother Samuel in Schaeffer Produce Co. A marriage license published May 26, 1950 names Mrs. Bertha B. Raich, 5885A Wabada. The December 1990 notice names his wife as Bertha Greenwald. The tree keeps Bertha Ketay as Baruch's mother and does not treat Raich or Bertha Greenwald as a confirmed second name for her. Died December 7, 1990. Funeral December 9, 1990, via Berger Memorial. Buried at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. Contributions to Shaare Zedek Synagogue. The obituary names children Gerald (Glenda) Greenwald, Susan Farkas, and Baruch (Ora) Greenwald, and 10 grandchildren. It names siblings Chaika Steinberg, Bertha Kantor, Bluma Greenwald, Samuel Greenwald, and Morris Greenwald, all late by December 1990. The 1928 St. Louis naturalization petition, certificate 17741, sworn September 10, 1928, is signed Froem Grunwald, with a pencil note to change the name to Frank Greenwald. It gives birth on January 6, 1905 in Sepetovka (Shepetovka), Russia. He sailed from Antwerp, Belgium on March 17, 1921 and arrived in New York on March 27, 1921 aboard the SS Kroonland. He was a paper carrier living at 5205 Gilmore Ave, St. Louis. The witness was Samuel Grunwald, merchant, 2920 Semple Ave. He operated Schaeffer Produce Co. on Third Street in downtown St. Louis with brother Sam until 1961, then ran a delicatessen in Peoria, Illinois until 1974.",
       "sources": [
+        "FamilySearch",
         "St. Louis Post-Dispatch",
         "St. Louis Jewish Light"
       ],
       "links": [
+        {
+          "label": "1928 St. Louis naturalization petition, certificate 17741",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:68KR-K7YN"
+        },
+        {
+          "label": "1928 St. Louis naturalization scan",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTM-Y93X-S"
+        },
         {
           "label": "Obituary of brother-in-law David Weinhaus, 2007 (St. Louis Jewish Light)",
           "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
@@ -515,8 +528,11 @@
       "gender": "M",
       "born": "Mar 17, 1894, Bereznitsa (Bereżnica), Sarny district, Volhynia",
       "died": "Dec 26, 1963, Denver, Colorado",
-      "notes": "Harry (Herschel Wolf) Hoffman, born Hoch-Roch. Birthplace is Bereznitsa (Bereżnica), Sarny district, Volhynia, in interwar Poland, now Berezhnytsya, Ukraine. Family memory calls the town \"Berz-Niche, Belarus,\" from the pre-1917 Russian Empire. Dr. Murray Hoffman's 2004 memoir names three older brothers. Buried Mount Nebo Cemetery, Aurora, Colorado. Middle initial W. is on a JewishGen plaque for Harry W. Hoffman, died 1963. Wartime Town History (Community Context): Bereznitsa had an open ghetto of about 1,000 Jews established in May 1942. On August 26, 1942 residents were marched to Sarny and shot in forest pits near Tutowicze on August 27-28, 1942. If \"Berz-Niche\" was near Stolin, about 6,500 Jews of Stolin were murdered on September 11, 1942. Two surviving nephews wrote to Harry from a German DP camp after the war saying none of the rest of the family survived. Murray's memoir parenthetically guessed Auschwitz, though the August 1942 Sarny shootings are more likely if they remained in Bereznitsa. Possible / Unconfirmed Research Leads: Baltimore city directories (1908-1923) list a Kopilnick family (including Meyer Kopilnick, confectioner, at 918 E Pratt St in 1909 near the harbor), a rare Gochrach family (a plausible transliteration of Hoch-Roch) including 'Gochrach Harry' (1908) and 'Gochrach Henry, tailor' (1909) at 110 N Caroline St in East Baltimore who disappears from Gochrach listings after 1909, and 'Hoffman Harry, notions, 825 E Pratt St' in the 1915 Baltimore directory (https://archive.org/details/baltimorecitydir1915rlpo, gone by 1917). All are plausible leads, none confirmed to be Harry.",
+      "notes": "Harry (Herschel Wolf) Hoffman, born Hoch-Roch. Birthplace is Bereznitsa (Bereżnica), Sarny district, Volhynia, in interwar Poland, now Berezhnytsya, Ukraine. Family memory calls the town \"Berz-Niche, Belarus,\" from the pre-1917 Russian Empire. Dr. Murray Hoffman's 2004 memoir names three older brothers. Buried Mount Nebo Cemetery, Aurora, Colorado. Middle initial W. is on a JewishGen plaque for Harry W. Hoffman, died 1963. Wartime Town History (Community Context): Bereznitsa had an open ghetto of about 1,000 Jews established in May 1942. On August 26, 1942 residents were marched to Sarny and shot in forest pits near Tutowicze on August 27-28, 1942. If \"Berz-Niche\" was near Stolin, about 6,500 Jews of Stolin were murdered on September 11, 1942. Two surviving nephews wrote to Harry from a German DP camp after the war saying none of the rest of the family survived. Murray's memoir parenthetically guessed Auschwitz, though the August 1942 Sarny shootings are more likely if they remained in Bereznitsa. Possible / Unconfirmed Research Leads: Baltimore city directories (1908-1923) list a Kopilnick family (including Meyer Kopilnick, confectioner, at 918 E Pratt St in 1909 near the harbor), a rare Gochrach family (a plausible transliteration of Hoch-Roch) including 'Gochrach Harry' (1908) and 'Gochrach Henry, tailor' (1909) at 110 N Caroline St in East Baltimore who disappears from Gochrach listings after 1909, and 'Hoffman Harry, notions, 825 E Pratt St' in the 1915 Baltimore directory (https://archive.org/details/baltimorecitydir1915rlpo, gone by 1917). All are plausible leads, none confirmed to be Harry. Naturalization records list him as Herch Gochroch, known as Harry Hoffman. The 1929 Denver petition, certificate 6040, naturalized March 15, 1929, lists him as a salesman at 2533 Humboldt St, Denver, born March 21, 1891 in Dorashna, Russia, now Poland. It says he sailed from Bremen about October 1, 1910 and arrived in Baltimore on October 24, 1910 aboard the SS Rhein. It lists wife Rose, born February 6, 1899 in New York, and children Esther, born October 21, 1920 in Colorado, and Murray, born April 15, 1924 in Colorado. The tree keeps Harry's birth as March 17, 1894, Rose's birth as February 5, 1896 in Russia, and Murray's birth year as 1922. Esther is named on the petition and is not a separate person in the tree. The 1924 Denver petition, certificate 4283, filed February 14, 1924 and denied August 27, 1924 for an incompetent witness, lists him as a dry goods merchant at 2413 Lawrence St, Denver, born March 21, 1891 in Barassnetse (Bereznitsa), and arrived in Baltimore aboard the SS Rhein. He registered for the WWI draft on June 5, 1917 in Denver, at 1532 Mead, age 25, medium height, stout build, dark brown eyes, black hair, dependent mother in Russia, signed Harry Hoffman. His 1930 census line leaves the World War veteran columns blank, so the record shows registration only and no WWI service.",
       "sources": [
+        "1930 United States Federal Census",
+        "U.S. WWI draft registration",
+        "FamilySearch",
         "MyHeritage family site",
         "BillionGraves",
         "JewishGen Memorial Plaques Database",
@@ -525,6 +541,26 @@
         "Baltimore city directories"
       ],
       "links": [
+        {
+          "label": "1929 Denver naturalization petition, certificate 6040",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6P5D-FBDG"
+        },
+        {
+          "label": "1929 Denver naturalization scan",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMY-39P8-4"
+        },
+        {
+          "label": "1924 Denver naturalization petition, certificate 4283",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6PG3-V28X"
+        },
+        {
+          "label": "1924 Denver naturalization scan",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSMY-3984-K"
+        },
+        {
+          "label": "WWI draft registration, June 5, 1917",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:KZKZ-NGB"
+        },
         {
           "label": "Yad Vashem killing site: Bereznitsa, Sarny, Tutowicze",
           "url": "https://collections.yadvashem.org/en/untold-stories/killing-site/14679773"
@@ -554,9 +590,11 @@
       "rel": "GREAT-GRANDFATHER",
       "branch": "reeves",
       "gender": "M",
-      "notes": "Changed surname from Kapstein to Reeves during the war to avoid sounding Jewish. Named as Minna's surviving husband in April 1974, and as the late Charles Reeves in William's February 1998 obituary. An exact death date has not been found.",
+      "born": "May 7, 1894, Fall River, Massachusetts",
+      "notes": "Changed surname from Kapstein to Reeves during the war to avoid sounding Jewish. Named as Minna's surviving husband in April 1974, and as the late Charles Reeves in William's February 1998 obituary. An exact death date has not been found. Confirmed WWI U.S. Army veteran. The Rhode Island State Archives card names him Kapstein Charles R___, with Reeves handwritten in red above the name line, which is primary proof of the Kapstein to Reeves name change. Army serial number 4,144,686. Residence 138 Congdon St, Providence, RI. Born May 7, 1894 in Fall River, MA. Inducted August 26, 1918 by Local Board 2, Providence, RI. Served in the 152nd Depot Brigade to December 6, 1918, and in Motorcycle Company, 330th Motor Transport Corps until discharge. Promoted to Private First Class on October 16, 1918 and Corporal on November 13, 1918. Stateside service, with no overseas service and no wounds. Honorably discharged on demobilization December 30, 1918.",
       "sources": [
-        "Rhode Island Jewish Historical Association"
+        "Rhode Island Jewish Historical Association",
+        "Rhode Island State Archives"
       ],
       "links": [
         {
@@ -620,8 +658,9 @@
       "branch": "greenwald",
       "gender": "M",
       "died": "Jul 23, 1959",
-      "notes": "Died July 23, 1959, at age 62, of a heart ailment at Jewish Hospital. The July 23 notice prints that date, and the same day's obituary says he died today. Lived at 5904 Enright Ave. Husband of the late Ray. Bought Schaeffer Produce Co. about 1924 and later ran it with his brother Frank. Daughters Dorothy (Mrs. Jules S. Levison) and Marion (Mrs. Norman Kling). Member of Jerome L. Goldman Post No. 96 American Legion and Missouri Lodge No. 22 B'nai B'rith. Buried at Chesed Shel Emeth Cemetery.",
+      "notes": "Died July 23, 1959, at age 62, of a heart ailment at Jewish Hospital. The July 23 notice prints that date, and the same day's obituary says he died today. Lived at 5904 Enright Ave. Husband of the late Ray. Bought Schaeffer Produce Co. about 1924 and later ran it with his brother Frank. Daughters Dorothy (Mrs. Jules S. Levison) and Marion (Mrs. Norman Kling). Member of Jerome L. Goldman Post No. 96 American Legion and Missouri Lodge No. 22 B'nai B'rith. Buried at Chesed Shel Emeth Cemetery. His 1959 Missouri death certificate, number 26699, marks Ever in U.S. Armed Forces as Yes, for WWI. The 1959 death notice lists him as a member of Jerome L. Goldman Post No. 96 of the American Legion. He bought Schaeffer Produce Co. around 1924 and later partnered with brother Frank.",
       "sources": [
+        "Missouri death certificate, 1959",
         "St. Louis Post-Dispatch"
       ],
       "links": [
@@ -775,7 +814,8 @@
       "initials": "EK",
       "rel": "2ND GREAT AUNT/UNCLE",
       "branch": "kapstein",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Unconfirmed lead: VA or Army records may show WWI Navy service for an Edward Kapstein. Family birth dates are not yet available to confirm the match."
     },
     "daniel_k": {
       "name": "Daniel Kapstein",
@@ -810,7 +850,8 @@
       "initials": "SK",
       "rel": "2ND GREAT AUNT/UNCLE",
       "branch": "kapstein",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Unconfirmed lead: VA or Army records may show WWII Army service for a Sidney Kapstein. Family birth dates are not yet available to confirm the match."
     },
     "dorothy_k": {
       "name": "Dorothy Kapstein",
@@ -827,8 +868,9 @@
       "gender": "M",
       "born": "Jan 5, 1917",
       "died": "Mar 24, 2009, Providence, Rhode Island",
-      "notes": "Son of Max and Rose Kapstein, youngest of 12 children. Hope High all-state football and track, Rhode Island leading football scorer in 1934, graduated 1935. Brown University BA 1939. U.S. Army after graduation. U.S. Navy from 1942, Lt. JG in World War II. Providence School Committee and Rhode Island House of Representatives. Married Gladys Chernack in 1941. Funeral at Temple Emanuel, Providence.",
+      "notes": "Son of Max and Rose Kapstein, youngest of 12 children. Hope High all-state football and track, Rhode Island leading football scorer in 1934, graduated 1935. Brown University BA 1939. U.S. Army after graduation. U.S. Navy from 1942, Lt. JG in World War II. Providence School Committee and Rhode Island House of Representatives. Married Gladys Chernack in 1941. Funeral at Temple Emanuel, Providence. Confirmed WWII veteran. He enlisted in the U.S. Army in Providence on September 20, 1940, serial 20155302, then entered the U.S. Navy in 1942 and served as a Lt. JG.",
       "sources": [
+        "U.S. Army enlistment record",
         "Rhode Island Jewish Historical Association"
       ],
       "links": [
@@ -890,7 +932,10 @@
       "rel": "2ND GREAT UNCLE",
       "branch": "tolarsky",
       "gender": "M",
-      "notes": "PTSD soldier. Not named on the MyHeritage family-site list of Benjamin's children. Kept from the earlier tree."
+      "notes": "PTSD soldier. Not named on the MyHeritage family-site list of Benjamin's children. Kept from the earlier tree. Murray Hoffman's memoir says Harry joined the U.S. Marines in WWI and was sent to Peking. Official service records have not yet been located.",
+      "sources": [
+        "Murray Hoffman memoir, 2004"
+      ]
     },
     "sam_t": {
       "name": "Sam Tokarsky",
@@ -898,8 +943,9 @@
       "rel": "2ND GREAT UNCLE",
       "branch": "tolarsky",
       "gender": "M",
-      "notes": "Unmarried on the earlier tree. The Apr 19, 1940 Intermountain Jewish News names Sam Tokarsky together with Benjamin's daughters. The family-site profile itself lists daughters only. The September 9, 1926, Intermountain Jewish News says Mr. Sam Tokarsky of the Manhattan Athletic Club, of Salt Lake City, is visiting in Denver with his parents. The item does not name the parents.",
+      "notes": "Unmarried on the earlier tree. The Apr 19, 1940 Intermountain Jewish News names Sam Tokarsky together with Benjamin's daughters. The family-site profile itself lists daughters only. The September 9, 1926, Intermountain Jewish News says Mr. Sam Tokarsky of the Manhattan Athletic Club, of Salt Lake City, is visiting in Denver with his parents. The item does not name the parents. Murray Hoffman's memoir says Sam served about 2 years in the U.S. Navy in WWI. Official service records have not yet been located.",
       "sources": [
+        "Murray Hoffman memoir, 2004",
         "United States Newspapers from OldNews.com",
         "Intermountain Jewish News"
       ]
@@ -1008,12 +1054,17 @@
       "gender": "M",
       "former": "Shapiro",
       "died": "Sep 30, 1936",
-      "notes": "He changed his last name from Shapiro to Greenwald to avoid being drafted into the Czar's army. Died Wednesday, September 30, 1936. The Post-Dispatch printed his name as Ben Greenwald. Father of Mrs. Ida Steinberg, Mrs. Bertha Kanter, Bluma, Samuel, Morris, and Frank. Funeral from the residence, 1380 Clara. Family origin Shepetovka, Ukraine (originally Shapira / Shapiro), per Max Greenwald (Dec 2026). Wartime Town History (Community Context): Shepetovka had about 4,844 Jewish residents in 1939. German forces entered on July 5, 1941, carried out the first mass shooting on July 28, 1941 (more than 800 Jews), formed a ghetto by December 1941, and destroyed it in mass shootings on September 6 and 10, 1942. More than 6,000 Jews of Shepetovka were killed during the occupation.",
+      "notes": "He changed his last name from Shapiro to Greenwald to avoid being drafted into the Czar's army. Died Wednesday, September 30, 1936. The Post-Dispatch printed his name as Ben Greenwald. Father of Mrs. Ida Steinberg, Mrs. Bertha Kanter, Bluma, Samuel, Morris, and Frank. Funeral from the residence, 1380 Clara. Family origin Shepetovka, Ukraine (originally Shapira / Shapiro), per Max Greenwald (Dec 2026). Wartime Town History (Community Context): Shepetovka had about 4,844 Jewish residents in 1939. German forces entered on July 5, 1941, carried out the first mass shooting on July 28, 1941 (more than 800 Jews), formed a ghetto by December 1941, and destroyed it in mass shootings on September 6 and 10, 1942. More than 6,000 Jews of Shepetovka were killed during the occupation. The 1936 Missouri death certificate, number 36292, confirms death on September 30, 1936 in St. Louis and burial at Chesed Shel Emeth. It gives birthplace Volhynia, U.S.S.R., parents Meyer Selig Greenwald and Deborah, wife Kala, occupation Flour Miller, Retired, and informant daughter Mrs. Bertha Kanter. It lists age about 68, born about 1868. Find a Grave gives 1863. The tree keeps the parent names Meir Zelig Shapiro and S. Shapira.",
       "sources": [
+        "Missouri death certificate, 1936",
         "St. Louis Post-Dispatch",
         "Max Greenwald"
       ],
       "links": [
+        {
+          "label": "1936 Missouri death certificate, Boruch Greenwald",
+          "url": "https://www.sos.mo.gov/images/archives/deathcerts/1936/1936_00037375.PDF"
+        },
         {
           "label": "Death notice, St. Louis Post-Dispatch, Oct 1, 1936",
           "url": "https://archive.org/details/per_st-louis-post-dispatch_1936-10-01_89_26/page/n33"
@@ -1026,7 +1077,12 @@
       "rel": "2ND GREAT-GRANDMOTHER",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Nickname Kala."
+      "died": "Jan 30, 1933",
+      "notes": "Nickname Kala. The 1933 Missouri death certificate, number 4089, gives death on January 30, 1933. It names her father as Pinchos Furer. Daughter Ida Steinberg's 1972 Missouri death certificate, number 72-302371, spells the name Kaila Fuhrer. The certificate lists 13 years in the U.S., which puts Ben and Kala's arrival around 1920.",
+      "sources": [
+        "Missouri death certificate, 1933",
+        "Missouri death certificate, 1972"
+      ]
     },
     "gedalyah_w": {
       "name": "Gedalyah Weinhaus",
@@ -1618,7 +1674,7 @@
       "gender": "M",
       "born": "Jun 5, 1914, Bangor, Maine",
       "died": "Mar 14, 1986",
-      "notes": "American publisher, businessman, inventor, and philanthropist. Son of James A. Cahners and Kitty Cahners, and Minna Cahners's nephew, on Max's mother's side. He and Harvard teammate Milton Green qualified for the 1936 U.S. Olympic trials and boycotted them because the Games were in Nazi Germany. Oliver Greenwald's middle name remembers him.",
+      "notes": "American publisher, businessman, inventor, and philanthropist. Son of James A. Cahners and Kitty Cahners, and Minna Cahners's nephew, on Max's mother's side. He and Harvard teammate Milton Green qualified for the 1936 U.S. Olympic trials and boycotted them because the Games were in Nazi Germany. Oliver Greenwald's middle name remembers him. Confirmed WWII U.S. Navy veteran.",
       "photo": "photos/norman_c.jpg",
       "photoSource": "https://archive.org/details/potpourri00unse_39/page/n67/mode/1up",
       "sources": [
@@ -2274,7 +2330,7 @@
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "tolarsky",
       "gender": "M",
-      "notes": "Son of Jennie and Joseph Diamond, and Bernard's brother. Not the father of Felicia and Stephen."
+      "notes": "Son of Jennie and Joseph Diamond, and Bernard's brother. Not the father of Felicia and Stephen. Family memoir notes U.S. Army service in WWII."
     },
     "lamont_f": {
       "name": "Lamont Primock",
@@ -2557,8 +2613,9 @@
       "gender": "F",
       "born": "Jan 7, 1862, Wizna, Poland",
       "died": "Aug 27, 1953, Buffalo, New York",
-      "notes": "Born Buchbinder, also written Bookbinder. The family site also writes Frumi <Frona-Dnew>. Wife of Szmul, not a blood aunt. Remembered with their daughters on a memorial page placed by their surviving children (Ralph Tucker, Charlie Tucker, Jennie Bookbinder, and Sarah Grossman) in the 1957 Lomza Yizkor book (p. 353). They are memorialized as possible WWII / Holocaust or Eastern European pogrom victims, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes them as murdered, but family tree dates give Szmul's death as 1935 in Lomza and Frumi's as 1953 in Buffalo, so Holocaust death is unconfirmed.",
+      "notes": "Born Buchbinder, also written Bookbinder. The family site also writes Frumi <Frona-Dnew>. Wife of Szmul, not a blood aunt. Remembered with their daughters on a memorial page placed by their surviving children (Ralph Tucker, Charlie Tucker, Jennie Bookbinder, and Sarah Grossman) in the 1957 Lomza Yizkor book (p. 353). They are memorialized as possible WWII / Holocaust or Eastern European pogrom victims, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes them as murdered, but family tree dates give Szmul's death as 1935 in Lomza and Frumi's as 1953 in Buffalo, so Holocaust death is unconfirmed. The New York State Death Index lists Frieda Tucker, age 88, using the surname of sons Ralph and Charlie, died August 27, 1953 in Buffalo, New York, state file 49820. That record confirms she died in Buffalo. The Yad Vashem and 1957 Yizkor reference remains noted as a memorial discrepancy.",
       "sources": [
+        "New York State Death Index",
         "MyHeritage family site",
         "Geni World Family Tree",
         "Brenner Web Site",
@@ -2678,8 +2735,8 @@
       "branch": "tolarsky",
       "gender": "F",
       "born": "Mar 10, 1879, Lomza, Poland",
-      "died": "1925, Brooklyn, New York",
-      "notes": "Born Tokarski. A New York City death index entry for Bella Melnick says 1928; the family site says 1925. The memorial gives her married name as Bela, married to David Melnik. She is memorialized as a possible WWII / Holocaust or Eastern European pogrom victim, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes her as murdered from the Yizkor book, conflicting with the tree death date (1925 in Brooklyn).",
+      "died": "Apr 13, 1928, Brooklyn, New York",
+      "notes": "Born Tokarski. The New York City Death Index lists Bella Melnick, age 48, died April 13, 1928 in Brooklyn, certificate 8303. The family site had said 1925; the tree now keeps the 1928 index date. She was buried at Mount Judah Cemetery in the same society plot group as husband David Melnick, who was buried April 13, 1944. The memorial gives her married name as Bela, married to David Melnik. She is memorialized as a possible WWII / Holocaust or Eastern European pogrom victim, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes her as murdered from the Yizkor book, which conflicts with the 1928 Brooklyn death record.",
       "sources": [
         "MyHeritage family site",
         "Yad Vashem",
@@ -2716,8 +2773,10 @@
       "branch": "tolarsky",
       "gender": "F",
       "born": "June 8, 1884, Lomza, Poland",
-      "notes": "Born Tokarski. No death date on the family site. The memorial gives her married name as Rouz, married to Srulke Ribar. She is memorialized as a possible WWII / Holocaust or Eastern European pogrom victim, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes her as murdered from the Yizkor book. The tree has no death date.",
+      "notes": "Born Tokarski. No death date on the family site. The memorial gives her married name as Rouz, married to Srulke Ribar. She is memorialized as a possible WWII / Holocaust or Eastern European pogrom victim, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes her as murdered from the Yizkor book. The tree has no death date. Unconfirmed lead: the New York State Death Index lists Rose Reback, age 68, died February 2, 1956 in Buffalo, file 8625. Unconfirmed lead: Find a Grave lists a Rose Reback who died May 31, 1950 at Waldheim Cemetery in Forest Park, Illinois. Neither lead is confirmed to be this Rose, and the tree still has no death date.",
       "sources": [
+        "Find a Grave",
+        "New York State Death Index",
         "MyHeritage family site",
         "Yad Vashem",
         "Lomza Yizkor book, 1957"
@@ -2741,13 +2800,18 @@
       "gender": "F",
       "born": "Circa 1888, Lomza, Poland",
       "died": "1954, Chicago, Illinois",
-      "notes": "Born Tokarski. The memorial gives her married name as Ades, married to Dave Richmond. She is memorialized as a possible WWII / Holocaust or Eastern European pogrom victim, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes her as murdered from the Yizkor book, conflicting with the tree death date (1954 in Chicago).",
+      "notes": "Born Tokarski. The memorial gives her married name as Ades, married to Dave Richmond. She is memorialized as a possible WWII / Holocaust or Eastern European pogrom victim, from the 1957 Lomza Yizkor book (p. 353) and Yad Vashem's murdered index. Yad Vashem indexes her as murdered from the Yizkor book, conflicting with the tree death date (1954 in Chicago). Husband David Richmond's 1944 Illinois death record lists him as a painter, born about 1884 in Lomza, Poland, died April 13, 1944 at 1245 S Sawyer Ave, Chicago. David is not a separate person in the tree.",
       "sources": [
+        "FamilySearch",
         "MyHeritage family site",
         "Yad Vashem",
         "Lomza Yizkor book, 1957"
       ],
       "links": [
+        {
+          "label": "Illinois death record of husband David Richmond, 1944",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q2MD-647W"
+        },
         {
           "label": "Yad Vashem: Ades Richmond (nee Tokarski)",
           "url": "https://collections.yadvashem.org/en/names/10909850"
@@ -2854,9 +2918,16 @@
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "tolarsky",
       "gender": "M",
-      "notes": "Named as a son of Harry and Rebecca on the 1930 census. An Arizona certificate for a son of Harry gives 1913–1963 and does not print the first name, so that death is not attached here.",
+      "notes": "Named as a son of Harry and Rebecca on the 1930 census. An Arizona certificate for a son of Harry gives 1913–1963 and does not print the first name, so that death is not attached here. Confirmed WWII U.S. Army veteran, serial 39857852. He enlisted in Phoenix, Arizona on March 17, 1943.",
       "sources": [
+        "National Archives WWII Army enlistment records",
         "1930 United States Federal Census"
+      ],
+      "links": [
+        {
+          "label": "WWII Army enlistment record, Paul H. Primock",
+          "url": "https://aad.archives.gov/aad/record-detail.jsp?dt=893&rid=8162918"
+        }
       ]
     },
     "marian_priver": {

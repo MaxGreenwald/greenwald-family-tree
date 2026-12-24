@@ -285,7 +285,7 @@ test('Lomza memorial links stay on the existing Tokarski profiles', () => {
   });
   assert.strictEqual(PEOPLE.szmul_tok.died, 'Oct 7, 1935, Łomża, Poland');
   assert.strictEqual(PEOPLE.frieda_tok.died, 'Aug 27, 1953, Buffalo, New York');
-  assert.strictEqual(PEOPLE.eliz_melnick.died, '1925, Brooklyn, New York');
+  assert.strictEqual(PEOPLE.eliz_melnick.died, 'Apr 13, 1928, Brooklyn, New York');
   assert.strictEqual(PEOPLE.ida_richmond.died, '1954, Chicago, Illinois');
   assert.ok(!PEOPLE.rose_reback.died);
   const yizkor = 'https://archive.org/details/nybc313861/page/n378/mode/1up';
@@ -299,7 +299,12 @@ test('Lomza memorial links stay on the existing Tokarski profiles', () => {
   });
   assert.ok(has('eliz_melnick', 'https://collections.yadvashem.org/en/names/10909845') && has('eliz_melnick', yizkor));
   assert.match(PEOPLE.eliz_melnick.notes, /David Melnik/);
-  assert.match(PEOPLE.eliz_melnick.notes, /1925 in Brooklyn/);
+  assert.match(PEOPLE.eliz_melnick.notes, /1928/);
+  assert.match(PEOPLE.rose_reback.notes, /Unconfirmed lead/);
+  assert.match(PEOPLE.herschel_h.notes, /Herch Gochroch/);
+  assert.match(PEOPLE.frank_gw.notes, /SS Kroonland/);
+  assert.match(PEOPLE.murray.notes, /Navy V-12/);
+  assert.strictEqual(PEOPLE.murray.born, '1922, USA');
   assert.ok(has('rose_reback', 'https://collections.yadvashem.org/en/names/10909849') && has('rose_reback', yizkor));
   assert.match(PEOPLE.rose_reback.notes, /Srulke Ribar/);
   assert.match(PEOPLE.rose_reback.notes, /no death date/);
