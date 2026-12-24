@@ -284,7 +284,12 @@
       "initials": "BG",
       "rel": "HALF GREAT UNCLE",
       "branch": "greenwald",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Frank Greenwald's December 1990 obituary names him Baruch (Ora) Greenwald.",
+      "sources": [
+        "St. Louis Post-Dispatch",
+        "St. Louis Jewish Light"
+      ]
     },
     "suzanne_gw": {
       "name": "Suzanne Greenwald",
@@ -292,9 +297,10 @@
       "rel": "GREAT AUNT",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "The 1949 notice and 1958 engagement spell her Suzann. The July 1958 wedding report prints Susan. A March 9, 1939, birth notice for Frank and Leah Greenwald of University City does not name the child and is only a probable match.",
+      "notes": "The 1949 notice and 1958 engagement spell her Suzann. The July 1958 wedding report prints Susan. A March 9, 1939, birth notice for Frank and Leah Greenwald of University City does not name the child and is only a probable match. Frank Greenwald's December 1990 obituary names her Susan Farkas.",
       "sources": [
-        "St. Louis Post-Dispatch"
+        "St. Louis Post-Dispatch",
+        "St. Louis Jewish Light"
       ]
     },
     "sally_gerstein": {
@@ -303,7 +309,7 @@
       "rel": "GREAT AUNT/UNCLE",
       "branch": "gerstein",
       "gender": "F",
-      "notes": "Gigi's sister. The earlier tree spelled her surname Gidden. The July 1958 wedding report names her Sally Ann Gerstein, maid of honor for her sister.",
+      "notes": "Gigi's sister. The earlier tree spelled her surname Gidden. The July 1958 wedding report names her Sally Ann Gerstein, maid of honor for her sister. Sidney Gerstein's April 1973 notice names her Sally Ann (Mrs. Marc) Helfer.",
       "sources": [
         "St. Louis Post-Dispatch"
       ]
@@ -358,9 +364,11 @@
       "rel": "GREAT-GRANDFATHER",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Marriage license June 3, 1933, address 1398 Burd. Living in University City by 1939. Address 7020 Amherst Ave, University City, in 1953, and 7340 Amherst Ave in 1958. Partner with his brother Samuel in Schaeffer Produce Co. in 1959.",
+      "died": "Dec 7, 1990",
+      "notes": "Marriage license June 3, 1933, address 1398 Burd. Living in University City by 1939. Address 7020 Amherst Ave, University City, in 1953, and 7340 Amherst Ave in 1958. Partner with his brother Samuel in Schaeffer Produce Co. A marriage license published May 26, 1950 names Mrs. Bertha B. Raich, 5885A Wabada. The tree keeps Bertha Ketay as Baruch's mother and does not treat Raich as a confirmed second name for her. Died December 7, 1990. Funeral December 9, 1990, via Berger Memorial. Buried at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. Contributions to Shaare Zedek Synagogue. The obituary names children Gerald (Glenda) Greenwald, Susan Farkas, and Baruch (Ora) Greenwald, and 10 grandchildren. It names siblings Chaika Steinberg, Bertha Kantor, Bluma Greenwald, Samuel Greenwald, and Morris Greenwald, all late by December 1990.",
       "sources": [
-        "St. Louis Post-Dispatch"
+        "St. Louis Post-Dispatch",
+        "St. Louis Jewish Light"
       ],
       "links": [
         {
@@ -374,6 +382,18 @@
         {
           "label": "Marriage licenses, St. Louis Post-Dispatch, Jun 3, 1933",
           "url": "https://archive.org/details/per_st-louis-post-dispatch_1933-06-03_85_271/page/n16"
+        },
+        {
+          "label": "Obituary, St. Louis Post-Dispatch, Dec 9, 1990",
+          "url": "https://www.newspapers.com/image/141281653/"
+        },
+        {
+          "label": "Obituary, St. Louis Jewish Light, Dec 12, 1990",
+          "url": "https://www.newspapers.com/image/303432732/"
+        },
+        {
+          "label": "Marriage license, St. Louis Post-Dispatch, May 26, 1950",
+          "url": "https://www.newspapers.com/image/138174542/"
         }
       ]
     },
@@ -384,7 +404,7 @@
       "branch": "weinhaus",
       "gender": "F",
       "died": "Apr 20, 1949",
-      "notes": "Wife of Frank Greenwald and mother of Gerald and Suzann. Sister of Mrs. Esther Handsher and Dave Weinhaus. Funeral from Berger Memorial. Buried at Chesed Shel Emeth Cemetery. Marriage license June 3, 1933, address 4639A Page.",
+      "notes": "Wife of Frank Greenwald and mother of Gerald and Suzann. Sister of Mrs. Esther Handsher and Dave Weinhaus. Esther is in the tree as Esther (Weinhaus) Handsher. Funeral from Berger Memorial. Buried at Chesed Shel Emeth Cemetery. Marriage license June 3, 1933, address 4639A Page.",
       "sources": [
         "St. Louis Post-Dispatch"
       ],
@@ -409,14 +429,25 @@
       "rel": "GREAT-GRANDFATHER",
       "branch": "gerstein",
       "gender": "M",
-      "notes": "Named as Sarah Gerstein's husband and living in the November 4, 1958, Post-Dispatch notice.",
+      "born": "Circa 1909",
+      "died": "Apr 13, 1973",
+      "notes": "Named as Sarah Gerstein's husband and living in the November 4, 1958, Post-Dispatch notice. Died April 13, 1973, age 64. Lived at 7427 Chamberlain, University City. Buried at Chesed Shel Emeth Cemetery on April 15, 1973, with Rindskopf service. The notice names daughters Glenda Lee (Mrs. Gerald) Greenwald and Sally Ann (Mrs. Marc) Helfer. This is the University City Sidney Gerstein.",
       "sources": [
-        "St. Louis Post-Dispatch"
+        "St. Louis Post-Dispatch",
+        "St. Louis Jewish Light"
       ],
       "links": [
         {
           "label": "Death notice of wife Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958",
           "url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17"
+        },
+        {
+          "label": "Death notice, St. Louis Post-Dispatch, Apr 15, 1973",
+          "url": "https://www.newspapers.com/image/140681369/"
+        },
+        {
+          "label": "Obituary, St. Louis Jewish Light, Apr 25, 1973",
+          "url": "https://www.newspapers.com/image/303654108/"
         }
       ]
     },
@@ -435,6 +466,10 @@
         {
           "label": "Death notice, St. Louis Post-Dispatch, Nov 4, 1958",
           "url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17"
+        },
+        {
+          "label": "Death notice, St. Louis Post-Dispatch, Nov 4, 1958 (Newspapers.com)",
+          "url": "https://www.newspapers.com/image/139877346/"
         }
       ]
     },
@@ -554,7 +589,7 @@
       "branch": "greenwald",
       "gender": "M",
       "died": "Jul 23, 1959",
-      "notes": "Died at age 62 of a heart ailment at Jewish Hospital. Lived at 5904 Enright. Husband of the late Ray. Owner of Schaeffer Produce Co., bought about 35 years earlier, later partner with his brother Frank. Member of Jerome L. Goldman Post No. 96 American Legion and Missouri Lodge No. 22 B'nai B'rith. Buried at Chesed Shel Emeth Cemetery.",
+      "notes": "Died July 23, 1959, at age 62, of a heart ailment at Jewish Hospital. The July 23 notice prints that date, and the same day's obituary says he died today. Lived at 5904 Enright Ave. Husband of the late Ray. Bought Schaeffer Produce Co. about 1924 and later ran it with his brother Frank. Daughters Dorothy (Mrs. Jules S. Levison) and Marion (Mrs. Norman Kling). Member of Jerome L. Goldman Post No. 96 American Legion and Missouri Lodge No. 22 B'nai B'rith. Buried at Chesed Shel Emeth Cemetery.",
       "sources": [
         "St. Louis Post-Dispatch"
       ],
@@ -566,6 +601,10 @@
         {
           "label": "Death notice, St. Louis Post-Dispatch, Jul 23, 1959",
           "url": "https://archive.org/details/per_st-louis-post-dispatch_1959-07-23_81_187/page/n23"
+        },
+        {
+          "label": "Obituary, St. Louis Post-Dispatch, Jul 23, 1959 (Newspapers.com)",
+          "url": "https://www.newspapers.com/image/140478790/"
         }
       ]
     },
@@ -576,7 +615,7 @@
       "branch": "greenwald",
       "gender": "M",
       "former": "Grinwald",
-      "notes": "Grinwald was the family name before Ellis Island. His surname is Greenwald."
+      "notes": "Grinwald was the family name before Ellis Island. His surname is Greenwald. Frank Greenwald's December 1990 obituary names him as a late brother. No death date is recorded here."
     },
     "belle_erlich": {
       "name": "Belle (Ehrlich) Greenwald",
@@ -600,7 +639,7 @@
       "rel": "2ND GREAT AUNT",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Boruch and Keila's daughter, Frank's sister, and Nathan Kantor's mother. Baruch names her husband as Hyman Kantor. The 1936 notice prints Mrs. Bertha Kanter, and the 1959 notice prints Mrs. Bertha Kantor."
+      "notes": "Boruch and Keila's daughter, Frank's sister, and Nathan Kantor's mother. Baruch names her husband as Hyman Kantor. The 1936 notice prints Mrs. Bertha Kanter, and the 1959 notice prints Mrs. Bertha Kantor. Frank Greenwald's December 1990 obituary names her as a late sister. No death date is recorded here."
     },
     "abe_steinberg": {
       "name": "Abe Steinberg",
@@ -616,7 +655,7 @@
       "rel": "2ND GREAT AUNT/UNCLE",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Boruch and Keila's daughter, and Frank's sister. Baruch names her husband as Abe Steinberg. The 1936 and 1959 notices print this sister as Mrs. Ida Steinberg. Her name in the tree stays Chaika, as Baruch gives it."
+      "notes": "Boruch and Keila's daughter, and Frank's sister. Baruch names her husband as Abe Steinberg. The 1936 and 1959 notices print this sister as Mrs. Ida Steinberg. Her name in the tree stays Chaika, as Baruch gives it. Frank Greenwald's December 1990 obituary names Chaika Steinberg as a late sister. No death date is recorded here."
     },
     "bluma_gw": {
       "name": "Bluma Greenwald",
@@ -624,7 +663,7 @@
       "rel": "2ND GREAT AUNT",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "never wed"
+      "notes": "never wed. Frank Greenwald's December 1990 obituary names her as a late sister. No death date is recorded here."
     },
     "chaika_goldberg": {
       "name": "Chaika Goldberg",
@@ -632,6 +671,53 @@
       "rel": "2ND GREAT AUNT/UNCLE",
       "branch": "weinhaus",
       "gender": "F"
+    },
+    "esther_handsher": {
+      "name": "Esther (Weinhaus) Handsher",
+      "initials": "EH",
+      "rel": "2ND GREAT AUNT",
+      "branch": "weinhaus",
+      "gender": "F",
+      "born": "Circa 1913",
+      "died": "Mar 20, 1973",
+      "notes": "Leah Weinhaus Greenwald's sister, named Mrs. Esther Handsher in Leah's April 20, 1949 notice. Died March 20, 1973, age 59. Buried at Chesed Shel Emeth Cemetery. The notices confirm she was a Weinhaus by birth and a sister of Dave Weinhaus. Children Sandra and David Handsher, and 4 grandchildren. Dave Weinhaus, Sandra, and the younger David Handsher are not added as separate people here.",
+      "sources": [
+        "St. Louis Post-Dispatch",
+        "St. Louis Jewish Light"
+      ],
+      "links": [
+        {
+          "label": "Death notice, St. Louis Post-Dispatch, Mar 21, 1973",
+          "url": "https://www.newspapers.com/image/140227068/"
+        },
+        {
+          "label": "Obituary, St. Louis Jewish Light, Apr 4, 1973",
+          "url": "https://www.newspapers.com/image/303650524/"
+        }
+      ]
+    },
+    "david_handsher": {
+      "name": "David Handsher",
+      "initials": "DH",
+      "rel": "RELATIVE",
+      "branch": "weinhaus",
+      "gender": "M",
+      "died": "Mar 20, 1973",
+      "notes": "Husband of Esther (Weinhaus) Handsher. Died March 20, 1973. Buried at Chesed Shel Emeth Cemetery.",
+      "sources": [
+        "St. Louis Post-Dispatch",
+        "St. Louis Jewish Light"
+      ],
+      "links": [
+        {
+          "label": "Death notice, St. Louis Post-Dispatch, Mar 21, 1973",
+          "url": "https://www.newspapers.com/image/140227068/"
+        },
+        {
+          "label": "Obituary, St. Louis Jewish Light, Apr 4, 1973",
+          "url": "https://www.newspapers.com/image/303650524/"
+        }
+      ]
     },
     "harold_k": {
       "name": "Harold Kapstein",
@@ -936,14 +1022,29 @@
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "gerstein",
       "gender": "M",
-      "notes": "Stepfather of Sidney."
+      "died": "Before Jan 1, 1967",
+      "notes": "Stepfather of Sidney. The February 1, 1967, Jewish Light notice calls Feiga Gerstein Hoffman his widow.",
+      "sources": [
+        "St. Louis Jewish Light"
+      ]
     },
     "fanny_sol": {
       "name": "Fanny Gerstein",
       "initials": "FG",
       "rel": "2ND GREAT-GRANDMOTHER",
       "branch": "gerstein",
-      "gender": "F"
+      "gender": "F",
+      "died": "Jan 1, 1967",
+      "notes": "The February 1, 1967, Jewish Light notice names her Feiga Gerstein Hoffman, age 74, of Delmar Gardens, St. Louis. The tree keeps Fanny, the name Max confirmed. Widow of Sol Hoffman. Mother of Sidney Gerstein. Grandmother of Sally Ann Gerstein and Mrs. Glenda Lee Greenwald. Stepmother of Estelle Fischer, Gloria Bohrer, Harold, Morris, Manuel, and Herman Hoffman.",
+      "sources": [
+        "St. Louis Jewish Light"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Feiga Gerstein Hoffman, St. Louis Jewish Light, Feb 1, 1967",
+          "url": "https://www.newspapers.com/image/303757847/"
+        }
+      ]
     },
     "joseph_e": {
       "name": "Joseph Eisenberg",
@@ -952,7 +1053,7 @@
       "branch": "eisenberg",
       "gender": "M",
       "died": "Before Nov 3, 1958",
-      "notes": "Named as the late Joseph Eisenberg in Sarah Gerstein's November 4, 1958, death notice.",
+      "notes": "Named as the late Joseph Eisenberg in Sarah Gerstein's November 4, 1958, death notice. Fannie Eisenberg's January 1969 notice calls her his widow.",
       "sources": [
         "St. Louis Post-Dispatch"
       ],
@@ -960,6 +1061,10 @@
         {
           "label": "Death notice of daughter Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958",
           "url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17"
+        },
+        {
+          "label": "Death notice of daughter Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958 (Newspapers.com)",
+          "url": "https://www.newspapers.com/image/139877346/"
         }
       ]
     },
@@ -969,7 +1074,8 @@
       "rel": "2ND GREAT-GRANDMOTHER",
       "branch": "eisenberg",
       "gender": "F",
-      "notes": "Named without late in Sarah Gerstein's November 4, 1958, death notice, so living on November 3, 1958. The notice spells her Fannie.",
+      "died": "Jan 19, 1969",
+      "notes": "Named without late in Sarah Gerstein's November 4, 1958, death notice, so living on November 3, 1958. The notice spells her Fannie. Died January 19, 1969, widow of Joseph Eisenberg. Buried at Chesed Shel Emeth Cemetery on January 20, 1969. The 1969 notice names daughter Sally/Sarah (Sidney) Gerstein and son Steven (Helen) Eisenberg of Kansas City. Sarah's 1958 notice also names brother Adam Eisenberg.",
       "sources": [
         "St. Louis Post-Dispatch"
       ],
@@ -977,6 +1083,10 @@
         {
           "label": "Death notice of daughter Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958",
           "url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17"
+        },
+        {
+          "label": "Death notice, St. Louis Post-Dispatch, Jan 20, 1969",
+          "url": "https://www.newspapers.com/image/140143166/"
         }
       ]
     },
@@ -2837,8 +2947,14 @@
       "sonya_k",
       [
         "chaika_goldberg",
-        "leah_w"
+        "leah_w",
+        "esther_handsher"
       ]
+    ],
+    [
+      "esther_handsher",
+      "david_handsher",
+      []
     ],
     [
       "sol",

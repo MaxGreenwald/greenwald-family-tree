@@ -244,3 +244,15 @@ Verified facts copied into person fields, with source links and clipping images 
 - `clippings/1974-04-08-minna-reeves.jpg`
 - `clippings/1998-02-14-william-reeves.jpg`
 - `clippings/2009-03-24-sherwin-kapstein.jpg`
+
+## Phase 2 Newspapers.com findings, Dec 24 2026
+
+Max approved these verified Newspapers.com findings. Clipping images for this batch were not ready, so the new clippings carry source links only. The print posters were not changed.
+
+- Frank Greenwald: died December 7, 1990; buried at Chesed Shel Emeth; funeral December 9 via Berger Memorial. Marriage license May 26, 1950 to Mrs. Bertha B. Raich. The tree keeps Bertha Ketay as Baruch's mother and does not treat Raich as a confirmed second name. Obituary names Gerald, Susan Farkas, and Baruch (Ora), 10 grandchildren, and late siblings Chaika, Bertha Kantor, Bluma, Samuel, and Morris.
+- Sidney Gerstein: died April 13, 1973, age 64; 7427 Chamberlain, University City; Chesed Shel Emeth. Daughters Glenda Lee Greenwald and Sally Ann (Mrs. Marc) Helfer. This is the University City Sidney, not a Binghamton merge.
+- Fanny Gerstein: died January 1, 1967, age 74. The notice names her Feiga Gerstein Hoffman. The tree keeps Fanny. Sol Hoffman died before January 1, 1967.
+- Joseph Eisenberg: already marked deceased before November 3, 1958. Newspapers.com citation added.
+- Fanny Eisenberg: died January 19, 1969; buried at Chesed Shel Emeth. Notice names Sarah (Sidney) Gerstein and Steven (Helen) Eisenberg. Sarah's 1958 notice still names brother Adam.
+- Samuel Greenwald: the tree keeps July 23, 1959. The July 23 notice prints that date, and the same day's obituary says he died today. Newspapers.com citation, Schaeffer Produce from about 1924, and daughters Dorothy and Marion added.
+- Esther (Weinhaus) Handsher and David Handsher: both died March 20, 1973; buried at Chesed Shel Emeth. Added as Leah's sister and her husband. Children Sandra and David Handsher are named in notes only.
