@@ -211,3 +211,36 @@ Eitan Noach Mosenkis's wife is Leah, with no surname. Their children, in Connie'
 
 ### Connie's own family
 Brian's note says he has never married. Lori's note says she has never married. Benjamin Micah Simon's note says he has not married. Eliana Belle Simon's husband is Samuel Herman. Their notes say they married in August 2026 and do not have children yet. Connie was already married to Richard Simon, with Eliana and Benjamin, and that couple is unchanged apart from Connie's spelling.
+
+## Phase 1 enrichment, Dec 24 2026
+
+Verified facts copied into person fields, with source links and clipping images where a scan was on hand. Person ids are unchanged. No new people were added. The print posters were not changed. Murray's birth year stays 1922, as Max confirmed. Bruce Norman Greenwald's parentage is not asserted. The Binghamton, New York, Sidney Gerstein is not merged.
+
+### Facts already printed in clippings on main
+- Leah Weinhaus: died April 20, 1949; sister of Mrs. Esther Handsher and Dave Weinhaus; buried at Chesed Shel Emeth. Marriage license June 3, 1933, address 4639A Page.
+- Boruch Greenwald: died September 30, 1936, printed as Ben Greenwald. Funeral from 1380 Clara.
+- Samuel Greenwald: died July 23, 1959, age 62; 5904 Enright; Schaeffer Produce Co.; American Legion and B'nai B'rith; buried at Chesed Shel Emeth.
+- Frank Greenwald: marriage license June 3, 1933, address 1398 Burd; University City addresses 7020 Amherst in 1953 and 7340 Amherst in 1958; partner with Samuel in 1959.
+- Suzanne Greenwald: Suzann in the 1949 and 1958 notices. The 1939 birth notice is only a probable match.
+- Gerald Greenwald: Princeton scholarship 1953, cum laude Princeton 1957, Ford training in Detroit, married June 29, 1958, at the Chase Hotel, then Mackinac Island and Detroit.
+- Gigi Gerstein: Glenda Lee Gerstein; Smith College sophomore in 1958; 7427 Chamberlain, University City.
+- Murray Hoffman: died March 23, 2018, with the career timeline from the Feldman and IJN obituaries. Birth year remains 1922.
+- Maxine Hoffman: married Gerson Barter January 23, 1945; died September 1971.
+
+### Newly verified public records
+- Sarah Eisenberg: died November 3, 1958; buried at Chesed Shel Emeth; funeral at Rindskopf Chapel. Clipping image added.
+- Sidney Gerstein: named as her husband and living in November 1958.
+- Joseph Eisenberg: named as the late Joseph Eisenberg by November 3, 1958.
+- Fanny Eisenberg: named without late in that notice, so living on November 3, 1958. The notice spells her Fannie.
+- Minna Cahners: died April 8, 1974, age 75; born in Liverpool; 24 Stimson Ave; buried at Sharon Memorial Park. The obituary uses Connors. The tree keeps Cahners. Clipping image added.
+- William Reeves: died February 13, 1998, age 73; Harvard 1946 and New York Medical College 1959, checked on the obituary scan; buried at Lincoln Park Cemetery, Warwick. Clipping image added.
+- Norma Reeves: born 1923, Providence; died November 24, 2020.
+- Sherwin Kapstein: born January 5, 1917; died March 24, 2009; youngest of Max and Rose's 12 children. Clipping image added.
+- Charles Reeves: surviving Minna in April 1974, and the late Charles by February 1998. Exact death date not found.
+- Becky Primock, Benjamin Tokarsky, Sam Tokarsky, and Shirley Bloom: four Denver Jewish News / Intermountain Jewish News items from 1921 to 1926.
+
+### New clipping images
+- `clippings/1958-11-04-sarah-gerstein-death-notice.jpg`
+- `clippings/1974-04-08-minna-reeves.jpg`
+- `clippings/1998-02-14-william-reeves.jpg`
+- `clippings/2009-03-24-sherwin-kapstein.jpg`

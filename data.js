@@ -36,18 +36,18 @@ const PEOPLE = {
   elana_h: { name: 'Elana Hoffman', initials: 'EH', rel: 'HALF 1ST COUSIN', branch: 'hoffman', gender: 'F' },
 
   // === GEN 2 - Grandparents ===
-  gerald: { name: 'Gerald Greenwald', initials: 'GG', rel: 'GRANDFATHER', branch: 'gerald', gender: 'M', born: 'Sep 11, 1935, St. Louis, Missouri', sources: ['MyHeritage family site', 'Prabook'], links: [{ label: 'Profile (NNDB)', url: 'https://www.nndb.com/people/846/000127465/' }, { label: 'Profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }, { label: 'Bio (Greenbriar Equity Group)', url: 'https://www.greenbriar.com/team-member/gerald-greenwald-chair/' }] },
-  gerrie: { name: 'Glenda (Gigi) Gerstein', initials: 'GG', rel: 'GRANDMOTHER', branch: 'gerald', gender: 'F', born: '1933, USA', notes: 'MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are Sidney Gerstein and Sarah Eisenberg.', sources: ['MyHeritage family site', 'Prabook'] },
+  gerald: { name: 'Gerald Greenwald', initials: 'GG', rel: 'GRANDFATHER', branch: 'gerald', gender: 'M', born: 'Sep 11, 1935, St. Louis, Missouri', notes: 'Princeton Club scholarship winner from University City High School in May 1953. Graduated cum laude from Princeton University in 1957 and entered Ford Motor Co. graduate training in Detroit in January 1958. Married Glenda Lee Gerstein on June 29, 1958, at the Chase Hotel, with Rabbi Ephraim Epstein officiating. After a wedding trip to Mackinac Island they lived in Detroit.', sources: ['MyHeritage family site', 'Prabook', 'St. Louis Post-Dispatch'], links: [{ label: 'Profile (NNDB)', url: 'https://www.nndb.com/people/846/000127465/' }, { label: 'Profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }, { label: 'Bio (Greenbriar Equity Group)', url: 'https://www.greenbriar.com/team-member/gerald-greenwald-chair/' }, { label: 'Engagement notice, St. Louis Post-Dispatch, Jan 5, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-01-05_80_4/page/n74' }, { label: 'Wedding report, St. Louis Post-Dispatch, Jul 13, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-07-13_80_191/page/n87' }] },
+  gerrie: { name: 'Glenda (Gigi) Gerstein', initials: 'GG', rel: 'GRANDMOTHER', branch: 'gerald', gender: 'F', born: '1933, USA', notes: 'MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are Sidney Gerstein and Sarah Eisenberg. The January 1958 engagement notice gives her full name as Glenda Lee Gerstein, a University City High School graduate and a sophomore at Smith College. The family lived at 7427 Chamberlain Ave, University City. Her sister Sally Ann Gerstein was maid of honor at the June 1958 wedding.', sources: ['MyHeritage family site', 'Prabook', 'St. Louis Post-Dispatch'] },
   // Eleanor is listed before Murray so a person with two partners sits between them on the row.
   eleanor: { name: 'Eleanor Reeves', initials: 'ER', rel: 'GRANDMOTHER', branch: 'reeves', gender: 'F', born: '1932, USA', sources: ['MyHeritage family site'], links: [{ label: 'Wedding notice: "Eleanor Reeves Wed To Dr. M. S. Hoffman", IJN, Dec 28, 1962', url: 'https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75' }, { label: 'Obituary (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
-  murray: { name: 'Murray Stanley Hoffman', initials: 'MH', rel: 'GRANDFATHER', branch: 'hoffman', gender: 'M', born: '1922, USA', died: '2018, Denver', notes: 'Born 1922. Died 2018, Denver. Middle name Stanley is on the gravestone.', photo: 'photos/murray.jpg', photoSource: 'https://commons.wikimedia.org/wiki/File:Murray_S_Hoffman,_MD.jpg', photoCredit: 'Photo by Eric Hoffman, CC BY-SA 4.0, via Wikimedia Commons', sources: ['MyHeritage family site', 'BillionGraves'], links: [{ label: 'Obituary (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }, { label: 'Obituary (Intermountain Jewish News)', url: 'https://www.ijn.com/dr-murray-hoffman/' }, { label: 'Wedding notice: "Eleanor Reeves Wed To Dr. M. S. Hoffman", IJN, Dec 28, 1962', url: 'https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75' }] },
+  murray: { name: 'Murray Stanley Hoffman', initials: 'MH', rel: 'GRANDFATHER', branch: 'hoffman', gender: 'M', born: '1922, USA', died: 'Mar 23, 2018, Denver', notes: 'Born 1922. Died March 23, 2018, in Denver. Service March 26, 2018, at Temple Emanuel, with interment at Emanuel Cemetery. Middle name Stanley is on the gravestone. The 2018 obituaries print April 15, 1924. The tree keeps 1922, the year Max confirmed. Attended East High School, earned a B.S. from the University of Denver in 1943, and an M.D. from the University of Colorado School of Medicine in 1947, first in his class. Residency at the University of Cincinnati, then a fellowship in cardiology and internal medicine at the Mayo Clinic. Served with the U.S. Public Health Service during the Korean War. Chief of cardiology at National Jewish Hospital. Closed his practice in 1992 and joined the University of Colorado School of Medicine as a professor of medicine and cardiology.', photo: 'photos/murray.jpg', photoSource: 'https://commons.wikimedia.org/wiki/File:Murray_S_Hoffman,_MD.jpg', photoCredit: 'Photo by Eric Hoffman, CC BY-SA 4.0, via Wikimedia Commons', sources: ['MyHeritage family site', 'BillionGraves', 'Feldman Mortuary', 'Intermountain Jewish News'], links: [{ label: 'Obituary (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }, { label: 'Obituary (Intermountain Jewish News)', url: 'https://www.ijn.com/dr-murray-hoffman/' }, { label: 'Wedding notice: "Eleanor Reeves Wed To Dr. M. S. Hoffman", IJN, Dec 28, 1962', url: 'https://www.coloradohistoricnewspapers.org/?a=d&d=IJN19621228-01.2.75' }] },
 
   // Gerald's siblings (children of Frank & Leah)
   baruch_gw2: { name: 'Baruch Greenwald', initials: 'BG', rel: 'HALF GREAT UNCLE', branch: 'greenwald', gender: 'M' },
-  suzanne_gw: { name: 'Suzanne Greenwald', initials: 'SG', rel: 'GREAT AUNT', branch: 'greenwald', gender: 'F' },
+  suzanne_gw: { name: 'Suzanne Greenwald', initials: 'SG', rel: 'GREAT AUNT', branch: 'greenwald', gender: 'F', notes: 'The 1949 notice and 1958 engagement spell her Suzann. The July 1958 wedding report prints Susan. A March 9, 1939, birth notice for Frank and Leah Greenwald of University City does not name the child and is only a probable match.', sources: ['St. Louis Post-Dispatch'] },
 
   // Glenda's siblings (children of Sidney & Sarah)
-  sally_gerstein: { name: 'Sally Gerstein', initials: 'SG', rel: 'GREAT AUNT/UNCLE', branch: 'gerstein', gender: 'F', notes: 'Gigi\'s sister. The earlier tree spelled her surname Gidden.' },
+  sally_gerstein: { name: 'Sally Gerstein', initials: 'SG', rel: 'GREAT AUNT/UNCLE', branch: 'gerstein', gender: 'F', notes: 'Gigi\'s sister. The earlier tree spelled her surname Gidden. The July 1958 wedding report names her Sally Ann Gerstein, maid of honor for her sister.', sources: ['St. Louis Post-Dispatch'] },
   joan_kapstein: { name: 'Joan Kapstein', initials: 'JK', rel: '1ST COUSIN TWICE REMOVED', branch: 'gerstein', gender: 'F' },
   shirley_roberts: { name: 'Shirley Hope Reeves', initials: 'SR', rel: 'GREAT AUNT/UNCLE', branch: 'reeves', gender: 'F', notes: 'Unmarried. The earlier tree called her Shirley Hope Roberts (Cornwell).' },
 
@@ -57,19 +57,19 @@ const PEOPLE = {
 
   // === GEN 3 - Great-Grandparents ===
   bertha_ketay: { name: 'Bertha Ketay', initials: 'BK', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
-  frank_gw: { name: 'Frank Greenwald', initials: 'FG', rel: 'GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M', links: [{ label: 'Obituary of brother-in-law David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }, { label: 'Son Gerald Greenwald profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }] },
-  leah_w: { name: 'Leah Weinhaus', initials: 'LW', rel: 'GREAT-GRANDMOTHER', branch: 'weinhaus', gender: 'F', links: [{ label: 'Obituary of brother David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }, { label: 'Son Gerald Greenwald profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }] },
-  sidney_g: { name: 'Sidney Gerstein', initials: 'SG', rel: 'GREAT-GRANDFATHER', branch: 'gerstein', gender: 'M' },
-  sarah_e: { name: 'Sarah Eisenberg', initials: 'SE', rel: 'GREAT-GRANDMOTHER', branch: 'eisenberg', gender: 'F' },
+  frank_gw: { name: 'Frank Greenwald', initials: 'FG', rel: 'GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M', notes: 'Marriage license June 3, 1933, address 1398 Burd. Living in University City by 1939. Address 7020 Amherst Ave, University City, in 1953, and 7340 Amherst Ave in 1958. Partner with his brother Samuel in Schaeffer Produce Co. in 1959.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Obituary of brother-in-law David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }, { label: 'Son Gerald Greenwald profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }, { label: 'Marriage licenses, St. Louis Post-Dispatch, Jun 3, 1933', url: 'https://archive.org/details/per_st-louis-post-dispatch_1933-06-03_85_271/page/n16' }] },
+  leah_w: { name: 'Leah Weinhaus', initials: 'LW', rel: 'GREAT-GRANDMOTHER', branch: 'weinhaus', gender: 'F', died: 'Apr 20, 1949', notes: 'Wife of Frank Greenwald and mother of Gerald and Suzann. Sister of Mrs. Esther Handsher and Dave Weinhaus. Funeral from Berger Memorial. Buried at Chesed Shel Emeth Cemetery. Marriage license June 3, 1933, address 4639A Page.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Obituary of brother David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }, { label: 'Son Gerald Greenwald profile (Prabook)', url: 'https://prabook.com/web/gerald.greenwald/1316209' }, { label: 'Death notice, St. Louis Post-Dispatch, Apr 20, 1949', url: 'https://archive.org/details/per_st-louis-post-dispatch_1949-04-20_101_225/page/n32' }] },
+  sidney_g: { name: 'Sidney Gerstein', initials: 'SG', rel: 'GREAT-GRANDFATHER', branch: 'gerstein', gender: 'M', notes: 'Named as Sarah Gerstein\'s husband and living in the November 4, 1958, Post-Dispatch notice.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Death notice of wife Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17' }] },
+  sarah_e: { name: 'Sarah Eisenberg', initials: 'SE', rel: 'GREAT-GRANDMOTHER', branch: 'eisenberg', gender: 'F', died: 'Nov 3, 1958', notes: 'Beloved wife of Sidney Gerstein, mother of Sally Gerstein and Mrs. Glenda Greenwald, daughter of Fannie and the late Joseph Eisenberg, and sister of Adam Eisenberg. Funeral from Rindskopf Chapel, 5212 Delmar Blvd. Buried at Chesed Shel Emeth Cemetery, St. Louis.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Death notice, St. Louis Post-Dispatch, Nov 4, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17' }] },
   hoffman_gf: { name: 'Mr. Hoffman', initials: 'H', rel: '2ND GREAT-GRANDFATHER', branch: 'hoffman', gender: 'M', notes: 'First name unknown. Father of Herschel and his two brothers.' },
   hoffman_gm: { name: 'Mrs. Hoffman', initials: 'H', rel: '2ND GREAT-GRANDMOTHER', branch: 'hoffman', gender: 'F', notes: 'First name unknown. Mother of Herschel and his two brothers.' },
   herschel_h: { name: 'Herschel (Harry W.) Hoffman', initials: 'HH', rel: 'GREAT-GRANDFATHER', branch: 'hoffman', gender: 'M', born: 'Mar 17, 1894, Breznitz, Belarus', died: 'Dec 26, 1963, Denver, Colorado', notes: 'Wolf/Hoch-Roch. Buried Mount Nebo Cemetery, Aurora, Colorado. Middle initial W. is on a JewishGen plaque for Harry W. Hoffman, died 1963.', sources: ['MyHeritage family site', 'BillionGraves', 'JewishGen Memorial Plaques Database'] },
   rose_t: { name: 'Rose Tokarsky', initials: 'RT', rel: 'GREAT-GRANDMOTHER', branch: 'tolarsky', gender: 'F', born: 'Feb 5, 1896, Russia', died: 'Mar 2, 1981, Mount Nebo, Denver, Colorado', sources: ['MyHeritage family site', 'BillionGraves'] },
-  charles_r: { name: 'Charles Manes Reeves (former Kapstein)', initials: 'CR', rel: 'GREAT-GRANDFATHER', branch: 'reeves', gender: 'M', notes: 'Changed surname from Kapstein to Reeves during the war to avoid sounding Jewish.', links: [{ label: 'WWI Statement of Military Service: "Kapstein, Charles Reeves" (Rhode Island State Archives)', url: 'https://sosri.access.preservica.com/uncategorized/IO_f42b9dbd-6f0c-42a3-b09c-0f3cc1f70ad4/' }, { label: 'Obituary of son Bruce Manning Reeves, 2024 (Central Maine)', url: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
-  minnie_c: { name: 'Minna Cahners', initials: 'MC', rel: 'GREAT-GRANDPARENT', branch: 'cohens', gender: 'F', links: [{ label: 'Obituary of son Bruce Manning Reeves, 2024 (Central Maine)', url: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
+  charles_r: { name: 'Charles Manes Reeves (former Kapstein)', initials: 'CR', rel: 'GREAT-GRANDFATHER', branch: 'reeves', gender: 'M', notes: 'Changed surname from Kapstein to Reeves during the war to avoid sounding Jewish. Named as Minna\'s surviving husband in April 1974, and as the late Charles Reeves in William\'s February 1998 obituary. An exact death date has not been found.', sources: ['Rhode Island Jewish Historical Association'], links: [{ label: 'WWI Statement of Military Service: "Kapstein, Charles Reeves" (Rhode Island State Archives)', url: 'https://sosri.access.preservica.com/uncategorized/IO_f42b9dbd-6f0c-42a3-b09c-0f3cc1f70ad4/' }, { label: 'Obituary of son Bruce Manning Reeves, 2024 (Central Maine)', url: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }, { label: 'Obituary of wife Minna Reeves, 1974 (Rhode Island Jewish Historical Association)', url: 'https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20Minna.pdf' }, { label: 'Obituary of son William E. Reeves, 1998 (Rhode Island Jewish Historical Association)', url: 'https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf' }] },
+  minnie_c: { name: 'Minna Cahners', initials: 'MC', rel: 'GREAT-GRANDPARENT', branch: 'cohens', gender: 'F', born: 'Liverpool, England', died: 'Apr 8, 1974, Providence, Rhode Island', notes: 'Age 75. Lived at 24 Stimson Ave, Providence. Born in Liverpool, England, of American parents. The 1974 obituary names those parents as Samuel and Cecelia Connors. The tree keeps Cahners and Celia, the spellings Max confirmed. Buried at Sharon Memorial Park, Sharon, Massachusetts. Funeral at Sugarman Memorial Chapel, 158 Hope St. Law degrees from Portia Law School. Unsuccessful candidate for the Maine state senate in 1940. Golden wedding anniversary in 1971. Active in the Girl Scouts, Alliance Francaise, and League of Women Voters. Mother of 11 children.', sources: ['Rhode Island Jewish Historical Association', 'The Evening Bulletin'], links: [{ label: 'Obituary of son Bruce Manning Reeves, 2024 (Central Maine)', url: 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/' }, { label: 'Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }, { label: 'Obituary: Mrs. Charles Reeves, Women\'s Leader, Dies, 1974 (Rhode Island Jewish Historical Association)', url: 'https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20Minna.pdf' }, { label: 'Paid memorial notice, New York Times, Feb 15, 1998', url: 'https://web.archive.org/web/20150527082003/http://www.nytimes.com/1998/02/15/classified/paid-notice-memorials-reeves-minna.html' }] },
 
   // Siblings of Frank Greenwald (children of Boruch & Keila)
-  samuel_gw: { name: 'Samuel Greenwald', initials: 'SG', rel: '2ND GREAT AUNT/UNCLE', branch: 'greenwald', gender: 'M' },
+  samuel_gw: { name: 'Samuel Greenwald', initials: 'SG', rel: '2ND GREAT AUNT/UNCLE', branch: 'greenwald', gender: 'M', died: 'Jul 23, 1959', notes: 'Died at age 62 of a heart ailment at Jewish Hospital. Lived at 5904 Enright. Husband of the late Ray. Owner of Schaeffer Produce Co., bought about 35 years earlier, later partner with his brother Frank. Member of Jerome L. Goldman Post No. 96 American Legion and Missouri Lodge No. 22 B\'nai B\'rith. Buried at Chesed Shel Emeth Cemetery.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Obituary, St. Louis Post-Dispatch, Jul 23, 1959', url: 'https://archive.org/details/per_st-louis-post-dispatch_1959-07-23_81_187/page/n18' }, { label: 'Death notice, St. Louis Post-Dispatch, Jul 23, 1959', url: 'https://archive.org/details/per_st-louis-post-dispatch_1959-07-23_81_187/page/n23' }] },
   morris_gw: { name: 'Morris Greenwald', initials: 'MG', rel: '2ND GREAT UNCLE', branch: 'greenwald', gender: 'M', former: 'Grinwald', notes: 'Grinwald was the family name before Ellis Island. His surname is Greenwald.' },
   belle_erlich: { name: 'Belle (Ehrlich) Greenwald', initials: 'BE', rel: 'RELATIVE', branch: 'greenwald', gender: 'F', notes: 'Maiden name Ehrlich. Morris Greenwald\'s wife, and the mother of Kay and Betty. Baruch names her Belle. An earlier reading called her Bertha Kantor; that name belongs to Boruch and Keila\'s daughter.' },
   hyman_kantor: { name: 'Hyman Kantor', initials: 'HK', rel: 'RELATIVE', branch: 'greenwald', gender: 'M', notes: 'Husband of Bertha (Greenwald) Kantor and father of Nathan. No dates were given.' },
@@ -94,7 +94,7 @@ const PEOPLE = {
   irving_k: { name: 'Irving Kapstein', initials: 'IK', rel: '2ND GREAT AUNT/UNCLE', branch: 'kapstein', gender: 'M' },
   sidney_k: { name: 'Sidney Kapstein', initials: 'SK', rel: '2ND GREAT AUNT/UNCLE', branch: 'kapstein', gender: 'M' },
   dorothy_k: { name: 'Dorothy Kapstein', initials: 'DK', rel: '2ND GREAT AUNT/UNCLE', branch: 'kapstein', gender: 'F' },
-  stevens_k: { name: 'Sherwin Kapstein', initials: 'SK', rel: '2ND GREAT AUNT/UNCLE', branch: 'kapstein', gender: 'M' },
+  stevens_k: { name: 'Sherwin Kapstein', initials: 'SK', rel: '2ND GREAT AUNT/UNCLE', branch: 'kapstein', gender: 'M', born: 'Jan 5, 1917', died: 'Mar 24, 2009, Providence, Rhode Island', notes: 'Son of Max and Rose Kapstein, youngest of 12 children. Hope High all-state football and track, Rhode Island leading football scorer in 1934, graduated 1935. Brown University BA 1939. U.S. Army after graduation. U.S. Navy from 1942, Lt. JG in World War II. Providence School Committee and Rhode Island House of Representatives. Married Gladys Chernack in 1941. Funeral at Temple Emanuel, Providence.', sources: ['Rhode Island Jewish Historical Association'], links: [{ label: 'Obituary: Sherwin Kapstein, 2009 (Rhode Island Jewish Historical Association)', url: 'https://rijha.org/wp-content/uploads/Obituaries/K/Kapstein,%20Sherwin.pdf' }] },
 
   // Siblings of Herschel Hoffman
   unknown_brother1: { name: 'Mr. Hoffman', initials: 'H', rel: 'GREAT UNCLE', branch: 'hoffman', gender: 'M', notes: 'Herschel\'s brother. First name unknown.' },
@@ -102,9 +102,9 @@ const PEOPLE = {
 
   // Siblings of Rose Tolarsky (children of Benjamin & Esther)
   gussie_t: { name: 'Gussie Tokarsky', initials: 'GT', rel: '2ND GREAT AUNT', branch: 'tolarsky', gender: 'F', notes: 'Not named on the MyHeritage family-site list of Benjamin\'s children. Kept from the earlier tree; censuses count more children than the five daughters that list names.' },
-  becky_t: { name: 'Rebecca (Becky) Primock', initials: 'RP', rel: '2ND GREAT AUNT', branch: 'tolarsky', gender: 'F', born: 'May 5, 1890, New York, New York', died: 'Dec 3, 1943', notes: 'Born Tokarsky.', sources: ['MyHeritage family site'] },
+  becky_t: { name: 'Rebecca (Becky) Primock', initials: 'RP', rel: '2ND GREAT AUNT', branch: 'tolarsky', gender: 'F', born: 'May 5, 1890, New York, New York', died: 'Dec 3, 1943', notes: 'Born Tokarsky. The March 15, 1922, Denver Jewish News says Mr. and Mrs. Harry Primock of Minneapolis donated to the Jewish War Sufferers, and that Mrs. Primock will be remembered in Denver as the daughter of Mr. and Mrs. Tokarsky.', sources: ['MyHeritage family site', 'The Denver Jewish News'] },
   harry_t: { name: 'Harry Tokarsky', initials: 'HT', rel: '2ND GREAT UNCLE', branch: 'tolarsky', gender: 'M', notes: 'PTSD soldier. Not named on the MyHeritage family-site list of Benjamin\'s children. Kept from the earlier tree.' },
-  sam_t: { name: 'Sam Tokarsky', initials: 'ST', rel: '2ND GREAT UNCLE', branch: 'tolarsky', gender: 'M', notes: 'Unmarried on the earlier tree. The Apr 19, 1940 Intermountain Jewish News names Sam Tokarsky together with Benjamin\'s daughters. The family-site profile itself lists daughters only.', sources: ['United States Newspapers from OldNews.com'] },
+  sam_t: { name: 'Sam Tokarsky', initials: 'ST', rel: '2ND GREAT UNCLE', branch: 'tolarsky', gender: 'M', notes: 'Unmarried on the earlier tree. The Apr 19, 1940 Intermountain Jewish News names Sam Tokarsky together with Benjamin\'s daughters. The family-site profile itself lists daughters only. The September 9, 1926, Intermountain Jewish News says Mr. Sam Tokarsky of the Manhattan Athletic Club, of Salt Lake City, is visiting in Denver with his parents. The item does not name the parents.', sources: ['United States Newspapers from OldNews.com', 'Intermountain Jewish News'] },
   minnie_t: { name: 'Minnie (Tokarsky) Glickman', initials: 'MG', rel: '2ND GREAT AUNT', branch: 'tolarsky', gender: 'F', born: '1897, New York, New York', notes: 'Married Edward Glickman in 1917.', sources: ['MyHeritage family site', 'New York City Marriages, 1829-1938'] },
   ed_glickman: { name: 'Edward Glickman', initials: 'EG', rel: 'RELATIVE', branch: 'tolarsky', gender: 'M', born: '1889, New York, New York', notes: 'First Glickman to emigrate. Husband of Minnie Tokarsky; married 1917.', sources: ['MyHeritage family site', 'New York City Marriages, 1829-1938'] },
 
@@ -117,16 +117,16 @@ const PEOPLE = {
   ruth_c: { name: 'Ruth Cahners', initials: 'RC', rel: '2ND GREAT AUNT', branch: 'cohens', gender: 'F' },
 
   // === GEN 4 - 2nd Great-Grandparents ===
-  boruch_gw: { name: 'Boruch Greenwald (Grinwald)', initials: 'BG', rel: '2ND GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M', former: 'Shapiro', notes: 'He changed his last name from Shapiro to Greenwald to avoid being drafted into the Czar\'s army.' },
+  boruch_gw: { name: 'Boruch Greenwald (Grinwald)', initials: 'BG', rel: '2ND GREAT-GRANDFATHER', branch: 'greenwald', gender: 'M', former: 'Shapiro', died: 'Sep 30, 1936', notes: 'He changed his last name from Shapiro to Greenwald to avoid being drafted into the Czar\'s army. Died Wednesday, September 30, 1936. The Post-Dispatch printed his name as Ben Greenwald. Father of Mrs. Ida Steinberg, Mrs. Bertha Kanter, Bluma, Samuel, Morris, and Frank. Funeral from the residence, 1380 Clara.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Death notice, St. Louis Post-Dispatch, Oct 1, 1936', url: 'https://archive.org/details/per_st-louis-post-dispatch_1936-10-01_89_26/page/n33' }] },
   keila_f: { name: 'Keila \'Kala\' Furer', initials: 'KF', rel: '2ND GREAT-GRANDMOTHER', branch: 'greenwald', gender: 'F', notes: 'Nickname Kala.' },
   gedalyah_w: { name: 'Gedalyah Weinhaus', initials: 'GW', rel: '2ND GREAT-GRANDFATHER', branch: 'weinhaus', gender: 'M', notes: 'Philadelphia Cantor', links: [{ label: 'Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }] },
   sonya_k: { name: 'Soszia Kazdan', initials: 'SK', rel: '2ND GREAT-GRANDPARENT', branch: 'weinhaus', gender: 'F', links: [{ label: 'Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)', url: 'https://stljewishlight.org/obituaries/in-memory-of-150/' }] },
   sol: { name: 'Sol Hoffman', initials: 'SH', rel: '2ND GREAT-GRANDFATHER', branch: 'gerstein', gender: 'M', notes: 'Stepfather of Sidney.' },
   fanny_sol: { name: 'Fanny Gerstein', initials: 'FG', rel: '2ND GREAT-GRANDMOTHER', branch: 'gerstein', gender: 'F' },
-  joseph_e: { name: 'Joseph Eisenberg', initials: 'JE', rel: '2ND GREAT-GRANDFATHER', branch: 'eisenberg', gender: 'M' },
-  fanny_e: { name: 'Fanny Eisenberg', initials: 'FE', rel: '2ND GREAT-GRANDMOTHER', branch: 'eisenberg', gender: 'F' },
+  joseph_e: { name: 'Joseph Eisenberg', initials: 'JE', rel: '2ND GREAT-GRANDFATHER', branch: 'eisenberg', gender: 'M', died: 'Before Nov 3, 1958', notes: 'Named as the late Joseph Eisenberg in Sarah Gerstein\'s November 4, 1958, death notice.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Death notice of daughter Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17' }] },
+  fanny_e: { name: 'Fanny Eisenberg', initials: 'FE', rel: '2ND GREAT-GRANDMOTHER', branch: 'eisenberg', gender: 'F', notes: 'Named without late in Sarah Gerstein\'s November 4, 1958, death notice, so living on November 3, 1958. The notice spells her Fannie.', sources: ['St. Louis Post-Dispatch'], links: [{ label: 'Death notice of daughter Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958', url: 'https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17' }] },
   max_kapstein: { name: 'Max Kapstein', initials: 'MK', rel: '2ND GREAT-GRANDFATHER', branch: 'eisenberg', gender: 'M' },
-  benjamin_t: { name: 'Benjamin Tokarsky', initials: 'BT', rel: '2ND GREAT-GRANDFATHER', branch: 'tolarsky', gender: 'M', born: 'Circa 1865, Lomza, Podlachia, Poland', died: 'Apr 16, 1927, Denver, Colorado', notes: 'Born Tokarski. Son of Bendet Baruch Tokarski and Raszka Zdanowicz.', sources: ['MyHeritage family site'] },
+  benjamin_t: { name: 'Benjamin Tokarsky', initials: 'BT', rel: '2ND GREAT-GRANDFATHER', branch: 'tolarsky', gender: 'M', born: 'Circa 1865, Lomza, Podlachia, Poland', died: 'Apr 16, 1927, Denver, Colorado', notes: 'Born Tokarski. Son of Bendet Baruch Tokarski and Raszka Zdanowicz. The March 7, 1923, Denver Jewish News says Mr. and Mrs. B. Tokarsky and the Ladies Auxiliary of Beth Joseph gave two Torah scrolls to the Beth Joseph Synagogue at 24th and Curtis, with a ceremony on Sunday, March 11.', sources: ['MyHeritage family site', 'The Denver Jewish News'] },
   esther_s: { name: 'Esther (Silverman) Tokarsky', initials: 'ES', rel: '2ND GREAT-GRANDMOTHER', branch: 'tolarsky', gender: 'F', born: 'Circa 1866', died: 'Apr 13, 1940, Denver, Colorado', notes: 'Maiden name Silverman. The earlier tree called her Esther Steinman.', sources: ['MyHeritage family site', 'Geni World Family Tree'] },
   rose_kapstein: { name: 'Rose Kapstein', initials: 'RK', rel: '2ND GREAT-GRANDMOTHER', branch: 'kapstein', gender: 'F' },
   samuel_c: { name: 'Samuel Cahners', initials: 'SC', rel: '2ND GREAT-GRANDFATHER', branch: 'cohens', gender: 'M' },
@@ -136,7 +136,7 @@ const PEOPLE = {
 
   // Bloom/Toursley
   will_bloom: { name: 'William (Will) Bloom', initials: 'WB', rel: 'RELATIVE', branch: 'bloom', gender: 'M', notes: 'Denver Jewish News, May 4, 1921: Benjamin and Mrs. Tokarsky announce the engagement of their daughter Shirley to William Bloom. A 1960 obituary calls him the husband of Shirley Bloom.', sources: ['United States, Marriages from Newspapers on OldNews.com', 'United States Obituary Index from OldNews.com'] },
-  shirley_t: { name: 'Shirley (Sarah) Irene Bloom', initials: 'SB', rel: '2ND GREAT AUNT', branch: 'tolarsky', gender: 'F', born: 'Sep 6, 1901, Denver, Colorado', died: 'Jan 5, 1986, Denver, Colorado', notes: 'Born Tokarsky. The earlier tree called her Shirley Toursley.', sources: ['MyHeritage family site'] },
+  shirley_t: { name: 'Shirley (Sarah) Irene Bloom', initials: 'SB', rel: '2ND GREAT AUNT', branch: 'tolarsky', gender: 'F', born: 'Sep 6, 1901, Denver, Colorado', died: 'Jan 5, 1986, Denver, Colorado', notes: 'Born Tokarsky. The earlier tree called her Shirley Toursley. The June 22, 1921, Denver Jewish News says the Misses Tokarsky attended the wedding of Anna Finesilver, and that William Bloom was best man. The item does not give the sisters\' first names.', sources: ['MyHeritage family site', 'The Denver Jewish News'] },
 
   // === GEN 5 - 3rd Great-Grandparents ===
   max_shamep: { name: 'Meir Zelig Shapiro', initials: 'MS', rel: '3RD GREAT-GRANDPARENT', branch: 'greenwald', gender: 'M' },
@@ -150,8 +150,8 @@ const PEOPLE = {
   dora_l: { name: 'Dora Lieberman', initials: 'DL', rel: '3RD GREAT-GRANDMOTHER', branch: 'kapstein', gender: 'F' },
 
   // === Charles & Minnie's children (Great Aunts/Uncles - Reeves line) ===
-  norma_r: { name: 'Norma Reeves', initials: 'NR', rel: 'GREAT AUNT', branch: 'reeves', gender: 'F' },
-  william_r: { name: 'William (Billy) Reeves', initials: 'WR', rel: 'GREAT UNCLE', branch: 'reeves', gender: 'M' },
+  norma_r: { name: 'Norma Reeves', initials: 'NR', rel: 'GREAT AUNT', branch: 'reeves', gender: 'F', born: '1923, Providence, Rhode Island', died: 'Nov 24, 2020', notes: 'Second oldest of 11 children of Minna and Charles Reeves. BA from Rhode Island School of Design and a master\'s from Mitchell College. Married David Rachlin in 1950.', sources: ['The Westerly Sun'], links: [{ label: 'Obituary: Norma Reeves Rachlin, 2020 (The Westerly Sun / Legacy)', url: 'https://www.legacy.com/us/obituaries/thewesterlysun/name/norma-rachlin-obituary?id=8285675' }] },
+  william_r: { name: 'William (Billy) Reeves', initials: 'WR', rel: 'GREAT UNCLE', branch: 'reeves', gender: 'M', died: 'Feb 13, 1998, Providence, Rhode Island', notes: 'Age 73. Lived at 236 Freeman Parkway, Providence. Retired internist and geriatrician, retired 1994. Harvard University graduate in 1946 and New York Medical College graduate in 1959. Summer home in Edgartown. Member of Temple Emanu-El. Husband of Joan (Ress) Reeves. Buried at Lincoln Park Cemetery, Post Road, Warwick. Funeral at Temple Emanu-El, Providence.', sources: ['Rhode Island Jewish Historical Association', 'Providence Journal'], links: [{ label: 'Obituary: Dr. William E. Reeves, 1998 (Rhode Island Jewish Historical Association)', url: 'https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf' }] },
   ann_r: { name: 'Joan Reeves', initials: 'JR', rel: 'RELATIVE', branch: 'reeves', gender: 'F' },
   doris_r: { name: 'Dorris Reeves', initials: 'DR', rel: 'GREAT AUNT', branch: 'reeves', gender: 'F', born: '1926', died: 'Dec 22, 2016', links: [{ label: 'Obituary: Dorris (Reeves) Berger (Brezniak Funeral Directors)', url: 'https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/' }] },
   edward_p: { name: 'Edward Patashnick', initials: 'EP', rel: 'RELATIVE', branch: 'reeves', gender: 'M' },
@@ -301,7 +301,7 @@ const PEOPLE = {
   marsha_b: { name: 'Marsha (Benjamin) Gardenswartz', initials: 'MG', rel: 'RELATIVE', branch: 'bloom', gender: 'F', born: 'Dec 12, 1953, Cleveland, Ohio', died: 'June 20, 2008, Denver, Colorado', notes: 'Married Ian Gardenswartz on Nov. 24, 1977. Mother-in-law Rosyne Gardenswartz.', links: [{ label: 'Obituary (Intermountain Jewish News, 2008)', url: 'https://www.ijn.com/marsha-gardenswartz/' }] },
 
   // Hoffman extended
-  maxine_h: { name: 'Maxine Hoffman', initials: 'MH', rel: 'GREAT AUNT/UNCLE', branch: 'hoffman', gender: 'F', notes: 'MyHeritage matches and Murray\'s obituary call her Maxine Barter. The family-site profile for Rose names only Murray; FamilySearch and the Brenner tree name Maxine as Rose\'s child.', sources: ['FamilySearch Family Tree', 'Brenner Web Site', 'United States Obituary Index from Online Sources'], links: [{ label: 'Obituary of husband Gerson Barter (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html' }, { label: 'Obituary of husband Gerson Barter (IJN)', url: 'https://www.ijn.com/gerson-barter/' }, { label: 'Obituary of brother Murray Hoffman (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }] },
+  maxine_h: { name: 'Maxine Hoffman', initials: 'MH', rel: 'GREAT AUNT/UNCLE', branch: 'hoffman', gender: 'F', died: 'September 1971', notes: 'MyHeritage matches and Murray\'s obituary call her Maxine Barter. The family-site profile for Rose names only Murray; FamilySearch and the Brenner tree name Maxine as Rose\'s child. Married Gerson Barter on January 23, 1945. Died in September 1971.', sources: ['FamilySearch Family Tree', 'Brenner Web Site', 'United States Obituary Index from Online Sources', 'Intermountain Jewish News'], links: [{ label: 'Obituary of husband Gerson Barter (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/2305/Gerson-Barter/obituary.html' }, { label: 'Obituary of husband Gerson Barter (IJN)', url: 'https://www.ijn.com/gerson-barter/' }, { label: 'Obituary of brother Murray Hoffman (Feldman Mortuary)', url: 'https://feldmanmortuary.com/tribute/details/3471/Murray-Hoffman/obituary.html' }] },
   bruce_barber: { name: 'Bruce Barter', initials: 'BB', rel: '1ST COUSIN ONCE REMOVED', branch: 'hoffman', gender: 'M' },
   mark_hoffman: { name: 'Mark Barter', initials: 'MB', rel: '1ST COUSIN ONCE REMOVED', branch: 'hoffman', gender: 'M' },
 
@@ -868,6 +868,204 @@ const CLIPPINGS = [
     "text_excerpt": "GREENWALD, SAMUEL, July 23, 1959, husband of the late Ray Greenwald, beloved father of Mrs. Dorothy Levison and Mrs. Marian Kling, dear brother of Mrs. Ida Steinberg, Mrs. Bertha Kantor, Bluma, Morris, and Frank Greenwald.",
     "image_file": "clippings/1959-07-23-samuel-notice.jpg",
     "source_url": "https://archive.org/details/per_st-louis-post-dispatch_1959-07-23_81_187/page/n23"
+  },
+  {
+    "person_id": "sarah_e",
+    "name": "Sarah Eisenberg",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-11-04",
+    "text_excerpt": "GERSTEIN, SARAH EISENBERG, Nov. 3, 1958, beloved wife of Sidney Gerstein, dear mother of Sally Gerstein, and Mrs. Glenda Greenwald, beloved daughter of Fannie and the late Joseph Eisenberg, dear sister of Adam Eisenberg. Funeral from the RINDSKOPF Chapel, 5212 Delmar bl., to Chesed Shel Emeth Cemetery.",
+    "image_file": "clippings/1958-11-04-sarah-gerstein-death-notice.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17"
+  },
+  {
+    "person_id": "sidney_g",
+    "name": "Sidney Gerstein",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-11-04",
+    "text_excerpt": "GERSTEIN, SARAH EISENBERG, Nov. 3, 1958, beloved wife of Sidney Gerstein, dear mother of Sally Gerstein, and Mrs. Glenda Greenwald, beloved daughter of Fannie and the late Joseph Eisenberg, dear sister of Adam Eisenberg. Funeral from the RINDSKOPF Chapel, 5212 Delmar bl., to Chesed Shel Emeth Cemetery.",
+    "image_file": "clippings/1958-11-04-sarah-gerstein-death-notice.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17"
+  },
+  {
+    "person_id": "gerrie",
+    "name": "Glenda (Gigi) Gerstein",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-11-04",
+    "text_excerpt": "GERSTEIN, SARAH EISENBERG, Nov. 3, 1958, beloved wife of Sidney Gerstein, dear mother of Sally Gerstein, and Mrs. Glenda Greenwald, beloved daughter of Fannie and the late Joseph Eisenberg, dear sister of Adam Eisenberg. Funeral from the RINDSKOPF Chapel, 5212 Delmar bl., to Chesed Shel Emeth Cemetery.",
+    "image_file": "clippings/1958-11-04-sarah-gerstein-death-notice.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17"
+  },
+  {
+    "person_id": "sally_gerstein",
+    "name": "Sally Gerstein",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-11-04",
+    "text_excerpt": "GERSTEIN, SARAH EISENBERG, Nov. 3, 1958, beloved wife of Sidney Gerstein, dear mother of Sally Gerstein, and Mrs. Glenda Greenwald, beloved daughter of Fannie and the late Joseph Eisenberg, dear sister of Adam Eisenberg. Funeral from the RINDSKOPF Chapel, 5212 Delmar bl., to Chesed Shel Emeth Cemetery.",
+    "image_file": "clippings/1958-11-04-sarah-gerstein-death-notice.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17"
+  },
+  {
+    "person_id": "joseph_e",
+    "name": "Joseph Eisenberg",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-11-04",
+    "text_excerpt": "GERSTEIN, SARAH EISENBERG, Nov. 3, 1958, beloved wife of Sidney Gerstein, dear mother of Sally Gerstein, and Mrs. Glenda Greenwald, beloved daughter of Fannie and the late Joseph Eisenberg, dear sister of Adam Eisenberg. Funeral from the RINDSKOPF Chapel, 5212 Delmar bl., to Chesed Shel Emeth Cemetery.",
+    "image_file": "clippings/1958-11-04-sarah-gerstein-death-notice.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17"
+  },
+  {
+    "person_id": "fanny_e",
+    "name": "Fanny Eisenberg",
+    "publication": "St. Louis Post-Dispatch",
+    "date": "1958-11-04",
+    "text_excerpt": "GERSTEIN, SARAH EISENBERG, Nov. 3, 1958, beloved wife of Sidney Gerstein, dear mother of Sally Gerstein, and Mrs. Glenda Greenwald, beloved daughter of Fannie and the late Joseph Eisenberg, dear sister of Adam Eisenberg. Funeral from the RINDSKOPF Chapel, 5212 Delmar bl., to Chesed Shel Emeth Cemetery.",
+    "image_file": "clippings/1958-11-04-sarah-gerstein-death-notice.jpg",
+    "source_url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17"
+  },
+  {
+    "person_id": "minnie_c",
+    "name": "Minna Cahners",
+    "publication": "The Evening Bulletin (Providence), via Rhode Island Jewish Historical Association",
+    "date": "1974-04-08",
+    "text_excerpt": "Mrs. Charles Reeves, Women's Leader, Dies. Mrs. Minna (Connors) Reeves, 75, of 24 Stimson Ave., died today at Rhode Island Hospital. Born in Liverpool, England, of American parents, the late Samuel and Cecelia Connors. Wife of Charles Reeves. Funeral at Sugarman Memorial Chapel. Burial in Sharon Memorial Park, Sharon, Mass.",
+    "image_file": "clippings/1974-04-08-minna-reeves.jpg",
+    "source_url": "https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20Minna.pdf"
+  },
+  {
+    "person_id": "charles_r",
+    "name": "Charles Manes Reeves (former Kapstein)",
+    "publication": "The Evening Bulletin (Providence), via Rhode Island Jewish Historical Association",
+    "date": "1974-04-08",
+    "text_excerpt": "Mrs. Charles Reeves, Women's Leader, Dies. Mrs. Minna (Connors) Reeves, 75, of 24 Stimson Ave. The wife of Charles Reeves. Besides her husband, she is survived by their children.",
+    "image_file": "clippings/1974-04-08-minna-reeves.jpg",
+    "source_url": "https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20Minna.pdf"
+  },
+  {
+    "person_id": "minnie_c",
+    "name": "Minna Cahners",
+    "publication": "The New York Times",
+    "date": "1998-02-15",
+    "text_excerpt": "REEVES-Minna. Valentine remembrances and everlasting gratitude to my beloved lifegiver whose beauty, charm, and talent enhanced the quality and the joy of our family life.",
+    "image_file": null,
+    "source_url": "https://web.archive.org/web/20150527082003/http://www.nytimes.com/1998/02/15/classified/paid-notice-memorials-reeves-minna.html"
+  },
+  {
+    "person_id": "william_r",
+    "name": "William (Billy) Reeves",
+    "publication": "Providence Journal, via Rhode Island Jewish Historical Association",
+    "date": "1998-02-14",
+    "text_excerpt": "DR. WILLIAM E. REEVES, 73, of 236 Freeman Parkway, a retired internist and geriatrician, died yesterday at home. He was the husband of Joan (Ress) Reeves. A son of the late Charles and Minna (Connors) Reeves. A 1946 graduate of Harvard University and 1959 graduate of New York Medical College. Burial in Lincoln Park Cemetery, Post Road, Warwick.",
+    "image_file": "clippings/1998-02-14-william-reeves.jpg",
+    "source_url": "https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf"
+  },
+  {
+    "person_id": "ann_r",
+    "name": "Joan Reeves",
+    "publication": "Providence Journal, via Rhode Island Jewish Historical Association",
+    "date": "1998-02-14",
+    "text_excerpt": "DR. WILLIAM E. REEVES, 73, of 236 Freeman Parkway, a retired internist and geriatrician, died yesterday at home. He was the husband of Joan (Ress) Reeves.",
+    "image_file": "clippings/1998-02-14-william-reeves.jpg",
+    "source_url": "https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf"
+  },
+  {
+    "person_id": "charles_r",
+    "name": "Charles Manes Reeves (former Kapstein)",
+    "publication": "Providence Journal, via Rhode Island Jewish Historical Association",
+    "date": "1998-02-14",
+    "text_excerpt": "DR. WILLIAM E. REEVES, 73. A lifelong Providence resident, he was a son of the late Charles and Minna (Connors) Reeves.",
+    "image_file": "clippings/1998-02-14-william-reeves.jpg",
+    "source_url": "https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf"
+  },
+  {
+    "person_id": "minnie_c",
+    "name": "Minna Cahners",
+    "publication": "Providence Journal, via Rhode Island Jewish Historical Association",
+    "date": "1998-02-14",
+    "text_excerpt": "DR. WILLIAM E. REEVES, 73. A lifelong Providence resident, he was a son of the late Charles and Minna (Connors) Reeves.",
+    "image_file": "clippings/1998-02-14-william-reeves.jpg",
+    "source_url": "https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf"
+  },
+  {
+    "person_id": "norma_r",
+    "name": "Norma Reeves",
+    "publication": "The Westerly Sun / Legacy",
+    "date": "2020-12-06",
+    "text_excerpt": "Norma Reeves Rachlin passed away peacefully the morning of November 24th. Born in Providence, RI, in 1923 to Minna Connors and Charles Reeves, she was the second oldest of 11 children. She graduated with a BA from RISD and a Master's degree in education from Mitchell College. Norma married David Rachlin in 1950.",
+    "image_file": null,
+    "source_url": "https://www.legacy.com/us/obituaries/thewesterlysun/name/norma-rachlin-obituary?id=8285675"
+  },
+  {
+    "person_id": "stevens_k",
+    "name": "Sherwin Kapstein",
+    "publication": "Rhode Island Jewish Historical Association obituary archive",
+    "date": "2009-03-24",
+    "text_excerpt": "KAPSTEIN, SHERWIN, d. March 24, 2009. Born January 5, 1917. Son of Max and Rose Kapstein. Youngest of 12 children. Attended Brown University, graduated with a BA in 1939. Entered the US Navy in 1942, serving as a Lt. JG during World War II. Funeral services at Temple Emanuel, Providence.",
+    "image_file": "clippings/2009-03-24-sherwin-kapstein.jpg",
+    "source_url": "https://rijha.org/wp-content/uploads/Obituaries/K/Kapstein,%20Sherwin.pdf"
+  },
+  {
+    "person_id": "becky_t",
+    "name": "Rebecca (Becky) Primock",
+    "publication": "The Denver Jewish News",
+    "date": "1922-03-15",
+    "text_excerpt": "Mr. and Mrs. Harry Primock of Minneapolis donated to the Jewish War Sufferers of Europe. Mrs. Primock will be remembered in Denver as the daughter of Mr. and Mrs. Tokarsky of this city.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1922-03-15/ed-1/"
+  },
+  {
+    "person_id": "harry_primock",
+    "name": "Harry Howard Primock",
+    "publication": "The Denver Jewish News",
+    "date": "1922-03-15",
+    "text_excerpt": "Mr. and Mrs. Harry Primock of Minneapolis donated to the Jewish War Sufferers of Europe. Mrs. Primock will be remembered in Denver as the daughter of Mr. and Mrs. Tokarsky of this city.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1922-03-15/ed-1/"
+  },
+  {
+    "person_id": "benjamin_t",
+    "name": "Benjamin Tokarsky",
+    "publication": "The Denver Jewish News",
+    "date": "1923-03-07",
+    "text_excerpt": "Mr. and Mrs. B. Tokarsky and the Ladies' Auxiliary of the Beth Joseph have given two Safer Torahs to the Synagog. The ceremony is to be held Sunday, March 11.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1923-03-07/ed-1/"
+  },
+  {
+    "person_id": "esther_s",
+    "name": "Esther (Silverman) Tokarsky",
+    "publication": "The Denver Jewish News",
+    "date": "1923-03-07",
+    "text_excerpt": "Mr. and Mrs. B. Tokarsky and the Ladies' Auxiliary of the Beth Joseph have given two Safer Torahs to the Synagog. The ceremony is to be held Sunday, March 11.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1923-03-07/ed-1/"
+  },
+  {
+    "person_id": "sam_t",
+    "name": "Sam Tokarsky",
+    "publication": "Intermountain Jewish News",
+    "date": "1926-09-09",
+    "text_excerpt": "Mr. Sam Tokarsky of the Manhattan Athletic Club, of Salt Lake City, is visiting in Denver with his parents.",
+    "image_file": null,
+    "source_url": "https://archive.org/details/per_intermountain-jewish-news_1926-09"
+  },
+  {
+    "person_id": "shirley_t",
+    "name": "Shirley (Sarah) Irene Bloom",
+    "publication": "The Denver Jewish News",
+    "date": "1921-06-22",
+    "text_excerpt": "Anna, the daughter of Mr. and Mrs. Henry Finesilver, became the bride of Mr. Nathan Silverman. She was attended by the Misses Tokarsky, Isaacson, Balaban and Silverman. Mr. William Bloom was best man.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1921-06-22/ed-1/"
+  },
+  {
+    "person_id": "will_bloom",
+    "name": "William (Will) Bloom",
+    "publication": "The Denver Jewish News",
+    "date": "1921-06-22",
+    "text_excerpt": "Anna, the daughter of Mr. and Mrs. Henry Finesilver, became the bride of Mr. Nathan Silverman. She was attended by the Misses Tokarsky, Isaacson, Balaban and Silverman. Mr. William Bloom was best man.",
+    "image_file": null,
+    "source_url": "https://www.loc.gov/resource/sn91052360/1921-06-22/ed-1/"
   }
 ];
 
