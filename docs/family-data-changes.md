@@ -277,3 +277,9 @@ The Phase 2 clipping crops and Gigi's two 1958 portraits are now in `clippings/`
 - `clippings/1950-05-26-frank-bertha-marriage-license.png`
 - `clippings/1973-03-21-david-handsher-obit.png`
 - `clippings/1973-04-04-esther-handsher-obit.png`
+
+## Wartime town history and likely Lomza relatives, Dec 24 2026
+
+- Harry (Herschel Wolf) Hoffman, born Hoch-Roch: birthplace is now Bereznitsa (Bereżnica), Sarny district, Volhynia. Family memory calls it "Berz-Niche, Belarus." Murray Hoffman's 2004 memoir names three older brothers, so a third unnamed brother is on the tree. His note includes the Bereznitsa wartime town history and the Yad Vashem killing-site link.
+- Benjamin Tokarsky: birthplace and hometown Łomża, Poland. Married Esther Silverman in Vilnius. In New York by 1889. Notes include the Łomża ghetto and the Ponary killings in Vilnius.
+- Five Yad Vashem Łomża memorial-book names are shown with a dotted line from Bendet Baruch Tokarski and labeled Likely relative (unconfirmed). They are not recorded as his children. The print posters were not changed.

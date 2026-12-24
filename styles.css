@@ -61,6 +61,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .edge { fill: none; stroke: var(--line); stroke-width: 1.8; stroke-linecap: butt; stroke-linejoin: miter; vector-effect: non-scaling-stroke; transition: opacity .2s, stroke .2s; }
 :root[data-theme="dark"] .edge { stroke: #4a505a; }
 .edge.couple { stroke-width: 2.4; }
+.edge.likely { stroke: var(--muted); stroke-width: 2; stroke-dasharray: 7 6; stroke-linecap: round; }
+.edge.likely.hl { stroke: var(--accent); stroke-width: 2.6; }
 .node { cursor: pointer; transition: opacity .2s; }
 .node .ring { fill: var(--node-ring); }
 .node .disc { stroke: var(--node-ring); stroke-width: 3; }
@@ -93,6 +95,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .legend button[aria-pressed="true"] { background: color-mix(in srgb, var(--accent) 14%, transparent); font-weight: 600; }
 .legend .sw { width: 14px; height: 14px; border-radius: 50%; flex: none; }
 .legend .n { margin-left: auto; color: var(--muted); font-size: 12px; }
+.legend-likely { display: flex; gap: 8px; align-items: center; }
+.legend-likely .dash { width: 22px; border-top: 2px dashed var(--muted); flex: none; }
 
 /* Person card */
 .card { position: fixed; z-index: 30; top: 76px; right: 14px; width: 360px; max-height: calc(100% - 92px); overflow: auto;

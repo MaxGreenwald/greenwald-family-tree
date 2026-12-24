@@ -279,6 +279,44 @@ test('newspaper clippings point at real people', () => {
   });
 });
 
+test('likely Lomza relatives stay unconfirmed and use a separate link', () => {
+  const ids = ['frume_tok_yv', 'shmuel_tok_yv', 'bela_tok_yv', 'rouz_ribak_yv', 'ades_richmond_yv'];
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const L = F.layout(PEOPLE, COUPLES, { slot: 160, row: 240, gap: 34 });
+  ids.forEach(id => {
+    assert.strictEqual(PEOPLE[id].likelyOf, 'bendet_tok');
+    assert.strictEqual(PEOPLE[id].rel, 'LIKELY RELATIVE (UNCONFIRMED)');
+    assert.match(PEOPLE[id].notes, /Likely relative \(unconfirmed\)/);
+    assert.match(PEOPLE[id].notes, /exact link to Benjamin Tokarsky is not yet proven/);
+    assert.ok(PEOPLE[id].links.some(l => /^https:\/\/collections\.yadvashem\.org\/en\/names\//.test(l.url)));
+    assert.deepStrictEqual(G.parents[id], []);
+    assert.strictEqual(F.relLabel(G, PEOPLE, 'max', id), 'Likely relative (unconfirmed)');
+    assert.ok(F.findPath(G, 'max', id));
+    assert.strictEqual(L.pos[id].y - L.pos.bendet_tok.y, 240);
+    assert.ok(Math.abs(L.pos[id].x - L.pos.bendet_tok.x) < 2200, id + ' should sit near Bendet');
+  });
+  assert.strictEqual(PEOPLE.frume_tok_yv.name, 'Frume Tokarski');
+  assert.strictEqual(PEOPLE.shmuel_tok_yv.name, 'Shmuel Tokarski');
+  assert.strictEqual(PEOPLE.bela_tok_yv.name, 'Bela Tokarski (nee Tokarski)');
+  assert.strictEqual(PEOPLE.rouz_ribak_yv.name, 'Rouz Ribak (nee Tokarski)');
+  assert.strictEqual(PEOPLE.ades_richmond_yv.name, 'Ades Richmond (nee Tokarski)');
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  ids.forEach(id => {
+    assert.ok(honey.people[id], id + ' missing from Honey view');
+    assert.ok(!jerry.people[id], id + ' should stay off the Jerry view');
+  });
+  const honeyLayout = F.layout(honey.people, honey.couples, { slot: 160, row: 240, gap: 34, root: 'eleanor' });
+  ids.forEach(id => assert.ok(honeyLayout.pos[id], id + ' not placed on Honey view'));
+  assert.ok(PEOPLE.unknown_brother3);
+  assert.match(PEOPLE.herschel_h.born, /Bereznitsa/);
+  assert.match(PEOPLE.herschel_h.notes, /three older brothers/);
+  assert.match(PEOPLE.herschel_h.notes, /Wartime Town History \(Community Context\)/);
+  assert.match(PEOPLE.benjamin_t.notes, /Wartime Town History \(Community Context\)/);
+  const blob = JSON.stringify({ PEOPLE, COUPLES });
+  assert.doesNotMatch(blob, /\u2014/);
+});
+
 test('every person is connected to Max', () => {
   const G = F.buildGraph(PEOPLE, COUPLES);
   Object.keys(PEOPLE).forEach(id => {

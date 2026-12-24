@@ -33,7 +33,18 @@
       parents[id].forEach(p => children[p].forEach(c => { if (c !== id) s.add(c); }));
       siblings[id] = [...s];
     });
-    return { ids, parents, children, spouses, siblings, families };
+    // Unconfirmed archival leads. These are not parent-child links.
+    const likelyOf = {}, likelyKids = {};
+    ids.forEach(id => { likelyKids[id] = []; });
+    ids.forEach(id => {
+      const anchor = PEOPLE[id] && PEOPLE[id].likelyOf;
+      if (anchor && PEOPLE[anchor] && anchor !== id) {
+        likelyOf[id] = anchor;
+        likelyKids[anchor].push(id);
+      }
+    });
+    const likelyFamilies = ids.filter(id => likelyKids[id].length).map(id => ({ i: 'likely-' + id, a: id, b: null, kids: likelyKids[id].slice() }));
+    return { ids, parents, children, spouses, siblings, families, likelyOf, likelyKids, likelyFamilies };
   }
 
   // Generation number: Max = 0, parents = 1, grandparents = 2 ...
@@ -43,7 +54,7 @@
       gen[seed] = g0; const q = [seed];
       while (q.length) {
         const x = q.shift();
-        const nb = [...G.spouses[x].map(y => [y, 0]), ...G.parents[x].map(y => [y, 1]), ...G.children[x].map(y => [y, -1])];
+        const nb = [...G.spouses[x].map(y => [y, 0]), ...G.parents[x].map(y => [y, 1]), ...G.children[x].map(y => [y, -1]), ...(G.likelyKids[x] || []).map(y => [y, -1]), ...(G.likelyOf[x] ? [[G.likelyOf[x], 1]] : [])];
         nb.forEach(([y, d]) => { if (gen[y] === undefined) { gen[y] = gen[x] + d; q.push(y); } });
       }
     };
@@ -109,6 +120,7 @@
 
     // One node per primary person. Spouses sit beside them. Children keep data.js order.
     const isSecondaryOnly = id => {
+      if (G.likelyOf[id]) return true;
       const fams = G.families.filter(f => f.a === id || f.b === id);
       if (!fams.length) return false;
       return fams.every(f => f.b && couplePrimary(f.a, f.b) !== id);
@@ -139,6 +151,10 @@
       return node;
     };
     G.ids.forEach(id => { if (!isSecondaryOnly(id) && !nodeOf[id]) makeNode(id); });
+    G.ids.forEach(id => {
+      if (!G.likelyOf[id] || nodeOf[id]) return;
+      nodeOf[id] = { id, members: [id], kids: [], kidIds: [] };
+    });
     Object.values(nodeOf).forEach(node => {
       if (node._wired) return;
       node._wired = true;
@@ -147,9 +163,10 @@
         const child = nodeOf[k];
         if (child && child !== node && !seen.has(child)) { seen.add(child); node.kids.push(child); }
       });
+      // Likely relatives are placed after the confirmed tree, next to their anchor.
     });
     const nodes = [...new Set(Object.values(nodeOf))];
-    const roots = nodes.filter(n => !birthPrimary(n.id) || !nodeOf[birthPrimary(n.id)] || nodeOf[birthPrimary(n.id)] === n);
+    const roots = nodes.filter(n => !G.likelyOf[n.id] && (!birthPrimary(n.id) || !nodeOf[birthPrimary(n.id)] || nodeOf[birthPrimary(n.id)] === n));
 
     const measure = node => {
       node.kids.forEach(measure);
@@ -257,6 +274,21 @@
       Object.keys(x).forEach(id => { let d = 0; cuts.forEach(([at, by]) => { if (x[id] > at + 1) d += by; }); x[id] -= d; });
     };
     compact();
+    // Place each unconfirmed group on the row below its anchor, in the nearest free span.
+    Object.keys(G.likelyKids).forEach(anchor => {
+      const kids = G.likelyKids[anchor];
+      if (!kids.length || x[anchor] === undefined || gen[anchor] === undefined) return;
+      const rowGen = gen[anchor] - 1;
+      const occupied = G.ids.filter(id => gen[id] === rowGen && x[id] !== undefined).map(id => x[id]).sort((a, b) => a - b);
+      const STEP = 210;
+      const span = (kids.length - 1) * STEP;
+      const collides = left => occupied.some(ox => ox >= left - SLOT + 0.1 && ox <= left + span + SLOT - 0.1);
+      const anchorRight = Math.max(x[anchor], ...(G.spouses[anchor] || []).filter(s => x[s] !== undefined).map(s => x[s]));
+      let left = anchorRight + SLOT;
+      let guard = 0;
+      while (collides(left) && guard++ < 800) left += SLOT;
+      kids.forEach((id, i) => { x[id] = left + i * STEP; });
+    });
     const minX = Math.min(...Object.values(x));
     const pos = {}; const top = genKeys[0];
     G.ids.forEach(id => { pos[id] = { x: x[id] - minX + SLOT, y: (top - gen[id]) * ROW + 120, gen: gen[id] }; });
@@ -285,7 +317,7 @@
     const prev = { [from]: null }; const q = [from];
     while (q.length) {
       const x = q.shift();
-      const nb = [...G.parents[x].map(y => [y, 'parent']), ...G.children[x].map(y => [y, 'child']), ...G.spouses[x].map(y => [y, 'partner'])];
+      const nb = [...G.parents[x].map(y => [y, 'parent']), ...G.children[x].map(y => [y, 'child']), ...G.spouses[x].map(y => [y, 'partner']), ...(G.likelyKids[x] || []).map(y => [y, 'likely']), ...(G.likelyOf[x] ? [[G.likelyOf[x], 'likely']] : [])];
       for (const [y, how] of nb) {
         if (y in prev) continue; prev[y] = { x, how };
         if (y === to) { const path = [{ id: to, how }]; let c = x; while (c !== from) { path.unshift({ id: c, how: prev[c].how }); c = prev[c].x; } path.unshift({ id: from }); return path; }
@@ -319,6 +351,7 @@
     const blood = bloodRelation(G, PEOPLE, from, to);
     const path = findPath(G, from, to);
     let term = blood ? blood.term : null;
+    if (PEOPLE[to] && PEOPLE[to].likelyOf) term = 'Likely relative (unconfirmed)';
     if (!term && path) term = path.some(s => s.how === 'partner') ? 'related by marriage' : 'related';
     return { term, blood, path };
   }
@@ -346,6 +379,9 @@
     });
     const keep = new Set(blood);
     blood.forEach(id => (G.spouses[id] || []).forEach(s => keep.add(s)));
+    Object.keys(PEOPLE).forEach(id => {
+      if (PEOPLE[id].likelyOf && keep.has(PEOPLE[id].likelyOf)) keep.add(id);
+    });
     const people = {};
     Object.keys(PEOPLE).forEach(id => { if (keep.has(id)) people[id] = PEOPLE[id]; });
     const couples = [];
@@ -374,6 +410,7 @@
   function relLabel(G, PEOPLE, root, id) {
     if (!PEOPLE[root] || !PEOPLE[id]) return 'not linked';
     if (id === root) return 'YOU';
+    if (PEOPLE[id].likelyOf) return 'Likely relative (unconfirmed)';
     const blood = bloodRelation(G, PEOPLE, root, id);
     if (blood) return blood.term;
     const g = PEOPLE[id].gender;

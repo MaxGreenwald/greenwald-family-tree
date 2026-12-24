@@ -497,7 +497,7 @@
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "hoffman",
       "gender": "M",
-      "notes": "First name unknown. Father of Herschel and his two brothers."
+      "notes": "First name unknown. Father of Herschel and his three older brothers."
     },
     "hoffman_gm": {
       "name": "Mrs. Hoffman",
@@ -505,7 +505,7 @@
       "rel": "2ND GREAT-GRANDMOTHER",
       "branch": "hoffman",
       "gender": "F",
-      "notes": "First name unknown. Mother of Herschel and his two brothers."
+      "notes": "First name unknown. Mother of Herschel and his three older brothers."
     },
     "herschel_h": {
       "name": "Herschel (Harry W.) Hoffman",
@@ -513,13 +513,21 @@
       "rel": "GREAT-GRANDFATHER",
       "branch": "hoffman",
       "gender": "M",
-      "born": "Mar 17, 1894, Breznitz, Belarus",
+      "born": "Mar 17, 1894, Bereznitsa (Bereżnica), Sarny district, Volhynia",
       "died": "Dec 26, 1963, Denver, Colorado",
-      "notes": "Wolf/Hoch-Roch. Buried Mount Nebo Cemetery, Aurora, Colorado. Middle initial W. is on a JewishGen plaque for Harry W. Hoffman, died 1963.",
+      "notes": "Harry (Herschel Wolf) Hoffman, born Hoch-Roch. Birthplace is Bereznitsa (Bereżnica), Sarny district, Volhynia, in interwar Poland, now Berezhnytsya, Ukraine. Family memory calls the town \"Berz-Niche, Belarus,\" from the pre-1917 Russian Empire. Dr. Murray Hoffman's 2004 memoir names three older brothers. Buried Mount Nebo Cemetery, Aurora, Colorado. Middle initial W. is on a JewishGen plaque for Harry W. Hoffman, died 1963. Wartime Town History (Community Context): Bereznitsa had an open ghetto of about 1,000 Jews established in May 1942. On August 26, 1942 residents were marched to Sarny and shot in forest pits near Tutowicze on August 27-28, 1942. If \"Berz-Niche\" was near Stolin, about 6,500 Jews of Stolin were murdered on September 11, 1942. Two surviving nephews wrote to Harry from a German DP camp after the war saying none of the rest of the family survived. Murray's memoir parenthetically guessed Auschwitz, though the August 1942 Sarny shootings are more likely if they remained in Bereznitsa.",
       "sources": [
         "MyHeritage family site",
         "BillionGraves",
-        "JewishGen Memorial Plaques Database"
+        "JewishGen Memorial Plaques Database",
+        "Murray Hoffman memoir, 2004",
+        "Yad Vashem"
+      ],
+      "links": [
+        {
+          "label": "Yad Vashem killing site: Bereznitsa, Sarny, Tutowicze",
+          "url": "https://collections.yadvashem.org/en/untold-stories/killing-site/14679773"
+        }
       ]
     },
     "rose_t": {
@@ -831,7 +839,7 @@
       "rel": "GREAT UNCLE",
       "branch": "hoffman",
       "gender": "M",
-      "notes": "Herschel's brother. First name unknown."
+      "notes": "One of Herschel's three older brothers. First name unknown."
     },
     "unknown_brother2": {
       "name": "Mr. Hoffman",
@@ -839,7 +847,15 @@
       "rel": "GREAT UNCLE",
       "branch": "hoffman",
       "gender": "M",
-      "notes": "Herschel's brother. First name unknown. Father of the two Holocaust survivors."
+      "notes": "One of Herschel's three older brothers. First name unknown. Father of the two Holocaust survivors."
+    },
+    "unknown_brother3": {
+      "name": "Mr. Hoffman",
+      "initials": "H",
+      "rel": "GREAT UNCLE",
+      "branch": "hoffman",
+      "gender": "M",
+      "notes": "One of Herschel's three older brothers. First name unknown. Added from Dr. Murray Hoffman's 2004 memoir."
     },
     "gussie_t": {
       "name": "Gussie Tokarsky",
@@ -1139,9 +1155,9 @@
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "tolarsky",
       "gender": "M",
-      "born": "Circa 1865, Lomza, Podlachia, Poland",
+      "born": "Circa 1865, Łomża, Poland",
       "died": "Apr 16, 1927, Denver, Colorado",
-      "notes": "Born Tokarski. Son of Bendet Baruch Tokarski and Raszka Zdanowicz. The March 7, 1923, Denver Jewish News says Mr. and Mrs. B. Tokarsky and the Ladies Auxiliary of Beth Joseph gave two Torah scrolls to the Beth Joseph Synagogue at 24th and Curtis, with a ceremony on Sunday, March 11.",
+      "notes": "Born Tokarski. Birthplace and hometown: Łomża, Poland. Son of Bendet Baruch Tokarski and Raszka Zdanowicz. Married Esther Silverman in Vilnius, Lithuania. Arrived in New York by 1889, matching daughter Jennie's 1889 New York birth. The March 7, 1923, Denver Jewish News says Mr. and Mrs. B. Tokarsky and the Ladies Auxiliary of Beth Joseph gave two Torah scrolls to the Beth Joseph Synagogue at 24th and Curtis, with a ceremony on Sunday, March 11. Wartime Town History (Community Context): The Łomża Ghetto was established August 12, 1941 (10,000 to 18,000 Jews) and liquidated November 1, 1942, with residents deported to Auschwitz-Birkenau. In Vilnius, where Benjamin and Esther married, roughly 70,000 Jews were murdered at Ponary between 1941 and 1944.",
       "sources": [
         "MyHeritage family site",
         "The Denver Jewish News"
@@ -1155,7 +1171,7 @@
       "gender": "F",
       "born": "Circa 1866",
       "died": "Apr 13, 1940, Denver, Colorado",
-      "notes": "Maiden name Silverman. The earlier tree called her Esther Steinman.",
+      "notes": "Maiden name Silverman. The earlier tree called her Esther Steinman. Married Benjamin Tokarsky in Vilnius, Lithuania. Arrived in New York by 1889, matching daughter Jennie's 1889 New York birth. Wartime Town History (Community Context): The Łomża Ghetto, Benjamin's hometown, was established August 12, 1941 (10,000 to 18,000 Jews) and liquidated November 1, 1942, with residents deported to Auschwitz-Birkenau. In Vilnius, where Benjamin and Esther married, roughly 70,000 Jews were murdered at Ponary between 1941 and 1944.",
       "sources": [
         "MyHeritage family site",
         "Geni World Family Tree"
@@ -2470,9 +2486,11 @@
       "branch": "tolarsky",
       "gender": "M",
       "born": "Circa 1830, Suwalki, Poland",
-      "died": "1904, Lomza, Poland",
+      "died": "1904, Łomża, Poland",
+      "notes": "Father of Benjamin Tokarsky. Five Łomża names from the Yad Vashem memorial book are shown on a dotted line as likely relatives (unconfirmed). The memorial list gives no parent names or birth years, so the exact link is not yet proven.",
       "sources": [
-        "MyHeritage family site"
+        "MyHeritage family site",
+        "Yad Vashem"
       ]
     },
     "raszka_tok": {
@@ -2710,6 +2728,106 @@
         "MyHeritage family site"
       ]
     },
+    "frume_tok_yv": {
+      "name": "Frume Tokarski",
+      "initials": "FT",
+      "rel": "LIKELY RELATIVE (UNCONFIRMED)",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "Łomża, Poland",
+      "died": "Murdered in the Holocaust",
+      "likelyOf": "bendet_tok",
+      "notes": "Likely relative (unconfirmed). Łomża, Poland; murdered in the Holocaust. Appears in the Yad Vashem Łomża Yizkor (memorial) book list of murdered Jews without parent names or birth years, so the exact link to Benjamin Tokarsky is not yet proven. The name echoes the Łomża-born relative Frumi Tokarski of Buffalo in the tree.",
+      "sources": [
+        "Yad Vashem"
+      ],
+      "links": [
+        {
+          "label": "Yad Vashem: Frume Tokarski",
+          "url": "https://collections.yadvashem.org/en/names/10909844"
+        }
+      ]
+    },
+    "shmuel_tok_yv": {
+      "name": "Shmuel Tokarski",
+      "initials": "ST",
+      "rel": "LIKELY RELATIVE (UNCONFIRMED)",
+      "branch": "tolarsky",
+      "gender": "M",
+      "born": "Łomża, Poland",
+      "died": "Murdered in the Holocaust",
+      "likelyOf": "bendet_tok",
+      "notes": "Likely relative (unconfirmed). Łomża, Poland; murdered in the Holocaust. Appears in the Yad Vashem Łomża Yizkor (memorial) book list of murdered Jews without parent names or birth years, so the exact link to Benjamin Tokarsky is not yet proven.",
+      "sources": [
+        "Yad Vashem"
+      ],
+      "links": [
+        {
+          "label": "Yad Vashem: Shmuel Tokarski",
+          "url": "https://collections.yadvashem.org/en/names/10915940"
+        }
+      ]
+    },
+    "bela_tok_yv": {
+      "name": "Bela Tokarski (nee Tokarski)",
+      "initials": "BT",
+      "rel": "LIKELY RELATIVE (UNCONFIRMED)",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "Łomża, Poland",
+      "died": "Murdered in the Holocaust",
+      "likelyOf": "bendet_tok",
+      "notes": "Likely relative (unconfirmed). Łomża, Poland; murdered in the Holocaust. Appears in the Yad Vashem Łomża Yizkor (memorial) book list of murdered Jews without parent names or birth years, so the exact link to Benjamin Tokarsky is not yet proven.",
+      "sources": [
+        "Yad Vashem"
+      ],
+      "links": [
+        {
+          "label": "Yad Vashem: Bela Tokarski",
+          "url": "https://collections.yadvashem.org/en/names/10909845"
+        }
+      ]
+    },
+    "rouz_ribak_yv": {
+      "name": "Rouz Ribak (nee Tokarski)",
+      "initials": "RR",
+      "rel": "LIKELY RELATIVE (UNCONFIRMED)",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "Łomża, Poland",
+      "died": "Murdered in the Holocaust",
+      "likelyOf": "bendet_tok",
+      "notes": "Likely relative (unconfirmed). Łomża, Poland; murdered in the Holocaust. Appears in the Yad Vashem Łomża Yizkor (memorial) book list of murdered Jews without parent names or birth years, so the exact link to Benjamin Tokarsky is not yet proven.",
+      "sources": [
+        "Yad Vashem"
+      ],
+      "links": [
+        {
+          "label": "Yad Vashem: Rouz Ribak (nee Tokarski)",
+          "url": "https://collections.yadvashem.org/en/names/10909849"
+        }
+      ]
+    },
+    "ades_richmond_yv": {
+      "name": "Ades Richmond (nee Tokarski)",
+      "initials": "AR",
+      "rel": "LIKELY RELATIVE (UNCONFIRMED)",
+      "branch": "tolarsky",
+      "gender": "F",
+      "born": "Łomża, Poland",
+      "died": "Murdered in the Holocaust",
+      "likelyOf": "bendet_tok",
+      "notes": "Likely relative (unconfirmed). Łomża, Poland; murdered in the Holocaust. Appears in the Yad Vashem Łomża Yizkor (memorial) book list of murdered Jews without parent names or birth years, so the exact link to Benjamin Tokarsky is not yet proven.",
+      "sources": [
+        "Yad Vashem"
+      ],
+      "links": [
+        {
+          "label": "Yad Vashem: Ades Richmond (nee Tokarski)",
+          "url": "https://collections.yadvashem.org/en/names/10909850"
+        }
+      ]
+    },
     "jennie_diamond": {
       "name": "Jennie (Tokarsky) Diamond",
       "initials": "JD",
@@ -2938,7 +3056,8 @@
       [
         "herschel_h",
         "unknown_brother1",
-        "unknown_brother2"
+        "unknown_brother2",
+        "unknown_brother3"
       ]
     ],
     [
