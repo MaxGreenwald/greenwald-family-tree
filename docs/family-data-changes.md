@@ -305,3 +305,28 @@ The Phase 2 clipping crops and Gigi's two 1958 portraits are now in `clippings/`
 
 - Ariel is added as Alan Farkas's wife, with no surname or dates. Aimee Weitz stays Alan's wife and the mother of Amanda and Andrew.
 - Leif is added as Suzanne Greenwald's husband, with no surname or dates. Bruce Farkas stays Suzanne's husband and the father of David, Alan, and Debra.
+
+## Chesed Shel Emeth headstones, Dec 25 2026
+
+High-resolution BillionGraves headstone photos from Chesed Shel Emeth Cemetery, University City, Missouri, read on Dec 25, 2026. Person ids already in the tree are unchanged. The print posters were not changed. These people are on Jerry and Gigi's side, so they show on the main tree and on the Jerry and Gigi tree. They are not on Honey's.
+
+The stones name fathers. They do not give a town of origin for Joseph Eisenberg, Fanny Eisenberg, Sam Gerstein, or the newly named fathers. David Weinhaus's Social Security record gives his birthplace as Lida, Poland, in 1916. That is his birthplace, not a birthplace written on his parents' stone.
+
+### Already in the tree
+- Israel Weinhaus stays Gedalyah Weinhaus's father. The stone names Gedalyah as son of Reb Yisrael Yehuda.
+- Chaim Tzvi stays Soszia Kazdan's father. The stone names Sosia as daughter of Reb Chaim Hershel. The tree keeps Chaim Tzvi. Tzvi and Hershel are the Hebrew and Yiddish forms of the same given name.
+- Soszia Kazdan was already Gedalyah's wife and Leah's mother. The stone names her Sosia Weinhaus, 1875 to 1934, died May 17, 1934.
+
+### Dates and Hebrew names added
+- Joseph Eisenberg: born 1886, died 1948. Hebrew name Yosef Yozpa. Buried with Fanny in Block 57.
+- Fanny Eisenberg: born 1884. The tree keeps her newspaper death date, January 19, 1969. Hebrew name Feiga.
+- Gedalyah Weinhaus: born 1869, died September 1, 1934. Hebrew name Gedalyahu.
+- Sam Gerstein: born 1884, died April 7, 1927. Hebrew name Shmuel. Find a Grave lists April 6, 1927. The tree keeps April 7, the civil date of 5 Nisan 5687.
+
+### People added
+- **Tzvi Aryeh Eisenberg**, father of Joseph Eisenberg.
+- **Nissan**, father of Fanny Eisenberg. Her maiden surname is not on the stone.
+- **Avraham Gerstein**, father of Sam Gerstein.
+- **Natan Shraga**, father of Hyman Kantor. Bertha (Greenwald) Kantor was already in the tree. Her stone reads Beila, daughter of Reb Baruch, born 1895, died 1984. Hyman's stone reads Chaim Nachum, son of Reb Natan Shraga, born 1893, died 1974. Find a Grave lists her as Bertha Greenwald Kanter.
+
+Sam Gerstein now has a parent and Fanny Gerstein still has two partners. Layout keeps a person with two partners as the center of that row, so Fanny stays between Sol Hoffman and Sam Gerstein.
