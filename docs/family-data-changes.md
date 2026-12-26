@@ -300,3 +300,8 @@ The Phase 2 clipping crops and Gigi's two 1958 portraits are now in `clippings/`
 - Frumi Tokarski: New York death index confirms August 27, 1953 in Buffalo. Bejla Melnick's death date is corrected to April 13, 1928. Rose Reback has two unconfirmed U.S. death leads and still no tree death date. Ida Richmond's note adds husband David Richmond's 1944 Chicago death record.
 - Military notes added for Charles Reeves, Sherwin Kapstein, Edward and Sidney Kapstein (unconfirmed leads), Harry and Sam Tokarsky (memoir testimony, official records not located), Murray Hoffman (Navy V-12), Gerson Barter, Norman Cahners, Paul Primock, and Edward Diamond. Murray's birth year stays 1922. No new people were added.
 - Charles Reeves is a confirmed WWI U.S. Army veteran. His Rhode Island service card shows Kapstein with Reeves handwritten above the name, serial 4,144,686, birth May 7, 1894 in Fall River, induction August 26, 1918, and honorable discharge December 30, 1918.
+
+## Ariel and Leif, Dec 26 2026
+
+- Ariel is added as Alan Farkas's wife, with no surname or dates. Aimee Weitz stays Alan's wife and the mother of Amanda and Andrew.
+- Leif is added as Suzanne Greenwald's husband, with no surname or dates. Bruce Farkas stays Suzanne's husband and the father of David, Alan, and Debra.

@@ -2148,6 +2148,22 @@
       "branch": "greenwald",
       "gender": "F"
     },
+    "ariel_farkas": {
+      "name": "Ariel",
+      "initials": "A",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Wife of Alan Farkas. No surname or dates were given. Aimee Weitz stays Alan's wife and the mother of Amanda and Andrew."
+    },
+    "leif_gw": {
+      "name": "Leif",
+      "initials": "L",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Suzanne Greenwald. No surname or dates were given. Bruce Farkas stays Suzanne's husband and the father of David, Alan, and Debra."
+    },
     "avraham_st": {
       "name": "Avraham Steinmetz",
       "initials": "AS",
@@ -3446,6 +3462,11 @@
       ]
     ],
     [
+      "suzanne_gw",
+      "leif_gw",
+      []
+    ],
+    [
       "david_farkas",
       "mary_squires",
       [
@@ -3460,6 +3481,11 @@
         "amanda_farkas",
         "andrew_farkas"
       ]
+    ],
+    [
+      "alan_farkas",
+      "ariel_farkas",
+      []
     ],
     [
       "debbie_farkas",

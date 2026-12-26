@@ -258,6 +258,8 @@ const PEOPLE = {
   david_farkas: { name: 'David Farkas', initials: 'DF', rel: '1ST COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'M' },
   ora_enosh: { name: 'Ora Enosh', initials: 'OE', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
   aimee_weitz: { name: 'Aimee Weitz', initials: 'AW', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
+  ariel_farkas: { name: 'Ariel', initials: 'A', rel: 'RELATIVE', branch: 'greenwald', gender: 'F', notes: 'Wife of Alan Farkas. No surname or dates were given. Aimee Weitz stays Alan\'s wife and the mother of Amanda and Andrew.' },
+  leif_gw: { name: 'Leif', initials: 'L', rel: 'RELATIVE', branch: 'greenwald', gender: 'M', notes: 'Husband of Suzanne Greenwald. No surname or dates were given. Bruce Farkas stays Suzanne\'s husband and the father of David, Alan, and Debra.' },
   avraham_st: { name: 'Avraham Steinmetz', initials: 'AS', rel: 'RELATIVE', branch: 'greenwald', gender: 'M' },
   esther_gw2: { name: 'Esther Greenwald', initials: 'EG', rel: 'HALF 1ST COUSIN ONCE REMOVED', branch: 'greenwald', gender: 'F' },
   mary_squires: { name: 'Mary Syzumio', initials: 'MS', rel: 'RELATIVE', branch: 'greenwald', gender: 'F' },
@@ -413,8 +415,10 @@ const COUPLES = [
 
   // Suzanne Greenwald & Bruce Farkas [S5]
   ['suzanne_gw', 'bruce_farkas', ['david_farkas', 'alan_farkas', 'debbie_farkas']],
+  ['suzanne_gw', 'leif_gw', []], // Leif is Suzanne's husband. Bruce stays the father of David, Alan, and Debra.
   ['david_farkas', 'mary_squires', ['jacob_farkas', 'shaina_ember']],
   ['alan_farkas', 'aimee_weitz', ['amanda_farkas', 'andrew_farkas']],
+  ['alan_farkas', 'ariel_farkas', []], // Ariel is Alan's wife. Aimee stays the mother of Amanda and Andrew.
   ['debbie_farkas', 'mona_mcdonald', ['naomi_gw', 'jonah_gw']],
 
   // Kapstein [S2]

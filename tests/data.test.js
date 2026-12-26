@@ -125,6 +125,14 @@ test('gift views keep one grandparent side', () => {
   assert.ok(honey.people.e_reeves && honey.people.pamela_r && honey.people.andy_r && honey.people.william_r);
   assert.ok(!honey.people.naomi_gw && !honey.people.debbie_farkas, 'Farkas children are on Jerry’s side, not Honey’s');
   assert.ok(jerry.people.naomi_gw && jerry.people.jonah_gw && jerry.people.debbie_farkas && jerry.people.mona_mcdonald);
+  assert.ok(jerry.people.ariel_farkas && jerry.people.leif_gw && jerry.people.alan_farkas && jerry.people.suzanne_gw);
+  assert.ok(!honey.people.ariel_farkas && !honey.people.leif_gw);
+  assert.deepStrictEqual([...G.spouses.alan_farkas].sort(), ['aimee_weitz', 'ariel_farkas']);
+  assert.deepStrictEqual([...G.spouses.suzanne_gw].sort(), ['bruce_farkas', 'leif_gw']);
+  assert.deepStrictEqual([...G.parents.amanda_farkas].sort(), ['aimee_weitz', 'alan_farkas']);
+  assert.deepStrictEqual([...G.parents.alan_farkas].sort(), ['bruce_farkas', 'suzanne_gw']);
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'max', 'ariel_farkas'), "1st cousin once removed's wife");
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'max', 'leif_gw'), 'great-uncle by marriage');
   assert.ok(jerry.people.boruch_gw && jerry.people.max_shamep && jerry.people.judith_siegel);
   assert.ok(!honey.people.judith_siegel && !honey.people.max_shamep);
   assert.strictEqual(PEOPLE.max_shamep.name, 'Meir Zelig Shapiro');
