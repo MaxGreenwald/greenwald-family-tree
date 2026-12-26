@@ -312,7 +312,7 @@ test('Lomza memorial links stay on the existing Tokarski profiles', () => {
   assert.match(PEOPLE.herschel_h.notes, /Herch Gochroch/);
   assert.match(PEOPLE.frank_gw.notes, /SS Kroonland/);
   assert.match(PEOPLE.murray.notes, /Navy V-12/);
-  assert.strictEqual(PEOPLE.murray.born, '1922, USA');
+  assert.strictEqual(PEOPLE.murray.born, 'Apr 15, 1924, Denver, Colorado');
   assert.ok(has('rose_reback', 'https://collections.yadvashem.org/en/names/10909849') && has('rose_reback', yizkor));
   assert.match(PEOPLE.rose_reback.notes, /Srulke Ribar/);
   assert.match(PEOPLE.rose_reback.notes, /no death date/);
@@ -322,9 +322,9 @@ test('Lomza memorial links stay on the existing Tokarski profiles', () => {
   ['eliz_melnick', 'rose_reback', 'ida_richmond'].forEach(id => {
     assert.match(PEOPLE[id].notes, /memorialized as a possible WWII \/ Holocaust or Eastern European pogrom victim/);
   });
-  assert.match(PEOPLE.herschel_h.notes, /Possible \/ Unconfirmed Research Leads/);
-  assert.match(PEOPLE.herschel_h.notes, /none confirmed to be Harry/);
-  assert.ok(PEOPLE.herschel_h.links.some(l => l.url === 'https://archive.org/details/baltimorecitydir1915rlpo'));
+  assert.match(PEOPLE.herschel_h.notes, /Gochrach/);
+  assert.match(PEOPLE.herschel_h.notes, /SS Rhein/);
+  assert.ok(PEOPLE.herschel_h.links.some(l => l.url === 'https://www.ancestry.com/search/collections/8679/records/357080'));
   ['boruch_gw', 'max_shamep', 's_shapira'].forEach(id => {
     assert.match(PEOPLE[id].notes, /Family origin Shepetovka, Ukraine/);
     assert.match(PEOPLE[id].notes, /Wartime Town History \(Community Context\): Shepetovka/);
@@ -360,7 +360,7 @@ test('Dec 26 primary records and verified downward relatives', () => {
   assert.match(PEOPLE.joseph_e.notes, /Joizip Gersh-Leibovitch Aizenberg/);
   assert.match(PEOPLE.joseph_e.notes, /Noyes, Minnesota/);
   assert.match(PEOPLE.joseph_e.notes, /April 19, 1939/);
-  assert.strictEqual(PEOPLE.sarah_e.born, 'Jan 10, 1912, Rivne (Rowno), Ukraine');
+  assert.strictEqual(PEOPLE.sarah_e.born, 'Jan 23, 1912, Russia');
   assert.strictEqual(PEOPLE.sam_gerstein.born, 'Oct 10, 1884, Kornitza, Volhynia (Wolin)');
   assert.strictEqual(PEOPLE.sam_gerstein.died, 'Apr 6, 1927, St. Louis, Missouri');
   assert.strictEqual(PEOPLE.sam_gerstein.former, 'Schmuel Gerstein');
@@ -414,4 +414,50 @@ test('Dec 26 primary records and verified downward relatives', () => {
   assert.strictEqual(term('fred_weinhaus'), '1st cousin twice removed');
   assert.strictEqual(term('jeremy_kapstein'), '1st cousin twice removed');
   assert.strictEqual(term('molly_cote'), '2nd cousin once removed');
+});
+
+test('Dec 26 Ancestry sweep primary records', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const term = id => F.describe(G, PEOPLE, 'max', id).term;
+  assert.strictEqual(PEOPLE.herschel_h.born, 'Mar 21, 1891, Dorashna, Russia');
+  assert.strictEqual(PEOPLE.herschel_h.former, 'Gochrach');
+  assert.match(PEOPLE.herschel_h.notes, /Hersch Gochroch/);
+  assert.match(PEOPLE.herschel_h.notes, /June 1910/);
+  assert.match(PEOPLE.herschel_h.notes, /December 17, 1919/);
+  assert.strictEqual(PEOPLE.hoffman_gf.name, 'Meir Shmuel');
+  assert.strictEqual(PEOPLE.hoffman_gm.name, 'Grischerl Gochrach');
+  assert.strictEqual(PEOPLE.murray.born, 'Apr 15, 1924, Denver, Colorado');
+  assert.doesNotMatch(JSON.stringify(PEOPLE.murray), /1922/);
+  assert.strictEqual(PEOPLE.max_kapstein.born, 'Mar 21, 1868, Berdichev, Kiev');
+  assert.strictEqual(PEOPLE.max_kapstein.died, 'Apr 11, 1944, Providence, Rhode Island');
+  assert.strictEqual(PEOPLE.rose_kapstein.name, 'Rose (Manes) Kapstein');
+  assert.strictEqual(PEOPLE.joseph_mortlie.name, 'Joseph Mortlie Kapstein');
+  assert.strictEqual(PEOPLE.sarah_shainkin.name, 'Sarah Shainkin');
+  assert.ok(!PEOPLE.abraham_k && !PEOPLE.dora_l);
+  assert.deepStrictEqual([...G.parents.max_kapstein].sort(), ['joseph_mortlie', 'sarah_shainkin']);
+  assert.strictEqual(term('joseph_mortlie'), '3rd great-grandfather');
+  assert.strictEqual(term('sarah_shainkin'), '3rd great-grandmother');
+  assert.strictEqual(PEOPLE.charles_r.former, 'Charles Kaprel Kapstein');
+  assert.match(PEOPLE.charles_r.notes, /between 1930 and 1940/);
+  assert.strictEqual(PEOPLE.minnie_c.born, 'Oct 1897, Russia');
+  assert.match(PEOPLE.minnie_c.notes, /Connors/);
+  assert.match(PEOPLE.minnie_c.notes, /Cahners/);
+  assert.match(PEOPLE.sam_gerstein.notes, /accidental drowning/);
+  assert.match(PEOPLE.sam_gerstein.notes, /Egg candler/);
+  assert.match(PEOPLE.fanny_sol.notes, /Rouses Point/);
+  assert.match(PEOPLE.sidney_g.notes, /August 31, 1926/);
+  assert.strictEqual(PEOPLE.sol.died, 'Jan 22, 1965, St. Louis, Missouri');
+  assert.match(PEOPLE.sol.notes, /no known relation/);
+  assert.match(PEOPLE.joseph_e.notes, /A4477660/);
+  assert.match(PEOPLE.sarah_e.notes, /systemic lupus/);
+  assert.match(PEOPLE.gedalyah_w.notes, /sailed alone/);
+  assert.match(PEOPLE.sonya_k.notes, /Franconia/);
+  assert.match(PEOPLE.sonya_k.notes, /Bejla Berdowska/);
+  assert.strictEqual(PEOPLE.david_weinhaus.born, 'May 16, 1916, Lida, Poland');
+  assert.match(PEOPLE.frank_gw.notes, /6431 Cates Ave/);
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  assert.ok(honey.people.joseph_mortlie && honey.people.sarah_shainkin && honey.people.hoffman_gf && honey.people.hoffman_gm);
+  assert.ok(!jerry.people.joseph_mortlie && !jerry.people.hoffman_gf);
+  assert.ok(jerry.people.david_weinhaus && jerry.people.sam_gerstein && jerry.people.joseph_e);
 });
