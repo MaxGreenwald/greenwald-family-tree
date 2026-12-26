@@ -125,6 +125,14 @@ test('gift views keep one grandparent side', () => {
   assert.ok(honey.people.e_reeves && honey.people.pamela_r && honey.people.andy_r && honey.people.william_r);
   assert.ok(!honey.people.naomi_gw && !honey.people.debbie_farkas, 'Farkas children are on Jerry’s side, not Honey’s');
   assert.ok(jerry.people.naomi_gw && jerry.people.jonah_gw && jerry.people.debbie_farkas && jerry.people.mona_mcdonald);
+  assert.ok(jerry.people.ariel_farkas && jerry.people.leif_gw && jerry.people.alan_farkas && jerry.people.suzanne_gw);
+  assert.ok(!honey.people.ariel_farkas && !honey.people.leif_gw);
+  assert.deepStrictEqual([...G.spouses.alan_farkas].sort(), ['aimee_weitz', 'ariel_farkas']);
+  assert.deepStrictEqual([...G.spouses.suzanne_gw].sort(), ['bruce_farkas', 'leif_gw']);
+  assert.deepStrictEqual([...G.parents.amanda_farkas].sort(), ['aimee_weitz', 'alan_farkas']);
+  assert.deepStrictEqual([...G.parents.alan_farkas].sort(), ['bruce_farkas', 'suzanne_gw']);
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'max', 'ariel_farkas'), "1st cousin once removed's wife");
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'max', 'leif_gw'), 'great-uncle by marriage');
   assert.ok(jerry.people.boruch_gw && jerry.people.max_shamep && jerry.people.judith_siegel);
   assert.ok(!honey.people.judith_siegel && !honey.people.max_shamep);
   assert.strictEqual(PEOPLE.max_shamep.name, 'Meir Zelig Shapiro');
@@ -277,6 +285,55 @@ test('newspaper clippings point at real people', () => {
     if (c.image_file) assert.ok(fs.existsSync(path.join(__dirname, '..', c.image_file)), c.image_file);
     if (c.source_url) assert.match(c.source_url, /^https?:\/\//);
   });
+});
+
+test('Lomza memorial links stay on the existing Tokarski profiles', () => {
+  ['frume_tok_yv', 'shmuel_tok_yv', 'bela_tok_yv', 'rouz_ribak_yv', 'ades_richmond_yv'].forEach(id => {
+    assert.ok(!PEOPLE[id], id + ' should not be a separate person');
+  });
+  assert.strictEqual(PEOPLE.szmul_tok.died, 'Oct 7, 1935, Łomża, Poland');
+  assert.strictEqual(PEOPLE.frieda_tok.died, 'Aug 27, 1953, Buffalo, New York');
+  assert.strictEqual(PEOPLE.eliz_melnick.died, 'Apr 13, 1928, Brooklyn, New York');
+  assert.strictEqual(PEOPLE.ida_richmond.died, '1954, Chicago, Illinois');
+  assert.ok(!PEOPLE.rose_reback.died);
+  const yizkor = 'https://archive.org/details/nybc313861/page/n378/mode/1up';
+  const has = (id, url) => PEOPLE[id].links.some(l => l.url === url);
+  ['szmul_tok', 'frieda_tok'].forEach(id => {
+    assert.ok(has(id, 'https://collections.yadvashem.org/en/names/10915940'));
+    assert.ok(has(id, 'https://collections.yadvashem.org/en/names/10909844'));
+    assert.ok(has(id, yizkor));
+    assert.match(PEOPLE[id].notes, /memorialized as possible WWII \/ Holocaust or Eastern European pogrom victims/);
+    assert.match(PEOPLE[id].notes, /Holocaust death is unconfirmed/);
+  });
+  assert.ok(has('eliz_melnick', 'https://collections.yadvashem.org/en/names/10909845') && has('eliz_melnick', yizkor));
+  assert.match(PEOPLE.eliz_melnick.notes, /David Melnik/);
+  assert.match(PEOPLE.eliz_melnick.notes, /1928/);
+  assert.match(PEOPLE.rose_reback.notes, /Unconfirmed lead/);
+  assert.match(PEOPLE.herschel_h.notes, /Herch Gochroch/);
+  assert.match(PEOPLE.frank_gw.notes, /SS Kroonland/);
+  assert.match(PEOPLE.murray.notes, /Navy V-12/);
+  assert.strictEqual(PEOPLE.murray.born, '1922, USA');
+  assert.ok(has('rose_reback', 'https://collections.yadvashem.org/en/names/10909849') && has('rose_reback', yizkor));
+  assert.match(PEOPLE.rose_reback.notes, /Srulke Ribar/);
+  assert.match(PEOPLE.rose_reback.notes, /no death date/);
+  assert.ok(has('ida_richmond', 'https://collections.yadvashem.org/en/names/10909850') && has('ida_richmond', yizkor));
+  assert.match(PEOPLE.ida_richmond.notes, /Dave Richmond/);
+  assert.match(PEOPLE.ida_richmond.notes, /1954 in Chicago/);
+  ['eliz_melnick', 'rose_reback', 'ida_richmond'].forEach(id => {
+    assert.match(PEOPLE[id].notes, /memorialized as a possible WWII \/ Holocaust or Eastern European pogrom victim/);
+  });
+  assert.match(PEOPLE.herschel_h.notes, /Possible \/ Unconfirmed Research Leads/);
+  assert.match(PEOPLE.herschel_h.notes, /none confirmed to be Harry/);
+  assert.ok(PEOPLE.herschel_h.links.some(l => l.url === 'https://archive.org/details/baltimorecitydir1915rlpo'));
+  ['boruch_gw', 'max_shamep', 's_shapira'].forEach(id => {
+    assert.match(PEOPLE[id].notes, /Family origin Shepetovka, Ukraine/);
+    assert.match(PEOPLE[id].notes, /Wartime Town History \(Community Context\): Shepetovka/);
+    assert.ok(!(PEOPLE[id].links || []).some(l => /yadvashem/i.test(l.url)));
+  });
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  assert.ok(jerry.people.boruch_gw && jerry.people.max_shamep && jerry.people.s_shapira);
+  const blob = JSON.stringify({ PEOPLE, COUPLES, CLIPPINGS });
+  assert.doesNotMatch(blob, /\u2014/);
 });
 
 test('every person is connected to Max', () => {

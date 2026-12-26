@@ -211,3 +211,97 @@ Eitan Noach Mosenkis's wife is Leah, with no surname. Their children, in Connie'
 
 ### Connie's own family
 Brian's note says he has never married. Lori's note says she has never married. Benjamin Micah Simon's note says he has not married. Eliana Belle Simon's husband is Samuel Herman. Their notes say they married in August 2026 and do not have children yet. Connie was already married to Richard Simon, with Eliana and Benjamin, and that couple is unchanged apart from Connie's spelling.
+
+## Phase 1 enrichment, Dec 24 2026
+
+Verified facts copied into person fields, with source links and clipping images where a scan was on hand. Person ids are unchanged. No new people were added. The print posters were not changed. Murray's birth year stays 1922, as Max confirmed. Bruce Norman Greenwald's parentage is not asserted. The Binghamton, New York, Sidney Gerstein is not merged.
+
+### Facts already printed in clippings on main
+- Leah Weinhaus: died April 20, 1949; sister of Mrs. Esther Handsher and Dave Weinhaus; buried at Chesed Shel Emeth. Marriage license June 3, 1933, address 4639A Page.
+- Boruch Greenwald: died September 30, 1936, printed as Ben Greenwald. Funeral from 1380 Clara.
+- Samuel Greenwald: died July 23, 1959, age 62; 5904 Enright; Schaeffer Produce Co.; American Legion and B'nai B'rith; buried at Chesed Shel Emeth.
+- Frank Greenwald: marriage license June 3, 1933, address 1398 Burd; University City addresses 7020 Amherst in 1953 and 7340 Amherst in 1958; partner with Samuel in 1959.
+- Suzanne Greenwald: Suzann in the 1949 and 1958 notices. The 1939 birth notice is only a probable match.
+- Gerald Greenwald: Princeton scholarship 1953, cum laude Princeton 1957, Ford training in Detroit, married June 29, 1958, at the Chase Hotel, then Mackinac Island and Detroit.
+- Gigi Gerstein: Glenda Lee Gerstein; Smith College sophomore in 1958; 7427 Chamberlain, University City.
+- Murray Hoffman: died March 23, 2018, with the career timeline from the Feldman and IJN obituaries. Birth year remains 1922.
+- Maxine Hoffman: married Gerson Barter January 23, 1945; died September 1971.
+
+### Newly verified public records
+- Sarah Eisenberg: died November 3, 1958; buried at Chesed Shel Emeth; funeral at Rindskopf Chapel. Clipping image added.
+- Sidney Gerstein: named as her husband and living in November 1958.
+- Joseph Eisenberg: named as the late Joseph Eisenberg by November 3, 1958.
+- Fanny Eisenberg: named without late in that notice, so living on November 3, 1958. The notice spells her Fannie.
+- Minna Cahners: died April 8, 1974, age 75; born in Liverpool; 24 Stimson Ave; buried at Sharon Memorial Park. The obituary uses Connors. The tree keeps Cahners. Clipping image added.
+- William Reeves: died February 13, 1998, age 73; Harvard 1946 and New York Medical College 1959, checked on the obituary scan; buried at Lincoln Park Cemetery, Warwick. Clipping image added.
+- Norma Reeves: born 1923, Providence; died November 24, 2020.
+- Sherwin Kapstein: born January 5, 1917; died March 24, 2009; youngest of Max and Rose's 12 children. Clipping image added.
+- Charles Reeves: surviving Minna in April 1974, and the late Charles by February 1998. Exact death date not found.
+- Becky Primock, Benjamin Tokarsky, Sam Tokarsky, and Shirley Bloom: four Denver Jewish News / Intermountain Jewish News items from 1921 to 1926.
+
+### New clipping images
+- `clippings/1958-11-04-sarah-gerstein-death-notice.jpg`
+- `clippings/1974-04-08-minna-reeves.jpg`
+- `clippings/1998-02-14-william-reeves.jpg`
+- `clippings/2009-03-24-sherwin-kapstein.jpg`
+
+## Phase 2 Newspapers.com findings, Dec 24 2026
+
+Max approved these verified Newspapers.com findings. Clipping images for this batch were not ready, so the new clippings carry source links only. The print posters were not changed.
+
+- Frank Greenwald: died December 7, 1990; buried at Chesed Shel Emeth; funeral December 9 via Berger Memorial. Marriage license May 26, 1950 to Mrs. Bertha B. Raich. The tree keeps Bertha Ketay as Baruch's mother and does not treat Raich as a confirmed second name. Obituary names Gerald, Susan Farkas, and Baruch (Ora), 10 grandchildren, and late siblings Chaika, Bertha Kantor, Bluma, Samuel, and Morris.
+- Sidney Gerstein: died April 13, 1973, age 64; 7427 Chamberlain, University City; Chesed Shel Emeth. Daughters Glenda Lee Greenwald and Sally Ann (Mrs. Marc) Helfer. This is the University City Sidney, not a Binghamton merge.
+- Fanny Gerstein: died January 1, 1967, age 74. The notice names her Feiga Gerstein Hoffman. The tree keeps Fanny. Sol Hoffman died before January 1, 1967.
+- Joseph Eisenberg: already marked deceased before November 3, 1958. Newspapers.com citation added.
+- Fanny Eisenberg: died January 19, 1969; buried at Chesed Shel Emeth. Notice names Sarah (Sidney) Gerstein and Steven (Helen) Eisenberg. Sarah's 1958 notice still names brother Adam.
+- Samuel Greenwald: the tree keeps July 23, 1959. The July 23 notice prints that date, and the same day's obituary says he died today. Newspapers.com citation, Schaeffer Produce from about 1924, and daughters Dorothy and Marion added.
+- Esther (Weinhaus) Handsher and David Handsher: both died March 20, 1973; buried at Chesed Shel Emeth. Added as Leah's sister and her husband. Children Sandra and David Handsher are named in notes only.
+
+## Newspapers.com clipping images and Sam Gerstein, Dec 24 2026
+
+The Phase 2 clipping crops and Gigi's two 1958 portraits are now in `clippings/` and wired to the matching clippings. The print posters were not changed.
+
+- **Sam Gerstein** is added as Sidney Gerstein's father. The January 5, 1958 Post-Dispatch engagement notice names him as the late Sam Gerstein. Sol Hoffman stays Sidney's stepfather, and that parent link is unchanged.
+- The January 5, 1958 engagement notice: cocktail party at 7427 Chamberlain Ave, University City, on December 28, 1957. Glenda Lee Gerstein was a University City High School graduate and a Smith College sophomore. Gerald Greenwald had graduated cum laude from Princeton in 1957. The wedding was tentatively planned for August.
+- The July 13, 1958 Post-Dispatch printed Gigi's bridal portrait as Mrs. Gerald Greenwald, the former Miss Glenda Lee Gerstein.
+- The March 21, 1973 Post-Dispatch crop filed as David Handsher is Esther Handsher's notice. It names children Gary, Sandra, and David Handsher. It does not give David Handsher's death date, so that date is no longer asserted.
+
+### New clipping images
+- `clippings/1958-01-05-glenda-gerstein-engagement.png`
+- `clippings/1958-07-13-mrs-gerald-greenwald-wedding-portrait.png`
+- `clippings/1990-12-09-frank-greenwald-obit.png`
+- `clippings/1973-04-15-sidney-gerstein-obit.png`
+- `clippings/1973-04-25-sidney-gerstein-jewish-light.png`
+- `clippings/1967-02-01-feiga-gerstein-hoffman-obit.png`
+- `clippings/1959-07-23-samuel-greenwald-obit.png`
+- `clippings/1950-05-26-frank-bertha-marriage-license.png`
+- `clippings/1973-03-21-david-handsher-obit.png`
+- `clippings/1973-04-04-esther-handsher-obit.png`
+
+## Wartime town history and likely Lomza relatives, Dec 24 2026
+
+- Harry (Herschel Wolf) Hoffman, born Hoch-Roch: birthplace is now Bereznitsa (Bereżnica), Sarny district, Volhynia. Family memory calls it "Berz-Niche, Belarus." Murray Hoffman's 2004 memoir names three older brothers, so a third unnamed brother is on the tree. His note includes the Bereznitsa wartime town history and the Yad Vashem killing-site link.
+- Benjamin Tokarsky: birthplace and hometown Łomża, Poland. Married Esther Silverman in Vilnius. In New York by 1889. Notes include the Łomża ghetto and the Ponary killings in Vilnius.
+- Five Yad Vashem Łomża memorial-book names are shown with a dotted line from Bendet Baruch Tokarski and labeled Likely relative (unconfirmed). They are not recorded as his children. The print posters were not changed.
+
+## Round 2 Holocaust archive notes, Dec 24 2026
+
+- The separate dotted-line group is removed. The five Yad Vashem names match Szmul and Frumi Tokarski and three of their daughters already in the tree: Elizabeth (Bejla) Melnick, Rose Reback, and Ida (Odis) Richmond.
+- Those five profiles now link the Yad Vashem pages and the 1957 Lomza Yizkor book, page 353. The notes say they are memorialized as possible WWII, Holocaust, or Eastern European pogrom victims. Death dates are unchanged. Yad Vashem's murdered index conflicts with the tree dates for Szmul (1935 in Lomza), Frumi (1953 in Buffalo), Bejla (1925 in Brooklyn), and Ida (1954 in Chicago). Rose has no death date.
+- Boruch Greenwald, Meir Zelig Shapiro, and S. Shapira now note family origin in Shepetovka, Ukraine, and the Shepetovka wartime town history. No unrelated Shepetovka Shapiro Yad Vashem records are linked. The print posters were not changed.
+- Herschel (Harry W.) Hoffman now has a Possible / Unconfirmed Research Leads note for Baltimore city directory listings from 1908 to 1923. None of those listings is confirmed to be Harry.
+
+## Vital, immigration, business, and military records, Dec 24 2026
+
+- Harry Hoffman: Denver naturalization petitions name him Herch Gochroch and record the SS Rhein arrival in Baltimore on October 24, 1910. The petitions print birth as March 21, 1891. The tree keeps March 17, 1894. His 1917 draft registration is noted, and the 1930 census veteran columns are blank, so the note says registration only.
+- Frank Greenwald: 1928 naturalization petition gives birth January 6, 1905 in Shepetovka, the name Froem Grunwald, and arrival on the SS Kroonland on March 27, 1921. Business note adds Schaeffer Produce until 1961 and a Peoria delicatessen until 1974.
+- Samuel Greenwald: 1959 death certificate marks WWI armed forces service. American Legion membership was already on the profile.
+- Boruch and Keila Greenwald: 1936 and 1933 Missouri death certificates added. Keila's death date is January 30, 1933.
+- Frumi Tokarski: New York death index confirms August 27, 1953 in Buffalo. Bejla Melnick's death date is corrected to April 13, 1928. Rose Reback has two unconfirmed U.S. death leads and still no tree death date. Ida Richmond's note adds husband David Richmond's 1944 Chicago death record.
+- Military notes added for Charles Reeves, Sherwin Kapstein, Edward and Sidney Kapstein (unconfirmed leads), Harry and Sam Tokarsky (memoir testimony, official records not located), Murray Hoffman (Navy V-12), Gerson Barter, Norman Cahners, Paul Primock, and Edward Diamond. Murray's birth year stays 1922. No new people were added.
+- Charles Reeves is a confirmed WWI U.S. Army veteran. His Rhode Island service card shows Kapstein with Reeves handwritten above the name, serial 4,144,686, birth May 7, 1894 in Fall River, induction August 26, 1918, and honorable discharge December 30, 1918.
+
+## Ariel and Leif, Dec 26 2026
+
+- Ariel is added as Alan Farkas's wife, with no surname or dates. Aimee Weitz stays Alan's wife and the mother of Amanda and Andrew.
+- Leif is added as Suzanne Greenwald's husband, with no surname or dates. Bruce Farkas stays Suzanne's husband and the father of David, Alan, and Debra.
