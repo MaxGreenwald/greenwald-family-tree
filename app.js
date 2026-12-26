@@ -287,8 +287,13 @@
   let current = null;
   const chip = id => `<button class="chip" data-go="${id}"><span class="d" style="background:${color(id)}">${esc(FAM[id].initials)}</span>${esc(FAM[id].name)}</button>`;
   const group = (title, list) => list.length ? `<h3>${title}</h3><div class="chips">${list.map(chip).join('')}</div>` : '';
-  // Online sources (obituaries, Find a Grave, notices). Only http(s) URLs are rendered.
-  const safeUrl = u => /^https?:\/\//i.test(String(u || '')) ? String(u) : '';
+  // Online sources (obituaries, Find a Grave, notices). http(s) URLs and same-site paths are rendered.
+  const safeUrl = u => {
+    const s = String(u || '');
+    if (/^https?:\/\//i.test(s)) return s;
+    if (/^[a-z0-9][a-z0-9._/-]*\/?$/i.test(s) && !s.includes('..')) return assetSrc(s);
+    return '';
+  };
   function photoCreditHtml(p) {
     if (!p.photo) return '';
     const href = safeUrl(p.photoSource);
@@ -299,7 +304,7 @@
   function linksSection(p) {
     const links = (p.links || []).filter(l => l && safeUrl(l.url));
     if (!links.length) return '';
-    return `<h3>Links</h3><ul class="links">${links.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label || l.url)}</a></li>`).join('')}</ul>`;
+    return `<h3>Links</h3><ul class="links">${links.map(l => `<li><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">${esc(l.label || l.url)}</a></li>`).join('')}</ul>`;
   }
   const clipDate = iso => {
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');

@@ -5,6 +5,7 @@ Live site: https://maxgreenwald.github.io/greenwald-family-tree/
 A static site, no build step. Open `index.html` in a browser.
 
 - `data.js`: the family (people and who is whose parent/partner). This is the only file to edit when adding family.
+- `sam-gerstein/`: a one-page account of Sam Gerstein, linked from his card.
 - `family.js`: layout and relationship logic (no browser code, tested in Node).
 - `app.js`, `styles.css`: the interface.
 - `npm test`: checks the data is intact and the layout has no overlaps.
