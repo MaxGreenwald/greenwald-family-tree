@@ -372,8 +372,8 @@ Verified primary records from the December 26, 2026 Ancestry.com All Access swee
 ### Reeves / Kapstein / Cahners
 - Max Kapstein: born March 21, 1868, Berdichev, Kiev; arrived New York December 10, 1885; naturalized in Fall River on April 13, 1897; died April 11, 1944, Providence. Wife Rose Manes.
 - Max's parents: Joseph Mortlie Kapstein and Sarah Shainkin replace the earlier 23andMe pair Abraham Kapstein and Dora Lieberman.
-- Charles R. Reeves, born Charles Kaprel Kapstein: May 1894, Fall River. Married Minna in Boston in 1919. Listed as Kapstein in the 1930 Stoughton census and as Reeves in the 1940 Old Orchard Beach census.
-- Minna: 1900 Stoughton census gives birth in October 1897 in Russia. The 1974 obituary still mentions Liverpool, and that conflict stays in the note. The 1919 marriage uses Connors. Channing's birth record uses Cahners. Samuel and Celia notes record the 1900 Connor / Celia census spellings.
+- Charles R. Reeves, born Charles Kaprel Kapstein: May 1894, Fall River. Married Minna in Boston in 1921. Listed as Kapstein in the 1930 Stoughton census and as Reeves in the 1940 Old Orchard Beach census.
+- Minna: 1900 Stoughton census gives birth in October 1897 in Russia. The 1974 obituary still mentions Liverpool, and that conflict stays in the note. The 1921 marriage uses Connors. Channing's birth record uses Cahners. Samuel and Celia notes record the 1900 Connor / Celia census spellings.
 
 ### Gerstein / Eisenberg
 - Sam Gerstein: egg candler at S.P. Kahan, later delicatessen. Died April 6, 1927, accidental drowning in the Mississippi River.
@@ -398,3 +398,14 @@ The longer Sam Gerstein account is on a separate page, `sam-gerstein/`, titled T
 - **Leah (Weinhaus) Greenwald**: Missouri death certificate 17973, Ancestry 60382/1236489. Died April 20, 1949, at home at 515 N. North & South Rd., University City, Missouri. Age 38, printed a038. Parents Gdalia Weinhaus and Sosia Kazdan. Cause: recurrent ovarian cancer, Carcinoma of Ovary, duration 1 year 2 months, with intestinal obstruction. Same cancer as her mother Soszia Kazdan Weinhaus in 1934.
 - **Feiga (Kraiselman) Gerstein and Solomon Hoffman**: marriage license published in the *St. Louis Globe-Democrat*, March 24, 1937, page 24: "Solomon Hoffman, 5718 Waterman / Mrs. Feiga Gerstein, 1241 North Kingshighway". The marriage is March 1937.
 - **Esther (Weinhaus) Handsher**: the March 21, 1973 *St. Louis Post-Dispatch* death notice names only Esther, age 59, of 633A Canterbury, died March 20, 1973. David Handsher in that notice is her son, born August 11, 1948, not her husband. The earlier husband link is removed. `david_handsher` stays in the tree as Esther's son. Gary and Sandra Handsher stay in Esther's note.
+
+## Wave 4 Ancestry primary records and Honey's notes, Dec 26 2026
+
+Verified Ancestry.com scans from the December 26, 2026 Wave 4 sweep, plus firsthand notes from Eleanor (Honey) Hoffman, Charles and Minna's daughter. Person ids stay the same. The print posters were not changed. The snapshot was regenerated on purpose. The nine scans are in `clippings/` and show on the matching person cards.
+
+- **Ben and Kala Greenwald**: 1930 census at 5205 Gilmore Ave, St. Louis, indexed Greenauld. Ben 65, immigrated 1921, alien, retired. Kaller 63. Children Blume 35, Morris 28, and Frank 24. Daughter Bertha Kenter 38 and grandson Nathan Kenter 4. A 1920 census index lead for Samuel and Bertha Greenwald at 2945 Dickson St is noted and was not downloaded.
+- **Sidney and Sarah Gerstein**: 1940 draft card prints birth March 10, 1910, Russia. The tree keeps February 16, 1910. 1930 census at 5108 Easton Ave with mother Faren. 1940 census at 5791 Kingsbury Ave. 1950 census in University City at 7421 Chamberlain Ave, indexed Cham Herlain.
+- **Benjamin and Esther Tokarsky**: 1910 census at 2715 Arapahoe St, Denver, with Rose age 15. 1930 census: Esther widowed at 2514 Champa St. Lucile L Bates in the same dwelling is named in Esther's note only. The Sunshine/Ginsberg Ancestry family tree is recorded as a member-tree lead, not a primary document. It lists Esther Silverman and Rose born February 5, 1897 in New York City. The tree keeps Rose's February 5, 1896 Russia date.
+- **Charles Kapstein / Reeves**: 1917 draft card reads Charles Reeves Kapstein. 1942 draft card reads Charles Manes Reeves. Honey says Reeves was already his middle name, Manes became the new middle name, and the family put Reeves out front around 1938 while building Oceanside Village in Old Orchard Beach, Maine, for business reasons because of antisemitism. She still has a town hall property paper with the Kapstein name.
+- **Minna Cahners**: Honey says Minna was born at sea on a ship sailing from America back to Europe that landed in Liverpool, which is why the obituary says Liverpool and the 1900 census says Russia.
+- **Marriage year**: the Massachusetts marriage index lists Kapstein, Charles R, Boston, 1921, volume 1, page 123, on a page headed Index to Marriages in Massachusetts 1921-1925. Honey also remembers 1921. Earlier notes that said 1919 for this marriage are corrected to 1921.

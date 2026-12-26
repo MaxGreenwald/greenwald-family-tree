@@ -222,11 +222,13 @@
       "branch": "gerald",
       "gender": "F",
       "born": "1933, USA",
-      "notes": "MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are Sidney Gerstein and Sarah Eisenberg. The January 5, 1958 engagement notice gives her full name as Glenda Lee Gerstein, a University City High School graduate and a sophomore at Smith College. The engagement was announced at a cocktail party at 7427 Chamberlain Ave, University City, on December 28, 1957. The notice names her grandparents Mrs. Joseph Eisenberg, Mr. Eisenberg, Mrs. Sol Hoffman, and the late Sam Gerstein. Her sister Sally Ann Gerstein was maid of honor at the June 1958 wedding. The July 13, 1958 Post-Dispatch printed her bridal portrait as Mrs. Gerald Greenwald, the former Miss Glenda Lee Gerstein.",
+      "notes": "MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are Sidney Gerstein and Sarah Eisenberg. The January 5, 1958 engagement notice gives her full name as Glenda Lee Gerstein, a University City High School graduate and a sophomore at Smith College. The engagement was announced at a cocktail party at 7427 Chamberlain Ave, University City, on December 28, 1957. The notice names her grandparents Mrs. Joseph Eisenberg, Mr. Eisenberg, Mrs. Sol Hoffman, and the late Sam Gerstein. Her sister Sally Ann Gerstein was maid of honor at the June 1958 wedding. The 1940 census lists her as Glendo, age 2, in Sidney and Sarah Gerstein's household at 5791 Kingsbury Ave, St. Louis. The 1950 census lists the family in University City at 7421 Chamberlain Ave, indexed as Cham Herlain. The July 13, 1958 Post-Dispatch printed her bridal portrait as Mrs. Gerald Greenwald, the former Miss Glenda Lee Gerstein.",
       "sources": [
         "MyHeritage family site",
         "Prabook",
-        "St. Louis Post-Dispatch"
+        "St. Louis Post-Dispatch",
+        "1940 United States Federal Census",
+        "1950 United States Federal Census"
       ],
       "links": [
         {
@@ -236,6 +238,14 @@
         {
           "label": "Bridal portrait, St. Louis Post-Dispatch, Jul 13, 1958",
           "url": "https://www.newspapers.com/image/141996460/"
+        },
+        {
+          "label": "1940 census, 5791 Kingsbury Ave, St. Louis",
+          "url": "https://www.ancestry.com/search/collections/2442/records/87257943"
+        },
+        {
+          "label": "1950 census, University City, Chamberlain Ave",
+          "url": "https://www.ancestry.com/search/collections/62308/records/139830983"
         }
       ]
     },
@@ -246,8 +256,10 @@
       "branch": "reeves",
       "gender": "F",
       "born": "1932, USA",
+      "notes": "Honey, daughter of Charles and Minna Reeves. On December 26, 2026 she shared three family stories. Charles used Reeves because it was already his middle name, and Manes, a name shared with the Manes relatives, became the new middle name. Around 1938, as the family began building Oceanside Village in Old Orchard Beach, Maine, they put Reeves out front as the surname, a business choice in a place where antisemitism made a Jewish-sounding name costly. She still has a town hall property paper that carries the older Kapstein name. She also says her mother Minna was born at sea, on a ship sailing from America back to Europe that landed in Liverpool, England. And she remembers her parents marrying in 1921.",
       "sources": [
-        "MyHeritage family site"
+        "MyHeritage family site",
+        "Eleanor (Honey) Hoffman, oral history, Dec 26, 2026"
       ],
       "links": [
         {
@@ -336,15 +348,25 @@
       "gender": "F",
       "born": "Nov 29, 1936",
       "died": "Jul 31, 2019, Los Angeles, California",
-      "notes": "Gigi's sister. The earlier tree spelled her surname Gidden. The July 1958 wedding report names her Sally Ann Gerstein, maid of honor for her sister. Sidney Gerstein's April 1973 notice names her Sally Ann (Mrs. Marc) Helfer. Born November 29, 1936. Died July 31, 2019. Service August 4, 2019, at Hillside Memorial Park, Los Angeles. The Los Angeles Times notice names her husband Marc, sister Glenda, and brother-in-law Jerry. She had no biological children. The notice names stepsons Mitchell and Jeffrey Helfer, step-grandchildren Alexis, Brett, and Marc, and step-great-granddaughter Sofie. Those stepchildren are not separate people in the tree.",
+      "notes": "Gigi's sister. The earlier tree spelled her surname Gidden. The July 1958 wedding report names her Sally Ann Gerstein, maid of honor for her sister. Sidney Gerstein's April 1973 notice names her Sally Ann (Mrs. Marc) Helfer. Born November 29, 1936. Died July 31, 2019. Service August 4, 2019, at Hillside Memorial Park, Los Angeles. The Los Angeles Times notice names her husband Marc, sister Glenda, and brother-in-law Jerry. She had no biological children. The notice names stepsons Mitchell and Jeffrey Helfer, step-grandchildren Alexis, Brett, and Marc, and step-great-granddaughter Sofie. Those stepchildren are not separate people in the tree. The 1940 census lists her as Sally A, age 3, at 5791 Kingsbury Ave. The 1950 census lists the household in University City at 7421 Chamberlain Ave.",
       "sources": [
         "St. Louis Post-Dispatch",
-        "Los Angeles Times"
+        "Los Angeles Times",
+        "1940 United States Federal Census",
+        "1950 United States Federal Census"
       ],
       "links": [
         {
           "label": "Obituary: Sally A. Helfer, Los Angeles Times, Aug 2, 2019",
           "url": "https://www.legacy.com/us/obituaries/latimes/name/sally-helfer-obituary?id=8652192"
+        },
+        {
+          "label": "1940 census, 5791 Kingsbury Ave, St. Louis",
+          "url": "https://www.ancestry.com/search/collections/2442/records/87257943"
+        },
+        {
+          "label": "1950 census, University City, Chamberlain Ave",
+          "url": "https://www.ancestry.com/search/collections/62308/records/139830983"
         }
       ]
     },
@@ -403,16 +425,21 @@
       "gender": "M",
       "born": "Jan 6, 1905, Shepetovka",
       "died": "Dec 7, 1990",
-      "notes": "Marriage license June 3, 1933, address 1398 Burd. Living in University City by 1939. Address 7020 Amherst Ave, University City, in 1953, and 7340 Amherst Ave in 1958. Partner with his brother Samuel in Schaeffer Produce Co. A marriage license published May 26, 1950 names Mrs. Bertha B. Raich, 5885A Wabada. The December 1990 notice names his wife as Bertha Greenwald. The tree keeps Bertha Ketay as Baruch's mother and does not treat Raich or Bertha Greenwald as a second name for her. Died December 7, 1990. Funeral December 9, 1990, via Berger Memorial. Buried at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. Contributions to Shaare Zedek Synagogue. The obituary names children Gerald (Glenda) Greenwald, Susan Farkas, and Baruch (Ora) Greenwald, and 10 grandchildren. It names siblings Chaika Steinberg, Bertha Kantor, Bluma Greenwald, Samuel Greenwald, and Morris Greenwald, all late by December 1990. The 1928 St. Louis naturalization petition, certificate 17741, sworn September 10, 1928, is signed Froem Grunwald, with a pencil note to change the name to Frank Greenwald. It gives birth on January 6, 1905 in Sepetovka (Shepetovka), Russia. He sailed from Antwerp, Belgium on March 17, 1921 and arrived in New York on March 27, 1921 aboard the SS Kroonland. He was a paper carrier living at 5205 Gilmore Ave, St. Louis. The witness was Samuel Grunwald, merchant, 2920 Semple Ave. He operated Schaeffer Produce Co. on Third Street in downtown St. Louis with brother Sam until 1961, then ran a delicatessen in Peoria, Illinois until 1974. The 1940 WWII draft card, serial 3173, order 108, lists 6431 Cates Ave, telephone Delmar 1507, self-employed at 711 N. 3rd St., wholesale poultry. The 1940 census lists 6431 Cates Ave. The 1950 census lists him as widowed, living with brother Samuel and Ray at 7335 W Park Edge. The December 9, 1990 Post-Dispatch obituary names his five siblings: Chaika Steinberg, Bertha Kantor, Bluma, Samuel, and Morris.",
+      "notes": "Marriage license June 3, 1933, address 1398 Burd. Living in University City by 1939. Address 7020 Amherst Ave, University City, in 1953, and 7340 Amherst Ave in 1958. Partner with his brother Samuel in Schaeffer Produce Co. A marriage license published May 26, 1950 names Mrs. Bertha B. Raich, 5885A Wabada. The December 1990 notice names his wife as Bertha Greenwald. The tree keeps Bertha Ketay as Baruch's mother and does not treat Raich or Bertha Greenwald as a second name for her. Died December 7, 1990. Funeral December 9, 1990, via Berger Memorial. Buried at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. Contributions to Shaare Zedek Synagogue. The obituary names children Gerald (Glenda) Greenwald, Susan Farkas, and Baruch (Ora) Greenwald, and 10 grandchildren. It names siblings Chaika Steinberg, Bertha Kantor, Bluma Greenwald, Samuel Greenwald, and Morris Greenwald, all late by December 1990. The 1928 St. Louis naturalization petition, certificate 17741, sworn September 10, 1928, is signed Froem Grunwald, with a pencil note to change the name to Frank Greenwald. It gives birth on January 6, 1905 in Sepetovka (Shepetovka), Russia. He sailed from Antwerp, Belgium on March 17, 1921 and arrived in New York on March 27, 1921 aboard the SS Kroonland. He was a paper carrier living at 5205 Gilmore Ave, St. Louis. The witness was Samuel Grunwald, merchant, 2920 Semple Ave. He operated Schaeffer Produce Co. on Third Street in downtown St. Louis with brother Sam until 1961, then ran a delicatessen in Peoria, Illinois until 1974. The 1940 WWII draft card, serial 3173, order 108, lists 6431 Cates Ave, telephone Delmar 1507, self-employed at 711 N. 3rd St., wholesale poultry. The 1940 census lists 6431 Cates Ave. The 1950 census lists him as widowed, living with brother Samuel and Ray at 7335 W Park Edge. The December 9, 1990 Post-Dispatch obituary names his five siblings: Chaika Steinberg, Bertha Kantor, Bluma, Samuel, and Morris. The 1930 census lists him, age 24, still at home with Ben and Kala at 5205 Gilmore Ave, St. Louis, the same address he gave on the 1928 naturalization petition. The census indexes the surname as Greenauld.",
       "sources": [
         "FamilySearch",
         "St. Louis Post-Dispatch",
         "St. Louis Jewish Light",
         "U.S. WWII draft registration",
+        "1930 United States Federal Census",
         "1940 United States Federal Census",
         "1950 United States Federal Census"
       ],
       "links": [
+        {
+          "label": "1930 census, 5205 Gilmore Ave, St. Louis",
+          "url": "https://www.ancestry.com/search/collections/6224/records/3903764"
+        },
         {
           "label": "WWII draft card, Frank Greenwald",
           "url": "https://www.ancestry.com/search/collections/2238/records/15828500"
@@ -494,17 +521,37 @@
       "gender": "M",
       "born": "Feb 16, 1910",
       "died": "Apr 13, 1973",
-      "notes": "Birth name Schaika. Born February 16, 1910. Named as Sarah Gerstein's husband and living in the November 4, 1958, Post-Dispatch notice. The January 5, 1958 engagement notice names his father as the late Sam Gerstein. In January 1926 he and his mother Feiga were living in Montreal, Canada. They were pre-examined in Montreal on August 28, 1926, on Form 524 head-tax Alien Certificate 542173, and entered the United States at Rouses Point, New York, on August 31, 1926, bound for St. Louis. The manifest remarks read \"Son 16 yrs.\" Died April 13, 1973, age 64. Lived at 7427 Chamberlain, University City. Buried at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. The notices name daughters Glenda Lee (Mrs. Gerald) Greenwald and Sally Ann (Mrs. Marc) Helfer. This is the University City Sidney Gerstein.",
+      "notes": "Birth name Schaika. Born February 16, 1910. The October 16, 1940 WWII draft card prints March 10, 1910, Russia, and that card date matches the death-certificate birth date. The tree keeps February 16, 1910. Named as Sarah Gerstein's husband and living in the November 4, 1958, Post-Dispatch notice. The January 5, 1958 engagement notice names his father as the late Sam Gerstein. In January 1926 he and his mother Feiga were living in Montreal, Canada. They were pre-examined in Montreal on August 28, 1926, on Form 524 head-tax Alien Certificate 542173, and entered the United States at Rouses Point, New York, on August 31, 1926, bound for St. Louis. The manifest remarks read \"Son 16 yrs.\" Died April 13, 1973, age 64. Lived at 7427 Chamberlain, University City. Buried at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. The notices name daughters Glenda Lee (Mrs. Gerald) Greenwald and Sally Ann (Mrs. Marc) Helfer. This is the University City Sidney Gerstein. The 1930 census lists him as head, age 21, with his mother Faren, the census spelling of Feiga, at 5108 Easton Ave, St. Louis. He immigrated in 1927, was still an alien, and worked as a grocery clerk. The October 16, 1940 draft card, serial 1973, lists 5791 Kingsbury, St. Louis, employer Rozelle Inc. at 6119 Bartiner, 6 feet, 185 pounds, brown hair, gray eyes, and next of kin wife Sarah Gerstein. The 1940 census lists the same Kingsbury address: Sidney 32, Sarah 28, Sally A 3, and Glendo, the census spelling of Glenda, 2, with a maid in the home. He was naturalized and a business owner. The 1950 census lists University City at 7421 Chamberlain Ave, indexed as Cham Herlain, with Sidney a wholesale drugs owner. A Newspapers.com index entry for July 13, 1958 is daughter Glenda's wedding notice, later at 7427 Chamberlain.",
       "sources": [
         "St. Louis Post-Dispatch",
         "St. Louis Jewish Light",
         "FamilySearch",
-        "U.S. border crossings from Canada"
+        "U.S. border crossings from Canada",
+        "U.S. WWII draft registration",
+        "1930 United States Federal Census",
+        "1940 United States Federal Census",
+        "1950 United States Federal Census"
       ],
       "links": [
         {
           "label": "Montreal pre-examination and Rouses Point arrival, August 1926",
           "url": "https://www.ancestry.com/search/collections/2055/records/1202978"
+        },
+        {
+          "label": "WWII draft card, October 16, 1940",
+          "url": "https://www.ancestry.com/search/collections/2238/records/15591520"
+        },
+        {
+          "label": "1930 census, 5108 Easton Ave, St. Louis",
+          "url": "https://www.ancestry.com/search/collections/6224/records/1353436"
+        },
+        {
+          "label": "1940 census, 5791 Kingsbury Ave, St. Louis",
+          "url": "https://www.ancestry.com/search/collections/2442/records/87257943"
+        },
+        {
+          "label": "1950 census, University City, Chamberlain Ave",
+          "url": "https://www.ancestry.com/search/collections/62308/records/139830983"
         },
         {
           "label": "Death notice of wife Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958",
@@ -528,15 +575,26 @@
       "gender": "F",
       "born": "Jan 23, 1912, Russia",
       "died": "Nov 3, 1958, St. Louis, Missouri",
-      "notes": "Born January 23, 1912, in Russia. Joseph Eisenberg's immigration papers also print January 10, 1912, in Rivne (Rowno), Ukraine. Beloved wife of Sidney Gerstein, mother of Sally Gerstein and Mrs. Glenda Greenwald, daughter of Fannie and the late Joseph Eisenberg, and sister of Adam Eisenberg. Died November 3, 1958, at age 46, at Jewish Hospital, St. Louis. Lived at 7427 Chamberlain Ave, University City. Missouri death certificate 58-041603 gives the cause as systemic lupus (Lupus Erythematosus Disseminata). Funeral from Rindskopf Chapel, 5212 Delmar Blvd. Buried at Chesed Shel Emeth Cemetery, St. Louis.",
+      "notes": "Born January 23, 1912, in Russia. Joseph Eisenberg's immigration papers also print January 10, 1912, in Rivne (Rowno), Ukraine. Beloved wife of Sidney Gerstein, mother of Sally Gerstein and Mrs. Glenda Greenwald, daughter of Fannie and the late Joseph Eisenberg, and sister of Adam Eisenberg. Died November 3, 1958, at age 46, at Jewish Hospital, St. Louis. Lived at 7427 Chamberlain Ave, University City. Missouri death certificate 58-041603 gives the cause as systemic lupus (Lupus Erythematosus Disseminata). Funeral from Rindskopf Chapel, 5212 Delmar Blvd. Buried at Chesed Shel Emeth Cemetery, St. Louis. The 1940 census lists her, age 28, with Sidney, Sally, and Glenda at 5791 Kingsbury Ave. The 1950 census lists the household in University City at 7421 Chamberlain Ave. Sidney's 1940 draft card names Mrs. Sarah Gerstein as next of kin.",
       "sources": [
         "Missouri death certificate, 1958",
-        "St. Louis Post-Dispatch"
+        "St. Louis Post-Dispatch",
+        "1940 United States Federal Census",
+        "1950 United States Federal Census",
+        "U.S. WWII draft registration"
       ],
       "links": [
         {
           "label": "Missouri death certificate, Sarah Gerstein, no. 58-041603",
           "url": "https://www.ancestry.com/search/collections/60382/records/62327282"
+        },
+        {
+          "label": "1940 census, 5791 Kingsbury Ave, St. Louis",
+          "url": "https://www.ancestry.com/search/collections/2442/records/87257943"
+        },
+        {
+          "label": "1950 census, University City, Chamberlain Ave",
+          "url": "https://www.ancestry.com/search/collections/62308/records/139830983"
         },
         {
           "label": "Death notice, St. Louis Post-Dispatch, Nov 4, 1958",
@@ -641,16 +699,22 @@
       "gender": "F",
       "born": "Feb 5, 1896, Russia",
       "died": "Mar 2, 1981, Mount Nebo, Denver, Colorado",
-      "notes": "Married Harry (Herschel) W. Hoffman in Denver on December 17, 1919.",
+      "notes": "Married Harry (Herschel) W. Hoffman in Denver on December 17, 1919. The 1910 census lists her as Rose, age 15, in Benjamin and Esther Tokarsky's household at 2715 Arapahoe St, Denver. Some lines on that page are indexed To Karsky. The Sunshine/Ginsberg Ancestry family tree, owned by Elizabeth Sunshine, tree 175879016, person 182672267274, is a member-tree lead rather than a primary document. That tree lists Rose born February 5, 1897 in New York City, with parents Benjamin Tokarsky and Esther Silverman. The tree here keeps February 5, 1896, Russia.",
       "sources": [
         "MyHeritage family site",
         "BillionGraves",
-        "Denver marriage records, 1919"
+        "Denver marriage records, 1919",
+        "1910 United States Federal Census",
+        "Ancestry family tree lead, Sunshine/Ginsberg"
       ],
       "links": [
         {
           "label": "Denver marriage to Harry Hoffman, December 17, 1919",
           "url": "https://www.ancestry.com/search/collections/61366/records/183471"
+        },
+        {
+          "label": "1910 census, 2715 Arapahoe St, Denver",
+          "url": "https://www.ancestry.com/search/collections/7884/records/2000051"
         }
       ]
     },
@@ -662,17 +726,29 @@
       "gender": "M",
       "born": "May 7, 1894, Fall River, Massachusetts",
       "former": "Charles Kaprel Kapstein",
-      "notes": "Born Charles Kaprel Kapstein in May 1894 in Fall River, Massachusetts. The 1900 census lists the household at 167 Washington St, Fall River. The 1910 census lists 6 Wheaton St, Providence. Married Minna M. Connors / Cahners in Boston in 1919. WWI veteran and wool merchant. The 1930 census lists the family as Kapstein at 546 Pearl St, Stoughton, Massachusetts. The 1940 census lists them as Reeves on East Grand Ave, Old Orchard Beach, Maine, with 10 children including 7-year-old Elinor S. (\"Honey\"). The 1950 census lists 24 Stimson Ave, Providence. The Kapstein to Reeves surname change therefore falls between 1930 and 1940. Named as Minna's surviving husband in April 1974, and as the late Charles Reeves in William's February 1998 obituary. An exact death date has not been found. Confirmed WWI U.S. Army veteran. The Rhode Island State Archives card names him Kapstein Charles R___, with Reeves handwritten in red above the name line. Army serial number 4,144,686. Residence 138 Congdon St, Providence, RI. Born May 7, 1894 in Fall River, MA. Inducted August 26, 1918 by Local Board 2, Providence, RI. Served in the 152nd Depot Brigade to December 6, 1918, and in Motorcycle Company, 330th Motor Transport Corps until discharge. Promoted to Private First Class on October 16, 1918 and Corporal on November 13, 1918. Stateside service, with no overseas service and no wounds. Honorably discharged on demobilization December 30, 1918.",
+      "notes": "Born Charles Kaprel Kapstein in May 1894 in Fall River, Massachusetts. The 1900 census lists the household at 167 Washington St, Fall River. The 1910 census lists 6 Wheaton St, Providence. Married Minna M. Connors / Cahners in Boston in 1921. The Massachusetts marriage index lists Kapstein, Charles R, Boston, 1921, volume 1, page 123, on a page headed Index to Marriages in Massachusetts 1921-1925. Grandma Eleanor Hoffman, their daughter, remembered 1921, and the index agrees. WWI veteran and wool merchant. The June 5, 1917 draft card names him Charles Reeves Kapstein, born May 7, 1894 in Massachusetts, living at 138 Congdon St, Providence, single, medium build, brown hair, blue eyes. Reeves was already sitting in the middle. The 1930 census lists the family as Kapstein at 546 Pearl St, Stoughton, Massachusetts. Around 1938, as Charles and Minna began building Oceanside Village in Old Orchard Beach, Maine, they put Reeves out front as the family surname. Grandma Eleanor says they did it for business, because antisemitism in Maine made a Jewish-sounding name a liability. Manes, a name shared with his mother Rose's Manes relatives, became the new middle name. The 1940 census lists them as Reeves on East Grand Ave, Old Orchard Beach, Maine, with 10 children including 7-year-old Elinor S. (\"Honey\"). The 1942 WWII draft card names him Charles Manes Reeves, born May 7, 1894 in Fall River, living at 24 Stimson Ave, Providence, next of kin Mrs. M. C. Reeves, employer self at 40 Sprague Street. The 1950 census lists 24 Stimson Ave, Providence. Grandma Eleanor still has a town hall property paper that carries the older Kapstein name. Named as Minna's surviving husband in April 1974, and as the late Charles Reeves in William's February 1998 obituary. An exact death date has not been found. Confirmed WWI U.S. Army veteran. The Rhode Island State Archives card names him Kapstein Charles R___, with Reeves handwritten in red above the name line. Army serial number 4,144,686. Residence 138 Congdon St, Providence, RI. Born May 7, 1894 in Fall River, MA. Inducted August 26, 1918 by Local Board 2, Providence, RI. Served in the 152nd Depot Brigade to December 6, 1918, and in Motorcycle Company, 330th Motor Transport Corps until discharge. Promoted to Private First Class on October 16, 1918 and Corporal on November 13, 1918. Stateside service, with no overseas service and no wounds. Honorably discharged on demobilization December 30, 1918.",
       "sources": [
         "1900 United States Federal Census",
         "1910 United States Federal Census",
         "1930 United States Federal Census",
         "1940 United States Federal Census",
         "1950 United States Federal Census",
+        "U.S. WWI draft registration",
+        "U.S. WWII draft registration",
+        "Massachusetts marriage index, 1921",
         "Rhode Island Jewish Historical Association",
-        "Rhode Island State Archives"
+        "Rhode Island State Archives",
+        "Eleanor (Honey) Hoffman, oral history, Dec 26, 2026"
       ],
       "links": [
+        {
+          "label": "WWI draft card, Charles Reeves Kapstein, June 5, 1917",
+          "url": "https://www.ancestry.com/search/collections/6482/records/10923075"
+        },
+        {
+          "label": "WWII draft card, Charles Manes Reeves, 1942",
+          "url": "https://www.ancestry.com/search/collections/1002/records/431044"
+        },
         {
           "label": "WWI Statement of Military Service: \"Kapstein, Charles Reeves\" (Rhode Island State Archives)",
           "url": "https://sosri.access.preservica.com/uncategorized/IO_f42b9dbd-6f0c-42a3-b09c-0f3cc1f70ad4/"
@@ -703,11 +779,13 @@
       "gender": "F",
       "born": "Oct 1897, Russia",
       "died": "Apr 8, 1974, Providence, Rhode Island",
-      "notes": "The 1900 Stoughton, Massachusetts census lists her as Minnie, age 2, born October 1897 in Russia, arrived 1897. That census birthplace differs from her 1974 obituary, which says she was born in Liverpool, England, of American parents. Age 75 at death. Lived at 24 Stimson Ave, Providence. The 1919 Boston marriage to Charles Kapstein uses the surname Connors. Son Channing Saul Reeves's New Hampshire birth record gives her maiden name as Cahners. The 1974 obituary names her parents as Samuel and Cecelia Connors. The tree keeps Cahners and Celia, the spellings Max confirmed. Buried at Sharon Memorial Park, Sharon, Massachusetts. Funeral at Sugarman Memorial Chapel, 158 Hope St. Law degrees from Portia Law School. Unsuccessful candidate for the Maine state senate in 1940. Golden wedding anniversary in 1971. Active in the Girl Scouts, Alliance Francaise, and League of Women Voters. Mother of 11 children.",
+      "notes": "The 1900 Stoughton, Massachusetts census lists her as Minnie, age 2, born October 1897 in Russia, arrived 1897. Her 1974 obituary says she was born in Liverpool, England, of American parents. Grandma Eleanor Hoffman, her daughter, told the family story on December 26, 2026: Minna was born at sea, on a ship sailing from America back to Europe, and that ship landed in Liverpool. That is why the obituary says Liverpool, while the census clerk wrote Russia. Age 75 at death. Lived at 24 Stimson Ave, Providence. Married Charles Kapstein in Boston in 1921. The Massachusetts marriage index, volume 1, page 123, uses the surname Connors. Grandma Eleanor remembered 1921, and the index page is headed 1921-1925. Son Channing Saul Reeves's New Hampshire birth record gives her maiden name as Cahners. The 1974 obituary names her parents as Samuel and Cecelia Connors. The tree keeps Cahners and Celia, the spellings Max confirmed. Buried at Sharon Memorial Park, Sharon, Massachusetts. Funeral at Sugarman Memorial Chapel, 158 Hope St. Law degrees from Portia Law School. Unsuccessful candidate for the Maine state senate in 1940. Golden wedding anniversary in 1971. Active in the Girl Scouts, Alliance Francaise, and League of Women Voters. Mother of 11 children.",
       "sources": [
         "1900 United States Federal Census",
+        "Massachusetts marriage index, 1921",
         "Rhode Island Jewish Historical Association",
-        "The Evening Bulletin"
+        "The Evening Bulletin",
+        "Eleanor (Honey) Hoffman, oral history, Dec 26, 2026"
       ],
       "links": [
         {
@@ -735,12 +813,16 @@
       "branch": "greenwald",
       "gender": "M",
       "died": "Jul 23, 1959",
-      "notes": "Died July 23, 1959, at age 62, of a heart ailment at Jewish Hospital. The July 23 notice prints that date, and the same day's obituary says he died today. Lived at 5904 Enright Ave. Husband of the late Ray. Bought Schaeffer Produce Co. about 1924 and later ran it with his brother Frank. Daughters Dorothy (Mrs. Jules S. Levison) and Marion (Mrs. Norman Kling). Member of Jerome L. Goldman Post No. 96 American Legion and Missouri Lodge No. 22 B'nai B'rith. Buried at Chesed Shel Emeth Cemetery. His 1959 Missouri death certificate, number 26699, marks Ever in U.S. Armed Forces as Yes, for WWI. The 1959 death notice lists him as a member of Jerome L. Goldman Post No. 96 of the American Legion. He bought Schaeffer Produce Co. around 1924 and later partnered with brother Frank.",
+      "notes": "Died July 23, 1959, at age 62, of a heart ailment at Jewish Hospital. The July 23 notice prints that date, and the same day's obituary says he died today. Lived at 5904 Enright Ave. Husband of the late Ray. Bought Schaeffer Produce Co. about 1924 and later ran it with his brother Frank. Daughters Dorothy (Mrs. Jules S. Levison) and Marion (Mrs. Norman Kling). Member of Jerome L. Goldman Post No. 96 American Legion and Missouri Lodge No. 22 B'nai B'rith. Buried at Chesed Shel Emeth Cemetery. His 1959 Missouri death certificate, number 26699, marks Ever in U.S. Armed Forces as Yes, for WWI. The 1959 death notice lists him as a member of Jerome L. Goldman Post No. 96 of the American Legion. He bought Schaeffer Produce Co. around 1924 and later partnered with brother Frank. A 1920 census index lead, not a downloaded image, lists Samuel Greenwald, 22, born about 1898 in Russia, immigrated 1913, naturalized, egg candler at an egg commission company, rooming with Bertha, 24, at 2945 Dickson St, St. Louis.",
       "sources": [
         "Missouri death certificate, 1959",
         "St. Louis Post-Dispatch"
       ],
       "links": [
+        {
+          "label": "1920 census index, Samuel Greenwald, 2945 Dickson St, St. Louis",
+          "url": "https://www.ancestry.com/search/collections/6061/records/109183295"
+        },
         {
           "label": "Obituary, St. Louis Post-Dispatch, Jul 23, 1959",
           "url": "https://archive.org/details/per_st-louis-post-dispatch_1959-07-23_81_187/page/n18"
@@ -762,7 +844,7 @@
       "branch": "greenwald",
       "gender": "M",
       "former": "Grinwald",
-      "notes": "Grinwald was the family name before Ellis Island. His surname is Greenwald. Frank Greenwald's December 1990 obituary names him as a late brother. No death date is recorded here."
+      "notes": "Grinwald was the family name before Ellis Island. His surname is Greenwald. Frank Greenwald's December 1990 obituary names him as a late brother. No death date is recorded here. The 1930 census lists Morris, age 28, in Ben and Kala's household at 5205 Gilmore Ave, St. Louis."
     },
     "belle_erlich": {
       "name": "Belle (Ehrlich) Greenwald",
@@ -799,7 +881,7 @@
       "gender": "F",
       "born": "1895",
       "died": "1984",
-      "notes": "Boruch and Keila's daughter, Frank's sister, and Nathan Kantor's mother. Baruch names her husband as Hyman Kantor. The 1936 notice prints Mrs. Bertha Kanter, and the 1959 notice prints Mrs. Bertha Kantor. Frank Greenwald's December 1990 obituary names her as a late sister. BillionGraves lists Bertha Kantr, 1895 to 1984, at Chesed Shel Emeth Cemetery, University City, Missouri. Find a Grave lists the same burial as Bertha Greenwald Kanter, born August 14, 1895, died May 1984, Block 49. The Hebrew inscription reads בילה בת ר' ברוך, Beila, daughter of Reb Baruch, died 27 Iyar 5744.",
+      "notes": "Boruch and Keila's daughter, Frank's sister, and Nathan Kantor's mother. Baruch names her husband as Hyman Kantor. The 1936 notice prints Mrs. Bertha Kanter, and the 1959 notice prints Mrs. Bertha Kantor. Frank Greenwald's December 1990 obituary names her as a late sister. The 1930 census lists daughter Bertha Kenter, age 38, a seamstress, back in Ben and Kala's household at 5205 Gilmore Ave, with her son Nathan, age 4. BillionGraves lists Bertha Kantr, 1895 to 1984, at Chesed Shel Emeth Cemetery, University City, Missouri. Find a Grave lists the same burial as Bertha Greenwald Kanter, born August 14, 1895, died May 1984, Block 49. The Hebrew inscription reads בילה בת ר' ברוך, Beila, daughter of Reb Baruch, died 27 Iyar 5744.",
       "sources": [
         "BillionGraves",
         "Find a Grave"
@@ -833,7 +915,7 @@
       "rel": "2ND GREAT AUNT",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "never wed. Frank Greenwald's December 1990 obituary names her as a late sister. No death date is recorded here."
+      "notes": "never wed. Frank Greenwald's December 1990 obituary names her as a late sister. No death date is recorded here. The 1930 census lists Blume, age 35 and single, in Ben and Kala's household at 5205 Gilmore Ave, St. Louis."
     },
     "chaika_goldberg": {
       "name": "Chaika Goldberg",
@@ -1021,10 +1103,11 @@
       "gender": "F",
       "born": "May 5, 1890, New York, New York",
       "died": "Dec 3, 1943",
-      "notes": "Born Tokarsky. The March 15, 1922, Denver Jewish News says Mr. and Mrs. Harry Primock of Minneapolis donated to the Jewish War Sufferers, and that Mrs. Primock will be remembered in Denver as the daughter of Mr. and Mrs. Tokarsky.",
+      "notes": "Born Tokarsky. The March 15, 1922, Denver Jewish News says Mr. and Mrs. Harry Primock of Minneapolis donated to the Jewish War Sufferers, and that Mrs. Primock will be remembered in Denver as the daughter of Mr. and Mrs. Tokarsky. Becky is not on the 1910 Arapahoe Street census line with the younger children.",
       "sources": [
         "MyHeritage family site",
-        "The Denver Jewish News"
+        "The Denver Jewish News",
+        "1910 United States Federal Census"
       ]
     },
     "harry_t": {
@@ -1033,9 +1116,10 @@
       "rel": "2ND GREAT UNCLE",
       "branch": "tolarsky",
       "gender": "M",
-      "notes": "PTSD soldier. Not named on the MyHeritage family-site list of Benjamin's children. Kept from the earlier tree. Murray Hoffman's memoir says Harry joined the U.S. Marines in WWI and was sent to Peking. Official service records have not yet been located.",
+      "notes": "PTSD soldier. Not named on the MyHeritage family-site list of Benjamin's children. Kept from the earlier tree. Murray Hoffman's memoir says Harry joined the U.S. Marines in WWI and was sent to Peking. Official service records have not yet been located. The 1910 census lists Harry, age 11, in the Arapahoe Street household.",
       "sources": [
-        "Murray Hoffman memoir, 2004"
+        "Murray Hoffman memoir, 2004",
+        "1910 United States Federal Census"
       ]
     },
     "sam_t": {
@@ -1044,11 +1128,12 @@
       "rel": "2ND GREAT UNCLE",
       "branch": "tolarsky",
       "gender": "M",
-      "notes": "Unmarried on the earlier tree. The Apr 19, 1940 Intermountain Jewish News names Sam Tokarsky together with Benjamin's daughters. The family-site profile itself lists daughters only. The September 9, 1926, Intermountain Jewish News says Mr. Sam Tokarsky of the Manhattan Athletic Club, of Salt Lake City, is visiting in Denver with his parents. The item does not name the parents. Murray Hoffman's memoir says Sam served about 2 years in the U.S. Navy in WWI. Official service records have not yet been located.",
+      "notes": "Unmarried on the earlier tree. The Apr 19, 1940 Intermountain Jewish News names Sam Tokarsky together with Benjamin's daughters. The family-site profile itself lists daughters only. The September 9, 1926, Intermountain Jewish News says Mr. Sam Tokarsky of the Manhattan Athletic Club, of Salt Lake City, is visiting in Denver with his parents. The item does not name the parents. Murray Hoffman's memoir says Sam served about 2 years in the U.S. Navy in WWI. Official service records have not yet been located. The 1910 census lists Samuel, age 17, in the Arapahoe Street household.",
       "sources": [
         "Murray Hoffman memoir, 2004",
         "United States Newspapers from OldNews.com",
-        "Intermountain Jewish News"
+        "Intermountain Jewish News",
+        "1910 United States Federal Census"
       ]
     },
     "minnie_t": {
@@ -1058,10 +1143,11 @@
       "branch": "tolarsky",
       "gender": "F",
       "born": "1897, New York, New York",
-      "notes": "Married Edward Glickman in 1917.",
+      "notes": "Married Edward Glickman in 1917. The 1910 census lists Minnie, age 13, in Benjamin and Esther Tokarsky's household at 2715 Arapahoe St, Denver.",
       "sources": [
         "MyHeritage family site",
-        "New York City Marriages, 1829-1938"
+        "New York City Marriages, 1829-1938",
+        "1910 United States Federal Census"
       ]
     },
     "ed_glickman": {
@@ -1155,13 +1241,18 @@
       "gender": "M",
       "former": "Shapiro",
       "died": "Sep 30, 1936",
-      "notes": "He changed his last name from Shapiro to Greenwald to avoid being drafted into the Czar's army. Died Wednesday, September 30, 1936. The Post-Dispatch printed his name as Ben Greenwald. Father of Mrs. Ida Steinberg, Mrs. Bertha Kanter, Bluma, Samuel, Morris, and Frank. Funeral from the residence, 1380 Clara. Family origin Shepetovka, Ukraine (originally Shapira / Shapiro), per Max Greenwald (Dec 2026). Wartime Town History (Community Context): Shepetovka had about 4,844 Jewish residents in 1939. German forces entered on July 5, 1941, carried out the first mass shooting on July 28, 1941 (more than 800 Jews), formed a ghetto by December 1941, and destroyed it in mass shootings on September 6 and 10, 1942. More than 6,000 Jews of Shepetovka were killed during the occupation. The 1936 Missouri death certificate, number 36292, confirms death on September 30, 1936 in St. Louis and burial at Chesed Shel Emeth. It gives birthplace Volhynia, U.S.S.R., parents Meyer Selig Greenwald and Deborah, wife Kala, occupation Flour Miller, Retired, and informant daughter Mrs. Bertha Kanter. It lists age about 68, born about 1868. Find a Grave gives 1863. The tree keeps the parent names Meir Zelig Shapiro and S. Shapira.",
+      "notes": "He changed his last name from Shapiro to Greenwald to avoid being drafted into the Czar's army. Died Wednesday, September 30, 1936. The Post-Dispatch printed his name as Ben Greenwald. Father of Mrs. Ida Steinberg, Mrs. Bertha Kanter, Bluma, Samuel, Morris, and Frank. Funeral from the residence, 1380 Clara. Family origin Shepetovka, Ukraine (originally Shapira / Shapiro), per Max Greenwald (Dec 2026). Wartime Town History (Community Context): Shepetovka had about 4,844 Jewish residents in 1939. German forces entered on July 5, 1941, carried out the first mass shooting on July 28, 1941 (more than 800 Jews), formed a ghetto by December 1941, and destroyed it in mass shootings on September 6 and 10, 1942. More than 6,000 Jews of Shepetovka were killed during the occupation. The 1936 Missouri death certificate, number 36292, confirms death on September 30, 1936 in St. Louis and burial at Chesed Shel Emeth. It gives birthplace Volhynia, U.S.S.R., parents Meyer Selig Greenwald and Deborah, wife Kala, occupation Flour Miller, Retired, and informant daughter Mrs. Bertha Kanter. It lists age about 68, born about 1868. Find a Grave gives 1863. The tree keeps the parent names Meir Zelig Shapiro and S. Shapira. The 1930 census lists Ben and Kaller Greenauld, the census spellings of Greenwald and Kala, at 5205 Gilmore Ave, St. Louis, Ward 27, enumeration district 584, sheet 23A. That is the same Gilmore address Frank later gave on his 1928 naturalization petition. Ben is 65, born about 1865 in Russia, immigrated in 1921, still an alien, retired, and marked as unable to read or write. Children in the home are Blume 35, Morris 28, and Frank 24. Daughter Bertha Kenter, 38, a seamstress, and grandson Nathan Kenter, 4, are also in the household. A 1920 census index lead, not a downloaded image, lists Samuel and Bertha Greenwald as roomers at 2945 Dickson St with the Goodman family: Sam 22, born about 1898 in Russia, immigrated 1913, naturalized, egg candler at an egg commission company, and Bertha 24, born about 1896. Those ages fit Frank's siblings Sam and Bertha.",
       "sources": [
         "Missouri death certificate, 1936",
         "St. Louis Post-Dispatch",
-        "Max Greenwald"
+        "Max Greenwald",
+        "1930 United States Federal Census"
       ],
       "links": [
+        {
+          "label": "1930 census, 5205 Gilmore Ave, St. Louis",
+          "url": "https://www.ancestry.com/search/collections/6224/records/3903782"
+        },
         {
           "label": "1936 Missouri death certificate, Boruch Greenwald",
           "url": "https://www.sos.mo.gov/images/archives/deathcerts/1936/1936_00037375.PDF"
@@ -1179,10 +1270,17 @@
       "branch": "greenwald",
       "gender": "F",
       "died": "Jan 30, 1933",
-      "notes": "Nickname Kala. The 1933 Missouri death certificate, number 4089, gives death on January 30, 1933. It names her father as Pinchos Furer. Daughter Ida Steinberg's 1972 Missouri death certificate, number 72-302371, spells the name Kaila Fuhrer. The certificate lists 13 years in the U.S., which puts Ben and Kala's arrival around 1920.",
+      "notes": "Nickname Kala. The 1933 Missouri death certificate, number 4089, gives death on January 30, 1933. It names her father as Pinchos Furer. Daughter Ida Steinberg's 1972 Missouri death certificate, number 72-302371, spells the name Kaila Fuhrer. The certificate lists 13 years in the U.S., which puts Ben and Kala's arrival around 1920. The 1930 census lists her as Kaller, age 63, wife of Ben, at 5205 Gilmore Ave, St. Louis. Leah Weinhaus was Frank's wife. Ben's wife was Kala.",
       "sources": [
         "Missouri death certificate, 1933",
-        "Missouri death certificate, 1972"
+        "Missouri death certificate, 1972",
+        "1930 United States Federal Census"
+      ],
+      "links": [
+        {
+          "label": "1930 census, 5205 Gilmore Ave, St. Louis",
+          "url": "https://www.ancestry.com/search/collections/6224/records/3903782"
+        }
       ]
     },
     "gedalyah_w": {
@@ -1262,13 +1360,14 @@
       "branch": "gerstein",
       "gender": "F",
       "died": "Jan 21, 1967, St. Louis, Missouri",
-      "notes": "Maiden surname Kraiselman. The February 1, 1967, Jewish Light notice names her Feiga Gerstein Hoffman, age 74, of Delmar Gardens, St. Louis, and prints the death date as January 1. The 1967 Missouri death certificate, number 67-0003754, indexed as Feiga Gerstein Hoffman, gives death on January 21, 1967, in St. Louis City, age 74, spouse Sol, father Abr. Kraiselman. The tree keeps Fanny, the name Max confirmed, and the certificate death date. Her Chesed Shel Emeth headstone, BillionGraves record 604246, reads פייגה בת ר' אברהם, Feiga, daughter of Reb Avraham. Widow of the late Sol Hoffman. Mother of Sidney Gerstein. In January 1926 she and Sidney were living in Montreal, Canada. They were pre-examined in Montreal on August 28, 1926, on Form 524 head-tax Alien Certificate 542173, and entered the United States at Rouses Point, New York, on August 31, 1926, bound for St. Louis. The manifest remarks read \"Son 16 yrs.\" Sam Gerstein died on April 6, 1927, seven months after they arrived. The 1931 St. Louis city directory lists her at 5108 Easton Ave, widow of Sam. She later married Solomon (Sol) Hoffman. The St. Louis Globe-Democrat published their marriage license on March 24, 1937, page 24: Solomon Hoffman, 5718 Waterman, and Mrs. Feiga Gerstein, 1241 North Kingshighway. That notice pins the marriage to March 1937. The January 5, 1958 engagement notice names the late Sam Gerstein, Sidney's father. Grandmother of Sally Ann Gerstein and Mrs. Glenda Lee Greenwald. Stepmother of Estelle Fischer, Gloria Bohrer, Harold, Morris, Manuel, and Herman Hoffman.",
+      "notes": "Maiden surname Kraiselman. The February 1, 1967, Jewish Light notice names her Feiga Gerstein Hoffman, age 74, of Delmar Gardens, St. Louis, and prints the death date as January 1. The 1967 Missouri death certificate, number 67-0003754, indexed as Feiga Gerstein Hoffman, gives death on January 21, 1967, in St. Louis City, age 74, spouse Sol, father Abr. Kraiselman. The tree keeps Fanny, the name Max confirmed, and the certificate death date. Her Chesed Shel Emeth headstone, BillionGraves record 604246, reads פייגה בת ר' אברהם, Feiga, daughter of Reb Avraham. Widow of the late Sol Hoffman. Mother of Sidney Gerstein. In January 1926 she and Sidney were living in Montreal, Canada. They were pre-examined in Montreal on August 28, 1926, on Form 524 head-tax Alien Certificate 542173, and entered the United States at Rouses Point, New York, on August 31, 1926, bound for St. Louis. The manifest remarks read \"Son 16 yrs.\" Sam Gerstein died on April 6, 1927, seven months after they arrived. The 1930 census lists her as Faren, age 38, mother of Sidney, at 5108 Easton Ave, St. Louis. The 1931 St. Louis city directory lists her at 5108 Easton Ave, widow of Sam. She later married Solomon (Sol) Hoffman. The St. Louis Globe-Democrat published their marriage license on March 24, 1937, page 24: Solomon Hoffman, 5718 Waterman, and Mrs. Feiga Gerstein, 1241 North Kingshighway. That notice pins the marriage to March 1937. The January 5, 1958 engagement notice names the late Sam Gerstein, Sidney's father. Grandmother of Sally Ann Gerstein and Mrs. Glenda Lee Greenwald. Stepmother of Estelle Fischer, Gloria Bohrer, Harold, Morris, Manuel, and Herman Hoffman.",
       "sources": [
         "Missouri death certificate, 1967",
         "BillionGraves",
         "St. Louis Jewish Light",
         "FamilySearch",
         "U.S. border crossings from Canada",
+        "1930 United States Federal Census",
         "St. Louis city directory, 1931",
         "St. Louis Globe-Democrat"
       ],
@@ -1276,6 +1375,10 @@
         {
           "label": "Montreal pre-examination and Rouses Point arrival, August 1926",
           "url": "https://www.ancestry.com/search/collections/2055/records/1202978"
+        },
+        {
+          "label": "1930 census, 5108 Easton Ave, St. Louis",
+          "url": "https://www.ancestry.com/search/collections/6224/records/1353436"
         },
         {
           "label": "1967 Missouri death certificate, Feiga Gerstein Hoffman, no. 67-0003754",
@@ -1483,10 +1586,18 @@
       "gender": "M",
       "born": "Circa 1865, Łomża, Poland",
       "died": "Apr 16, 1927, Denver, Colorado",
-      "notes": "Born Tokarski. Birthplace and hometown: Łomża, Poland. Son of Bendet Baruch Tokarski and Raszka Zdanowicz. Married Esther Silverman in Vilnius, Lithuania. Arrived in New York by 1889, matching daughter Jennie's 1889 New York birth. The March 7, 1923, Denver Jewish News says Mr. and Mrs. B. Tokarsky and the Ladies Auxiliary of Beth Joseph gave two Torah scrolls to the Beth Joseph Synagogue at 24th and Curtis, with a ceremony on Sunday, March 11. Wartime Town History (Community Context): The Łomża Ghetto was established August 12, 1941 (10,000 to 18,000 Jews) and liquidated November 1, 1942, with residents deported to Auschwitz-Birkenau. In Vilnius, where Benjamin and Esther married, roughly 70,000 Jews were murdered at Ponary between 1941 and 1944.",
+      "notes": "Born Tokarski. Birthplace and hometown: Łomża, Poland. Son of Bendet Baruch Tokarski and Raszka Zdanowicz. Married Esther Silverman in Vilnius, Lithuania. Arrived in New York by 1889, matching daughter Jennie's 1889 New York birth. The March 7, 1923, Denver Jewish News says Mr. and Mrs. B. Tokarsky and the Ladies Auxiliary of Beth Joseph gave two Torah scrolls to the Beth Joseph Synagogue at 24th and Curtis, with a ceremony on Sunday, March 11. Wartime Town History (Community Context): The Łomża Ghetto was established August 12, 1941 (10,000 to 18,000 Jews) and liquidated November 1, 1942, with residents deported to Auschwitz-Birkenau. In Vilnius, where Benjamin and Esther married, roughly 70,000 Jews were murdered at Ponary between 1941 and 1944. The 1910 census lists Benjamin, age 45, born 1865 in Russia, a tailor, immigrated 1888, naturalized, head of the household at 2715 Arapahoe St, Denver Ward 5, with Esther 45 and children Jennie 22, Samuel 17, Rose 15, Minnie 13, Harry 11, and Sarah 8. Some lines are indexed To Karsky. The Sunshine/Ginsberg Ancestry family tree is a member-tree lead rather than a primary document. It lists Benjamin Tokarsky, 1865 to 1927, died April 16, 1927.",
       "sources": [
         "MyHeritage family site",
-        "The Denver Jewish News"
+        "The Denver Jewish News",
+        "1910 United States Federal Census",
+        "Ancestry family tree lead, Sunshine/Ginsberg"
+      ],
+      "links": [
+        {
+          "label": "1910 census, 2715 Arapahoe St, Denver",
+          "url": "https://www.ancestry.com/search/collections/7884/records/2000051"
+        }
       ]
     },
     "esther_s": {
@@ -1497,10 +1608,23 @@
       "gender": "F",
       "born": "Circa 1866",
       "died": "Apr 13, 1940, Denver, Colorado",
-      "notes": "Maiden name Silverman. The earlier tree called her Esther Steinman. Married Benjamin Tokarsky in Vilnius, Lithuania. Arrived in New York by 1889, matching daughter Jennie's 1889 New York birth. Wartime Town History (Community Context): The Łomża Ghetto, Benjamin's hometown, was established August 12, 1941 (10,000 to 18,000 Jews) and liquidated November 1, 1942, with residents deported to Auschwitz-Birkenau. In Vilnius, where Benjamin and Esther married, roughly 70,000 Jews were murdered at Ponary between 1941 and 1944.",
+      "notes": "Maiden name Silverman. The earlier tree called her Esther Steinman. Married Benjamin Tokarsky in Vilnius, Lithuania. Arrived in New York by 1889, matching daughter Jennie's 1889 New York birth. Wartime Town History (Community Context): The Łomża Ghetto, Benjamin's hometown, was established August 12, 1941 (10,000 to 18,000 Jews) and liquidated November 1, 1942, with residents deported to Auschwitz-Birkenau. In Vilnius, where Benjamin and Esther married, roughly 70,000 Jews were murdered at Ponary between 1941 and 1944. The 1910 census lists Esther, age 45, with Benjamin at 2715 Arapahoe St, Denver. The 1930 census lists her as widowed, age 63, born about 1867 in Poland, immigrated 1890, married at 20, at 2514 Champa St, Denver. In the same dwelling the census lists Lucile L Bates, 27, with son Earl, 8. Lucile is probably a daughter, and she is named here only. The Sunshine/Ginsberg Ancestry family tree, owned by Elizabeth Sunshine, is a member-tree lead rather than a primary document. That tree lists Rose's mother as Esther Silverman, 1865 to 1940, died April 13, 1940. The tree already keeps the maiden name Silverman.",
       "sources": [
         "MyHeritage family site",
-        "Geni World Family Tree"
+        "Geni World Family Tree",
+        "1910 United States Federal Census",
+        "1930 United States Federal Census",
+        "Ancestry family tree lead, Sunshine/Ginsberg"
+      ],
+      "links": [
+        {
+          "label": "1910 census, 2715 Arapahoe St, Denver",
+          "url": "https://www.ancestry.com/search/collections/7884/records/2000051"
+        },
+        {
+          "label": "1930 census, 2514 Champa St, Denver",
+          "url": "https://www.ancestry.com/search/collections/6224/records/101508439"
+        }
       ]
     },
     "rose_kapstein": {
@@ -1509,9 +1633,10 @@
       "rel": "2ND GREAT-GRANDMOTHER",
       "branch": "kapstein",
       "gender": "F",
-      "notes": "Maiden name Manes. Wife of Max Kapstein and mother of Charles Reeves and his Kapstein siblings.",
+      "notes": "Maiden name Manes. Wife of Max Kapstein and mother of Charles Reeves and his Kapstein siblings. Grandma Eleanor Hoffman says Charles later took Manes as his middle name, a name shared with these Manes relatives, when the family surname became Reeves.",
       "sources": [
-        "Fall River naturalization, 1897"
+        "Fall River naturalization, 1897",
+        "Eleanor (Honey) Hoffman, oral history, Dec 26, 2026"
       ]
     },
     "samuel_c": {
@@ -1520,9 +1645,10 @@
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "cohens",
       "gender": "M",
-      "notes": "The 1900 Stoughton, Massachusetts census lists him as Samuel Connor, age 42, born in Russia, 2 years in the United States, with wife Celia and children James, Rachel, Lucy, and Minnie. The 1974 obituary of daughter Minna names the parents Samuel and Cecelia Connors. The 1919 Boston marriage of Minna uses Connors. The tree keeps Cahners, the spelling Max confirmed.",
+      "notes": "The 1900 Stoughton, Massachusetts census lists him as Samuel Connor, age 42, born in Russia, 2 years in the United States, with wife Celia and children James, Rachel, Lucy, and Minnie. The 1974 obituary of daughter Minna names the parents Samuel and Cecelia Connors. The 1921 Boston marriage of Minna uses Connors. The tree keeps Cahners, the spelling Max confirmed.",
       "sources": [
-        "1900 United States Federal Census"
+        "1900 United States Federal Census",
+        "Massachusetts marriage index, 1921"
       ]
     },
     "celia_c": {
@@ -1570,10 +1696,11 @@
       "gender": "F",
       "born": "Sep 6, 1901, Denver, Colorado",
       "died": "Jan 5, 1986, Denver, Colorado",
-      "notes": "Born Tokarsky. The earlier tree called her Shirley Toursley. The June 22, 1921, Denver Jewish News says the Misses Tokarsky attended the wedding of Anna Finesilver, and that William Bloom was best man. The item does not give the sisters' first names.",
+      "notes": "Born Tokarsky. The earlier tree called her Shirley Toursley. The June 22, 1921, Denver Jewish News says the Misses Tokarsky attended the wedding of Anna Finesilver, and that William Bloom was best man. The item does not give the sisters' first names. The 1910 census lists Sarah, age 8, in the Arapahoe Street household. Shirley was born September 6, 1901, so she is that Sarah.",
       "sources": [
         "MyHeritage family site",
-        "The Denver Jewish News"
+        "The Denver Jewish News",
+        "1910 United States Federal Census"
       ]
     },
     "max_shamep": {
@@ -2364,7 +2491,7 @@
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "early death by accident"
+      "notes": "early death by accident. The 1930 census lists grandson Nathan Kenter, age 4, in Ben and Kala Greenwald's household at 5205 Gilmore Ave, St. Louis, on the same lines as his mother Bertha. The index reads him as a son of the household head."
     },
     "meyer_gw": {
       "name": "Meyer Steinberg",
@@ -3380,10 +3507,11 @@
       "gender": "F",
       "born": "1889, New York, New York",
       "died": "1949, Denver, Colorado",
-      "notes": "Death year 1949 is from the Brenner tree. The family site says she died in Denver and does not give the year.",
+      "notes": "Death year 1949 is from the Brenner tree. The family site says she died in Denver and does not give the year. The 1910 census lists Jennie, age 22, in Benjamin and Esther Tokarsky's household at 2715 Arapahoe St, Denver.",
       "sources": [
         "MyHeritage family site",
-        "Brenner Web Site"
+        "Brenner Web Site",
+        "1910 United States Federal Census"
       ]
     },
     "joseph_diamond": {

@@ -443,10 +443,15 @@ test('Dec 26 Ancestry sweep primary records', () => {
   assert.strictEqual(term('joseph_mortlie'), '3rd great-grandfather');
   assert.strictEqual(term('sarah_shainkin'), '3rd great-grandmother');
   assert.strictEqual(PEOPLE.charles_r.former, 'Charles Kaprel Kapstein');
-  assert.match(PEOPLE.charles_r.notes, /between 1930 and 1940/);
+  assert.match(PEOPLE.charles_r.notes, /Boston in 1921/);
+  assert.match(PEOPLE.charles_r.notes, /Oceanside Village/);
+  assert.doesNotMatch(PEOPLE.charles_r.notes, /1919/);
   assert.strictEqual(PEOPLE.minnie_c.born, 'Oct 1897, Russia');
   assert.match(PEOPLE.minnie_c.notes, /Connors/);
   assert.match(PEOPLE.minnie_c.notes, /Cahners/);
+  assert.match(PEOPLE.minnie_c.notes, /born at sea/);
+  assert.match(PEOPLE.minnie_c.notes, /Boston in 1921/);
+  assert.doesNotMatch(PEOPLE.minnie_c.notes, /1919/);
   assert.match(PEOPLE.sam_gerstein.notes, /accidental drowning/);
   assert.match(PEOPLE.sam_gerstein.notes, /Egg candler/);
   assert.match(PEOPLE.fanny_sol.notes, /Rouses Point/);
@@ -513,4 +518,60 @@ test('Dec 26 Wave 3 St. Louis primary records', () => {
     sam: PEOPLE.sam_gerstein, leah: PEOPLE.leah_w, fanny: PEOPLE.fanny_sol,
     sol: PEOPLE.sol, esther: PEOPLE.esther_handsher, david: PEOPLE.david_handsher
   }), /unconfirmed/i);
+});
+
+test('Dec 26 Wave 4 Ancestry records and Honey notes', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const scans = [
+    'clippings/ben-kala-greenwald-frank-household-1930-census-gilmore-ave.jpg',
+    'clippings/sidney-gerstein-wwii-draft-card-1940.jpg',
+    'clippings/sidney-feiga-gerstein-1930-census-easton-ave.jpg',
+    'clippings/sidney-sarah-gerstein-household-1940-census-kingsbury.jpg',
+    'clippings/sidney-sarah-gerstein-household-1950-census-university-city.jpg',
+    'clippings/benjamin-esther-tokarsky-household-1910-census-denver-arapahoe-st.jpg',
+    'clippings/esther-tokarsky-widowed-1930-census-denver-champa-st.jpg',
+    'clippings/charles-reeves-kapstein-wwi-draft-card-1917-providence.jpg',
+    'clippings/charles-manes-reeves-wwii-draft-card-1942-providence.jpg'
+  ];
+  scans.forEach(file => {
+    assert.ok(fs.existsSync(path.join(__dirname, '..', file)), file);
+    assert.ok(CLIPPINGS.some(c => c.image_file === file), file);
+  });
+  assert.match(PEOPLE.boruch_gw.notes, /5205 Gilmore Ave/);
+  assert.match(PEOPLE.boruch_gw.notes, /Greenauld/);
+  assert.match(PEOPLE.keila_f.notes, /Kaller/);
+  assert.match(PEOPLE.frank_gw.notes, /5205 Gilmore Ave/);
+  assert.match(PEOPLE.sidney_g.notes, /March 10, 1910/);
+  assert.match(PEOPLE.sidney_g.notes, /Rozelle Inc/);
+  assert.match(PEOPLE.sidney_g.notes, /5791 Kingsbury/);
+  assert.match(PEOPLE.sidney_g.notes, /Chamberlain/);
+  assert.strictEqual(PEOPLE.sidney_g.born, 'Feb 16, 1910');
+  assert.match(PEOPLE.fanny_sol.notes, /Faren/);
+  assert.match(PEOPLE.benjamin_t.notes, /2715 Arapahoe/);
+  assert.match(PEOPLE.esther_s.notes, /2514 Champa/);
+  assert.match(PEOPLE.esther_s.notes, /Sunshine\/Ginsberg/);
+  assert.match(PEOPLE.esther_s.notes, /member-tree lead rather than a primary document/);
+  assert.match(PEOPLE.rose_t.notes, /member-tree lead rather than a primary document/);
+  assert.strictEqual(PEOPLE.rose_t.born, 'Feb 5, 1896, Russia');
+  assert.match(PEOPLE.charles_r.notes, /Charles Reeves Kapstein/);
+  assert.match(PEOPLE.charles_r.notes, /Charles Manes Reeves/);
+  assert.match(PEOPLE.charles_r.notes, /volume 1, page 123/);
+  assert.match(PEOPLE.eleanor.notes, /Oceanside Village/);
+  assert.match(PEOPLE.eleanor.notes, /born at sea/);
+  assert.match(PEOPLE.samuel_c.notes, /1921 Boston marriage/);
+  assert.doesNotMatch(PEOPLE.samuel_c.notes, /1919/);
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  assert.ok(honey.people.charles_r && honey.people.minnie_c && honey.people.rose_t && honey.people.esther_s);
+  assert.ok(!honey.people.sidney_g && !honey.people.boruch_gw);
+  assert.ok(jerry.people.sidney_g && jerry.people.boruch_gw && jerry.people.sarah_e);
+  assert.ok(!jerry.people.charles_r && !jerry.people.rose_t);
+  const blob = JSON.stringify({
+    charles: PEOPLE.charles_r, minna: PEOPLE.minnie_c, eleanor: PEOPLE.eleanor,
+    rose: PEOPLE.rose_t, esther: PEOPLE.esther_s, sidney: PEOPLE.sidney_g,
+    boruch: PEOPLE.boruch_gw, clips: CLIPPINGS.filter(c => scans.includes(c.image_file))
+  });
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(blob, /unconfirmed/i);
 });
