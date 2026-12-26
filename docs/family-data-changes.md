@@ -359,3 +359,31 @@ Max approved adding the verified downward relatives. Only entries marked verifie
 - Peter Harpel is Peter Cahners Harpel. Wife Louise and children John, Robert, and Elizabeth are added.
 - Sherwin Kapstein's wife Gladys and children Jeremy, Deborah, and Daniel are added. Deborah's children Molly and Max, and Daniel's sons Zachary and Jacob, are added.
 - Dorris Berger's children are Marci, Stephen, and Barbara. Edward Berger's June 2016 notice, read with Dorris's notice, places Jennifer and Brian with Marci, Seth and Jenessa with Stephen, and Catherine with Barbara. Great-grandchildren Isaac, Nathaniel, Russell, and Cora stay in Dorris's note.
+
+## Ancestry All Access sweep, Dec 26 2026
+
+Verified primary records from the December 26, 2026 Ancestry.com All Access sweep, Waves 1 and 2. Person ids already in the tree stay the same except where a 23andMe parent pair is replaced by the names on the vital records. The print posters were not changed. The snapshot was regenerated on purpose.
+
+### Hoffman line
+- Harry (Herschel) W. Hoffman: original surname Gochrach / Gochroch. The 1924 Denver Declaration of Intention 10371 reads "Hersch Gochroch (also known as Harry Hoffman)." Born March 21, 1891, in the Dorohoi/Dorashna area, Russia. Arrived at Baltimore in June 1910 aboard the SS Rhein. Married Rose Tokarsky in Denver on December 17, 1919. Occupations and Denver addresses from the 1920 through 1950 censuses are on the note. Petition 6040 remains the 1928/1929 naturalization file.
+- Parents: Mr. Hoffman and Mrs. Hoffman are now Meir Shmuel and Grischerl Gochrach. The Mount Nebo burial names Hirsh Volf ben reb Meir Shmuel. The 1910 Baltimore manifest names Grischerl Gochrach of Breznitz.
+- Murray Stanley Hoffman: birth date is April 15, 1924, Denver. The 1922 year is removed. Sources are the 1930 and 1940 censuses, Harry's 1928 petition, and Murray's June 30, 1942 draft card.
+
+### Reeves / Kapstein / Cahners
+- Max Kapstein: born March 21, 1868, Berdichev, Kiev; arrived New York December 10, 1885; naturalized in Fall River on April 13, 1897; died April 11, 1944, Providence. Wife Rose Manes.
+- Max's parents: Joseph Mortlie Kapstein and Sarah Shainkin replace the earlier 23andMe pair Abraham Kapstein and Dora Lieberman.
+- Charles R. Reeves, born Charles Kaprel Kapstein: May 1894, Fall River. Married Minna in Boston in 1919. Listed as Kapstein in the 1930 Stoughton census and as Reeves in the 1940 Old Orchard Beach census.
+- Minna: 1900 Stoughton census gives birth in October 1897 in Russia. The 1974 obituary still mentions Liverpool, and that conflict stays in the note. The 1919 marriage uses Connors. Channing's birth record uses Cahners. Samuel and Celia notes record the 1900 Connor / Celia census spellings.
+
+### Gerstein / Eisenberg
+- Sam Gerstein: egg candler at S.P. Kahan, later delicatessen. Died April 6, 1927, accidental drowning in the Mississippi River.
+- Feiga and Sidney: pre-examined in Montreal on August 28, 1926, entered at Rouses Point on August 31, 1926. 1931 directory: 5108 Easton Ave.
+- Sol Hoffman: born August 15, 1886, Russia; poultry man; died January 22, 1965; parents Harry and Goldie Hoffman. No known relation to the Denver Gochroch-Hoffman line.
+- Joseph Eisenberg: 1940 census at 926 Hamilton Ave, lived in Winnipeg in 1935, Alien Registration A4477660.
+- Sarah (Eisenberg) Gerstein: born January 23, 1912; died November 3, 1958 at Jewish Hospital of systemic lupus.
+
+### Weinhaus / Greenwald
+- Gedalia Weinhaus sailed alone on the Aquitania, arriving August 18, 1922. Died August 31, 1934 of lung cancer.
+- Sosia Weinhaus followed on the Franconia, arriving November 27, 1928, and left daughter Bejla Berdowska in Lida. Bejla is named in the note only. Died May 20, 1934 of ovarian cancer. 1930 census: 4441 Evans Ave.
+- Dave Weinhaus: born May 16, 1916, Lida, Poland. 1940 Cates Ave; 1950 Berick Dr with Faye, Frederick, and Harold.
+- Frank Greenwald: 1940 draft card and census at 6431 Cates Ave; 1950 widowed with Samuel and Ray at 7335 W Park Edge. The 1990 obituary siblings were already on the note.
