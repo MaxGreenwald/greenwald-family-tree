@@ -255,7 +255,12 @@ test('links are {label,url} with https URLs, and photos exist on disk', () => {
   Object.entries(PEOPLE).forEach(([id, p]) => {
     if (p.links !== undefined) {
       assert.ok(Array.isArray(p.links) && p.links.length, `${id}.links should be a non-empty array`);
-      p.links.forEach(l => { assert.ok(l.label && typeof l.label === 'string', `${id} link label`); assert.match(l.url, /^https?:\/\//, `${id} link url`); });
+      p.links.forEach(l => {
+        assert.ok(l.label && typeof l.label === 'string', `${id} link label`);
+        const url = String(l.url || '');
+        const ok = /^https?:\/\//i.test(url) || (/^[a-z0-9][a-z0-9._\/-]*\/?$/i.test(url) && !url.includes('..'));
+        assert.ok(ok, `${id} link url`);
+      });
     }
     if (p.photo) {
       assert.ok(fs.existsSync(path.join(__dirname, '..', p.photo)), `${id} photo missing: ${p.photo}`);
@@ -460,4 +465,52 @@ test('Dec 26 Ancestry sweep primary records', () => {
   assert.ok(honey.people.joseph_mortlie && honey.people.sarah_shainkin && honey.people.hoffman_gf && honey.people.hoffman_gm);
   assert.ok(!jerry.people.joseph_mortlie && !jerry.people.hoffman_gf);
   assert.ok(jerry.people.david_weinhaus && jerry.people.sam_gerstein && jerry.people.joseph_e);
+});
+
+test('Dec 26 Wave 3 St. Louis primary records', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const term = id => F.describe(G, PEOPLE, 'max', id).term;
+  assert.match(PEOPLE.sam_gerstein.notes, /1110 Franklin Ave/);
+  assert.match(PEOPLE.sam_gerstein.notes, /December 2, 1926/);
+  assert.match(PEOPLE.sam_gerstein.notes, /1405A Burd Ave/);
+  assert.match(PEOPLE.sam_gerstein.notes, /Mary St/);
+  assert.match(PEOPLE.sam_gerstein.notes, /Coroner Bopp/);
+  assert.match(PEOPLE.sam_gerstein.notes, /12904/);
+  assert.ok(PEOPLE.sam_gerstein.links.some(l => l.url === 'sam-gerstein/'));
+  assert.ok(fs.existsSync(path.join(__dirname, '..', 'sam-gerstein', 'index.html')));
+  const page = fs.readFileSync(path.join(__dirname, '..', 'sam-gerstein', 'index.html'), 'utf8');
+  assert.match(page, /The Mystery of Sam Gerstein/);
+  assert.doesNotMatch(page, /\u2014/);
+  assert.doesNotMatch(page, /unconfirmed/i);
+  assert.strictEqual(PEOPLE.leah_w.died, 'Apr 20, 1949, University City, Missouri');
+  assert.match(PEOPLE.leah_w.notes, /17973/);
+  assert.match(PEOPLE.leah_w.notes, /515 N\. North & South Rd/);
+  assert.match(PEOPLE.leah_w.notes, /Carcinoma of Ovary/);
+  assert.match(PEOPLE.leah_w.notes, /Gdalia Weinhaus and Sosia Kazdan/);
+  assert.match(PEOPLE.fanny_sol.notes, /March 24, 1937/);
+  assert.match(PEOPLE.fanny_sol.notes, /5718 Waterman/);
+  assert.match(PEOPLE.fanny_sol.notes, /1241 North Kingshighway/);
+  assert.match(PEOPLE.sol.notes, /March 1937/);
+  assert.match(PEOPLE.esther_handsher.notes, /David Handsher in that notice is her son/);
+  assert.match(PEOPLE.esther_handsher.notes, /Only Esther died on March 20, 1973/);
+  assert.doesNotMatch(PEOPLE.esther_handsher.notes, /both died|double death|simultaneous/i);
+  assert.strictEqual(PEOPLE.david_handsher.born, 'Aug 11, 1948');
+  assert.match(PEOPLE.david_handsher.notes, /Son of Esther/);
+  assert.doesNotMatch(PEOPLE.david_handsher.notes, /Husband of Esther/);
+  assert.deepStrictEqual([...G.parents.david_handsher], ['esther_handsher']);
+  assert.deepStrictEqual([...G.spouses.esther_handsher], []);
+  assert.strictEqual(term('david_handsher'), '1st cousin twice removed');
+  assert.strictEqual(PEOPLE.david_handsher.rel, '1ST COUSIN TWICE REMOVED');
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  assert.ok(jerry.people.david_handsher && jerry.people.sam_gerstein && jerry.people.leah_w);
+  assert.ok(!honey.people.david_handsher && !honey.people.sam_gerstein && !honey.people.leah_w);
+  const blob = JSON.stringify({ PEOPLE, COUPLES, CLIPPINGS });
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(JSON.stringify({
+    sam: PEOPLE.sam_gerstein, leah: PEOPLE.leah_w, fanny: PEOPLE.fanny_sol,
+    sol: PEOPLE.sol, esther: PEOPLE.esther_handsher, david: PEOPLE.david_handsher
+  }), /unconfirmed/i);
 });
