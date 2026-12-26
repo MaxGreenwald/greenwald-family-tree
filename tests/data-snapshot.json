@@ -322,14 +322,23 @@
       ]
     },
     "sally_gerstein": {
-      "name": "Sally Gerstein",
-      "initials": "SG",
-      "rel": "GREAT AUNT/UNCLE",
+      "name": "Sally Ann (Gerstein) Helfer",
+      "initials": "SH",
+      "rel": "GREAT AUNT",
       "branch": "gerstein",
       "gender": "F",
-      "notes": "Gigi's sister. The earlier tree spelled her surname Gidden. The July 1958 wedding report names her Sally Ann Gerstein, maid of honor for her sister. Sidney Gerstein's April 1973 notice names her Sally Ann (Mrs. Marc) Helfer.",
+      "born": "Nov 29, 1936",
+      "died": "Jul 31, 2019, Los Angeles, California",
+      "notes": "Gigi's sister. The earlier tree spelled her surname Gidden. The July 1958 wedding report names her Sally Ann Gerstein, maid of honor for her sister. Sidney Gerstein's April 1973 notice names her Sally Ann (Mrs. Marc) Helfer. Born November 29, 1936. Died July 31, 2019. Service August 4, 2019, at Hillside Memorial Park, Los Angeles. The Los Angeles Times notice names her husband Marc, sister Glenda, and brother-in-law Jerry. She had no biological children. The notice names stepsons Mitchell and Jeffrey Helfer, step-grandchildren Alexis, Brett, and Marc, and step-great-granddaughter Sofie. Those stepchildren are not separate people in the tree.",
       "sources": [
-        "St. Louis Post-Dispatch"
+        "St. Louis Post-Dispatch",
+        "Los Angeles Times"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Sally A. Helfer, Los Angeles Times, Aug 2, 2019",
+          "url": "https://www.legacy.com/us/obituaries/latimes/name/sally-helfer-obituary?id=8652192"
+        }
       ]
     },
     "joan_kapstein": {
@@ -460,12 +469,13 @@
       "rel": "GREAT-GRANDFATHER",
       "branch": "gerstein",
       "gender": "M",
-      "born": "Circa 1909",
+      "born": "Feb 16, 1910",
       "died": "Apr 13, 1973",
-      "notes": "Named as Sarah Gerstein's husband and living in the November 4, 1958, Post-Dispatch notice. The January 5, 1958 engagement notice names his father as the late Sam Gerstein. Died April 13, 1973, age 64. Lived at 7427 Chamberlain, University City. Buried at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. The notices name daughters Glenda Lee (Mrs. Gerald) Greenwald and Sally Ann (Mrs. Marc) Helfer. This is the University City Sidney Gerstein.",
+      "notes": "Birth name Schaika. Born February 16, 1910. Named as Sarah Gerstein's husband and living in the November 4, 1958, Post-Dispatch notice. The January 5, 1958 engagement notice names his father as the late Sam Gerstein. In January 1926 he and his mother Feiga were living in Montreal, Canada, before joining Sam in St. Louis. Died April 13, 1973, age 64. Lived at 7427 Chamberlain, University City. Buried at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. The notices name daughters Glenda Lee (Mrs. Gerald) Greenwald and Sally Ann (Mrs. Marc) Helfer. This is the University City Sidney Gerstein.",
       "sources": [
         "St. Louis Post-Dispatch",
-        "St. Louis Jewish Light"
+        "St. Louis Jewish Light",
+        "FamilySearch"
       ],
       "links": [
         {
@@ -488,8 +498,9 @@
       "rel": "GREAT-GRANDMOTHER",
       "branch": "eisenberg",
       "gender": "F",
+      "born": "Jan 10, 1912, Rivne (Rowno), Ukraine",
       "died": "Nov 3, 1958",
-      "notes": "Beloved wife of Sidney Gerstein, mother of Sally Gerstein and Mrs. Glenda Greenwald, daughter of Fannie and the late Joseph Eisenberg, and sister of Adam Eisenberg. Funeral from Rindskopf Chapel, 5212 Delmar Blvd. Buried at Chesed Shel Emeth Cemetery, St. Louis.",
+      "notes": "Born January 10, 1912, in Rivne (Rowno), Ukraine. Beloved wife of Sidney Gerstein, mother of Sally Gerstein and Mrs. Glenda Greenwald, daughter of Fannie and the late Joseph Eisenberg, and sister of Adam Eisenberg. Funeral from Rindskopf Chapel, 5212 Delmar Blvd. Buried at Chesed Shel Emeth Cemetery, St. Louis.",
       "sources": [
         "St. Louis Post-Dispatch"
       ],
@@ -773,7 +784,7 @@
       "gender": "F",
       "born": "Circa 1913",
       "died": "Mar 20, 1973",
-      "notes": "Leah Weinhaus Greenwald's sister, named Mrs. Esther Handsher in Leah's April 20, 1949 notice. Died March 20, 1973, age 59. The April 1973 notice gives 633A Canterbury. Graveside service March 22 at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. The notices confirm she was a Weinhaus by birth and a sister of Dave Weinhaus. Children Gary, Sandra, and David Handsher. Dave Weinhaus, Gary, Sandra, and the younger David Handsher are not added as separate people here.",
+      "notes": "Leah Weinhaus Greenwald's sister, named Mrs. Esther Handsher in Leah's April 20, 1949 notice. Died March 20, 1973, age 59. The April 1973 notice gives 633A Canterbury. Graveside service March 22 at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. The notices confirm she was a Weinhaus by birth and a sister of Dave Weinhaus. David Weinhaus is in the tree. Children Gary, Sandra, and David Handsher. Gary, Sandra, and the younger David Handsher are not added as separate people here.",
       "sources": [
         "St. Louis Post-Dispatch",
         "St. Louis Jewish Light"
@@ -891,7 +902,7 @@
       "gender": "M",
       "born": "Jan 5, 1917",
       "died": "Mar 24, 2009, Providence, Rhode Island",
-      "notes": "Son of Max and Rose Kapstein, youngest of 12 children. Hope High all-state football and track, Rhode Island leading football scorer in 1934, graduated 1935. Brown University BA 1939. U.S. Army after graduation. U.S. Navy from 1942, Lt. JG in World War II. Providence School Committee and Rhode Island House of Representatives. Married Gladys Chernack in 1941. Funeral at Temple Emanuel, Providence. Confirmed WWII veteran. He enlisted in the U.S. Army in Providence on September 20, 1940, serial 20155302, then entered the U.S. Navy in 1942 and served as a Lt. JG.",
+      "notes": "Son of Max and Rose Kapstein, youngest of 12 children. Hope High all-state football and track, Rhode Island leading football scorer in 1934, graduated 1935. Brown University BA 1939. U.S. Army after graduation. U.S. Navy from 1942, Lt. JG in World War II. Providence School Committee and Rhode Island House of Representatives. Married Gladys Chernack in 1941. Children Jeremy, Deborah, and Daniel. Funeral at Temple Emanuel, Providence. Confirmed WWII veteran. He enlisted in the U.S. Army in Providence on September 20, 1940, serial 20155302, then entered the U.S. Navy in 1942 and served as a Lt. JG. Inducted into the Rhode Island Heritage Hall of Fame in 2007.",
       "sources": [
         "U.S. Army enlistment record",
         "Rhode Island Jewish Historical Association"
@@ -1113,13 +1124,19 @@
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "weinhaus",
       "gender": "M",
-      "born": "1869",
-      "died": "Sep 1, 1934",
-      "notes": "Philadelphia Cantor. BillionGraves lists Gdalia Weinhaus, 1869 to 1934, at Chesed Shel Emeth Cemetery, University City, Missouri, on a shared stone with Sosia Weinhaus. The Hebrew inscription reads גדליהו ב\"ר ישראל יהודה / נפטר כ\"א אלול תרצ\"ד, Gedalyahu, son of Reb Yisrael Yehuda, died 21 Elul 5694, September 1, 1934. The tree already lists his father as Israel Weinhaus.",
+      "born": "Aug 10, 1869, Rakov (Rukuv), Poland",
+      "died": "Aug 31, 1934, St. Louis, Missouri",
+      "notes": "Philadelphia Cantor. Occupation Rabbi. Born August 10, 1869, in Rakov (Rukuv), Poland. The 1934 Missouri death certificate, number 30614, indexed as Gedalia Weinhaus, gives death in August 1934 in St. Louis. The certificate date used here is August 31, 1934. The certificate names his mother Rosa Beldovich, also written Maminta Rondereva. He arrived at Ellis Island on August 18, 1922, with his wife Sosia, aboard the S.S. Aquitania, which sailed from Southampton on August 12, 1922. Last residence Lida. BillionGraves lists Gdalia Weinhaus, 1869 to 1934, at Chesed Shel Emeth Cemetery, University City, Missouri, on a shared stone with Sosia Weinhaus. The Hebrew inscription reads גדליהו ב\"ר ישראל יהודה / נפטר כ\"א אלול תרצ\"ד, Gedalyahu, son of Reb Yisrael Yehuda, died 21 Elul 5694, September 1, 1934. The tree keeps the civil death date August 31, 1934. The tree already lists his father as Israel Weinhaus.",
       "sources": [
+        "Missouri death certificate, 1934",
+        "FamilySearch",
         "BillionGraves"
       ],
       "links": [
+        {
+          "label": "1934 Missouri death certificate, Gedalia Weinhaus, no. 30614",
+          "url": "https://www.sos.mo.gov/images/archives/deathcerts/1934/1934_00031726.PDF"
+        },
         {
           "label": "Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)",
           "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
@@ -1137,13 +1154,19 @@
       "branch": "weinhaus",
       "gender": "F",
       "born": "1875",
-      "died": "May 17, 1934",
-      "notes": "Wife of Gedalyah Weinhaus and mother of Leah. BillionGraves lists Sosia Weinhaus, 1875 to 1934, on the shared stone with Gdalia Weinhaus at Chesed Shel Emeth Cemetery, University City, Missouri. The Hebrew inscription reads סאשע בת ר' חיים הירשל / נפטרה ג' סיון תרצ\"ד, Soshe, daughter of Reb Chaim Hershel, died 3 Sivan 5694, May 17, 1934. The tree already lists her father as Chaim Tzvi. David Weinhaus's 2007 notice names his parents as Gdalia and Sosia Weinhaus.",
+      "died": "May 20, 1934, St. Louis, Missouri",
+      "notes": "Wife of Gedalyah Weinhaus and mother of Leah. The 1934 Missouri death certificate, number 18601, indexed as Sossia Weinhaus, gives death in May 1934 in St. Louis City. The certificate date used here is May 20, 1934. She arrived at Ellis Island on August 18, 1922, with Gedalyah, aboard the S.S. Aquitania, which sailed from Southampton on August 12, 1922. Last residence Lida. BillionGraves lists Sosia Weinhaus, 1875 to 1934, on the shared stone with Gdalia Weinhaus at Chesed Shel Emeth Cemetery, University City, Missouri. The Hebrew inscription reads סאשע בת ר' חיים הירשל / נפטרה ג' סיון תרצ\"ד, Soshe, daughter of Reb Chaim Hershel, died 3 Sivan 5694, May 17, 1934. The tree keeps the civil death date May 20, 1934. The tree already lists her father as Chaim Tzvi. David Weinhaus's 2007 notice names his parents as Gdalia and Sosia Weinhaus.",
       "sources": [
+        "Missouri death certificate, 1934",
+        "FamilySearch",
         "BillionGraves",
         "St. Louis Jewish Light"
       ],
       "links": [
+        {
+          "label": "1934 Missouri death certificate, Sossia Weinhaus, no. 18601",
+          "url": "https://www.sos.mo.gov/images/archives/deathcerts/1934/1934_00019445.PDF"
+        },
         {
           "label": "Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)",
           "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
@@ -1155,17 +1178,28 @@
       ]
     },
     "fanny_sol": {
-      "name": "Fanny Gerstein",
+      "name": "Fanny (Kraiselman) Gerstein",
       "initials": "FG",
       "rel": "2ND GREAT-GRANDMOTHER",
       "branch": "gerstein",
       "gender": "F",
-      "died": "Jan 1, 1967",
-      "notes": "The February 1, 1967, Jewish Light notice names her Feiga Gerstein Hoffman, age 74, of Delmar Gardens, St. Louis. The tree keeps Fanny, the name Max confirmed. Widow of the late Sol Hoffman. Mother of Sidney Gerstein. The January 5, 1958 engagement notice names the late Sam Gerstein, Sidney's father. Grandmother of Sally Ann Gerstein and Mrs. Glenda Lee Greenwald. Stepmother of Estelle Fischer, Gloria Bohrer, Harold, Morris, Manuel, and Herman Hoffman.",
+      "died": "Jan 21, 1967, St. Louis, Missouri",
+      "notes": "Maiden surname Kraiselman. The February 1, 1967, Jewish Light notice names her Feiga Gerstein Hoffman, age 74, of Delmar Gardens, St. Louis, and prints the death date as January 1. The 1967 Missouri death certificate, number 67-0003754, indexed as Feiga Gerstein Hoffman, gives death on January 21, 1967, in St. Louis City, age 74, spouse Sol, father Abr. Kraiselman. The tree keeps Fanny, the name Max confirmed, and the certificate death date. Her Chesed Shel Emeth headstone, BillionGraves record 604246, reads פייגה בת ר' אברהם, Feiga, daughter of Reb Avraham. Widow of the late Sol Hoffman. Mother of Sidney Gerstein. In January 1926 she and Sidney were living in Montreal, Canada, before joining Sam Gerstein in St. Louis. The January 5, 1958 engagement notice names the late Sam Gerstein, Sidney's father. Grandmother of Sally Ann Gerstein and Mrs. Glenda Lee Greenwald. Stepmother of Estelle Fischer, Gloria Bohrer, Harold, Morris, Manuel, and Herman Hoffman.",
       "sources": [
-        "St. Louis Jewish Light"
+        "Missouri death certificate, 1967",
+        "BillionGraves",
+        "St. Louis Jewish Light",
+        "FamilySearch"
       ],
       "links": [
+        {
+          "label": "1967 Missouri death certificate, Feiga Gerstein Hoffman, no. 67-0003754",
+          "url": "https://www.sos.mo.gov/images/archives/deathcerts/1967/1967_00003754.PDF"
+        },
+        {
+          "label": "Headstone, BillionGraves",
+          "url": "https://billiongraves.com/grave/Feiga-Hoffman/604246"
+        },
         {
           "label": "Obituary: Feiga Gerstein Hoffman, St. Louis Jewish Light, Feb 1, 1967",
           "url": "https://www.newspapers.com/image/303757847/"
@@ -1191,15 +1225,27 @@
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "gerstein",
       "gender": "M",
-      "born": "1884",
-      "died": "Apr 7, 1927",
-      "notes": "Father of Sidney Gerstein. The January 5, 1958 Post-Dispatch engagement notice of Glenda Lee Gerstein and Gerald Greenwald names him as the late Sam Gerstein. BillionGraves lists Sam Gerstein, 1884 to 1927, at Chesed Shel Emeth Cemetery, University City, Missouri. The Hebrew inscription reads שמואל ב\"ר אברהם גערשטיין / נפטר ה' ניסן תרפ\"ז, Shmuel, son of Reb Avraham Gerstein, died 5 Nisan 5687, April 7, 1927. Find a Grave lists Samuel Gerstein, 1884 to April 6, 1927, at the same cemetery. The tree keeps April 7, 1927, the civil date of 5 Nisan 5687.",
+      "born": "Oct 10, 1884, Kornitza, Volhynia (Wolin)",
+      "died": "Apr 6, 1927, St. Louis, Missouri",
+      "former": "Schmuel Gerstein",
+      "notes": "Father of Sidney Gerstein. Born October 10, 1884, in Kornitza, Volhynia (Wolin). Last foreign residence Sudylkiv (Sedilkov), Ukraine. He sailed from Yokohama, Japan, to Seattle, Washington, in February and March 1917 aboard the Japanese NYK steamer Awa Maru. The 1921 St. Louis declaration of intention, number 25219, is indexed as Schmuel (Sam) Gerstein. On January 20, 1926, he petitioned to change his name from Schmuel Gerstein to Sam Gerstein; the petition is number 13917. In January 1926 his wife Feiga and son Schaika were living in Montreal, Canada, before joining him in St. Louis. The January 5, 1958 Post-Dispatch engagement notice of Glenda Lee Gerstein and Gerald Greenwald names him as the late Sam Gerstein. The 1927 Missouri death certificate, number 12904, indexed as Sam Gerstein, gives death on April 6, 1927, in St. Louis City. BillionGraves lists Sam Gerstein, 1884 to 1927, at Chesed Shel Emeth Cemetery, University City, Missouri. The Hebrew inscription reads שמואל ב\"ר אברהם גערשטיין / נפטר ה' ניסן תרפ\"ז, Shmuel, son of Reb Avraham Gerstein, died 5 Nisan 5687, April 7, 1927. Find a Grave lists Samuel Gerstein, 1884 to April 6, 1927. The tree keeps April 6, 1927, the death-certificate date.",
       "sources": [
+        "Missouri death certificate, 1927",
+        "FamilySearch",
+        "St. Louis County Library naturalization index",
         "St. Louis Post-Dispatch",
         "BillionGraves",
         "Find a Grave"
       ],
       "links": [
+        {
+          "label": "1927 Missouri death certificate, Sam Gerstein, no. 12904",
+          "url": "https://www.sos.mo.gov/images/archives/deathcerts/1927/1927_00013388.PDF"
+        },
+        {
+          "label": "St. Louis naturalization index, Schmuel (Sam) Gerstein, declaration 25219",
+          "url": "https://www.slcl.org/sites/default/files/2023-06/St.%20Louis%20naturalization%20records%201906-1928%20surnames%20E-K.pdf"
+        },
         {
           "label": "Engagement notice, St. Louis Post-Dispatch, Jan 5, 1958",
           "url": "https://www.newspapers.com/image/140165582/"
@@ -1216,15 +1262,22 @@
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "eisenberg",
       "gender": "M",
-      "born": "1886",
-      "died": "1948",
-      "notes": "Named as the late Joseph Eisenberg in Sarah Gerstein's November 4, 1958, death notice. Fannie Eisenberg's January 1969 notice calls her his widow. BillionGraves lists Joseph Eisenberg, 1886 to 1948, at Chesed Shel Emeth Cemetery, University City, Missouri, on a shared stone with Fannie Eisenberg. Find a Grave lists the same burial in Block 57. The Hebrew inscription reads יוסף יוזפא ב\"ר צבי אריה, Yosef Yozpa, son of Reb Tzvi Aryeh.",
+      "born": "May 15, 1886, Zhytomyr (Jitomir), Ukraine",
+      "died": "Oct 5, 1948, St. Louis, Missouri",
+      "former": "Aizenberg",
+      "notes": "Full birth and immigration name Joizip Gersh-Leibovitch Aizenberg. Born May 15, 1886, in Zhytomyr (Jitomir), Ukraine. Married Feiga (Fannie Slivko) on September 26, 1909, in Kakhovka (Kachowka), Ukraine. Their children Adam, born July 20, 1910, and Sarah, born January 10, 1912, were born in Rivne (Rowno), Ukraine. He lived in Winnipeg, Canada, and held Canadian nationality. He and Feiga entered the United States at Noyes, Minnesota, on April 19, 1939, by the Canadian Pacific Railway. The 1942 declaration of intention is number 51823. Named as the late Joseph Eisenberg in Sarah Gerstein's November 4, 1958, death notice. Fannie Eisenberg's January 1969 notice calls her his widow. The 1948 Missouri death certificate, number 34097, indexed as Joseph Eisenberg, gives death on October 5, 1948, in St. Louis City. BillionGraves lists Joseph Eisenberg, 1886 to 1948, at Chesed Shel Emeth Cemetery, University City, Missouri, on a shared stone with Fannie Eisenberg. Find a Grave lists the same burial in Block 57. The Hebrew inscription reads יוסף יוזפא ב\"ר צבי אריה, Yosef Yozpa, son of Reb Tzvi Aryeh.",
       "sources": [
+        "Missouri death certificate, 1948",
+        "FamilySearch",
         "St. Louis Post-Dispatch",
         "BillionGraves",
         "Find a Grave"
       ],
       "links": [
+        {
+          "label": "1948 Missouri death certificate, Joseph Eisenberg, no. 34097",
+          "url": "https://www.sos.mo.gov/images/archives/deathcerts/1948/1948_00034099.PDF"
+        },
         {
           "label": "Death notice of daughter Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958",
           "url": "https://archive.org/details/per_st-louis-post-dispatch_st-louis-post-dispatch_1958-11-04_80_304/page/n17"
@@ -1240,15 +1293,17 @@
       ]
     },
     "fanny_e": {
-      "name": "Fanny Eisenberg",
+      "name": "Fanny (Slivko) Eisenberg",
       "initials": "FE",
       "rel": "2ND GREAT-GRANDMOTHER",
       "branch": "eisenberg",
       "gender": "F",
-      "born": "1884",
-      "died": "Jan 19, 1969",
-      "notes": "Named without late in Sarah Gerstein's November 4, 1958, death notice, so living on November 3, 1958. The notice spells her Fannie. Died January 19, 1969, widow of Joseph Eisenberg. Buried at Chesed Shel Emeth Cemetery on January 20, 1969. The 1969 notice names daughter Sally/Sarah (Sidney) Gerstein and son Steven (Helen) Eisenberg of Kansas City. Sarah's 1958 notice also names brother Adam Eisenberg. BillionGraves lists Fannie Eisenberg, 1884 to 1969, on the shared stone with Joseph Eisenberg. Find a Grave lists the same burial in Block 57. The Hebrew inscription reads פייגה בת ר' ניסן, Feiga, daughter of Reb Nissan. Her maiden surname is not on the stone.",
+      "born": "Mar 20, 1883, Lipkach, Russia",
+      "died": "Jan 19, 1969, St. Louis, Missouri",
+      "notes": "Maiden surname Slivko. Born March 20, 1883, in Lipkach, Russia. Married Joseph Eisenberg on September 26, 1909, in Kakhovka (Kachowka), Ukraine. Lived in Winnipeg, Canada, before entering the United States with Joseph at Noyes, Minnesota, on April 19, 1939, by the Canadian Pacific Railway. Named without late in Sarah Gerstein's November 4, 1958, death notice, so living on November 3, 1958. The notice spells her Fannie. The 1969 Missouri death certificate, number 69-005064, indexed as Fannie Eisenberg, gives death on January 19, 1969, father Nisel Slivko, mother Ada. Buried at Chesed Shel Emeth Cemetery on January 20, 1969. The 1969 notice names daughter Sally/Sarah (Sidney) Gerstein and son Steven (Helen) Eisenberg of Kansas City. Sarah's 1958 notice also names brother Adam Eisenberg. BillionGraves lists Fannie Eisenberg, 1884 to 1969, on the shared stone with Joseph Eisenberg. Find a Grave lists the same burial in Block 57. The Hebrew inscription reads פייגה בת ר' ניסן, Feiga, daughter of Reb Nissan. The tree keeps the certificate birth date, March 20, 1883.",
       "sources": [
+        "Missouri death certificate, 1969",
+        "FamilySearch",
         "St. Louis Post-Dispatch",
         "BillionGraves",
         "Find a Grave"
@@ -1440,7 +1495,10 @@
       "rel": "3RD GREAT-GRANDMOTHER",
       "branch": "weinhaus",
       "gender": "F",
-      "notes": "Mother of Gedalyah with Israel Weinhaus. Soszia Kazdan stays Gedalyah's wife, matching the Weinhaus obituary."
+      "notes": "Mother of Gedalyah with Israel Weinhaus. Gedalyah's 1934 Missouri death certificate, number 30614, names his mother Rosa Beldovich. The tree keeps Maminta Rondereva, the name Max confirmed. Soszia Kazdan stays Gedalyah's wife, matching the Weinhaus obituary.",
+      "sources": [
+        "Missouri death certificate, 1934"
+      ]
     },
     "abraham_k": {
       "name": "Abraham Kapstein",
@@ -1474,16 +1532,21 @@
       ]
     },
     "nissan_e": {
-      "name": "Nissan",
-      "initials": "N",
+      "name": "Nisel (Nissan) Slivko",
+      "initials": "NS",
       "rel": "3RD GREAT-GRANDFATHER",
       "branch": "eisenberg",
       "gender": "M",
-      "notes": "Father of Fanny Eisenberg. Her headstone at Chesed Shel Emeth Cemetery, University City, Missouri, names her Feiga, daughter of Reb Nissan. Her maiden surname is not on the stone.",
+      "notes": "Father of Fanny Eisenberg. Her 1969 Missouri death certificate, number 69-005064, names her father Nisel Slivko and her mother Ada. Her headstone at Chesed Shel Emeth Cemetery, University City, Missouri, names her Feiga, daughter of Reb Nissan. Nissan is the Hebrew form of Nisel. The tree keeps both forms.",
       "sources": [
+        "Missouri death certificate, 1969",
         "BillionGraves"
       ],
       "links": [
+        {
+          "label": "1969 Missouri death certificate, Fannie Eisenberg, no. 69-005064",
+          "url": "https://www.sos.mo.gov/images/archives/deathcerts/1969/1969_00005064.PDF"
+        },
         {
           "label": "Headstone of daughter Fannie Eisenberg, BillionGraves",
           "url": "https://billiongraves.com/grave/Fannie-Eisenberg/682216"
@@ -1577,10 +1640,18 @@
       "gender": "F",
       "born": "1926",
       "died": "Dec 22, 2016",
+      "notes": "Married Edward Berger for 64 years. Children Marci Berger Nemhauser, Stephen James Berger, and Barbara Berger Jackson. Grandchildren Jennifer Nemhauser, Brian Nemhauser, Seth Berger, Jenessa Berger, and Catherine Dale. Edward Berger's June 2016 notice names the same granddaughter as Catherine Jackson. Great-grandchildren Isaac, Nathaniel, Russell, and Cora are named in both notices. The notices do not say which grandchild is the parent of each great-grandchild, so those four are not separate people here.",
+      "sources": [
+        "Brezniak Funeral Directors"
+      ],
       "links": [
         {
           "label": "Obituary: Dorris (Reeves) Berger (Brezniak Funeral Directors)",
           "url": "https://brezniakfuneraldirectors.com/obituary-archive/dorris-reeves-berger/"
+        },
+        {
+          "label": "Obituary of husband Edward M. Berger (Brezniak Funeral Directors)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/edward-m-berger/"
         }
       ]
     },
@@ -1664,11 +1735,23 @@
       "gender": "M"
     },
     "ellen_berger": {
-      "name": "Edward Berger",
+      "name": "Edward M. Berger",
       "initials": "EB",
       "rel": "RELATIVE",
       "branch": "reeves",
-      "gender": "M"
+      "gender": "M",
+      "born": "1924",
+      "died": "Jun 30, 2016",
+      "notes": "Husband of Dorris Reeves Berger and father of Marci, Stephen, and Barbara. Died June 30, 2016, in Canton, formerly of Sharon. Born in 1924 to Max and Jennie Berger.",
+      "sources": [
+        "Brezniak Funeral Directors"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Edward M. Berger (Brezniak Funeral Directors)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/edward-m-berger/"
+        }
+      ]
     },
     "david_r": {
       "name": "David Rachlin",
@@ -1706,18 +1789,20 @@
       "gender": "F"
     },
     "barbara_berger": {
-      "name": "Barbara Berger",
-      "initials": "BB",
+      "name": "Barbara (Berger) Jackson",
+      "initials": "BJ",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Daughter of Dorris and Edward Berger. Married Berne Jackson. No dates were given."
     },
     "stephen_berger": {
-      "name": "Stephen Berger",
+      "name": "Stephen James Berger",
       "initials": "SB",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Son of Dorris and Edward Berger. Married Pattie. Edward Berger's notice names her Patricia Russell Berger. No dates were given."
     },
     "jane_pasternak": {
       "name": "Jane Patashnick",
@@ -1826,7 +1911,7 @@
       "gender": "M",
       "born": "Jun 5, 1914, Bangor, Maine",
       "died": "Mar 14, 1986",
-      "notes": "American publisher, businessman, inventor, and philanthropist. Son of James A. Cahners and Kitty Cahners, and Minna Cahners's nephew, on Max's mother's side. He and Harvard teammate Milton Green qualified for the 1936 U.S. Olympic trials and boycotted them because the Games were in Nazi Germany. Oliver Greenwald's middle name remembers him. Confirmed WWII U.S. Navy veteran.",
+      "notes": "American publisher, businessman, inventor, and philanthropist. Son of James A. Cahners and Kitty Cahners, and Minna Cahners's nephew, on Max's mother's side. He and Harvard teammate Milton Green qualified for the 1936 U.S. Olympic trials and boycotted them because the Games were in Nazi Germany. Oliver Greenwald's middle name remembers him. Confirmed WWII U.S. Navy veteran. Wife Helene Rabb Cahners. Children Robert, Nancy, and Andrew. Helene's 2012 notice names 14 grandchildren, including Kaplan step-grandchildren, without saying which child is the parent, so those grandchildren are not separate people here.",
       "photo": "photos/norman_c.jpg",
       "photoSource": "https://archive.org/details/potpourri00unse_39/page/n67/mode/1up",
       "sources": [
@@ -1899,13 +1984,21 @@
       "branch": "cohens",
       "gender": "M",
       "died": "Apr 11, 2016 (aged 90)",
+      "notes": "Walter James Cahners. Husband of Sue Schwartz Cahners for over 64 years. Father of Amy Cahners and Catherine Cahners. Sue died May 17, 2024.",
       "photo": "photos/walter_c.jpg",
       "photoSource": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/",
       "photoCredit": "Photo from the Brezniak Funeral Directors obituary of Walter James Cahners",
+      "sources": [
+        "Brezniak Funeral Directors"
+      ],
       "links": [
         {
           "label": "Obituary: Walter James Cahners (Brezniak Funeral Directors)",
           "url": "https://brezniakfuneraldirectors.com/obituary-archive/walter-james-cahners/"
+        },
+        {
+          "label": "Obituary: Sue S. Cahners (Brezniak Funeral Directors)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/sue-s-cahners/"
         }
       ]
     },
@@ -1939,11 +2032,23 @@
       "notes": "Surname only. First name unknown. Husband of Bertha Cahners."
     },
     "peter_petach": {
-      "name": "Peter Harpel",
+      "name": "Peter Cahners Harpel",
       "initials": "PH",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "cohens",
-      "gender": "M"
+      "gender": "M",
+      "born": "1936",
+      "died": "2003",
+      "notes": "Dr. Peter Cahners Harpel. Son of Charlotte Cahners. Harvard College and Harvard Medical School. Chief of Hematology at Mount Sinai. Died at age 67. Wife Louise. Children John, Robert, and Elizabeth.",
+      "sources": [
+        "Transactions of the American Clinical and Climatological Association"
+      ],
+      "links": [
+        {
+          "label": "Memorial: Peter Cahners Harpel, 1936-2003",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1473150/"
+        }
+      ]
     },
     "dorothy_leitman": {
       "name": "Dorothy (Greenwald) Levison",
@@ -1951,15 +2056,36 @@
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Samuel Greenwald's daughter. Baruch names her husband as Jules Levison. The 1959 notice prints Mrs. Dorothy Levison."
+      "born": "Sep 19, 1925",
+      "died": "Feb 21, 2016, St. Louis, Missouri",
+      "notes": "Samuel Greenwald's daughter. Baruch names her husband as Jules Levison. The 1959 notice prints Mrs. Dorothy Levison. Died February 21, 2016. Former president of the B'nai El Sisterhood. Children Mark, Marci, and Marty. The 2016 notice names grandchildren Mariah, Samantha, Lila, Rivkah, Daniel, Matthew, Michelle, and Henry, and great-grandchildren Soren, Shayah, Aria, Asher, Cole, David, Spencer, Aiden, Davin, Laya, T.J., and Scarlett. The notice does not say which grandchild is the parent of each great-grandchild, so the great-grandchildren are not separate people here.",
+      "sources": [
+        "St. Louis Jewish Light"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Dorothy Greenwald Levison, St. Louis Jewish Light, Feb 22, 2016",
+          "url": "https://stljewishlight.org/obituaries/dorothy-greenwald-levison/"
+        }
+      ]
     },
     "jules_levison": {
-      "name": "Jules Levison",
+      "name": "Jules S. Levison",
       "initials": "JL",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Husband of Dorothy (Greenwald) Levison. No dates were given."
+      "died": "Jun 1, 2009",
+      "notes": "Husband of Dorothy (Greenwald) Levison and father of Mark, Marci, and Marty. Died June 1, 2009. Served in the United States Army Air Corps during World War II.",
+      "sources": [
+        "St. Louis Jewish Light"
+      ],
+      "links": [
+        {
+          "label": "Death notice: Jules S. Levison, St. Louis Jewish Light, Jun 11, 2009",
+          "url": "https://stljewishlight.org/obituaries/in-memory-of-42/"
+        }
+      ]
     },
     "marian_king": {
       "name": "Marion (Greenwald) Kling",
@@ -1967,7 +2093,18 @@
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Samuel Greenwald's daughter. Baruch spells her Marion and names her husband as Norman Kling. The 1959 notice prints Mrs. Marian Kling."
+      "born": "Nov 10, 1929",
+      "died": "Sep 14, 2021, Arlington, Virginia",
+      "notes": "Samuel Greenwald's daughter. Baruch spells her Marion and names her husband as Norman Kling. The 1959 notice prints Mrs. Marian Kling. The 2021 notice prints Marian Greenwald Kling. Born November 10, 1929. Died September 14, 2021, in Arlington, Virginia. Jewish Hospital School of Nursing graduate. Missouri state nursing home inspector and administrator. Children Barry, Susan, and Ruth. The notice names grandchildren Rebecca, Sara, Adam, and Jason, and great-grandchildren Benjamin, Jacob, Rachel, Trevor, and Abigail. The notice does not say which child is the parent of each grandchild, so those later generations are not separate people here.",
+      "sources": [
+        "Berger Memorial Chapel"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Marian Kling (Berger Memorial / Dignity Memorial, 2021)",
+          "url": "https://www.dignitymemorial.com/obituaries/st-louis-mo/marian-kling-10357666"
+        }
+      ]
     },
     "norman_kling": {
       "name": "Norman Kling",
@@ -1975,7 +2112,8 @@
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Husband of Marion (Greenwald) Kling. No dates were given."
+      "died": "Before Sep 14, 2021",
+      "notes": "Husband of Marion (Greenwald) Kling and father of Barry, Susan, and Ruth. Marian's September 2021 notice names him as deceased. No death date was given."
     },
     "kay_sandeles": {
       "name": "Kay (Greenwald) Sandweiss",
@@ -2469,11 +2607,20 @@
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "tolarsky",
       "gender": "M",
-      "notes": "Son of Jennie and Joseph Diamond. Husband of Charlotte (Altberger) Diamond and father of Felicia and Stephen. The earlier tree put him under a separate Ira Diamond; Ira was Joseph.",
+      "born": "Jul 28, 1912, Denver, Colorado",
+      "died": "May 6, 2009, Denver, Colorado",
+      "notes": "Son of Jennie and Joseph Diamond. Husband of Charlotte (Altberger) Diamond and father of Felicia and Stephen. Married Charlotte on October 29, 1939, in Denver. Died May 6, 2009. The earlier tree put him under a separate Ira Diamond; Ira was Joseph.",
       "sources": [
+        "Intermountain Jewish News",
         "1930 United States Federal Census",
         "Brenner Web Site",
         "Geni World Family Tree"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Bernard Diamond, Intermountain Jewish News, May 14, 2009",
+          "url": "https://www.ijn.com/bernard-diamond/"
+        }
       ]
     },
     "charlotte_diamond": {
@@ -2543,15 +2690,15 @@
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "hoffman",
       "gender": "M",
-      "notes": "Maxine and Gerson's son. The unlinked Jeff on the Hoffman branch was the same person."
+      "notes": "Dr. Jeff Barter. Maxine and Gerson's son. Gerson's 2012 notice names him Dr. Jeff (Sandy) Barter, of Denver. The unlinked Jeff on the Hoffman branch was the same person."
     },
     "felicia_diamond": {
-      "name": "Felicia Diamond",
-      "initials": "FD",
+      "name": "Felicia (Diamond) Bloom",
+      "initials": "FB",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "tolarsky",
       "gender": "F",
-      "notes": "Daughter of Bernard and Charlotte Diamond. Charlotte's 2016 obituary names her Felicia Diamond (Gene Bloom)."
+      "notes": "Daughter of Bernard and Charlotte Diamond. Bernard's 2009 notice and Charlotte's 2016 notice name her Felicia (Gene Bloom) Diamond. The tree uses Bloom as her married surname."
     },
     "steve_diamond": {
       "name": "Stephen (Steve) Diamond",
@@ -2560,7 +2707,7 @@
       "branch": "tolarsky",
       "gender": "M",
       "died": "1995",
-      "notes": "Son of Bernard and Charlotte Diamond. Temple Emanuel plaque, 1995. No birth date is recorded here."
+      "notes": "Stephen H. Diamond. Son of Bernard and Charlotte Diamond. Temple Emanuel plaque, 1995. Bernard's 2009 notice names Stephen's wife Jane and children Michael and Laurie. No birth date is recorded here."
     },
     "marian_goldman": {
       "name": "Marian Goldman",
@@ -2624,7 +2771,7 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
       "gender": "F",
-      "notes": "Daughter of Rosyne and Nathan Gardenswartz. A 1958 notice names Beth Zandra. No birth date is recorded here."
+      "notes": "Daughter of Rosyne and Nathan Gardenswartz. Rosyne's 2016 notice names her Beth (Arthur) Ojena. A 1958 notice names Beth Zandra. No birth date is recorded here."
     },
     "mary_gard": {
       "name": "Mark Gardenswartz",
@@ -2632,7 +2779,7 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
       "gender": "M",
-      "notes": "Son of Rosyne and Nathan Gardenswartz. The earlier tree misread his name as Mary. No birth date is recorded here."
+      "notes": "Son of Rosyne and Nathan Gardenswartz. Rosyne's 2016 notice names him Mark (Brenda) Gardenswartz. The earlier tree misread his name as Mary. No birth date is recorded here."
     },
     "jill_gard": {
       "name": "Jill (Gardenswartz) Ebstein",
@@ -2640,7 +2787,7 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
       "gender": "F",
-      "notes": "Daughter of Rosyne and Nathan Gardenswartz. No birth date is recorded here."
+      "notes": "Daughter of Rosyne and Nathan Gardenswartz. Rosyne's 2016 notice names her Jill (Steve) Ebstein. No birth date is recorded here."
     },
     "ian_gard": {
       "name": "Ian Gardenswartz",
@@ -2648,7 +2795,7 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
       "gender": "M",
-      "notes": "Son of Rosyne and Nathan Gardenswartz. No birth date is recorded here."
+      "notes": "Son of Rosyne and Nathan Gardenswartz. Rosyne's 2016 notice names him Ian (Anath) Gardenswartz. Marsha Gardenswartz, who died in 2008, stays his earlier wife. No birth date is recorded here."
     },
     "wesley_gard": {
       "name": "Rabbi Wes Gardenswartz",
@@ -2656,7 +2803,7 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
       "gender": "M",
-      "notes": "Son of Rosyne and Nathan Gardenswartz. No birth date is recorded here."
+      "notes": "Wesley R. Gardenswartz, son of Rosyne and Nathan Gardenswartz. Rosyne's 2016 notice names him Wes (Shira Goodman) Gardenswartz. Senior Rabbi of Temple Emanuel of Newton. Noah Gardenswartz, a comedian living in Las Vegas, named Rabbi Wes as his uncle in April 2026. The article does not name Noah's parent, so Noah is not a separate person here. No birth date is recorded here."
     },
     "marsha_b": {
       "name": "Marsha (Benjamin) Gardenswartz",
@@ -2708,14 +2855,27 @@
       "initials": "BB",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "hoffman",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Dr. Bruce Barter. Son of Maxine and Gerson Barter. Gerson's 2012 notice names him Dr. Bruce (Linda) Barter, of Missouri."
     },
     "mark_hoffman": {
       "name": "Mark Barter",
       "initials": "MB",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "hoffman",
-      "gender": "M"
+      "gender": "M",
+      "born": "Oct 21, 1946, Denver, Colorado",
+      "died": "Mar 3, 2026, Denver, Colorado",
+      "notes": "Dr. Mark Barter. Son of Maxine and Gerson Barter. Born October 21, 1946, in Denver. Died March 3, 2026. Endocrinologist. Married Susan Barter in 1972. Children Garrett and Devra. Predeceased by a son, Mickey Barter. Grandchildren Izzy and Mira. The notice does not say which child is the parent of Izzy or Mira, so those grandchildren are not separate people here.",
+      "sources": [
+        "Intermountain Jewish News"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Dr. Mark Barter, Intermountain Jewish News, Mar 12, 2026",
+          "url": "https://www.ijn.com/obituaries-dr-mark-barter-mary-lou-rottman-asher-mozes/"
+        }
+      ]
     },
     "bendet_tok": {
       "name": "Bendet Baruch Tokarski",
@@ -3119,7 +3279,7 @@
       "gender": "F",
       "born": "Oct 1, 1924, Colorado",
       "died": "Oct 3, 2016, Denver, Colorado",
-      "notes": "Daughter of Shirley and William Bloom. Married Nathan \"Dempsey\" Gardenswartz on March 15, 1941. The surname is Gardenswartz.",
+      "notes": "Daughter of Shirley and William Bloom. Married Nathan \"Dempsey\" Gardenswartz on March 15, 1941. The surname is Gardenswartz. Her 2016 notice names children Lee, Beth (Arthur) Ojena, Mark (Brenda) Gardenswartz, Ian (Anath) Gardenswartz, Jill (Steve) Ebstein, and Wes (Shira Goodman) Gardenswartz, and 14 grandchildren and 12 great-grandchildren. Those later generations are not named in the notice, so they are not separate people here.",
       "sources": [
         "MyHeritage family site",
         "United States Obituary Index from OldNews.com"
@@ -3170,6 +3330,880 @@
         "Geni World Family Tree",
         "FamilySearch Family Tree"
       ]
+    },
+    "avraham_kraiselman": {
+      "name": "Avraham (Abraham) Kraiselman",
+      "initials": "AK",
+      "rel": "3RD GREAT-GRANDFATHER",
+      "branch": "gerstein",
+      "gender": "M",
+      "notes": "Father of Feiga (Kraiselman) Gerstein Hoffman. Her 1967 Missouri death certificate, number 67-0003754, names her father Abr. Kraiselman. Her Chesed Shel Emeth headstone reads פייגה בת ר' אברהם, Feiga, daughter of Reb Avraham.",
+      "sources": [
+        "Missouri death certificate, 1967",
+        "BillionGraves"
+      ],
+      "links": [
+        {
+          "label": "1967 Missouri death certificate of daughter Feiga Gerstein Hoffman",
+          "url": "https://www.sos.mo.gov/images/archives/deathcerts/1967/1967_00003754.PDF"
+        },
+        {
+          "label": "Headstone of daughter Feiga Hoffman, BillionGraves",
+          "url": "https://billiongraves.com/grave/Feiga-Hoffman/604246"
+        }
+      ]
+    },
+    "ada_e": {
+      "name": "Ada",
+      "initials": "A",
+      "rel": "3RD GREAT-GRANDMOTHER",
+      "branch": "eisenberg",
+      "gender": "F",
+      "notes": "Mother of Fannie (Slivko) Eisenberg. Fannie's 1969 Missouri death certificate, number 69-005064, names her father Nisel Slivko and her mother Ada. Ada's maiden name is not on that certificate.",
+      "sources": [
+        "Missouri death certificate, 1969"
+      ],
+      "links": [
+        {
+          "label": "1969 Missouri death certificate of daughter Fannie Eisenberg",
+          "url": "https://www.sos.mo.gov/images/archives/deathcerts/1969/1969_00005064.PDF"
+        }
+      ]
+    },
+    "marc_helfer": {
+      "name": "Marc Helfer",
+      "initials": "MH",
+      "rel": "RELATIVE",
+      "branch": "gerstein",
+      "gender": "M",
+      "notes": "Husband of Sally Ann (Gerstein) Helfer. Sidney Gerstein's 1973 notice names her Sally Ann (Mrs. Marc) Helfer. No dates were given."
+    },
+    "david_weinhaus": {
+      "name": "David Weinhaus",
+      "initials": "DW",
+      "rel": "2ND GREAT UNCLE",
+      "branch": "weinhaus",
+      "gender": "M",
+      "born": "1916",
+      "died": "Feb 27, 2007, St. Louis, Missouri",
+      "notes": "Leah Weinhaus Greenwald's brother, named Dave Weinhaus in Leah's 1949 notice. Son of the late Gdalia and the late Sosia Weinhaus. Died February 27, 2007. Husband of Leonor Weinhaus and the late Faye Weinhaus. Father of Fred, Harold, and Larry Weinhaus. His notice also names Sandy Blustein and Michael Stewart. Leonor's 2016 notice names Sandra Salada Blustein and Michael Salada as her own children, and Fred, Harold, and Larry as her stepsons. Grandchildren Jaime Weinhaus Wilensky, Matt Weinhaus, and Ben Weinhaus. The notices do not say which son is the parent of each grandchild, so those grandchildren are not separate people here.",
+      "sources": [
+        "St. Louis Jewish Light"
+      ],
+      "links": [
+        {
+          "label": "Obituary: David Weinhaus, St. Louis Jewish Light, Mar 7, 2007",
+          "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
+        },
+        {
+          "label": "Obituary: Leonor Weinhaus, St. Louis Jewish Light, Jan 5, 2017",
+          "url": "https://stljewishlight.org/obituaries/leonor-weinhaus/"
+        }
+      ]
+    },
+    "faye_weinhaus": {
+      "name": "Faye Weinhaus",
+      "initials": "FW",
+      "rel": "RELATIVE",
+      "branch": "weinhaus",
+      "gender": "F",
+      "died": "Before Feb 27, 2007",
+      "notes": "First wife of David Weinhaus. His 2007 notice names the late Faye Weinhaus, and names David as son-in-law of the late Gertrude Bortnick. Mother of Fred, Harold, and Larry, whom Leonor names as her stepsons. No death date was given."
+    },
+    "leonor_weinhaus": {
+      "name": "Leonor Weinhaus",
+      "initials": "LW",
+      "rel": "RELATIVE",
+      "branch": "weinhaus",
+      "gender": "F",
+      "born": "Sep 18, 1923, Granite City, Illinois",
+      "died": "Nov 26, 2016, Redmond, Washington",
+      "notes": "Second wife of David Weinhaus. David's notice spells her Leanor. Her own notice spells her Leonor and Lea. Born September 18, 1923, in Granite City, Illinois. Died November 26, 2016, in Redmond, Washington. Fred, Harold, and Larry Weinhaus are her stepsons.",
+      "sources": [
+        "St. Louis Jewish Light"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Leonor Weinhaus, St. Louis Jewish Light, Jan 5, 2017",
+          "url": "https://stljewishlight.org/obituaries/leonor-weinhaus/"
+        }
+      ]
+    },
+    "fred_weinhaus": {
+      "name": "Fred Weinhaus",
+      "initials": "FW",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "weinhaus",
+      "gender": "M",
+      "notes": "Son of David Weinhaus and the late Faye Weinhaus. Leonor Weinhaus names him as a stepson. No dates were given."
+    },
+    "harold_weinhaus": {
+      "name": "Harold Weinhaus",
+      "initials": "HW",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "weinhaus",
+      "gender": "M",
+      "notes": "Son of David Weinhaus. David's 2007 notice names him Harold (Margi) Weinhaus. No dates were given."
+    },
+    "margi_weinhaus": {
+      "name": "Margi Weinhaus",
+      "initials": "MW",
+      "rel": "RELATIVE",
+      "branch": "weinhaus",
+      "gender": "F",
+      "notes": "Wife of Harold Weinhaus. No dates were given."
+    },
+    "larry_weinhaus": {
+      "name": "Larry H. Weinhaus",
+      "initials": "LW",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "weinhaus",
+      "gender": "M",
+      "notes": "Dr. Larry H. Weinhaus. Son of David Weinhaus. David's 2007 notice names him Larry (Carolyn) Weinhaus. Pediatric cardiologist. No dates were given.",
+      "sources": [
+        "St. Louis Jewish Light"
+      ],
+      "links": [
+        {
+          "label": "Physician profile: Larry H. Weinhaus (U.S. News)",
+          "url": "https://health.usnews.com/doctors/larry-weinhaus-387949"
+        }
+      ]
+    },
+    "carolyn_weinhaus": {
+      "name": "Carolyn Weinhaus",
+      "initials": "CW",
+      "rel": "RELATIVE",
+      "branch": "weinhaus",
+      "gender": "F",
+      "notes": "Wife of Larry Weinhaus. No dates were given."
+    },
+    "mark_levison": {
+      "name": "Mark H. Levison",
+      "initials": "ML",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Dorothy and Jules Levison. Married Cheryl. Father of Mariah, Samantha, and Lila. Dorothy's 2016 notice names Mark (Cheryl) Levison and, among the grandchildren, Mariah, Samantha, and Lila Levison. A 2010 column by Mark Levison calls Mariah and Lila two of his three girls. Attorney at Lashly and Baer in St. Louis. No dates were given.",
+      "sources": [
+        "St. Louis Jewish Light",
+        "Lashly and Baer"
+      ],
+      "links": [
+        {
+          "label": "Biography: Mark H. Levison (Lashly and Baer)",
+          "url": "https://www.lashlybaer.com/mark-h-levison/"
+        }
+      ]
+    },
+    "cheryl_levison": {
+      "name": "Cheryl Levison",
+      "initials": "CL",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Wife of Mark Levison and mother of Mariah, Samantha, and Lila. No dates were given."
+    },
+    "marci_rosenberg": {
+      "name": "Marci (Levison) Rosenberg",
+      "initials": "MR",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Dorothy and Jules Levison. Jules's 2009 notice names her Marci (Dr. David) Rosenberg. Mother of Rivkah and Daniel. No dates were given."
+    },
+    "david_rosenberg": {
+      "name": "David Rosenberg",
+      "initials": "DR",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Marci Levison Rosenberg. Jules Levison's 2009 notice names him Dr. David Rosenberg. No dates were given."
+    },
+    "marty_levison": {
+      "name": "Marty Levison",
+      "initials": "ML",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Dorothy and Jules Levison. Married Marilyn. Dorothy's notice names Matthew (April) Levison, Michelle (Mike) Rosch, and Henry (Jamie) Levison after Marci's children. Mark Levison's children are the three daughters named above, so Matthew, Michelle, and Henry are Marty and Marilyn's children. No dates were given."
+    },
+    "marilyn_levison": {
+      "name": "Marilyn Levison",
+      "initials": "ML",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Wife of Marty Levison. No dates were given."
+    },
+    "mariah_levison": {
+      "name": "Mariah Levison",
+      "initials": "ML",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Mark and Cheryl Levison. Dorothy's notice names her Mariah (Kyle Onan). No dates were given."
+    },
+    "kyle_onan": {
+      "name": "Kyle Onan",
+      "initials": "KO",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Mariah Levison. No dates were given."
+    },
+    "samantha_levison": {
+      "name": "Samantha Levison",
+      "initials": "SL",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Mark and Cheryl Levison. No dates were given."
+    },
+    "lila_levison": {
+      "name": "Lila Levison",
+      "initials": "LL",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Mark and Cheryl Levison. No dates were given."
+    },
+    "rivkah_reichler": {
+      "name": "Rivkah (Rosenberg) Reichler",
+      "initials": "RR",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Marci and David Rosenberg. Dorothy's notice names her Rivkah (Yehudah) Reichler. No dates were given."
+    },
+    "yehudah_reichler": {
+      "name": "Yehudah Reichler",
+      "initials": "YR",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Rivkah Reichler. No dates were given."
+    },
+    "daniel_rosenberg": {
+      "name": "Daniel Rosenberg",
+      "initials": "DR",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Marci and David Rosenberg. Dorothy's notice names him Daniel (Jessica) Rosenberg. No dates were given."
+    },
+    "jessica_rosenberg": {
+      "name": "Jessica Rosenberg",
+      "initials": "JR",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Wife of Daniel Rosenberg. No dates were given."
+    },
+    "matthew_levison": {
+      "name": "Matthew Levison",
+      "initials": "ML",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Marty and Marilyn Levison. Dorothy's notice names him Matthew (April) Levison. No dates were given."
+    },
+    "april_levison": {
+      "name": "April Levison",
+      "initials": "AL",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Wife of Matthew Levison. No dates were given."
+    },
+    "michelle_rosch": {
+      "name": "Michelle (Levison) Rosch",
+      "initials": "MR",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Marty and Marilyn Levison. Dorothy's notice names her Michelle (Mike) Rosch. No dates were given."
+    },
+    "mike_rosch": {
+      "name": "Mike Rosch",
+      "initials": "MR",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Michelle Rosch. No dates were given."
+    },
+    "henry_levison": {
+      "name": "Henry Levison",
+      "initials": "HL",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Marty and Marilyn Levison. Dorothy's notice names him Henry (Jamie) Levison. No dates were given."
+    },
+    "jamie_levison": {
+      "name": "Jamie Levison",
+      "initials": "JL",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Wife of Henry Levison. No dates were given."
+    },
+    "barry_kling": {
+      "name": "Barry Kling",
+      "initials": "BK",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Marion and Norman Kling. Marian's 2021 notice names him Barry (Lynne). No dates were given."
+    },
+    "lynne_kling": {
+      "name": "Lynne Kling",
+      "initials": "LK",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Wife of Barry Kling. No dates were given."
+    },
+    "susan_reardon": {
+      "name": "Susan (Kling) Reardon",
+      "initials": "SR",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Marion and Norman Kling. Marian's 2021 notice names her Susan Reardon (Kevin). No dates were given."
+    },
+    "kevin_reardon": {
+      "name": "Kevin Reardon",
+      "initials": "KR",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Susan Kling Reardon. No dates were given."
+    },
+    "ruth_kling": {
+      "name": "Ruth Kling",
+      "initials": "RK",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Marion and Norman Kling. No dates were given."
+    },
+    "sue_cahners": {
+      "name": "Sue (Schwartz) Cahners",
+      "initials": "SC",
+      "rel": "RELATIVE",
+      "branch": "cohens",
+      "gender": "F",
+      "died": "May 17, 2024",
+      "notes": "Wife of Walter Cahners and mother of Amy and Catherine. Died May 17, 2024, age 99.",
+      "sources": [
+        "Brezniak Funeral Directors"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Sue S. Cahners (Brezniak Funeral Directors)",
+          "url": "https://brezniakfuneraldirectors.com/obituary-archive/sue-s-cahners/"
+        }
+      ]
+    },
+    "amy_cahners": {
+      "name": "Amy Cahners",
+      "initials": "AC",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Daughter of Walter and Sue Cahners. Mother of Nicole and Rachel. Sue's 2024 notice names granddaughters Nicole Hunter Schwab and Rachel Hunter-Goldman. No dates were given."
+    },
+    "catherine_cahners": {
+      "name": "Catherine Cahners",
+      "initials": "CC",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Daughter of Walter and Sue Cahners. Married Dr. Andrew Gillies. Mother of Samantha and Kimberly Gillies. No dates were given."
+    },
+    "andrew_gillies": {
+      "name": "Andrew Gillies",
+      "initials": "AG",
+      "rel": "RELATIVE",
+      "branch": "cohens",
+      "gender": "M",
+      "notes": "Dr. Andrew Gillies. Husband of Catherine Cahners and father of Samantha and Kimberly. No dates were given."
+    },
+    "nicole_hunter": {
+      "name": "Nicole Hunter",
+      "initials": "NH",
+      "rel": "3RD COUSIN",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Daughter of Amy Cahners. Sue Cahners's 2024 notice names her Nicole Hunter Schwab, married to Michael. No dates were given."
+    },
+    "rachel_hunter": {
+      "name": "Rachel Hunter",
+      "initials": "RH",
+      "rel": "3RD COUSIN",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Daughter of Amy Cahners. Sue Cahners's 2024 notice names her Rachel Hunter-Goldman, married to Julius. No dates were given."
+    },
+    "samantha_gillies": {
+      "name": "Samantha Gillies",
+      "initials": "SG",
+      "rel": "3RD COUSIN",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Daughter of Catherine Cahners and Andrew Gillies. No dates were given."
+    },
+    "kimberly_gillies": {
+      "name": "Kimberly Gillies",
+      "initials": "KG",
+      "rel": "3RD COUSIN",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Daughter of Catherine Cahners and Andrew Gillies. No dates were given."
+    },
+    "helene_cahners": {
+      "name": "Helene (Rabb) Cahners",
+      "initials": "HC",
+      "rel": "RELATIVE",
+      "branch": "cohens",
+      "gender": "F",
+      "died": "Nov 3, 2012",
+      "notes": "Helene Rabb Cahners-Kaplan. Wife of Norman Cahners and later of George I. Kaplan. Mother of Robert, Nancy, and the late Andrew Cahners. Died November 3, 2012, age 92.",
+      "sources": [
+        "Levine Chapels"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Helene Rabb Cahners-Kaplan (Dignity Memorial, 2012)",
+          "url": "https://www.dignitymemorial.com/obituaries/brookline-ma/helene-cahners-kaplan-5297407"
+        }
+      ]
+    },
+    "robert_cahners": {
+      "name": "Robert M. Cahners",
+      "initials": "RC",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "cohens",
+      "gender": "M",
+      "notes": "Son of Norman and Helene Cahners. Helene's notice names him Robert M. Cahners and his wife Pamela, of Naples, Florida. No dates were given."
+    },
+    "pamela_cahners": {
+      "name": "Pamela Cahners",
+      "initials": "PC",
+      "rel": "RELATIVE",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Wife of Robert M. Cahners. No dates were given."
+    },
+    "nancy_cahners": {
+      "name": "Nancy L. Cahners",
+      "initials": "NC",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Daughter of Norman and Helene Cahners. Helene's notice names her Nancy L. Cahners and her husband Arthur Hindman, of Brookline. No dates were given."
+    },
+    "arthur_hindman": {
+      "name": "Arthur Hindman",
+      "initials": "AH",
+      "rel": "RELATIVE",
+      "branch": "cohens",
+      "gender": "M",
+      "notes": "Husband of Nancy Cahners. No dates were given."
+    },
+    "andrew_cahners": {
+      "name": "Andrew P. Cahners",
+      "initials": "AC",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "cohens",
+      "gender": "M",
+      "died": "Before Nov 3, 2012",
+      "notes": "Son of Norman and Helene Cahners. Helene's November 2012 notice names the late Andrew P. Cahners. No death date was given."
+    },
+    "louise_harpel": {
+      "name": "Louise Harpel",
+      "initials": "LH",
+      "rel": "RELATIVE",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Wife of Peter Cahners Harpel and mother of John, Robert, and Elizabeth. No dates were given."
+    },
+    "john_harpel": {
+      "name": "John G. Harpel",
+      "initials": "JH",
+      "rel": "3RD COUSIN",
+      "branch": "cohens",
+      "gender": "M",
+      "notes": "Dr. John G. Harpel. Son of Peter and Louise Harpel. The 2005 memorial says John was following his father in hematology at Cornell. No dates were given.",
+      "sources": [
+        "Transactions of the American Clinical and Climatological Association"
+      ],
+      "links": [
+        {
+          "label": "Physician profile: John G. Harpel (U.S. News)",
+          "url": "https://health.usnews.com/doctors/john-harpel-62906"
+        }
+      ]
+    },
+    "robert_harpel": {
+      "name": "Robert Harpel",
+      "initials": "RH",
+      "rel": "3RD COUSIN",
+      "branch": "cohens",
+      "gender": "M",
+      "notes": "Son of Peter and Louise Harpel. No dates were given."
+    },
+    "elizabeth_harpel": {
+      "name": "Elizabeth Harpel",
+      "initials": "EH",
+      "rel": "3RD COUSIN",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Daughter of Peter and Louise Harpel. No dates were given."
+    },
+    "gladys_kapstein": {
+      "name": "Gladys (Chernack) Kapstein",
+      "initials": "GK",
+      "rel": "RELATIVE",
+      "branch": "kapstein",
+      "gender": "F",
+      "died": "Jun 22, 1993, Providence, Rhode Island",
+      "notes": "Wife of Sherwin Kapstein and mother of Jeremy, Deborah, and Daniel. Died June 22, 1993, age 74.",
+      "sources": [
+        "Rhode Island Jewish Historical Association"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Gladys C. Kapstein, 1993 (Rhode Island Jewish Historical Association)",
+          "url": "https://rijha.org/wp-content/uploads/Obituaries/K/Kapstein,%20Gladys%20C..pdf"
+        }
+      ]
+    },
+    "jeremy_kapstein": {
+      "name": "Jeremy A. Kapstein",
+      "initials": "JK",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "kapstein",
+      "gender": "M",
+      "notes": "Son of Sherwin and Gladys Kapstein. Baseball player agent, former chief executive of the San Diego Padres, and senior advisor to the Boston Red Sox. No dates were given.",
+      "sources": [
+        "Baseball-Reference"
+      ],
+      "links": [
+        {
+          "label": "Jeremy Kapstein (Baseball-Reference Bullpen)",
+          "url": "https://www.baseball-reference.com/bullpen/Jeremy_Kapstein"
+        }
+      ]
+    },
+    "deborah_bronitsky": {
+      "name": "Deborah (Kapstein) Bronitsky",
+      "initials": "DB",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "kapstein",
+      "gender": "F",
+      "born": "Sep 16, 1946, Providence, Rhode Island",
+      "died": "Nov 17, 2023",
+      "notes": "Deborah Rose Bronitsky, nee Kapstein. Daughter of Sherwin and Gladys Kapstein. Married Leonard Bronitsky. Mother of Molly and Max. Died November 17, 2023.",
+      "sources": [
+        "Sugarman Sinai Memorial Chapel"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Deborah Rose Bronitsky (Dignity Memorial, 2023)",
+          "url": "https://www.dignitymemorial.com/obituaries/providence-ri/deborah-bronitsky-11542440"
+        }
+      ]
+    },
+    "leonard_bronitsky": {
+      "name": "Leonard Bronitsky",
+      "initials": "LB",
+      "rel": "RELATIVE",
+      "branch": "kapstein",
+      "gender": "M",
+      "notes": "Husband of Deborah Kapstein Bronitsky and father of Molly and Max. No dates were given."
+    },
+    "daniel_kapstein": {
+      "name": "Daniel Kapstein",
+      "initials": "DK",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "kapstein",
+      "gender": "M",
+      "notes": "Son of Sherwin and Gladys Kapstein. Father of Zachary and Jacob. Deborah's 2023 notice names Daniel J. Kapstein and his sons Zachary and Jacob. No dates were given."
+    },
+    "molly_cote": {
+      "name": "Molly (Bronitsky) Cote",
+      "initials": "MC",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "kapstein",
+      "gender": "F",
+      "notes": "Daughter of Deborah and Leonard Bronitsky. Sherwin's 2009 notice names her Molly Cote. Deborah's notice names her Molly Kapstein Cote. No dates were given."
+    },
+    "max_bronitsky": {
+      "name": "Max Bronitsky",
+      "initials": "MB",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "kapstein",
+      "gender": "M",
+      "notes": "Son of Deborah and Leonard Bronitsky. Deborah's notice names him Max K. Bronitsky. No dates were given."
+    },
+    "zachary_kapstein": {
+      "name": "Zachary Kapstein",
+      "initials": "ZK",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "kapstein",
+      "gender": "M",
+      "notes": "Son of Daniel Kapstein. No dates were given."
+    },
+    "jacob_kapstein": {
+      "name": "Jacob Kapstein",
+      "initials": "JK",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "kapstein",
+      "gender": "M",
+      "notes": "Son of Daniel Kapstein. No dates were given."
+    },
+    "marci_nemhauser": {
+      "name": "Marci (Berger) Nemhauser",
+      "initials": "MN",
+      "rel": "1ST COUSIN ONCE REMOVED",
+      "branch": "reeves",
+      "gender": "F",
+      "notes": "Daughter of Dorris and Edward Berger. Married Robert Nemhauser. Mother of Jennifer and Brian. No dates were given."
+    },
+    "robert_nemhauser": {
+      "name": "Robert Nemhauser",
+      "initials": "RN",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "M",
+      "notes": "Husband of Marci Berger Nemhauser and father of Jennifer and Brian. No dates were given."
+    },
+    "pattie_berger": {
+      "name": "Pattie Berger",
+      "initials": "PB",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "F",
+      "notes": "Wife of Stephen James Berger. Edward Berger's notice names her Patricia Russell Berger. Dorris's notice names her Pattie. No dates were given."
+    },
+    "berne_jackson": {
+      "name": "Berne Jackson",
+      "initials": "BJ",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "M",
+      "notes": "Husband of Barbara Berger Jackson. No dates were given."
+    },
+    "jennifer_nemhauser": {
+      "name": "Jennifer Nemhauser",
+      "initials": "JN",
+      "rel": "2ND COUSIN",
+      "branch": "reeves",
+      "gender": "F",
+      "notes": "Daughter of Marci and Robert Nemhauser. Dorris's notice names her Jennifer Nemhauser (Matt Offenbacher). No dates were given."
+    },
+    "matt_offenbacher": {
+      "name": "Matt Offenbacher",
+      "initials": "MO",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "M",
+      "notes": "Husband of Jennifer Nemhauser. No dates were given."
+    },
+    "brian_nemhauser": {
+      "name": "Brian Nemhauser",
+      "initials": "BN",
+      "rel": "2ND COUSIN",
+      "branch": "reeves",
+      "gender": "M",
+      "notes": "Son of Marci and Robert Nemhauser. Dorris's notice names him Brian Nemhauser (Rachel). No dates were given."
+    },
+    "rachel_nemhauser": {
+      "name": "Rachel Nemhauser",
+      "initials": "RN",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "F",
+      "notes": "Wife of Brian Nemhauser. No dates were given."
+    },
+    "seth_berger": {
+      "name": "Seth Berger",
+      "initials": "SB",
+      "rel": "2ND COUSIN",
+      "branch": "reeves",
+      "gender": "M",
+      "notes": "Son of Stephen Berger. Dorris's notice names him Seth Berger (Heather). No dates were given."
+    },
+    "heather_berger": {
+      "name": "Heather Berger",
+      "initials": "HB",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "F",
+      "notes": "Wife of Seth Berger. No dates were given."
+    },
+    "jenessa_berger": {
+      "name": "Jenessa Berger",
+      "initials": "JB",
+      "rel": "2ND COUSIN",
+      "branch": "reeves",
+      "gender": "F",
+      "notes": "Daughter of Stephen Berger. No dates were given."
+    },
+    "catherine_dale": {
+      "name": "Catherine (Jackson) Dale",
+      "initials": "CD",
+      "rel": "2ND COUSIN",
+      "branch": "reeves",
+      "gender": "F",
+      "notes": "Daughter of Barbara and Berne Jackson. Dorris's notice names her Catherine Dale (Josh). Edward Berger's notice names her Catherine Jackson. No dates were given."
+    },
+    "josh_dale": {
+      "name": "Josh Dale",
+      "initials": "JD",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "M",
+      "notes": "Husband of Catherine Dale. No dates were given."
+    },
+    "susan_barter": {
+      "name": "Susan Barter",
+      "initials": "SB",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "F",
+      "notes": "Wife of Mark Barter and mother of Garrett, Devra, and the late Mickey. Married in 1972. No birth date was given."
+    },
+    "linda_barter": {
+      "name": "Linda Barter",
+      "initials": "LB",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "F",
+      "notes": "Wife of Bruce Barter. Gerson Barter's 2012 notice names Bruce (Linda) Barter. No dates were given."
+    },
+    "sandy_barter": {
+      "name": "Sandy Barter",
+      "initials": "SB",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "F",
+      "notes": "Wife of Jeff Barter. Gerson Barter's 2012 notice names Jeff (Sandy) Barter. No dates were given."
+    },
+    "garrett_barter": {
+      "name": "Garrett Barter",
+      "initials": "GB",
+      "rel": "2ND COUSIN",
+      "branch": "hoffman",
+      "gender": "M",
+      "notes": "Son of Mark and Susan Barter. Mark's 2026 notice names him Garrett (Elke) Barter. No dates were given."
+    },
+    "elke_barter": {
+      "name": "Elke Barter",
+      "initials": "EB",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "F",
+      "notes": "Wife of Garrett Barter. No dates were given."
+    },
+    "devra_barter": {
+      "name": "Devra Barter",
+      "initials": "DB",
+      "rel": "2ND COUSIN",
+      "branch": "hoffman",
+      "gender": "F",
+      "notes": "Daughter of Mark and Susan Barter. Mark's 2026 notice names her Devra (Justin Neustadter) Barter. No dates were given."
+    },
+    "justin_neustadter": {
+      "name": "Justin Neustadter",
+      "initials": "JN",
+      "rel": "RELATIVE",
+      "branch": "hoffman",
+      "gender": "M",
+      "notes": "Husband of Devra Barter. No dates were given."
+    },
+    "mickey_barter": {
+      "name": "Mickey Barter",
+      "initials": "MB",
+      "rel": "2ND COUSIN",
+      "branch": "hoffman",
+      "gender": "M",
+      "died": "Before Mar 3, 2026",
+      "notes": "Son of Mark and Susan Barter. Mark's March 2026 notice says he was predeceased by a son, Mickey Barter. No death date was given."
+    },
+    "arthur_ojena": {
+      "name": "Arthur Ojena",
+      "initials": "AO",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "M",
+      "notes": "Husband of Beth Gardenswartz Ojena. No dates were given."
+    },
+    "brenda_gard": {
+      "name": "Brenda Gardenswartz",
+      "initials": "BG",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "F",
+      "notes": "Wife of Mark Gardenswartz. No dates were given."
+    },
+    "anath_gard": {
+      "name": "Anath Gardenswartz",
+      "initials": "AG",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "F",
+      "notes": "Wife of Ian Gardenswartz, named in Rosyne's 2016 notice. Marsha Gardenswartz stays Ian's earlier wife. No dates were given."
+    },
+    "steve_ebstein": {
+      "name": "Steve Ebstein",
+      "initials": "SE",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "M",
+      "notes": "Husband of Jill Gardenswartz Ebstein. No dates were given."
+    },
+    "shira_goodman": {
+      "name": "Shira Goodman",
+      "initials": "SG",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "F",
+      "notes": "Wife of Rabbi Wes Gardenswartz. Rosyne's notice names him Wes (Shira Goodman) Gardenswartz. No dates were given."
+    },
+    "gene_bloom": {
+      "name": "Gene Bloom",
+      "initials": "GB",
+      "rel": "RELATIVE",
+      "branch": "tolarsky",
+      "gender": "M",
+      "notes": "Husband of Felicia Diamond Bloom. No dates were given."
+    },
+    "jane_diamond": {
+      "name": "Jane Diamond",
+      "initials": "JD",
+      "rel": "RELATIVE",
+      "branch": "tolarsky",
+      "gender": "F",
+      "notes": "Wife of Stephen H. Diamond and mother of Michael and Laurie. Bernard's 2009 notice names daughter-in-law Jane Diamond. No dates were given."
+    },
+    "michael_diamond": {
+      "name": "Michael Diamond",
+      "initials": "MD",
+      "rel": "3RD COUSIN",
+      "branch": "tolarsky",
+      "gender": "M",
+      "notes": "Son of Stephen and Jane Diamond. No dates were given."
+    },
+    "laurie_diamond": {
+      "name": "Laurie Diamond",
+      "initials": "LD",
+      "rel": "3RD COUSIN",
+      "branch": "tolarsky",
+      "gender": "F",
+      "notes": "Daughter of Stephen and Jane Diamond. No dates were given."
     }
   },
   "COUPLES": [
@@ -3324,7 +4358,8 @@
       [
         "chaika_goldberg",
         "leah_w",
-        "esther_handsher"
+        "esther_handsher",
+        "david_weinhaus"
       ]
     ],
     [
@@ -3352,6 +4387,11 @@
       [
         "sarah_e"
       ]
+    ],
+    [
+      "sally_gerstein",
+      "marc_helfer",
+      []
     ],
     [
       "max_kapstein",
@@ -3468,7 +4508,7 @@
     ],
     [
       "nissan_e",
-      null,
+      "ada_e",
       [
         "fanny_e"
       ]
@@ -3478,6 +4518,13 @@
       null,
       [
         "sam_gerstein"
+      ]
+    ],
+    [
+      "avraham_kraiselman",
+      null,
+      [
+        "fanny_sol"
       ]
     ],
     [
@@ -3498,11 +4545,85 @@
     [
       "dorothy_leitman",
       "jules_levison",
+      [
+        "mark_levison",
+        "marci_rosenberg",
+        "marty_levison"
+      ]
+    ],
+    [
+      "mark_levison",
+      "cheryl_levison",
+      [
+        "mariah_levison",
+        "samantha_levison",
+        "lila_levison"
+      ]
+    ],
+    [
+      "mariah_levison",
+      "kyle_onan",
+      []
+    ],
+    [
+      "marci_rosenberg",
+      "david_rosenberg",
+      [
+        "rivkah_reichler",
+        "daniel_rosenberg"
+      ]
+    ],
+    [
+      "rivkah_reichler",
+      "yehudah_reichler",
+      []
+    ],
+    [
+      "daniel_rosenberg",
+      "jessica_rosenberg",
+      []
+    ],
+    [
+      "marty_levison",
+      "marilyn_levison",
+      [
+        "matthew_levison",
+        "michelle_rosch",
+        "henry_levison"
+      ]
+    ],
+    [
+      "matthew_levison",
+      "april_levison",
+      []
+    ],
+    [
+      "michelle_rosch",
+      "mike_rosch",
+      []
+    ],
+    [
+      "henry_levison",
+      "jamie_levison",
       []
     ],
     [
       "marian_king",
       "norman_kling",
+      [
+        "barry_kling",
+        "susan_reardon",
+        "ruth_kling"
+      ]
+    ],
+    [
+      "barry_kling",
+      "lynne_kling",
+      []
+    ],
+    [
+      "susan_reardon",
+      "kevin_reardon",
       []
     ],
     [
@@ -3683,6 +4804,31 @@
       ]
     ],
     [
+      "stevens_k",
+      "gladys_kapstein",
+      [
+        "jeremy_kapstein",
+        "deborah_bronitsky",
+        "daniel_kapstein"
+      ]
+    ],
+    [
+      "deborah_bronitsky",
+      "leonard_bronitsky",
+      [
+        "molly_cote",
+        "max_bronitsky"
+      ]
+    ],
+    [
+      "daniel_kapstein",
+      null,
+      [
+        "zachary_kapstein",
+        "jacob_kapstein"
+      ]
+    ],
+    [
       "norma_r",
       "david_r",
       [
@@ -3703,9 +4849,53 @@
       "doris_r",
       "ellen_berger",
       [
-        "barbara_berger",
-        "stephen_berger"
+        "marci_nemhauser",
+        "stephen_berger",
+        "barbara_berger"
       ]
+    ],
+    [
+      "marci_nemhauser",
+      "robert_nemhauser",
+      [
+        "jennifer_nemhauser",
+        "brian_nemhauser"
+      ]
+    ],
+    [
+      "jennifer_nemhauser",
+      "matt_offenbacher",
+      []
+    ],
+    [
+      "brian_nemhauser",
+      "rachel_nemhauser",
+      []
+    ],
+    [
+      "stephen_berger",
+      "pattie_berger",
+      [
+        "seth_berger",
+        "jenessa_berger"
+      ]
+    ],
+    [
+      "seth_berger",
+      "heather_berger",
+      []
+    ],
+    [
+      "barbara_berger",
+      "berne_jackson",
+      [
+        "catherine_dale"
+      ]
+    ],
+    [
+      "catherine_dale",
+      "josh_dale",
+      []
     ],
     [
       "ruth_robie",
@@ -3760,10 +4950,62 @@
       ]
     ],
     [
+      "norman_c",
+      "helene_cahners",
+      [
+        "robert_cahners",
+        "nancy_cahners",
+        "andrew_cahners"
+      ]
+    ],
+    [
+      "robert_cahners",
+      "pamela_cahners",
+      []
+    ],
+    [
+      "nancy_cahners",
+      "arthur_hindman",
+      []
+    ],
+    [
+      "walter_c",
+      "sue_cahners",
+      [
+        "amy_cahners",
+        "catherine_cahners"
+      ]
+    ],
+    [
+      "amy_cahners",
+      null,
+      [
+        "nicole_hunter",
+        "rachel_hunter"
+      ]
+    ],
+    [
+      "catherine_cahners",
+      "andrew_gillies",
+      [
+        "samantha_gillies",
+        "kimberly_gillies"
+      ]
+    ],
+    [
       "channing_c",
       "hazel_c",
       [
         "peter_petach"
+      ]
+    ],
+    [
+      "peter_petach",
+      "louise_harpel",
+      [
+        "john_harpel",
+        "robert_harpel",
+        "elizabeth_harpel"
       ]
     ],
     [
@@ -3789,6 +5031,19 @@
       [
         "felicia_diamond",
         "steve_diamond"
+      ]
+    ],
+    [
+      "felicia_diamond",
+      "gene_bloom",
+      []
+    ],
+    [
+      "steve_diamond",
+      "jane_diamond",
+      [
+        "michael_diamond",
+        "laurie_diamond"
       ]
     ],
     [
@@ -3824,6 +5079,31 @@
       []
     ],
     [
+      "ian_gard",
+      "anath_gard",
+      []
+    ],
+    [
+      "beth_gard",
+      "arthur_ojena",
+      []
+    ],
+    [
+      "mary_gard",
+      "brenda_gard",
+      []
+    ],
+    [
+      "jill_gard",
+      "steve_ebstein",
+      []
+    ],
+    [
+      "wesley_gard",
+      "shira_goodman",
+      []
+    ],
+    [
       "unknown_brother2",
       null,
       [
@@ -3839,6 +5119,59 @@
         "mark_hoffman",
         "jeff_barber"
       ]
+    ],
+    [
+      "bruce_barber",
+      "linda_barter",
+      []
+    ],
+    [
+      "mark_hoffman",
+      "susan_barter",
+      [
+        "garrett_barter",
+        "devra_barter",
+        "mickey_barter"
+      ]
+    ],
+    [
+      "garrett_barter",
+      "elke_barter",
+      []
+    ],
+    [
+      "devra_barter",
+      "justin_neustadter",
+      []
+    ],
+    [
+      "jeff_barber",
+      "sandy_barter",
+      []
+    ],
+    [
+      "david_weinhaus",
+      "faye_weinhaus",
+      [
+        "fred_weinhaus",
+        "harold_weinhaus",
+        "larry_weinhaus"
+      ]
+    ],
+    [
+      "david_weinhaus",
+      "leonor_weinhaus",
+      []
+    ],
+    [
+      "harold_weinhaus",
+      "margi_weinhaus",
+      []
+    ],
+    [
+      "larry_weinhaus",
+      "carolyn_weinhaus",
+      []
     ],
     [
       "bendet_tok",

@@ -330,3 +330,32 @@ The stones name fathers. They do not give a town of origin for Joseph Eisenberg,
 - **Natan Shraga**, father of Hyman Kantor. Bertha (Greenwald) Kantor was already in the tree. Her stone reads Beila, daughter of Reb Baruch, born 1895, died 1984. Hyman's stone reads Chaim Nachum, son of Reb Natan Shraga, born 1893, died 1974. Find a Grave lists her as Bertha Greenwald Kanter.
 
 Sam Gerstein now has a parent and Fanny Gerstein still has two partners. Layout keeps a person with two partners as the center of that row, so Fanny stays between Sol Hoffman and Sam Gerstein.
+
+## Missouri death certificates and immigration records, Dec 26 2026
+
+Verified primary-source facts. Person ids already in the tree are unchanged. The print posters were not changed. These people are on Jerry and Gigi's side, so they show on the main tree and on the Jerry and Gigi tree. They are not on Honey's.
+
+The Missouri death-certificate index confirms the certificate numbers, names, and the death dates it prints. The certificate images themselves were not readable from this environment. Dates that the index leaves blank, and the immigration details, are the verified findings supplied for this update.
+
+- **Fanny Gerstein** is now Fanny (Kraiselman) Gerstein. Maiden surname Kraiselman. Died January 21, 1967, the date on Missouri certificate 67-0003754. The February 1967 Jewish Light notice printed January 1. The certificate names her father Abr. Kraiselman. Her headstone, BillionGraves 604246, reads Feiga, daughter of Reb Avraham. **Avraham (Abraham) Kraiselman** is added as her father.
+- **Fanny Eisenberg** is now Fanny (Slivko) Eisenberg. Born March 20, 1883, in Lipkach, Russia. Died January 19, 1969. Missouri certificate 69-005064 names father Nisel Slivko and mother Ada. **Nissan** is now Nisel (Nissan) Slivko. **Ada** is added as Fanny's mother. Ada's maiden name is not on the certificate. The headstone year 1884 is noted; the tree keeps the certificate birth date.
+- **Joseph Eisenberg**: born May 15, 1886, in Zhytomyr (Jitomir), Ukraine. Birth and immigration name Joizip Gersh-Leibovitch Aizenberg. Died October 5, 1948, St. Louis, certificate 34097. Married Feiga on September 26, 1909, in Kakhovka. Lived in Winnipeg. Entered the United States with Feiga at Noyes, Minnesota, on April 19, 1939, by the Canadian Pacific Railway. Declaration of intention 51823. Children Adam, born July 20, 1910, and Sarah, born January 10, 1912, both in Rivne (Rowno). Adam is not added as a separate person.
+- **Sam Gerstein**: born October 10, 1884, in Kornitza, Volhynia. Last foreign residence Sudylkiv. Arrived in Seattle from Yokohama in February and March 1917 on the Awa Maru. Declaration 25219. Petition 13917, filed January 20, 1926, to change Schmuel Gerstein to Sam Gerstein. Died April 6, 1927, certificate 12904. The headstone Hebrew date, April 7, stays in the note. In January 1926 Feiga and Sidney were living in Montreal.
+- **Sidney Gerstein**: born February 16, 1910. Birth name Schaika.
+- **Gedalyah Weinhaus**: born August 10, 1869, in Rakov (Rukuv), Poland. Occupation Rabbi. Died August 31, 1934, certificate 30614. The certificate names his mother Rosa Beldovich; the tree keeps Maminta Rondereva and notes the certificate spelling. Arrived at Ellis Island on August 18, 1922, with Sosia, on the S.S. Aquitania from Southampton on August 12, 1922. Last residence Lida. The headstone date September 1 stays in the note.
+- **Soszia Kazdan**: died May 20, 1934, certificate 18601. The headstone date May 17 stays in the note.
+
+## Verified downward relatives, Dec 26 2026
+
+Max approved adding the verified downward relatives. Only entries marked verified are added. Arthur M. Winn is not identified as Bertha Cahners's son. Fred Weinhaus is added as David Weinhaus's son, with no physicist identification. Living people have no birth dates. Grandchildren and great-grandchildren are separate people only when the source names the parent. Where a notice lists later generations without naming the parent, those names stay in the grandparent's note.
+
+- Samuel Greenwald's daughters Dorothy Levison and Marion Kling have death dates, and their children are added. Mark Levison's daughters Mariah, Samantha, and Lila follow Mark's own columns and Dorothy's notice. Marci's children Rivkah and Daniel follow the Rosenberg surname in Jules Levison's 2009 notice. Matthew, Michelle, and Henry are placed with Marty and Marilyn because Mark's children are the three daughters. Kling grandchildren are named in Marion's note only, because the notice does not assign them to Barry, Susan, or Ruth.
+- David Weinhaus is added as Leah's brother, with wives Faye and Leonor and sons Fred, Harold, and Larry. Jaime, Matt, and Ben are named in David's note. The notices do not say which son is their parent.
+- Sally Gerstein is Sally Ann (Gerstein) Helfer, born November 29, 1936, died July 31, 2019. Husband Marc Helfer is added. Stepchildren stay in her note.
+- Mark Barter's wife Susan and children Garrett, Devra, and the late Mickey are added. Izzy and Mira stay in Mark's note. Bruce's wife Linda and Jeff's wife Sandy are added.
+- Gardenswartz spouses named in Rosyne's 2016 notice are added. Ian's later wife Anath is added beside Marsha. Noah Gardenswartz is named in Wes's note only, because the article says Wes is his uncle and does not name Noah's parent.
+- Felicia Diamond is Felicia (Diamond) Bloom, wife of Gene Bloom. Stephen Diamond's wife Jane and children Michael and Laurie are added. Bernard Diamond's dates are added.
+- Norman Cahners's wife Helene and children Robert, Nancy, and the late Andrew are added. Helene's notice lists 14 grandchildren, including Kaplan step-grandchildren, without assigning parents, so those grandchildren are not separate people. Walter's wife Sue and daughters Amy and Catherine are added. Sue's 2024 notice supports Nicole and Rachel as Amy's daughters and Samantha and Kimberly as Catherine and Andrew's daughters.
+- Peter Harpel is Peter Cahners Harpel. Wife Louise and children John, Robert, and Elizabeth are added.
+- Sherwin Kapstein's wife Gladys and children Jeremy, Deborah, and Daniel are added. Deborah's children Molly and Max, and Daniel's sons Zachary and Jacob, are added.
+- Dorris Berger's children are Marci, Stephen, and Barbara. Edward Berger's June 2016 notice, read with Dorris's notice, places Jennifer and Brian with Marci, Seth and Jenessa with Stephen, and Catherine with Barbara. Great-grandchildren Isaac, Nathaniel, Russell, and Cora stay in Dorris's note.
