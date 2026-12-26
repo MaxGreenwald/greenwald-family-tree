@@ -94,6 +94,9 @@
     const couplePrimary = (a, b) => {
       if (!b) return a;
       if (a === dad || b === dad) return dad;
+      const aS = (G.spouses[a] || []).length, bS = (G.spouses[b] || []).length;
+      if (aS > 1 && bS <= 1) return a;
+      if (bS > 1 && aS <= 1) return b;
       const aP = (G.parents[a] || []).length, bP = (G.parents[b] || []).length;
       if (aP && !bP) return a;
       if (bP && !aP) return b;

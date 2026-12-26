@@ -701,7 +701,18 @@
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Husband of Bertha (Greenwald) Kantor and father of Nathan. No dates were given."
+      "born": "1893",
+      "died": "1974",
+      "notes": "Husband of Bertha (Greenwald) Kantor and father of Nathan. BillionGraves lists Hyman Kanter, 1893 to 1974, at Chesed Shel Emeth Cemetery, University City, Missouri. The Hebrew inscription reads חיים נחום ב\"ר נתן שרגא, Chaim Nachum, son of Reb Natan Shraga.",
+      "sources": [
+        "BillionGraves"
+      ],
+      "links": [
+        {
+          "label": "Headstone of wife Bertha Kanter, BillionGraves",
+          "url": "https://billiongraves.com/grave/Bertha-Kantr/692515"
+        }
+      ]
     },
     "bertha_kutep": {
       "name": "Bertha (Greenwald) Kantor",
@@ -709,7 +720,19 @@
       "rel": "2ND GREAT AUNT",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Boruch and Keila's daughter, Frank's sister, and Nathan Kantor's mother. Baruch names her husband as Hyman Kantor. The 1936 notice prints Mrs. Bertha Kanter, and the 1959 notice prints Mrs. Bertha Kantor. Frank Greenwald's December 1990 obituary names her as a late sister. No death date is recorded here."
+      "born": "1895",
+      "died": "1984",
+      "notes": "Boruch and Keila's daughter, Frank's sister, and Nathan Kantor's mother. Baruch names her husband as Hyman Kantor. The 1936 notice prints Mrs. Bertha Kanter, and the 1959 notice prints Mrs. Bertha Kantor. Frank Greenwald's December 1990 obituary names her as a late sister. BillionGraves lists Bertha Kantr, 1895 to 1984, at Chesed Shel Emeth Cemetery, University City, Missouri. Find a Grave lists the same burial as Bertha Greenwald Kanter, born August 14, 1895, died May 1984, Block 49. The Hebrew inscription reads בילה בת ר' ברוך, Beila, daughter of Reb Baruch, died 27 Iyar 5744.",
+      "sources": [
+        "BillionGraves",
+        "Find a Grave"
+      ],
+      "links": [
+        {
+          "label": "Headstone, BillionGraves",
+          "url": "https://billiongraves.com/grave/Bertha-Kantr/692515"
+        }
+      ]
     },
     "abe_steinberg": {
       "name": "Abe Steinberg",
@@ -1090,11 +1113,20 @@
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "weinhaus",
       "gender": "M",
-      "notes": "Philadelphia Cantor",
+      "born": "1869",
+      "died": "Sep 1, 1934",
+      "notes": "Philadelphia Cantor. BillionGraves lists Gdalia Weinhaus, 1869 to 1934, at Chesed Shel Emeth Cemetery, University City, Missouri, on a shared stone with Sosia Weinhaus. The Hebrew inscription reads גדליהו ב\"ר ישראל יהודה / נפטר כ\"א אלול תרצ\"ד, Gedalyahu, son of Reb Yisrael Yehuda, died 21 Elul 5694, September 1, 1934. The tree already lists his father as Israel Weinhaus.",
+      "sources": [
+        "BillionGraves"
+      ],
       "links": [
         {
           "label": "Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)",
           "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
+        },
+        {
+          "label": "Headstone, BillionGraves",
+          "url": "https://billiongraves.com/grave/Gdalia-Weinhaus/785921"
         }
       ]
     },
@@ -1104,10 +1136,21 @@
       "rel": "2ND GREAT-GRANDPARENT",
       "branch": "weinhaus",
       "gender": "F",
+      "born": "1875",
+      "died": "May 17, 1934",
+      "notes": "Wife of Gedalyah Weinhaus and mother of Leah. BillionGraves lists Sosia Weinhaus, 1875 to 1934, on the shared stone with Gdalia Weinhaus at Chesed Shel Emeth Cemetery, University City, Missouri. The Hebrew inscription reads סאשע בת ר' חיים הירשל / נפטרה ג' סיון תרצ\"ד, Soshe, daughter of Reb Chaim Hershel, died 3 Sivan 5694, May 17, 1934. The tree already lists her father as Chaim Tzvi. David Weinhaus's 2007 notice names his parents as Gdalia and Sosia Weinhaus.",
+      "sources": [
+        "BillionGraves",
+        "St. Louis Jewish Light"
+      ],
       "links": [
         {
           "label": "Obituary of son David Weinhaus, 2007 (St. Louis Jewish Light)",
           "url": "https://stljewishlight.org/obituaries/in-memory-of-150/"
+        },
+        {
+          "label": "Headstone, BillionGraves",
+          "url": "https://billiongraves.com/grave/Gdalia-Weinhaus/785921"
         }
       ]
     },
@@ -1148,15 +1191,22 @@
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "gerstein",
       "gender": "M",
-      "died": "Before Jan 5, 1958",
-      "notes": "Father of Sidney Gerstein. The January 5, 1958 Post-Dispatch engagement notice of Glenda Lee Gerstein and Gerald Greenwald names him as the late Sam Gerstein.",
+      "born": "1884",
+      "died": "Apr 7, 1927",
+      "notes": "Father of Sidney Gerstein. The January 5, 1958 Post-Dispatch engagement notice of Glenda Lee Gerstein and Gerald Greenwald names him as the late Sam Gerstein. BillionGraves lists Sam Gerstein, 1884 to 1927, at Chesed Shel Emeth Cemetery, University City, Missouri. The Hebrew inscription reads שמואל ב\"ר אברהם גערשטיין / נפטר ה' ניסן תרפ\"ז, Shmuel, son of Reb Avraham Gerstein, died 5 Nisan 5687, April 7, 1927. Find a Grave lists Samuel Gerstein, 1884 to April 6, 1927, at the same cemetery. The tree keeps April 7, 1927, the civil date of 5 Nisan 5687.",
       "sources": [
-        "St. Louis Post-Dispatch"
+        "St. Louis Post-Dispatch",
+        "BillionGraves",
+        "Find a Grave"
       ],
       "links": [
         {
           "label": "Engagement notice, St. Louis Post-Dispatch, Jan 5, 1958",
           "url": "https://www.newspapers.com/image/140165582/"
+        },
+        {
+          "label": "Headstone, BillionGraves",
+          "url": "https://billiongraves.com/grave/Sam-Gerstein/768795"
         }
       ]
     },
@@ -1166,10 +1216,13 @@
       "rel": "2ND GREAT-GRANDFATHER",
       "branch": "eisenberg",
       "gender": "M",
-      "died": "Before Nov 3, 1958",
-      "notes": "Named as the late Joseph Eisenberg in Sarah Gerstein's November 4, 1958, death notice. Fannie Eisenberg's January 1969 notice calls her his widow.",
+      "born": "1886",
+      "died": "1948",
+      "notes": "Named as the late Joseph Eisenberg in Sarah Gerstein's November 4, 1958, death notice. Fannie Eisenberg's January 1969 notice calls her his widow. BillionGraves lists Joseph Eisenberg, 1886 to 1948, at Chesed Shel Emeth Cemetery, University City, Missouri, on a shared stone with Fannie Eisenberg. Find a Grave lists the same burial in Block 57. The Hebrew inscription reads יוסף יוזפא ב\"ר צבי אריה, Yosef Yozpa, son of Reb Tzvi Aryeh.",
       "sources": [
-        "St. Louis Post-Dispatch"
+        "St. Louis Post-Dispatch",
+        "BillionGraves",
+        "Find a Grave"
       ],
       "links": [
         {
@@ -1179,6 +1232,10 @@
         {
           "label": "Death notice of daughter Sarah (Eisenberg) Gerstein, St. Louis Post-Dispatch, Nov 4, 1958 (Newspapers.com)",
           "url": "https://www.newspapers.com/image/139877346/"
+        },
+        {
+          "label": "Headstone, BillionGraves",
+          "url": "https://billiongraves.com/grave/Joseph-Eisenberg/682217"
         }
       ]
     },
@@ -1188,10 +1245,13 @@
       "rel": "2ND GREAT-GRANDMOTHER",
       "branch": "eisenberg",
       "gender": "F",
+      "born": "1884",
       "died": "Jan 19, 1969",
-      "notes": "Named without late in Sarah Gerstein's November 4, 1958, death notice, so living on November 3, 1958. The notice spells her Fannie. Died January 19, 1969, widow of Joseph Eisenberg. Buried at Chesed Shel Emeth Cemetery on January 20, 1969. The 1969 notice names daughter Sally/Sarah (Sidney) Gerstein and son Steven (Helen) Eisenberg of Kansas City. Sarah's 1958 notice also names brother Adam Eisenberg.",
+      "notes": "Named without late in Sarah Gerstein's November 4, 1958, death notice, so living on November 3, 1958. The notice spells her Fannie. Died January 19, 1969, widow of Joseph Eisenberg. Buried at Chesed Shel Emeth Cemetery on January 20, 1969. The 1969 notice names daughter Sally/Sarah (Sidney) Gerstein and son Steven (Helen) Eisenberg of Kansas City. Sarah's 1958 notice also names brother Adam Eisenberg. BillionGraves lists Fannie Eisenberg, 1884 to 1969, on the shared stone with Joseph Eisenberg. Find a Grave lists the same burial in Block 57. The Hebrew inscription reads פייגה בת ר' ניסן, Feiga, daughter of Reb Nissan. Her maiden surname is not on the stone.",
       "sources": [
-        "St. Louis Post-Dispatch"
+        "St. Louis Post-Dispatch",
+        "BillionGraves",
+        "Find a Grave"
       ],
       "links": [
         {
@@ -1201,6 +1261,10 @@
         {
           "label": "Death notice, St. Louis Post-Dispatch, Jan 20, 1969",
           "url": "https://www.newspapers.com/image/140143166/"
+        },
+        {
+          "label": "Headstone, BillionGraves",
+          "url": "https://billiongraves.com/grave/Fannie-Eisenberg/682216"
         }
       ]
     },
@@ -1334,7 +1398,17 @@
       "initials": "CT",
       "rel": "3RD GREAT-GRANDFATHER",
       "branch": "greenwald",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Father of Soszia Kazdan. Her headstone at Chesed Shel Emeth Cemetery, University City, Missouri, names her father as Reb Chaim Hershel. The tree keeps Chaim Tzvi, the name Max confirmed. Tzvi and Hershel are the Hebrew and Yiddish forms of the same given name.",
+      "sources": [
+        "BillionGraves"
+      ],
+      "links": [
+        {
+          "label": "Headstone of daughter Sosia Weinhaus, BillionGraves",
+          "url": "https://billiongraves.com/grave/Gdalia-Weinhaus/785921"
+        }
+      ]
     },
     "chaim_furer": {
       "name": "Chaim Furer",
@@ -1348,7 +1422,17 @@
       "initials": "IW",
       "rel": "3RD GREAT-GRANDFATHER",
       "branch": "weinhaus",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Father of Gedalyah Weinhaus. Gedalyah's headstone at Chesed Shel Emeth Cemetery, University City, Missouri, names him as Reb Yisrael Yehuda. The tree keeps Israel Weinhaus.",
+      "sources": [
+        "BillionGraves"
+      ],
+      "links": [
+        {
+          "label": "Headstone of son Gedalyah Weinhaus, BillionGraves",
+          "url": "https://billiongraves.com/grave/Gdalia-Weinhaus/785921"
+        }
+      ]
     },
     "mamceia_r": {
       "name": "Maminta Rondereva",
@@ -1371,6 +1455,74 @@
       "rel": "3RD GREAT-GRANDMOTHER",
       "branch": "kapstein",
       "gender": "F"
+    },
+    "tzvi_aryeh_e": {
+      "name": "Tzvi Aryeh Eisenberg",
+      "initials": "TAE",
+      "rel": "3RD GREAT-GRANDFATHER",
+      "branch": "eisenberg",
+      "gender": "M",
+      "notes": "Father of Joseph Eisenberg. Joseph's headstone at Chesed Shel Emeth Cemetery, University City, Missouri, names him Yosef Yozpa, son of Reb Tzvi Aryeh.",
+      "sources": [
+        "BillionGraves"
+      ],
+      "links": [
+        {
+          "label": "Headstone of son Joseph Eisenberg, BillionGraves",
+          "url": "https://billiongraves.com/grave/Joseph-Eisenberg/682217"
+        }
+      ]
+    },
+    "nissan_e": {
+      "name": "Nissan",
+      "initials": "N",
+      "rel": "3RD GREAT-GRANDFATHER",
+      "branch": "eisenberg",
+      "gender": "M",
+      "notes": "Father of Fanny Eisenberg. Her headstone at Chesed Shel Emeth Cemetery, University City, Missouri, names her Feiga, daughter of Reb Nissan. Her maiden surname is not on the stone.",
+      "sources": [
+        "BillionGraves"
+      ],
+      "links": [
+        {
+          "label": "Headstone of daughter Fannie Eisenberg, BillionGraves",
+          "url": "https://billiongraves.com/grave/Fannie-Eisenberg/682216"
+        }
+      ]
+    },
+    "avraham_gerstein": {
+      "name": "Avraham Gerstein",
+      "initials": "AG",
+      "rel": "3RD GREAT-GRANDFATHER",
+      "branch": "gerstein",
+      "gender": "M",
+      "notes": "Father of Sam Gerstein. Sam's headstone at Chesed Shel Emeth Cemetery, University City, Missouri, names him Shmuel, son of Reb Avraham Gerstein.",
+      "sources": [
+        "BillionGraves"
+      ],
+      "links": [
+        {
+          "label": "Headstone of son Sam Gerstein, BillionGraves",
+          "url": "https://billiongraves.com/grave/Sam-Gerstein/768795"
+        }
+      ]
+    },
+    "natan_shraga": {
+      "name": "Natan Shraga",
+      "initials": "NS",
+      "rel": "RELATIVE",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Father of Hyman Kantor. Hyman's headstone at Chesed Shel Emeth Cemetery, University City, Missouri, names him Chaim Nachum, son of Reb Natan Shraga.",
+      "sources": [
+        "BillionGraves"
+      ],
+      "links": [
+        {
+          "label": "Headstone of son Hyman Kanter, BillionGraves",
+          "url": "https://billiongraves.com/grave/Bertha-Kantr/692515"
+        }
+      ]
     },
     "norma_r": {
       "name": "Norma Reeves",
@@ -3305,6 +3457,34 @@
       "mamceia_r",
       [
         "gedalyah_w"
+      ]
+    ],
+    [
+      "tzvi_aryeh_e",
+      null,
+      [
+        "joseph_e"
+      ]
+    ],
+    [
+      "nissan_e",
+      null,
+      [
+        "fanny_e"
+      ]
+    ],
+    [
+      "avraham_gerstein",
+      null,
+      [
+        "sam_gerstein"
+      ]
+    ],
+    [
+      "natan_shraga",
+      null,
+      [
+        "hyman_kantor"
       ]
     ],
     [
