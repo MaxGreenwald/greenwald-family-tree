@@ -648,3 +648,28 @@ test('Dec 26 Waves 5 to 7 primary records', () => {
   assert.doesNotMatch(blob, /\u2014/);
   assert.doesNotMatch(blob, /unconfirmed/i);
 });
+
+test('Emma Hoffman LinkedIn profile details', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  assert.strictEqual(PEOPLE.emma_h.name, 'Emma Hoffman');
+  assert.deepStrictEqual(G.parents.emma_h, ['hugh_h']);
+  assert.ok(!PEOPLE.emma_h.born);
+  assert.match(PEOPLE.emma_h.notes, /NetJets Europe/);
+  assert.match(PEOPLE.emma_h.notes, /February 2026/);
+  assert.match(PEOPLE.emma_h.notes, /American Airlines/);
+  assert.match(PEOPLE.emma_h.notes, /Textron Aviation/);
+  assert.match(PEOPLE.emma_h.notes, /Bell Flight/);
+  assert.match(PEOPLE.emma_h.notes, /Miami University/);
+  assert.match(PEOPLE.emma_h.notes, /Emerging Technology in Business and Design/);
+  assert.match(PEOPLE.emma_h.notes, /Orono Senior High School/);
+  assert.match(PEOPLE.emma_h.notes, /Brad Greenwald and Rachel Greenwald/);
+  assert.ok(PEOPLE.emma_h.links.some(l => l.url === 'https://www.linkedin.com/in/emma-hoffman21/'));
+  assert.deepStrictEqual(PEOPLE.emma_h.sources, ['LinkedIn']);
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  assert.ok(honey.people.emma_h && honey.people.hugh_h);
+  assert.ok(!jerry.people.emma_h && !jerry.people.hugh_h);
+  const blob = JSON.stringify(PEOPLE.emma_h);
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(blob, /unconfirmed/i);
+});
