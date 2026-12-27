@@ -171,7 +171,8 @@
     }
     const lines = wrap(displayName(id), 18);
     lines.forEach((l, i) => { el('text', { class: 'nm', y: r + 22 + i * 17 }, g).textContent = l; });
-    el('text', { class: 'rl rel-label', y: r + 22 + lines.length * 17 }, g).textContent = relOf(id);
+    const relLines = wrap(relOf(id), 22);
+    relLines.forEach((l, i) => { el('text', { class: 'rl rel-label', y: r + 22 + (lines.length + i) * 17 }, g).textContent = l; });
     nodeEl[id] = g;
   });
 

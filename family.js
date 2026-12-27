@@ -146,16 +146,26 @@
       if (node._wired) return;
       node._wired = true;
       const seen = new Set();
-      node.kidIds.forEach(k => {
+      const addKid = k => {
         const child = nodeOf[k];
         if (child && child !== node && !seen.has(child)) { seen.add(child); node.kids.push(child); }
+      };
+      node.kidIds.forEach(addKid);
+      // A secondary parent still owns solo-parent children (Eric hangs from Murray).
+      node.members.forEach(m => {
+        if (m === node.id) return;
+        G.families.forEach(f => {
+          if ((f.a === m || f.b === m) && (!f.b || couplePrimary(f.a, f.b) === m)) f.kids.forEach(addKid);
+        });
       });
     });
     const nodes = [...new Set(Object.values(nodeOf))];
     const roots = nodes.filter(n => !birthPrimary(n.id) || !nodeOf[birthPrimary(n.id)] || nodeOf[birthPrimary(n.id)] === n);
 
-    const measure = node => {
-      node.kids.forEach(measure);
+    const measure = (node, seen = new Set()) => {
+      if (!node || seen.has(node)) return;
+      seen.add(node);
+      node.kids.forEach(k => measure(k, seen));
       const pW = node.members.length * SLOT;
       if (!node.kids.length) { node.w = pW; node.pad = 0; return; }
       let cursor = 0;
@@ -170,9 +180,11 @@
       }
     };
     const x = {};
-    const assign = (node, left) => {
+    const assign = (node, left, seen = new Set()) => {
+      if (!node || seen.has(node)) return;
+      seen.add(node);
       node.members.forEach((id, i) => { x[id] = left + node.pad + SLOT / 2 + i * SLOT; });
-      node.kids.forEach(k => assign(k, left + k.off));
+      node.kids.forEach(k => assign(k, left + k.off, seen));
     };
     // Place the focus line first (paternal ancestors through the father), then
     // attach every other tree beside the spouse who joins it, so maternal
@@ -187,7 +199,7 @@
       };
       return walk(node);
     };
-    roots.forEach(measure);
+    roots.forEach(n => measure(n));
     const focusRoots = roots.filter(containsFocusLine).sort((a, b) => index.get(a.id) - index.get(b.id));
     const otherRoots = roots.filter(n => !focusRoots.includes(n)).sort((a, b) => index.get(a.id) - index.get(b.id));
     let cursor = 0;
@@ -203,17 +215,60 @@
       };
       walk(node);
     };
+    const treeHasPlaced = node => {
+      const seen = new Set();
+      const walk = n => {
+        if (!n || seen.has(n)) return false;
+        seen.add(n);
+        if (n.members.some(id => placed.has(id))) return true;
+        return n.kids.some(walk);
+      };
+      return walk(node);
+    };
     const attach = node => {
-      assign(node, 0);
-      const link = node.members.find(id => (G.spouses[id] || []).some(s => placed.has(s)));
-      if (link) {
-        const partner = G.spouses[link].find(s => placed.has(s));
-        const want = x[partner] + (index.get(link) < index.get(partner) ? -SLOT : SLOT);
-        shiftTree(node, want - x[link]);
+      // In-law roots such as Nathan Gardenswartz's parents share a descendant
+      // node with an already placed couple. Re-assigning that subtree would
+      // drag the Gardenswartz children onto whoever currently sits at the
+      // right edge of the tree, which is how Lee landed on Bradley.
+      if (treeHasPlaced(node)) {
+        const placedIds = [];
+        const seen = new Set();
+        const collect = n => {
+          if (!n || seen.has(n)) return;
+          seen.add(n);
+          n.members.forEach(id => { if (placed.has(id) && x[id] !== undefined) placedIds.push(id); });
+          n.kids.forEach(collect);
+        };
+        collect(node);
+        const anchorIds = placedIds.filter(id => !node.members.includes(id));
+        const anchors = anchorIds.length ? anchorIds : placedIds;
+        if (anchors.length) {
+          const mid = anchors.reduce((s, id) => s + x[id], 0) / anchors.length;
+          const width = node.members.length * SLOT;
+          node.members.forEach((id, i) => {
+            if (!placed.has(id)) x[id] = mid - width / 2 + SLOT / 2 + i * SLOT;
+          });
+        }
+        const placeMissing = n => {
+          if (!n) return;
+          n.members.forEach(id => {
+            if (x[id] === undefined) x[id] = (anchors.length ? anchors.reduce((s, a) => s + x[a], 0) / anchors.length : 0);
+          });
+          n.kids.forEach(placeMissing);
+        };
+        placeMissing(node);
       } else {
-        const min = Math.min(...node.members.map(id => x[id]));
-        const right = Math.max(...Object.values(x), 0);
-        shiftTree(node, right + GAP + SLOT - min);
+        assign(node, 0);
+        const link = node.members.find(id => (G.spouses[id] || []).some(s => placed.has(s)));
+        if (link) {
+          const partner = G.spouses[link].find(s => placed.has(s));
+          const want = x[partner] + (index.get(link) < index.get(partner) ? -SLOT : SLOT);
+          shiftTree(node, want - x[link]);
+        } else {
+          const min = Math.min(...node.members.map(id => x[id]));
+          const right = Math.max(...Object.values(x), 0);
+          shiftTree(node, right + GAP + SLOT - min);
+        }
       }
       node.members.forEach(id => placed.add(id));
       const addKids = n => { n.members.forEach(id => placed.add(id)); n.kids.forEach(addKids); };
