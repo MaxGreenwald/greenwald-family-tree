@@ -394,7 +394,18 @@
       "rel": "GREAT AUNT/UNCLE",
       "branch": "reeves",
       "gender": "F",
-      "notes": "Unmarried. The earlier tree called her Shirley Hope Roberts (Cornwell)."
+      "born": "Feb 8, 1922, Providence, Rhode Island",
+      "died": "Aug 14, 2018",
+      "notes": "Unmarried. The earlier tree called her Shirley Hope Roberts (Cornwell). Born February 8, 1922, to Minna and Charles Reeves in Providence, Rhode Island. Oldest of eleven siblings. Graduated from Brown University. Lived in Saugatuck and Douglas, Michigan. Died August 14, 2018. The Holland Sentinel obituary names no spouse or children. Source: https://www.legacy.com/us/obituaries/hollandsentinel/name/shirley-reeves-obituary?id=10477290",
+      "sources": [
+        "The Holland Sentinel"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Shirley Hope Reeves, 2018 (The Holland Sentinel / Legacy)",
+          "url": "https://www.legacy.com/us/obituaries/hollandsentinel/name/shirley-reeves-obituary?id=10477290"
+        }
+      ]
     },
     "george_barber": {
       "name": "Gerson Barter",
@@ -2232,7 +2243,7 @@
       "gender": "F",
       "born": "1923, Providence, Rhode Island",
       "died": "Nov 24, 2020",
-      "notes": "Second oldest of 11 children of Minna and Charles Reeves. BA from Rhode Island School of Design and a master's from Mitchell College. Married David Rachlin in 1950.",
+      "notes": "Second oldest of 11 children of Minna and Charles Reeves. BA from Rhode Island School of Design and a master's from Mitchell College. Married David Rachlin in 1950. The December 6, 2020 Westerly Sun obituary names twins Michael Rachlin (Jenny) and Susan Chapman (John), four grandchildren, and six great-granddaughters. The grandchildren and great-granddaughters are unnamed, so they are not separate people here. Source: https://www.legacy.com/us/obituaries/thewesterlysun/name/norma-rachlin-obituary?id=8285675",
       "sources": [
         "The Westerly Sun"
       ],
@@ -2250,7 +2261,7 @@
       "branch": "reeves",
       "gender": "M",
       "died": "Feb 13, 1998, Providence, Rhode Island",
-      "notes": "Age 73. Lived at 236 Freeman Parkway, Providence. Retired internist and geriatrician, retired 1994. Harvard University graduate in 1946 and New York Medical College graduate in 1959. Summer home in Edgartown. Member of Temple Emanu-El. Husband of Joan (Ress) Reeves. Buried at Lincoln Park Cemetery, Post Road, Warwick. Funeral at Temple Emanu-El, Providence.",
+      "notes": "Age 73. Lived at 236 Freeman Parkway, Providence. Retired internist and geriatrician, retired 1994. Harvard University graduate in 1946 and New York Medical College graduate in 1959. Summer home in Edgartown. Member of Temple Emanu-El. Husband of Joan (Ress) Reeves. Buried at Lincoln Park Cemetery, Post Road, Warwick. Funeral at Temple Emanu-El, Providence. The 1998 Rhode Island Jewish Historical Association notice names daughters Ellen Gordon Reeves of New York City, Caroline Beth Reeves of Boston, and Pamela Ress Reeves of Washington, DC. It also names sons-in-law James M. Lee of Boston and Jeffrey Goldberg of Washington, DC, and granddaughter Talia Ress Goldberg. The notice does not say which daughter is married to which son-in-law, or which daughter is Talia's parent, so those people are not separate nodes here. Source: https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf",
       "sources": [
         "Rhode Island Jewish Historical Association",
         "Providence Journal"
@@ -2277,7 +2288,7 @@
       "gender": "F",
       "born": "1926",
       "died": "Dec 22, 2016",
-      "notes": "Married Edward Berger for 64 years. Children Marci Berger Nemhauser, Stephen James Berger, and Barbara Berger Jackson. Grandchildren Jennifer Nemhauser, Brian Nemhauser, Seth Berger, Jenessa Berger, and Catherine Dale. Edward Berger's June 2016 notice names the same granddaughter as Catherine Jackson. Great-grandchildren Isaac, Nathaniel, Russell, and Cora are named in both notices. The notices do not say which grandchild is the parent of each great-grandchild, so those four are not separate people here.",
+      "notes": "Married Edward Berger for 64 years. Children Marci Berger Nemhauser, Stephen James Berger, and Barbara Berger Jackson. Grandchildren Jennifer Nemhauser, Brian Nemhauser, Seth Berger, Jenessa Berger, and Catherine Dale. Edward Berger's June 2016 notice names the same granddaughter as Catherine Jackson. Great-grandchildren Isaac, Nathaniel, Russell, and Cora are named in both notices. Edward M. Berger's obituary prints their surnames as Isaac Nemhauser, Nathaniel Nemhauser, Russell Berger, and Cora Berger. The notices do not say which grandchild is the parent of each great-grandchild, so those four are not separate people here. Source: https://brezniakfuneraldirectors.com/obituary-archive/edward-m-berger/",
       "sources": [
         "Brezniak Funeral Directors"
       ],
@@ -2321,13 +2332,21 @@
       "rel": "GREAT AUNT/UNCLE",
       "branch": "reeves",
       "gender": "M",
+      "died": "Sep 15, 2024, Pittston, Maine",
       "photo": "photos/bruce_r.jpg",
       "photoSource": "https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/",
-      "notes": "Eleanor Reeves's brother. Father of Phoebe Reeves.",
+      "notes": "Bruce Manning Reeves. Eleanor Reeves's brother. Father of Phoebe Reeves. Died September 15, 2024, in Pittston, Maine, age 88. Survived by wife Polly, children Phoebe and Charlie, and three grandchildren: Elliott Reeves Eliopoulos, Nicholas, and Tessa. The obituaries do not say whether Phoebe or Charlie is the parent of each grandchild, so those three are not separate people here. Sources: https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/ and https://www.centralmaine.com/2024/10/23/obituarybruce-m-reeves/",
+      "sources": [
+        "Central Maine"
+      ],
       "links": [
         {
           "label": "Obituary: Bruce Manning Reeves (Central Maine, Sep 24, 2024)",
           "url": "https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/"
+        },
+        {
+          "label": "Death notice: Bruce M. Reeves (Central Maine, Oct 23, 2024)",
+          "url": "https://www.centralmaine.com/2024/10/23/obituarybruce-m-reeves/"
         },
         {
           "label": "Obituary of daughter Dorris (Reeves) Berger, 2016 (Brezniak)",
@@ -2398,32 +2417,72 @@
       "gender": "M"
     },
     "susan_baptista": {
-      "name": "Susan Rachlin",
-      "initials": "SR",
+      "name": "Susan Chapman",
+      "initials": "SC",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Maiden name Rachlin. Twin of Michael Rachlin, born about 1952. Norma Rachlin married David Rachlin in 1950, and the twins were born two years later. Spouse John Chapman. Norma's December 6, 2020 obituary prints \"Susan Chapman (John)\". Source: https://www.legacy.com/us/obituaries/thewesterlysun/name/norma-rachlin-obituary?id=8285675",
+      "sources": [
+        "The Westerly Sun"
+      ],
+      "links": [
+        {
+          "label": "Obituary of mother Norma Reeves Rachlin, 2020 (The Westerly Sun / Legacy)",
+          "url": "https://www.legacy.com/us/obituaries/thewesterlysun/name/norma-rachlin-obituary?id=8285675"
+        }
+      ]
     },
     "michael_baptista": {
       "name": "Michael Rachlin",
       "initials": "MR",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Twin of Susan Chapman, born about 1952. Norma Rachlin married David Rachlin in 1950, and the twins were born two years later. Spouse Jenny. Norma's December 6, 2020 obituary prints \"Michael Rachlin (Jenny)\". Source: https://www.legacy.com/us/obituaries/thewesterlysun/name/norma-rachlin-obituary?id=8285675",
+      "sources": [
+        "The Westerly Sun"
+      ],
+      "links": [
+        {
+          "label": "Obituary of mother Norma Reeves Rachlin, 2020 (The Westerly Sun / Legacy)",
+          "url": "https://www.legacy.com/us/obituaries/thewesterlysun/name/norma-rachlin-obituary?id=8285675"
+        }
+      ]
     },
     "ellen_reeves": {
-      "name": "Ellen Reeves",
+      "name": "Ellen Gordon Reeves",
       "initials": "ER",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Daughter of William and Joan Reeves. Of New York City in 1998. Source: https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf",
+      "sources": [
+        "Rhode Island Jewish Historical Association"
+      ],
+      "links": [
+        {
+          "label": "Obituary of father William E. Reeves, 1998 (Rhode Island Jewish Historical Association)",
+          "url": "https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf"
+        }
+      ]
     },
     "caroline_r2": {
-      "name": "Caroline Reeves",
+      "name": "Caroline Beth Reeves",
       "initials": "CR",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Daughter of William and Joan Reeves. Of Boston in 1998. Source: https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf",
+      "sources": [
+        "Rhode Island Jewish Historical Association"
+      ],
+      "links": [
+        {
+          "label": "Obituary of father William E. Reeves, 1998 (Rhode Island Jewish Historical Association)",
+          "url": "https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf"
+        }
+      ]
     },
     "barbara_berger": {
       "name": "Barbara (Berger) Jackson",
@@ -2526,11 +2585,72 @@
       "gender": "F"
     },
     "pamela_r": {
-      "name": "Pamela Reeves",
+      "name": "Pamela Ress Reeves",
       "initials": "PR",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Daughter of William and Joan Reeves. Of Washington, DC in 1998. Source: https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf",
+      "sources": [
+        "Rhode Island Jewish Historical Association"
+      ],
+      "links": [
+        {
+          "label": "Obituary of father William E. Reeves, 1998 (Rhode Island Jewish Historical Association)",
+          "url": "https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf"
+        }
+      ]
+    },
+    "polly_reeves_wife": {
+      "name": "Polly Reeves",
+      "initials": "PR",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "F",
+      "notes": "Wife of Bruce Manning Reeves. Daughter Phoebe Reeves is a separate person in the tree. Bruce's September 24, 2024 Central Maine obituary names his surviving wife as Polly. Source: https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/",
+      "sources": [
+        "Central Maine"
+      ],
+      "links": [
+        {
+          "label": "Obituary of husband Bruce Manning Reeves (Central Maine, Sep 24, 2024)",
+          "url": "https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/"
+        }
+      ]
+    },
+    "jenny_rachlin": {
+      "name": "Jenny Rachlin",
+      "initials": "JR",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "F",
+      "notes": "Spouse of Michael Rachlin, Norma Rachlin's twin son. Norma's December 6, 2020 obituary prints \"Michael Rachlin (Jenny)\". Source: https://www.legacy.com/us/obituaries/thewesterlysun/name/norma-rachlin-obituary?id=8285675",
+      "sources": [
+        "The Westerly Sun"
+      ],
+      "links": [
+        {
+          "label": "Obituary of mother-in-law Norma Reeves Rachlin, 2020 (The Westerly Sun / Legacy)",
+          "url": "https://www.legacy.com/us/obituaries/thewesterlysun/name/norma-rachlin-obituary?id=8285675"
+        }
+      ]
+    },
+    "john_chapman": {
+      "name": "John Chapman",
+      "initials": "JC",
+      "rel": "RELATIVE",
+      "branch": "reeves",
+      "gender": "M",
+      "notes": "Spouse of Susan (Rachlin) Chapman, Norma Rachlin's twin daughter. Norma's December 6, 2020 obituary prints \"Susan Chapman (John)\". Source: https://www.legacy.com/us/obituaries/thewesterlysun/name/norma-rachlin-obituary?id=8285675",
+      "sources": [
+        "The Westerly Sun"
+      ],
+      "links": [
+        {
+          "label": "Obituary of mother-in-law Norma Reeves Rachlin, 2020 (The Westerly Sun / Legacy)",
+          "url": "https://www.legacy.com/us/obituaries/thewesterlysun/name/norma-rachlin-obituary?id=8285675"
+        }
+      ]
     },
     "nell_lauritzen": {
       "name": "Ruth Lauritzen",
@@ -5486,6 +5606,16 @@
       ]
     ],
     [
+      "susan_baptista",
+      "john_chapman",
+      []
+    ],
+    [
+      "michael_baptista",
+      "jenny_rachlin",
+      []
+    ],
+    [
       "william_r",
       "ann_r",
       [
@@ -5557,7 +5687,7 @@
     ],
     [
       "bruce_r",
-      null,
+      "polly_reeves_wife",
       [
         "polly_reeves",
         "charlie_reeves"
