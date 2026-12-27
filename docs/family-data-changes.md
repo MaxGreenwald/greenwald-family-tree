@@ -420,3 +420,35 @@ Bela is Gedalyah and Soszia Weinhaus's daughter, left in Lida when Soszia sailed
 - **Rita (Wapia) Berdowski**: Isaac's wife. Born July 3, 1935. Died November 21, 2020. Buried beside Isaac, grave 58.
 - **Max, Alan, and Andy Berdowski**: Isaac and Rita's sons. Alan's wife Alane and Andy's wife Joelle are added. Max has no spouse in the notice.
 - **Grandchildren Hannah, Noah, Sarah, Ethan, Gary, Bailey, and Ashley**: named in Isaac's notice. The notice does not say which son is the parent. They hang from an unnamed parent, `(parent not stated) Berdowski`, so they stay connected without being assigned to Max, Alan, or Andy. They may not all be siblings.
+
+## Waves 5, 6, and 7 primary records, Dec 27 2026
+
+Verified scans, screenshots, and database findings from the December 26, 2026 Waves 5, 6, and 7 sweeps. Person ids stay the same. The print posters were not changed. The snapshot was regenerated on purpose. Death-certificate images are not on the public cards. Sam Gerstein's 1927 newspaper clipping stays off the tree cards and remains on `sam-gerstein/`.
+
+### Reeves, Kapstein, and Cahners
+- **Charles and Minna**: Boston marriage register number 1592, page 123, and the matching license. Married April 9, 1921, in Boston, by Joseph A. Cahalan, Justice of the Peace. Groom Charles R. Kapstein, 26, wool dealer, born Fall River, living in Providence, parents Max J. Kapstein and Rose Manes. Bride Minna M. Connors, 22, born Russia, 119 Homestead Street, Boston, parents Samuel Connors and Celia Kopit.
+- **Minna**: 1920 census at 546 Pearl Street, Stoughton, with widow Celia. Portland Press Herald, June 4, 1938: LL.B. from Portia Law School in 1936 and Master of Laws in 1938; recesses for Eleanor in February 1933 and June on June 14, 1934. The article says she was born in Stoughton. The tree keeps the family story that she was born at sea on a vessel that landed in Liverpool. FreeBMD has no 1896 to 1899 district birth, which fits a UK GRO Marine Register entry.
+- **Samuel Cahners**: Stoughton death register, died February 24, 1910, age 50, buried February 25, 1910, at Adath Israel, Mount Beth Israel, Roxbury. The register image is not on the public card.
+- **Celia Cahners**: 1920 census, widow, immigrated 1889. JewishGen Odessa revision lists include the 1857 household of Kapit, David son of Mordko.
+- **Max Kapstein**: JewishGen Berdichev revision lists include Kopshteyn Khaim Mordko son of Shmul Ios and Itsko son of Shmul in 1897, and Menis or Manis households.
+- **Old Orchard Beach**: Reeves children at the June 3, 1939 prom, and the April 1940 storm on Surf Street.
+
+### Greenwald
+- **SS Lapland**: sailed Antwerp March 17, 1921, arrived New York March 28, 1921. Boruch Grinwald, 55, Bluma, 22, Froim, 15, and companion Awrum Sztejnberg, 56, bound for Samuel Greenwald at 2945 Dickson Street. Frank's 1928 petition still says SS Kroonland and March 27. The tree keeps both the petition wording and the manifest.
+- **1920 census**: Samuel and Bertha Greenwald at 2945 Dickson Street. The earlier index lead is now a downloaded scan.
+- **5205 Gilmore Avenue**: 1930 and 1931 city directories list Ben, Keila, Frank, and Morris. The May 19, 1932 rental advertisement is for that house.
+
+### Weinhaus, Berdowski, Gerstein, and Eisenberg
+- **Gedalyah and Sosia**: 1921 Lida Sejm voter list, WEJNHAUS Gdala, 52, cantor, and Sosia, 46, at Krzywa 27. September 1, 1934 Post-Dispatch funeral notice: Shaare Zedek Temple, brought from Lithuania in 1922.
+- **Berdowski**: Lida revision lists from Notko son of Mordukh to Iankel, Shlioma, and Beniamin. JRI-Poland Lodz Survivors, address Lida: Grzegorz 1897, Bela 1902, Ajzyk 1929. Yad Vashem 1945 survivor register ids 6125911, 6125912, and 6125913.
+- **Sidney Gerstein**: January 17, 1963 Globe-Democrat, president of Rozelle Inc., 268 South Fourth Street.
+- **Joseph and Fanny Eisenberg**: Winnipeg censuses of 1926 and 1931, the 1931 household at 568 Aberdeen Street. October 8, 1948 Post-Dispatch burial-permit line, age 62, University City. The tree keeps the certificate death date, October 5, 1948. Fanny's 1969 certificate image is not on the public card. Parents remain Nisel Slivko and Ada.
+
+### Tokarsky, Silverman, and Hoffman
+- **1900 census**: Benjamin and Esther at 25 Pitt Street, Manhattan. Rose born in New York.
+- **1920 census**: household at 2523 Curtis Street, Denver. Directories keep Benjamin's shop at 1958 Larimer and the Curtis house through 1927. Esther, widow, is at 2514 Champa, Avery Apartments, from 1930 to 1937.
+- **Headstones**: Benjamin, son of Baruch Bendit (Dov), died April 16, 1927, 15 Nisan 5687, age 62, plot 26-3-10. Esther, daughter of Rabbi Shmuel, died April 13, 1940, 4 Nisan 5700, age 74, plot 26-3-09. Rose Hoffman, February 5, 1896 to March 2, 1981.
+- **Esther**: Rocky Mountain News, April 16, 1940, 2345 Champa Street. Intermountain Jewish News, April 19, 1940: age 74, maiden name Silverman, brothers Meyer and Jacob, six children, fourteen grandchildren.
+- **Rose**: born February 5, 1896, Brooklyn. The tree no longer says Russia. Father Benjamin founded the old 24th Street Shul, later Beth Joseph.
+- **Harry W. Hoffman**: Intermountain Jewish News, January 3, 1964, age 71, 5035 East Severn Place. The tree keeps the petition birth date, March 21, 1891. JewishGen's closest Volhynia hit is Goykhrakh Borukh son of Ios in Rovno, beside Berezne.
+- **Lomza**: JewishGen Yizkor index, Tokarski, see Toker.

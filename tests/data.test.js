@@ -553,7 +553,7 @@ test('Dec 26 Wave 4 Ancestry records and Honey notes', () => {
   assert.match(PEOPLE.esther_s.notes, /Sunshine\/Ginsberg/);
   assert.match(PEOPLE.esther_s.notes, /member-tree lead rather than a primary document/);
   assert.match(PEOPLE.rose_t.notes, /member-tree lead rather than a primary document/);
-  assert.strictEqual(PEOPLE.rose_t.born, 'Feb 5, 1896, Russia');
+  assert.strictEqual(PEOPLE.rose_t.born, 'Feb 5, 1896, Brooklyn, New York');
   assert.match(PEOPLE.charles_r.notes, /Charles Reeves Kapstein/);
   assert.match(PEOPLE.charles_r.notes, /Charles Manes Reeves/);
   assert.match(PEOPLE.charles_r.notes, /volume 1, page 123/);
@@ -571,6 +571,79 @@ test('Dec 26 Wave 4 Ancestry records and Honey notes', () => {
     charles: PEOPLE.charles_r, minna: PEOPLE.minnie_c, eleanor: PEOPLE.eleanor,
     rose: PEOPLE.rose_t, esther: PEOPLE.esther_s, sidney: PEOPLE.sidney_g,
     boruch: PEOPLE.boruch_gw, clips: CLIPPINGS.filter(c => scans.includes(c.image_file))
+  });
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(blob, /unconfirmed/i);
+});
+
+test('Dec 26 Waves 5 to 7 primary records', () => {
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const scans = [
+    'clippings/charles-kapstein-minna-connors-boston-marriage-register-1921-no1592-fs.jpg',
+    'clippings/charles-kapstein-minna-connors-marriage-license-1921-boston-fs.jpg',
+    'clippings/charles-reeves-old-orchard-beach-1938-06-04-portland-press-herald-p1.jpg',
+    'clippings/charles-reeves-old-orchard-beach-1938-06-04-portland-press-herald-p2.png',
+    'clippings/celia-minnie-connors-1920-census-stoughton-pearl-st.jpg',
+    'clippings/boruch-grinwald-family-ss-lapland-manifest-1921-03-28-p120.jpg',
+    'clippings/samuel-bertha-greenwald-1920-census-st-louis-dickson-st.jpg',
+    'clippings/A-weinhaus-lida-sejm-voters-1921.png',
+    'clippings/cantor-gdalia-weinhaus-funeral-1934-09-01-st-louis-post-dispatch-p5.png',
+    'clippings/A-berdowski-lida-revision-lists.png',
+    'clippings/jri-poland-berdowski-lodz-survivors-1939-address-lida.png',
+    'clippings/joseph-fanny-eisenberg-1931-canada-census-winnipeg-fs.jpg',
+    'clippings/sidney-gerstein-rozelle-inc-new-corporations-1963-01-17-st-louis-globe-democrat-p10.png',
+    'clippings/benjamin-esther-takarsky-1900-census-manhattan-pitt-st.jpg',
+    'clippings/benjamin-ethel-lokarsky-tokarsky-1920-census-denver-curtis-st.jpg',
+    'clippings/benjamin-tokarsky-headstone-bg-178691650.jpeg',
+    'clippings/esther-tokarsky-obit-ijn-1940-04-19-viewer.png',
+    'clippings/rose-hoffman-obit-ijn-1981-03-13-viewer.png',
+    'clippings/harry-hoffman-deaths-ijn-1964-01-03-viewer.png',
+    'clippings/C-tokarski-lomza-yizkor-index.png'
+  ];
+  scans.forEach(file => {
+    assert.ok(fs.existsSync(path.join(__dirname, '..', file)), file);
+    assert.ok(CLIPPINGS.some(c => c.image_file === file), file);
+  });
+  assert.ok(!fs.existsSync(path.join(__dirname, '..', 'clippings/fannie-eisenberg-nee-slivko-mo-death-cert-1969.jpg')));
+  assert.ok(!fs.existsSync(path.join(__dirname, '..', 'clippings/samuel-gerstein-death-mystery-1927-04-10-st-louis-post-dispatch-p3.png')));
+  assert.match(PEOPLE.minnie_c.notes, /April 9, 1921/);
+  assert.match(PEOPLE.minnie_c.notes, /Portia Law School/);
+  assert.match(PEOPLE.minnie_c.notes, /Marine Register/);
+  assert.match(PEOPLE.charles_r.notes, /Max J. Kapstein and Rose Manes/);
+  assert.match(PEOPLE.charles_r.notes, /Joseph A. Cahalan/);
+  assert.strictEqual(PEOPLE.samuel_c.died, 'Feb 24, 1910, Stoughton, Massachusetts');
+  assert.match(PEOPLE.samuel_c.notes, /Roxbury/);
+  assert.doesNotMatch(PEOPLE.samuel_c.notes, /suffocat|cremat|fire/i);
+  assert.match(PEOPLE.celia_c.notes, /546 Pearl/);
+  assert.match(PEOPLE.boruch_gw.notes, /SS Lapland/);
+  assert.match(PEOPLE.boruch_gw.notes, /March 28, 1921/);
+  assert.match(PEOPLE.frank_gw.notes, /SS Kroonland/);
+  assert.match(PEOPLE.frank_gw.notes, /SS Lapland/);
+  assert.match(PEOPLE.samuel_gw.notes, /2945 Dickson/);
+  assert.match(PEOPLE.gedalyah_w.notes, /Krzywa 27/);
+  assert.match(PEOPLE.bela_berdowski.notes, /Ajzyk/);
+  assert.match(PEOPLE.joseph_e.notes, /568 Aberdeen/);
+  assert.match(PEOPLE.sidney_g.notes, /Rozelle Inc/);
+  assert.match(PEOPLE.sidney_g.notes, /268 South Fourth/);
+  assert.match(PEOPLE.benjamin_t.notes, /25 Pitt/);
+  assert.match(PEOPLE.benjamin_t.notes, /15 Nisan 5687/);
+  assert.match(PEOPLE.benjamin_t.notes, /see Toker/);
+  assert.match(PEOPLE.esther_s.notes, /Meyer Silverman/);
+  assert.match(PEOPLE.esther_s.notes, /4 Nisan 5700/);
+  assert.strictEqual(PEOPLE.rose_t.born, 'Feb 5, 1896, Brooklyn, New York');
+  assert.match(PEOPLE.rose_t.notes, /24th Street Shul/);
+  assert.match(PEOPLE.herschel_h.notes, /5035 East Severn/);
+  assert.strictEqual(PEOPLE.herschel_h.born, 'Mar 21, 1891, Dorashna, Russia');
+  assert.ok(PEOPLE.sam_gerstein.links.some(l => l.url === 'sam-gerstein/'));
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  assert.ok(honey.people.minnie_c && honey.people.rose_t && honey.people.benjamin_t);
+  assert.ok(jerry.people.boruch_gw && jerry.people.bela_berdowski && jerry.people.joseph_e);
+  const blob = JSON.stringify({
+    minna: PEOPLE.minnie_c, charles: PEOPLE.charles_r, samuel: PEOPLE.samuel_c,
+    boruch: PEOPLE.boruch_gw, rose: PEOPLE.rose_t, esther: PEOPLE.esther_s,
+    clips: CLIPPINGS.filter(c => scans.includes(c.image_file))
   });
   assert.doesNotMatch(blob, /\u2014/);
   assert.doesNotMatch(blob, /unconfirmed/i);
