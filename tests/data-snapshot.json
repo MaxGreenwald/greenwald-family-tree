@@ -996,7 +996,7 @@
       "gender": "F",
       "born": "Circa 1913",
       "died": "Mar 20, 1973",
-      "notes": "Leah Weinhaus Greenwald's sister, named Mrs. Esther Handsher in Leah's April 20, 1949 notice. Died March 20, 1973, age 59. The April 1973 notice gives 633A Canterbury. Graveside service March 22 at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. The March 21, 1973 St. Louis Post-Dispatch death notice names only Esther. It lists her as the beloved mother of Gary, Sandra and David Handsher, and the dear sister of Dave Weinhaus. David Handsher in that notice is her son, born August 11, 1948, not her husband. Only Esther died on March 20, 1973. The notices confirm she was a Weinhaus by birth and a sister of Dave Weinhaus. David Weinhaus is in the tree. Son David Handsher is in the tree. Children Gary and Sandra Handsher are named here only.",
+      "notes": "Leah Weinhaus Greenwald's sister, named Mrs. Esther Handsher in Leah's April 20, 1949 notice. Died March 20, 1973, age 59. The April 1973 notice gives 633A Canterbury. Graveside service March 22 at Chesed Shel Emeth Cemetery, 7500 Olive Street Road. The March 21, 1973 St. Louis Post-Dispatch death notice names only Esther. It lists her as the beloved mother of Gary, Sandra and David Handsher, and the dear sister of Dave Weinhaus. David Handsher in that notice is her son, born August 11, 1948, not her husband. Only Esther died on March 20, 1973. The notices confirm she was a Weinhaus by birth and a sister of Dave Weinhaus. David Weinhaus is in the tree. Children Gary, Sandra, and David Handsher are in the tree. Source: https://www.newspapers.com/image/140227068/",
       "sources": [
         "St. Louis Post-Dispatch",
         "St. Louis Jewish Light"
@@ -1008,6 +1008,50 @@
         },
         {
           "label": "Obituary, St. Louis Jewish Light, Apr 4, 1973",
+          "url": "https://www.newspapers.com/image/303650524/"
+        }
+      ]
+    },
+    "gary_handsher": {
+      "name": "Gary Handsher",
+      "initials": "GH",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "weinhaus",
+      "gender": "M",
+      "notes": "Son of Esther (Weinhaus) Handsher, and brother of Sandra and David Handsher. The March 21, 1973 St. Louis Post-Dispatch death notice names Esther as the beloved mother of Gary, Sandra and David Handsher. The April 4, 1973 Jewish Light notice names her as mother of Gary, Sandra and David Handsher. No dates were given. Source: https://www.newspapers.com/image/140227068/",
+      "sources": [
+        "St. Louis Post-Dispatch",
+        "St. Louis Jewish Light"
+      ],
+      "links": [
+        {
+          "label": "Death notice of mother Esther Handsher, St. Louis Post-Dispatch, Mar 21, 1973",
+          "url": "https://www.newspapers.com/image/140227068/"
+        },
+        {
+          "label": "Obituary of mother Esther Handsher, St. Louis Jewish Light, Apr 4, 1973",
+          "url": "https://www.newspapers.com/image/303650524/"
+        }
+      ]
+    },
+    "sandra_handsher": {
+      "name": "Sandra Handsher",
+      "initials": "SH",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "weinhaus",
+      "gender": "F",
+      "notes": "Daughter of Esther (Weinhaus) Handsher, and sister of Gary and David Handsher. The March 21, 1973 St. Louis Post-Dispatch death notice names Esther as the beloved mother of Gary, Sandra and David Handsher. The April 4, 1973 Jewish Light notice names her as mother of Gary, Sandra and David Handsher. No dates were given. Source: https://www.newspapers.com/image/140227068/",
+      "sources": [
+        "St. Louis Post-Dispatch",
+        "St. Louis Jewish Light"
+      ],
+      "links": [
+        {
+          "label": "Death notice of mother Esther Handsher, St. Louis Post-Dispatch, Mar 21, 1973",
+          "url": "https://www.newspapers.com/image/140227068/"
+        },
+        {
+          "label": "Obituary of mother Esther Handsher, St. Louis Jewish Light, Apr 4, 1973",
           "url": "https://www.newspapers.com/image/303650524/"
         }
       ]
@@ -2668,12 +2712,13 @@
       "gender": "M",
       "born": "Jun 5, 1914, Bangor, Maine",
       "died": "Mar 14, 1986",
-      "notes": "American publisher, businessman, inventor, and philanthropist. Son of James A. Cahners and Kitty Cahners, and Minna Cahners's nephew, on Max's mother's side. He and Harvard teammate Milton Green qualified for the 1936 U.S. Olympic trials and boycotted them because the Games were in Nazi Germany. Oliver Greenwald's middle name remembers him. Confirmed WWII U.S. Navy veteran. Wife Helene Rabb Cahners. Children Robert, Nancy, and Andrew. Helene's 2012 notice names 14 grandchildren, including Kaplan step-grandchildren, without saying which child is the parent, so those grandchildren are not separate people here.",
+      "notes": "American publisher, businessman, inventor, and philanthropist. Son of James A. Cahners and Kitty Cahners, and Minna Cahners's nephew, on Max's mother's side. He and Harvard teammate Milton Green qualified for the 1936 U.S. Olympic trials and boycotted them because the Games were in Nazi Germany. Oliver Greenwald's middle name remembers him. Confirmed WWII U.S. Navy veteran. Wife Helene Rabb Cahners. Children Robert, Nancy, and Andrew. Find a Grave lists son Robert Merill Cahners. Helene's 2012 notice names 14 grandchildren, including Kaplan step-grandchildren. Pamela Cahners's 2013 notice names Jared and Kimberly as Robert and Pamela's children, so those two are in the tree. The notice does not say which child is the parent of Phillip, Rachel, Daniel, Lauren, Benjamin, Nathaniel, Sarah, Elizabeth, Alec, Ted, Emily, and the second Benjamin, so those grandchildren are not separate people here.",
       "photo": "photos/norman_c.jpg",
       "photoSource": "https://archive.org/details/potpourri00unse_39/page/n67/mode/1up",
       "sources": [
         "Wikipedia",
-        "United States Holocaust Memorial Museum"
+        "United States Holocaust Memorial Museum",
+        "Find a Grave"
       ],
       "links": [
         {
@@ -3544,7 +3589,21 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
       "gender": "F",
-      "notes": "Daughter of Rosyne and Nathan Gardenswartz. Rosyne's 2016 notice names her Jill (Steve) Ebstein. No birth date is recorded here."
+      "notes": "Daughter of Rosyne and Nathan Gardenswartz. Rosyne's 2016 notice names her Jill (Steve) Ebstein. Newton resident and principal of a marketing firm. She raised three children. A January 9, 2017 JewishBoston article says she raised three children and does not name them, so they are not separate people here. A January 23, 2024 column notes that her son got married. No birth date is recorded here. Source: https://www.jewishboston.com/jill-ebsteins-new-at-my-pace-collection-celebrates-mothers/",
+      "sources": [
+        "JewishBoston",
+        "Jill Ebstein"
+      ],
+      "links": [
+        {
+          "label": "Jill Ebstein's At My Pace collection, JewishBoston, Jan 9, 2017",
+          "url": "https://www.jewishboston.com/jill-ebsteins-new-at-my-pace-collection-celebrates-mothers/"
+        },
+        {
+          "label": "Column: Weddings, Cohabitation, and How We Partner in 2024, Jan 23, 2024",
+          "url": "https://jillebstein.substack.com/p/weddings-cohabitation-and-how-we"
+        }
+      ]
     },
     "ian_gard": {
       "name": "Ian Gardenswartz",
@@ -3552,7 +3611,16 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
       "gender": "M",
-      "notes": "Son of Rosyne and Nathan Gardenswartz. Rosyne's 2016 notice names him Ian (Anath) Gardenswartz. Marsha Gardenswartz, who died in 2008, stays his earlier wife. No birth date is recorded here."
+      "notes": "Son of Rosyne and Nathan Gardenswartz. Rosyne's 2016 notice names him Ian (Anath) Gardenswartz. Marsha Gardenswartz, who died in 2008, stays his earlier wife. Marsha's June 26, 2008 Intermountain Jewish News notice names their children Hillary Gardenswartz of New York, Shana (David) Jacobs of Denver, and Noah Gardenswartz of Atlanta. No birth date is recorded here. Source: https://www.ijn.com/marsha-gardenswartz/",
+      "sources": [
+        "Intermountain Jewish News"
+      ],
+      "links": [
+        {
+          "label": "Obituary of wife Marsha Gardenswartz, Intermountain Jewish News, Jun 26, 2008",
+          "url": "https://www.ijn.com/marsha-gardenswartz/"
+        }
+      ]
     },
     "wesley_gard": {
       "name": "Rabbi Wes Gardenswartz",
@@ -3560,7 +3628,16 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "bloom",
       "gender": "M",
-      "notes": "Wesley R. Gardenswartz, son of Rosyne and Nathan Gardenswartz. Rosyne's 2016 notice names him Wes (Shira Goodman) Gardenswartz. Senior Rabbi of Temple Emanuel of Newton. Noah Gardenswartz, a comedian living in Las Vegas, named Rabbi Wes as his uncle in April 2026. The article does not name Noah's parent, so Noah is not a separate person here. No birth date is recorded here."
+      "notes": "Wesley R. Gardenswartz, son of Rosyne and Nathan Gardenswartz. Rosyne's 2016 notice names him Wes (Shira Goodman) Gardenswartz. Senior Rabbi of Temple Emanuel of Newton. His Temple Emanuel profile names children Nat, Davide, Sam, and Jordana with wife Shira, and granddaughter Aya Naira Russo. The profile does not say which child is Aya's parent, so Aya is not a separate person here. Noah Gardenswartz, a comedian living in Las Vegas, named Rabbi Wes as his uncle in April 2026. Marsha Gardenswartz's 2008 notice names Noah as a child of Ian and Marsha. No birth date is recorded here. Source: https://www.templeemanuel.com/team/wesley-r-gardenswartz/",
+      "sources": [
+        "Temple Emanuel of Newton"
+      ],
+      "links": [
+        {
+          "label": "Profile: Wesley R. Gardenswartz, Temple Emanuel of Newton",
+          "url": "https://www.templeemanuel.com/team/wesley-r-gardenswartz/"
+        }
+      ]
     },
     "marsha_b": {
       "name": "Marsha (Benjamin) Gardenswartz",
@@ -3570,7 +3647,10 @@
       "gender": "F",
       "born": "Dec 12, 1953, Cleveland, Ohio",
       "died": "June 20, 2008, Denver, Colorado",
-      "notes": "Married Ian Gardenswartz on Nov. 24, 1977. Mother-in-law Rosyne Gardenswartz.",
+      "notes": "Married Ian Gardenswartz on Nov. 24, 1977. Mother-in-law Rosyne Gardenswartz. Her June 26, 2008 Intermountain Jewish News notice names children Hillary Gardenswartz of New York, Shana (David) Jacobs of Denver, and Noah Gardenswartz of Atlanta.",
+      "sources": [
+        "Intermountain Jewish News"
+      ],
       "links": [
         {
           "label": "Obituary (Intermountain Jewish News, 2008)",
@@ -4037,7 +4117,7 @@
       "gender": "F",
       "born": "Oct 1, 1924, Colorado",
       "died": "Oct 3, 2016, Denver, Colorado",
-      "notes": "Daughter of Shirley and William Bloom. Married Nathan \"Dempsey\" Gardenswartz on March 15, 1941. The surname is Gardenswartz. Her 2016 notice names children Lee, Beth (Arthur) Ojena, Mark (Brenda) Gardenswartz, Ian (Anath) Gardenswartz, Jill (Steve) Ebstein, and Wes (Shira Goodman) Gardenswartz, and 14 grandchildren and 12 great-grandchildren. Those later generations are not named in the notice, so they are not separate people here.",
+      "notes": "Daughter of Shirley and William Bloom. Married Nathan \"Dempsey\" Gardenswartz on March 15, 1941. The surname is Gardenswartz. Her 2016 notice names children Lee, Beth (Arthur) Ojena, Mark (Brenda) Gardenswartz, Ian (Anath) Gardenswartz, Jill (Steve) Ebstein, and Wes (Shira Goodman) Gardenswartz, and 14 grandchildren and 12 great-grandchildren. The 2016 notice does not name those later generations. Later sources name grandchildren Hillary, Shana, and Noah Gardenswartz, and Nat, Davide, Sam, and Jordana Gardenswartz, who are now in the tree. Jill's three children stay unnamed. Wesley's granddaughter Aya Naira Russo is named without a parent, so she is not a separate person here.",
       "sources": [
         "MyHeritage family site",
         "United States Obituary Index from OldNews.com"
@@ -4144,7 +4224,7 @@
       "gender": "M",
       "born": "May 16, 1916, Lida, Poland",
       "died": "Feb 27, 2007, St. Louis, Missouri",
-      "notes": "Leah Weinhaus Greenwald's brother, named Dave Weinhaus in Leah's 1949 notice. Born May 16, 1916, in Lida, Poland, on the 1940 WWII draft card. Son of the late Gdalia and the late Sosia Weinhaus. The Social Security index names his parents as Gdalia Weinhaus and Sophie Kazdan. In 1940 he lived with Frank and Leah at 6431 Cates Ave. The 1950 census lists him on Berick Dr, University City, with wife Faye and sons Frederick and Harold. Died February 27, 2007. Husband of Leonor Weinhaus and the late Faye Weinhaus. Father of Fred, Harold, and Larry Weinhaus. His notice also names Sandy Blustein and Michael Stewart. Leonor's 2016 notice names Sandra Salada Blustein and Michael Salada as her own children, and Fred, Harold, and Larry as her stepsons. Grandchildren Jaime Weinhaus Wilensky, Matt Weinhaus, and Ben Weinhaus. The notices do not say which son is the parent of each grandchild, so those grandchildren are not separate people here.",
+      "notes": "Leah Weinhaus Greenwald's brother, named Dave Weinhaus in Leah's 1949 notice. Born May 16, 1916, in Lida, Poland, on the 1940 WWII draft card. Son of the late Gdalia and the late Sosia Weinhaus. The Social Security index names his parents as Gdalia Weinhaus and Sophie Kazdan. In 1940 he lived with Frank and Leah at 6431 Cates Ave. The 1950 census lists him on Berick Dr, University City, with wife Faye and sons Frederick and Harold. Died February 27, 2007. Husband of Leonor Weinhaus and the late Faye Weinhaus. Father of Fred, Harold, and Larry Weinhaus. His notice also names Sandy Blustein and Michael Stewart. Leonor's 2016 notice names her previous husband Sidney Salada, and names Sandra Salada Blustein and Michael Salada as her own children, and Fred, Harold, and Larry as her stepsons. Those Salada children are not separate people in the tree. Grandchildren Jaime Weinhaus Wilensky, Matt Weinhaus, and Ben Weinhaus. The notices do not say which son is the parent of each grandchild, so those grandchildren are not separate people here.",
       "sources": [
         "U.S. WWII draft registration",
         "1940 United States Federal Census",
@@ -4184,7 +4264,7 @@
       "gender": "F",
       "born": "Sep 18, 1923, Granite City, Illinois",
       "died": "Nov 26, 2016, Redmond, Washington",
-      "notes": "Second wife of David Weinhaus. David's notice spells her Leanor. Her own notice spells her Leonor and Lea. Born September 18, 1923, in Granite City, Illinois. Died November 26, 2016, in Redmond, Washington. Fred, Harold, and Larry Weinhaus are her stepsons.",
+      "notes": "Second wife of David Weinhaus. Previously married to Sidney Salada. David's notice spells her Leanor. Her own notice spells her Leonor and Lea. Born September 18, 1923, in Granite City, Illinois. Died November 26, 2016, in Redmond, Washington. Her notice names daughter Sandra Salada Blustein and son Michael Salada. Those Salada children are David Weinhaus's stepchildren, so they are not separate people in the tree. Fred, Harold, and Larry Weinhaus are her stepsons. Source: https://web.archive.org/web/20231001111219/https://stljewishlight.org/obituaries/leonor-weinhaus/",
       "sources": [
         "St. Louis Jewish Light"
       ],
@@ -4192,6 +4272,10 @@
         {
           "label": "Obituary: Leonor Weinhaus, St. Louis Jewish Light, Jan 5, 2017",
           "url": "https://stljewishlight.org/obituaries/leonor-weinhaus/"
+        },
+        {
+          "label": "Obituary: Leonor Weinhaus, St. Louis Jewish Light, Jan 5, 2017 (archived)",
+          "url": "https://web.archive.org/web/20231001111219/https://stljewishlight.org/obituaries/leonor-weinhaus/"
         }
       ]
     },
@@ -4535,7 +4619,7 @@
       "branch": "cohens",
       "gender": "F",
       "died": "Nov 3, 2012",
-      "notes": "Helene Rabb Cahners-Kaplan. Wife of Norman Cahners and later of George I. Kaplan. Mother of Robert, Nancy, and the late Andrew Cahners. Died November 3, 2012, age 92.",
+      "notes": "Helene Rabb Cahners-Kaplan. Wife of Norman Cahners and later of George I. Kaplan. Mother of Robert, Nancy, and the late Andrew Cahners. Died November 3, 2012, age 92. Her notice names grandchildren Jared, Kimberly, Phillip, Rachel, Daniel, Lauren, Benjamin, Nathaniel, Sarah, Elizabeth, Alec, Ted, Emily, and Benjamin. Pamela Cahners's 2013 notice names Jared and Kimberly as Robert and Pamela's children, so those two are in the tree. The notice does not say which child is the parent of the other grandchildren, so they are not separate people here.",
       "sources": [
         "Levine Chapels"
       ],
@@ -4552,15 +4636,83 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "cohens",
       "gender": "M",
-      "notes": "Son of Norman and Helene Cahners. Helene's notice names him Robert M. Cahners and his wife Pamela, of Naples, Florida. No dates were given."
+      "notes": "Son of Norman and Helene Cahners. Helene's notice names him Robert M. Cahners and his wife Pamela, of Naples, Florida. Find a Grave lists his middle name as Merill. Pamela's 2013 notice names their children Jared and Kimberly. No dates were given. Source: https://www.findagrave.com/memorial/50225333/norman_lee-cahners",
+      "sources": [
+        "Find a Grave",
+        "Levine Chapels"
+      ],
+      "links": [
+        {
+          "label": "Find a Grave: Norman Lee Cahners",
+          "url": "https://www.findagrave.com/memorial/50225333/norman_lee-cahners"
+        },
+        {
+          "label": "Obituary of mother Helene Rabb Cahners-Kaplan (Dignity Memorial, 2012)",
+          "url": "https://www.dignitymemorial.com/obituaries/brookline-ma/helene-cahners-kaplan-5297407"
+        }
+      ]
     },
     "pamela_cahners": {
-      "name": "Pamela Cahners",
+      "name": "Pamela Jean Timson Cahners",
       "initials": "PC",
       "rel": "RELATIVE",
       "branch": "cohens",
       "gender": "F",
-      "notes": "Wife of Robert M. Cahners. No dates were given."
+      "died": "Mar 26, 2013",
+      "notes": "Pamela Jean Timson Cahners. Wife of Robert M. Cahners. Kennebunk High School class of 1962. Attended Colby College in Waterville, Maine. Married Robert Cahners in 1973. They raised two children, Jared and Kimberly. Died March 26, 2013. Source: https://www.alumniclass.com/kennebunk-high-school-rams-me/in-memory-view/?p=60409",
+      "sources": [
+        "AlumniClass"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Pamela Jean Timson Cahners, Mar 26, 2013",
+          "url": "https://www.alumniclass.com/kennebunk-high-school-rams-me/in-memory-view/?p=60409"
+        }
+      ]
+    },
+    "jared_cahners": {
+      "name": "Jared Cahners",
+      "initials": "JC",
+      "rel": "3RD COUSIN",
+      "branch": "cohens",
+      "gender": "M",
+      "notes": "Son of Robert and Pamela Cahners, and grandson of Norman and Helene Cahners. Pamela's March 26, 2013 notice names Jared and Kimberly as their two children. Helene's November 2012 notice names Jared among the grandchildren. No dates were given. Source: https://www.alumniclass.com/kennebunk-high-school-rams-me/in-memory-view/?p=60409",
+      "sources": [
+        "AlumniClass",
+        "Levine Chapels"
+      ],
+      "links": [
+        {
+          "label": "Obituary of mother Pamela Jean Timson Cahners, Mar 26, 2013",
+          "url": "https://www.alumniclass.com/kennebunk-high-school-rams-me/in-memory-view/?p=60409"
+        },
+        {
+          "label": "Obituary of grandmother Helene Rabb Cahners-Kaplan (Dignity Memorial, 2012)",
+          "url": "https://www.dignitymemorial.com/obituaries/brookline-ma/helene-cahners-kaplan-5297407"
+        }
+      ]
+    },
+    "kimberly_cahners": {
+      "name": "Kimberly Cahners",
+      "initials": "KC",
+      "rel": "3RD COUSIN",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Daughter of Robert and Pamela Cahners, and granddaughter of Norman and Helene Cahners. Pamela's March 26, 2013 notice names Jared and Kimberly as their two children. Helene's November 2012 notice names Kimberly among the grandchildren. No dates were given. Source: https://www.alumniclass.com/kennebunk-high-school-rams-me/in-memory-view/?p=60409",
+      "sources": [
+        "AlumniClass",
+        "Levine Chapels"
+      ],
+      "links": [
+        {
+          "label": "Obituary of mother Pamela Jean Timson Cahners, Mar 26, 2013",
+          "url": "https://www.alumniclass.com/kennebunk-high-school-rams-me/in-memory-view/?p=60409"
+        },
+        {
+          "label": "Obituary of grandmother Helene Rabb Cahners-Kaplan (Dignity Memorial, 2012)",
+          "url": "https://www.dignitymemorial.com/obituaries/brookline-ma/helene-cahners-kaplan-5297407"
+        }
+      ]
     },
     "nancy_cahners": {
       "name": "Nancy L. Cahners",
@@ -4584,8 +4736,36 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "cohens",
       "gender": "M",
-      "died": "Before Nov 3, 2012",
-      "notes": "Son of Norman and Helene Cahners. Helene's November 2012 notice names the late Andrew P. Cahners. No death date was given."
+      "born": "Mar 7, 1946, Massachusetts",
+      "died": "Jan 13, 1981, West Roxbury, Massachusetts",
+      "notes": "Andrew Philip Cahners. Son of Norman Lee Cahners and Helene Rabb. Born March 7, 1946, in Massachusetts. Died January 13, 1981, in West Roxbury, Massachusetts. Buried at Adath Jeshurun Cemetery, West Roxbury. Married Elsie Wright on October 9, 1969, in Concord, Massachusetts. Helene's November 2012 notice names the late Andrew P. Cahners. Source: https://www.findagrave.com/memorial/50284536/andrew_philip-cahners",
+      "sources": [
+        "Find a Grave",
+        "Levine Chapels"
+      ],
+      "links": [
+        {
+          "label": "Find a Grave: Andrew Philip Cahners",
+          "url": "https://www.findagrave.com/memorial/50284536/andrew_philip-cahners"
+        }
+      ]
+    },
+    "elsie_wright_cahners": {
+      "name": "Elsie (Wright) Cahners",
+      "initials": "EC",
+      "rel": "RELATIVE",
+      "branch": "cohens",
+      "gender": "F",
+      "notes": "Maiden name Wright. Wife of Andrew Philip Cahners. Find a Grave memorial 50284536 says Andrew married Elsie Wright on October 9, 1969, in Concord, Massachusetts. No dates were given. Source: https://www.findagrave.com/memorial/50284536/andrew_philip-cahners",
+      "sources": [
+        "Find a Grave"
+      ],
+      "links": [
+        {
+          "label": "Find a Grave: Andrew Philip Cahners",
+          "url": "https://www.findagrave.com/memorial/50284536/andrew_philip-cahners"
+        }
+      ]
     },
     "louise_harpel": {
       "name": "Louise Harpel",
@@ -4937,7 +5117,148 @@
       "rel": "RELATIVE",
       "branch": "bloom",
       "gender": "F",
-      "notes": "Wife of Rabbi Wes Gardenswartz. Rosyne's notice names him Wes (Shira Goodman) Gardenswartz. No dates were given."
+      "notes": "Wife of Rabbi Wes Gardenswartz. Rosyne's notice names him Wes (Shira Goodman) Gardenswartz. Wesley's Temple Emanuel profile names their children Nat, Davide, Sam, and Jordana. No dates were given."
+    },
+    "hillary_gardenswartz": {
+      "name": "Hillary Gardenswartz",
+      "initials": "HG",
+      "rel": "3RD COUSIN",
+      "branch": "bloom",
+      "gender": "F",
+      "notes": "Daughter of Ian and Marsha Gardenswartz. Marsha's June 26, 2008 Intermountain Jewish News notice names Hillary Gardenswartz of New York. No dates were given. Source: https://www.ijn.com/marsha-gardenswartz/",
+      "sources": [
+        "Intermountain Jewish News"
+      ],
+      "links": [
+        {
+          "label": "Obituary of mother Marsha Gardenswartz, Intermountain Jewish News, Jun 26, 2008",
+          "url": "https://www.ijn.com/marsha-gardenswartz/"
+        }
+      ]
+    },
+    "shana_jacobs": {
+      "name": "Shana (Gardenswartz) Jacobs",
+      "initials": "SJ",
+      "rel": "3RD COUSIN",
+      "branch": "bloom",
+      "gender": "F",
+      "notes": "Daughter of Ian and Marsha Gardenswartz. Maiden name Gardenswartz. Spouse David Jacobs. Marsha's June 26, 2008 Intermountain Jewish News notice names Shana (David) Jacobs of Denver. No dates were given. Source: https://www.ijn.com/marsha-gardenswartz/",
+      "sources": [
+        "Intermountain Jewish News"
+      ],
+      "links": [
+        {
+          "label": "Obituary of mother Marsha Gardenswartz, Intermountain Jewish News, Jun 26, 2008",
+          "url": "https://www.ijn.com/marsha-gardenswartz/"
+        }
+      ]
+    },
+    "david_jacobs": {
+      "name": "David Jacobs",
+      "initials": "DJ",
+      "rel": "RELATIVE",
+      "branch": "bloom",
+      "gender": "M",
+      "notes": "Spouse of Shana (Gardenswartz) Jacobs. Marsha Gardenswartz's June 26, 2008 notice prints \"Shana (David) Jacobs of Denver\". No dates were given. Source: https://www.ijn.com/marsha-gardenswartz/",
+      "sources": [
+        "Intermountain Jewish News"
+      ],
+      "links": [
+        {
+          "label": "Obituary of mother-in-law Marsha Gardenswartz, Intermountain Jewish News, Jun 26, 2008",
+          "url": "https://www.ijn.com/marsha-gardenswartz/"
+        }
+      ]
+    },
+    "noah_gardenswartz": {
+      "name": "Noah Gardenswartz",
+      "initials": "NG",
+      "rel": "3RD COUSIN",
+      "branch": "bloom",
+      "gender": "M",
+      "notes": "Son of Ian and Marsha Gardenswartz. Marsha's June 26, 2008 Intermountain Jewish News notice names Noah Gardenswartz of Atlanta, Georgia. A comedian. An April 30, 2026 Jewish Journal article says he hails from Denver, lives in Las Vegas, and named Rabbi Wes Gardenswartz as his uncle. The article says he lives with his wife and two children and does not name them, so they are not separate people here. No dates were given. Sources: https://www.ijn.com/marsha-gardenswartz/ and https://jewishjournal.org/2026/04/30/temple-emanuel-of-newtons-90th-anniversary-fete-is-headlined-by-a-gardenswartz-and-hes-not-the-rabbi/",
+      "sources": [
+        "Intermountain Jewish News",
+        "Jewish Journal"
+      ],
+      "links": [
+        {
+          "label": "Obituary of mother Marsha Gardenswartz, Intermountain Jewish News, Jun 26, 2008",
+          "url": "https://www.ijn.com/marsha-gardenswartz/"
+        },
+        {
+          "label": "Temple Emanuel of Newton's 90th anniversary, Jewish Journal, Apr 30, 2026",
+          "url": "https://jewishjournal.org/2026/04/30/temple-emanuel-of-newtons-90th-anniversary-fete-is-headlined-by-a-gardenswartz-and-hes-not-the-rabbi/"
+        }
+      ]
+    },
+    "nat_gardenswartz": {
+      "name": "Nat Gardenswartz",
+      "initials": "NG",
+      "rel": "3RD COUSIN",
+      "branch": "bloom",
+      "gender": "M",
+      "notes": "Child of Wesley R. Gardenswartz and Shira Goodman. Wesley's Temple Emanuel profile names their children Nat, Davide, Sam, and Jordana. No dates were given. Source: https://www.templeemanuel.com/team/wesley-r-gardenswartz/",
+      "sources": [
+        "Temple Emanuel of Newton"
+      ],
+      "links": [
+        {
+          "label": "Profile of father Wesley R. Gardenswartz, Temple Emanuel of Newton",
+          "url": "https://www.templeemanuel.com/team/wesley-r-gardenswartz/"
+        }
+      ]
+    },
+    "davide_gardenswartz": {
+      "name": "Davide Gardenswartz",
+      "initials": "DG",
+      "rel": "3RD COUSIN",
+      "branch": "bloom",
+      "gender": "M",
+      "notes": "Child of Wesley R. Gardenswartz and Shira Goodman. Wesley's Temple Emanuel profile names their children Nat, Davide, Sam, and Jordana. No dates were given. Source: https://www.templeemanuel.com/team/wesley-r-gardenswartz/",
+      "sources": [
+        "Temple Emanuel of Newton"
+      ],
+      "links": [
+        {
+          "label": "Profile of father Wesley R. Gardenswartz, Temple Emanuel of Newton",
+          "url": "https://www.templeemanuel.com/team/wesley-r-gardenswartz/"
+        }
+      ]
+    },
+    "sam_gardenswartz_jr": {
+      "name": "Sam Gardenswartz",
+      "initials": "SG",
+      "rel": "3RD COUSIN",
+      "branch": "bloom",
+      "gender": "M",
+      "notes": "Child of Wesley R. Gardenswartz and Shira Goodman. Wesley's Temple Emanuel profile names their children Nat, Davide, Sam, and Jordana. He is not Sam B. Gardenswartz, Nathan Gardenswartz's father. No dates were given. Source: https://www.templeemanuel.com/team/wesley-r-gardenswartz/",
+      "sources": [
+        "Temple Emanuel of Newton"
+      ],
+      "links": [
+        {
+          "label": "Profile of father Wesley R. Gardenswartz, Temple Emanuel of Newton",
+          "url": "https://www.templeemanuel.com/team/wesley-r-gardenswartz/"
+        }
+      ]
+    },
+    "jordana_gardenswartz": {
+      "name": "Jordana Gardenswartz",
+      "initials": "JG",
+      "rel": "3RD COUSIN",
+      "branch": "bloom",
+      "gender": "F",
+      "notes": "Child of Wesley R. Gardenswartz and Shira Goodman. Wesley's Temple Emanuel profile names their children Nat, Davide, Sam, and Jordana. No dates were given. Source: https://www.templeemanuel.com/team/wesley-r-gardenswartz/",
+      "sources": [
+        "Temple Emanuel of Newton"
+      ],
+      "links": [
+        {
+          "label": "Profile of father Wesley R. Gardenswartz, Temple Emanuel of Newton",
+          "url": "https://www.templeemanuel.com/team/wesley-r-gardenswartz/"
+        }
+      ]
     },
     "gene_bloom": {
       "name": "Gene Bloom",
@@ -5133,6 +5454,8 @@
       "esther_handsher",
       null,
       [
+        "gary_handsher",
+        "sandra_handsher",
         "david_handsher"
       ]
     ],
@@ -5740,6 +6063,14 @@
     [
       "robert_cahners",
       "pamela_cahners",
+      [
+        "jared_cahners",
+        "kimberly_cahners"
+      ]
+    ],
+    [
+      "andrew_cahners",
+      "elsie_wright_cahners",
       []
     ],
     [
@@ -5855,11 +6186,20 @@
     [
       "ian_gard",
       "marsha_b",
-      []
+      [
+        "hillary_gardenswartz",
+        "shana_jacobs",
+        "noah_gardenswartz"
+      ]
     ],
     [
       "ian_gard",
       "anath_gard",
+      []
+    ],
+    [
+      "shana_jacobs",
+      "david_jacobs",
       []
     ],
     [
@@ -5880,7 +6220,12 @@
     [
       "wesley_gard",
       "shira_goodman",
-      []
+      [
+        "nat_gardenswartz",
+        "davide_gardenswartz",
+        "sam_gardenswartz_jr",
+        "jordana_gardenswartz"
+      ]
     ],
     [
       "unknown_brother2",

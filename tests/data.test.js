@@ -834,3 +834,125 @@ test('Dec 27 Wave 1 Reeves descendant findings', () => {
   assert.doesNotMatch(blob, /\u2014/);
   assert.doesNotMatch(blob, /unconfirmed/i);
 });
+
+test('Dec 27 Wave 2 Handsher, Cahners, and Gardenswartz descendants', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const term = id => F.describe(G, PEOPLE, 'max', id).term;
+  const has = (id, url) => PEOPLE[id].links.some(l => l.url === url);
+  const estherNotice = 'https://www.newspapers.com/image/140227068/';
+  const estherLight = 'https://www.newspapers.com/image/303650524/';
+  const andrewGrave = 'https://www.findagrave.com/memorial/50284536/andrew_philip-cahners';
+  const normanGrave = 'https://www.findagrave.com/memorial/50225333/norman_lee-cahners';
+  const pamelaObit = 'https://www.alumniclass.com/kennebunk-high-school-rams-me/in-memory-view/?p=60409';
+  const heleneObit = 'https://www.dignitymemorial.com/obituaries/brookline-ma/helene-cahners-kaplan-5297407';
+  const marshaObit = 'https://www.ijn.com/marsha-gardenswartz/';
+  const noahArticle = 'https://jewishjournal.org/2026/04/30/temple-emanuel-of-newtons-90th-anniversary-fete-is-headlined-by-a-gardenswartz-and-hes-not-the-rabbi/';
+  const wesProfile = 'https://www.templeemanuel.com/team/wesley-r-gardenswartz/';
+  const jillArticle = 'https://www.jewishboston.com/jill-ebsteins-new-at-my-pace-collection-celebrates-mothers/';
+  const leonorArchive = 'https://web.archive.org/web/20231001111219/https://stljewishlight.org/obituaries/leonor-weinhaus/';
+
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'esther_handsher' && c[1] === null)[2], ['gary_handsher', 'sandra_handsher', 'david_handsher']);
+  assert.deepStrictEqual([...G.parents.gary_handsher], ['esther_handsher']);
+  assert.deepStrictEqual([...G.parents.sandra_handsher], ['esther_handsher']);
+  assert.strictEqual(term('gary_handsher'), '1st cousin twice removed');
+  assert.strictEqual(term('sandra_handsher'), '1st cousin twice removed');
+  assert.match(PEOPLE.esther_handsher.notes, /Children Gary, Sandra, and David Handsher are in the tree/);
+  assert.doesNotMatch(PEOPLE.esther_handsher.notes, /named here only/);
+  assert.ok(has('gary_handsher', estherNotice) && has('gary_handsher', estherLight));
+  assert.ok(has('sandra_handsher', estherNotice) && has('sandra_handsher', estherLight));
+
+  assert.strictEqual(PEOPLE.andrew_cahners.born, 'Mar 7, 1946, Massachusetts');
+  assert.strictEqual(PEOPLE.andrew_cahners.died, 'Jan 13, 1981, West Roxbury, Massachusetts');
+  assert.match(PEOPLE.andrew_cahners.notes, /Andrew Philip Cahners/);
+  assert.match(PEOPLE.andrew_cahners.notes, /Adath Jeshurun Cemetery/);
+  assert.match(PEOPLE.andrew_cahners.notes, /October 9, 1969/);
+  assert.ok(has('andrew_cahners', andrewGrave));
+  assert.strictEqual(PEOPLE.elsie_wright_cahners.name, 'Elsie (Wright) Cahners');
+  assert.deepStrictEqual([...G.spouses.andrew_cahners], ['elsie_wright_cahners']);
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'andrew_cahners' && c[1] === 'elsie_wright_cahners')[2], []);
+  assert.ok(has('elsie_wright_cahners', andrewGrave));
+
+  assert.strictEqual(PEOPLE.pamela_cahners.name, 'Pamela Jean Timson Cahners');
+  assert.strictEqual(PEOPLE.pamela_cahners.died, 'Mar 26, 2013');
+  assert.match(PEOPLE.pamela_cahners.notes, /Kennebunk High School class of 1962/);
+  assert.match(PEOPLE.pamela_cahners.notes, /Colby College/);
+  assert.match(PEOPLE.pamela_cahners.notes, /Married Robert Cahners in 1973/);
+  assert.ok(has('pamela_cahners', pamelaObit));
+  assert.match(PEOPLE.robert_cahners.notes, /Merill/);
+  assert.match(PEOPLE.robert_cahners.notes, /Jared and Kimberly/);
+  assert.ok(has('robert_cahners', normanGrave));
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'robert_cahners' && c[1] === 'pamela_cahners')[2], ['jared_cahners', 'kimberly_cahners']);
+  assert.deepStrictEqual([...G.parents.jared_cahners].sort(), ['pamela_cahners', 'robert_cahners']);
+  assert.deepStrictEqual([...G.parents.kimberly_cahners].sort(), ['pamela_cahners', 'robert_cahners']);
+  assert.strictEqual(term('jared_cahners'), '3rd cousin');
+  assert.strictEqual(term('kimberly_cahners'), '3rd cousin');
+  assert.ok(has('jared_cahners', pamelaObit) && has('jared_cahners', heleneObit));
+  assert.ok(has('kimberly_cahners', pamelaObit) && has('kimberly_cahners', heleneObit));
+
+  assert.match(PEOPLE.jill_gard.notes, /Newton resident/);
+  assert.match(PEOPLE.jill_gard.notes, /principal of a marketing firm/);
+  assert.match(PEOPLE.jill_gard.notes, /raised three children/);
+  assert.match(PEOPLE.jill_gard.notes, /her son got married/);
+  assert.ok(has('jill_gard', jillArticle));
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'jill_gard' && c[1] === 'steve_ebstein')[2], []);
+
+  assert.match(PEOPLE.wesley_gard.notes, /Nat, Davide, Sam, and Jordana/);
+  assert.match(PEOPLE.wesley_gard.notes, /Aya Naira Russo/);
+  assert.ok(has('wesley_gard', wesProfile));
+  assert.ok(!PEOPLE.aya_russo && !PEOPLE.aya_naira_russo);
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'wesley_gard' && c[1] === 'shira_goodman')[2], ['nat_gardenswartz', 'davide_gardenswartz', 'sam_gardenswartz_jr', 'jordana_gardenswartz']);
+  assert.strictEqual(PEOPLE.sam_gardenswartz_jr.name, 'Sam Gardenswartz');
+  assert.strictEqual(PEOPLE.sam_gardenswartz.name, 'Sam B. Gardenswartz');
+  ['nat_gardenswartz', 'davide_gardenswartz', 'sam_gardenswartz_jr', 'jordana_gardenswartz'].forEach(id => {
+    assert.deepStrictEqual([...G.parents[id]].sort(), ['shira_goodman', 'wesley_gard']);
+    assert.strictEqual(term(id), '3rd cousin');
+    assert.ok(has(id, wesProfile));
+  });
+
+  assert.match(PEOPLE.ian_gard.notes, /Hillary Gardenswartz of New York/);
+  assert.match(PEOPLE.ian_gard.notes, /Shana \(David\) Jacobs of Denver/);
+  assert.match(PEOPLE.ian_gard.notes, /Noah Gardenswartz of Atlanta/);
+  assert.ok(has('ian_gard', marshaObit));
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'ian_gard' && c[1] === 'marsha_b')[2], ['hillary_gardenswartz', 'shana_jacobs', 'noah_gardenswartz']);
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'ian_gard' && c[1] === 'anath_gard')[2], []);
+  ['hillary_gardenswartz', 'shana_jacobs', 'noah_gardenswartz'].forEach(id => {
+    assert.deepStrictEqual([...G.parents[id]].sort(), ['ian_gard', 'marsha_b']);
+    assert.strictEqual(term(id), '3rd cousin');
+    assert.ok(has(id, marshaObit));
+  });
+  assert.strictEqual(PEOPLE.shana_jacobs.name, 'Shana (Gardenswartz) Jacobs');
+  assert.deepStrictEqual([...G.spouses.shana_jacobs], ['david_jacobs']);
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'shana_jacobs' && c[1] === 'david_jacobs')[2], []);
+  assert.match(PEOPLE.david_jacobs.notes, /Shana \(David\) Jacobs of Denver/);
+  assert.ok(has('david_jacobs', marshaObit));
+  assert.match(PEOPLE.noah_gardenswartz.notes, /Las Vegas/);
+  assert.match(PEOPLE.noah_gardenswartz.notes, /Rabbi Wes/);
+  assert.ok(has('noah_gardenswartz', noahArticle));
+
+  assert.match(PEOPLE.leonor_weinhaus.notes, /Previously married to Sidney Salada/);
+  assert.match(PEOPLE.leonor_weinhaus.notes, /Sandra Salada Blustein/);
+  assert.match(PEOPLE.leonor_weinhaus.notes, /Michael Salada/);
+  assert.ok(has('leonor_weinhaus', leonorArchive));
+  assert.ok(!PEOPLE.sidney_salada && !PEOPLE.sandra_salada && !PEOPLE.michael_salada && !PEOPLE.sandra_blustein);
+
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  assert.ok(honey.people.jared_cahners && honey.people.elsie_wright_cahners && honey.people.hillary_gardenswartz && honey.people.nat_gardenswartz);
+  assert.ok(!jerry.people.jared_cahners && !jerry.people.hillary_gardenswartz && !jerry.people.nat_gardenswartz);
+  assert.ok(jerry.people.gary_handsher && jerry.people.sandra_handsher && jerry.people.leonor_weinhaus);
+  assert.ok(!honey.people.gary_handsher && !honey.people.sandra_handsher);
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'max', 'elsie_wright_cahners'), "2nd cousin once removed's wife");
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'max', 'david_jacobs'), "3rd cousin's husband");
+
+  const blob = JSON.stringify({
+    esther: PEOPLE.esther_handsher, gary: PEOPLE.gary_handsher, sandra: PEOPLE.sandra_handsher,
+    andrew: PEOPLE.andrew_cahners, elsie: PEOPLE.elsie_wright_cahners, robert: PEOPLE.robert_cahners,
+    pamela: PEOPLE.pamela_cahners, jared: PEOPLE.jared_cahners, kimberly: PEOPLE.kimberly_cahners,
+    jill: PEOPLE.jill_gard, wesley: PEOPLE.wesley_gard, ian: PEOPLE.ian_gard,
+    hillary: PEOPLE.hillary_gardenswartz, shana: PEOPLE.shana_jacobs, david: PEOPLE.david_jacobs,
+    noah: PEOPLE.noah_gardenswartz, nat: PEOPLE.nat_gardenswartz, davide: PEOPLE.davide_gardenswartz,
+    sam: PEOPLE.sam_gardenswartz_jr, jordana: PEOPLE.jordana_gardenswartz, leonor: PEOPLE.leonor_weinhaus
+  });
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(blob, /unconfirmed/i);
+});
