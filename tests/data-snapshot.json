@@ -971,6 +971,202 @@
         }
       ]
     },
+    "bela_berdowski": {
+      "name": "Bela (Beila, Bejla) (Weinhaus) Berdowska",
+      "initials": "BB",
+      "rel": "2ND GREAT AUNT",
+      "branch": "weinhaus",
+      "gender": "F",
+      "born": "1906 (June 28, 1906 on 1951 IRO roll; Aug 15, 1898 on Gedaliah's 1927 petition; 1902 on 1945 Lodz list)",
+      "died": "Apr 8, 1969, Montreal, Quebec",
+      "notes": "Daughter of Gedalyah and Soszia Weinhaus of Lida, and sister of Leah (Weinhaus) Greenwald. Left behind in Lida when her mother sailed in 1928. Survived the war with husband Gesiel and son Ajzyk. Registered in Lodz in July 1945 and in Italian UNRRA DP camps IT 34 and IT 36 at Santa Cesarea and Modena, where she submitted JDC Rome/CLI tracing cards L 153263, L 151543, L 149977, and L 151521 searching for Leah Greenwald (4624 Evans Ave., St. Louis) and Esther Weinhaus Handsher. Sailed March 27, 1951 from Bremerhaven on USS General M. B. Stewart (IRO roll 81676046, Scheme Close Relatives), arriving Halifax March 31, 1951, at Pier 21. Settled in Montreal. Buried April 11, 1969 at Baron de Hirsch Cemetery, Hebrew Sick Benefit Assoc. (A) #2, line 62, grave 1933. The cemetery index lists Beila Berdowski, 1906 to 1969. Hebrew stone: Beila bat R. Gedaliah, 20 Nisan 5729.",
+      "sources": [
+        "Baron de Hirsch cemetery index",
+        "IRO passenger roll, 1951",
+        "Pier 21"
+      ],
+      "links": [
+        {
+          "label": "Baron de Hirsch index: Berdowski",
+          "url": "https://perlman.ca/viewer.cgi?dir=bdh/C1a&prefix=C1a_&padnum=4&cid=&q=Fullname=berdowski"
+        },
+        {
+          "label": "Headstone: Beila Berdowski",
+          "url": "https://perlman.ca/bdh/C1a/Images/C1a_3028.jpg"
+        },
+        {
+          "label": "Pier 21 ship: General M. B. Stewart",
+          "url": "https://pier21.ca/general-m-b-stewart-8"
+        }
+      ]
+    },
+    "gesiel_berdowski": {
+      "name": "Gesiel (Getzel, Gesel, Grzegorz) Berdowski",
+      "initials": "GB",
+      "rel": "RELATIVE",
+      "branch": "weinhaus",
+      "gender": "M",
+      "born": "1897 (Jan 1, 1897 on 1951 roll; 1898 on cemetery index), Lida / Bialystok",
+      "died": "May 6, 1974, Montreal, Quebec",
+      "notes": "Husband of Bela, watchmaker, son of Eisik (Yitzchak) and Rachel. Yad Vashem partisan lists 11161522 and 10662241 record Grigori/Grigoriy Berdovski in the Iskra detachment (Kirov brigade) 1942-1944. Buried May 7, 1974 beside Bela at Baron de Hirsch Cemetery, line 62, grave 1934. The cemetery index lists Gesiel Berdowski, 1898 to 1974. Hebrew stone: Getzel bar R. Yitzchak, 14 Iyar 5734.",
+      "sources": [
+        "Baron de Hirsch cemetery index",
+        "Yad Vashem"
+      ],
+      "links": [
+        {
+          "label": "Headstone: Gesiel Berdowski",
+          "url": "https://perlman.ca/bdh/C1a/Images/C1a_3027.jpg"
+        }
+      ]
+    },
+    "isaac_berdowski": {
+      "name": "Isaac (Ajzyk, Ajzik, Eisig) Berdowski",
+      "initials": "IB",
+      "rel": "1ST COUSIN TWICE REMOVED",
+      "branch": "weinhaus",
+      "gender": "M",
+      "born": "Aug 1, 1928 (stone & cemetery index; Aug 1, 1929 on 1951 IRO roll), Bialystok",
+      "died": "Jan 25, 2009, Montreal, Quebec",
+      "notes": "Son of Bela and Gesiel. Gerald Greenwald's first cousin. Knitter on the 1951 IRO roll. Later a Montreal garment executive at Maxray Clothes Manufacturing Ltd. and president of Les Confections Apex Inc. Died January 25, 2009. The January 27, 2009 Montreal Gazette notice names wife Rita Wapia, sons Max, Alan (Alane), and Andy (Joelle), and grandchildren Hannah, Noah, Sarah, Ethan, Gary, Bailey, and Ashley. The notice does not say which son is the parent of each grandchild. Buried January 27, 2009 at Kehal Israel Memorial Park, Dollard-des-Ormeaux, Beth Ora section, line 16, grave 60. Hebrew stone: Yitzchak bar R. Getzel.",
+      "sources": [
+        "Montreal Gazette",
+        "Kehal Israel cemetery index"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Isaac Berdowski, Montreal Gazette, Jan 27, 2009",
+          "url": "https://www.federationgenealogie.qc.ca/avis/438575"
+        },
+        {
+          "label": "Kehal Israel index: Berdowski",
+          "url": "https://perlman.ca/viewer.cgi?dir=KI/BOc&q=Fullname=berdowski"
+        }
+      ]
+    },
+    "rita_berdowski": {
+      "name": "Rita (Wapia) Berdowski",
+      "initials": "RB",
+      "rel": "RELATIVE",
+      "branch": "weinhaus",
+      "gender": "F",
+      "born": "Jul 3, 1935",
+      "died": "Nov 21, 2020",
+      "notes": "Wife of Isaac Berdowski. Maiden name Wapia. Isaac's 2009 notice names her Rita Wapia. Buried November 24, 2020 beside Isaac at Kehal Israel Memorial Park, Beth Ora section, line 16, grave 58.",
+      "sources": [
+        "Montreal Gazette",
+        "Kehal Israel cemetery index"
+      ],
+      "links": [
+        {
+          "label": "Kehal Israel index: Berdowski",
+          "url": "https://perlman.ca/viewer.cgi?dir=KI/BOc&q=Fullname=berdowski"
+        }
+      ]
+    },
+    "max_berdowski": {
+      "name": "Max (Maxwell) Berdowski",
+      "initials": "MB",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "weinhaus",
+      "gender": "M",
+      "notes": "Son of Isaac and Rita Berdowski, named in Isaac's 2009 Montreal Gazette obituary. No dates were given."
+    },
+    "alan_berdowski": {
+      "name": "Alan Berdowski",
+      "initials": "AB",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "weinhaus",
+      "gender": "M",
+      "notes": "Son of Isaac and Rita Berdowski, named with wife Alane in Isaac's 2009 obituary. No dates were given."
+    },
+    "alane_berdowski": {
+      "name": "Alane Berdowski",
+      "initials": "AB",
+      "rel": "RELATIVE",
+      "branch": "weinhaus",
+      "gender": "F",
+      "notes": "Wife of Alan Berdowski. No dates were given."
+    },
+    "andy_berdowski": {
+      "name": "Andy (Andrew) Berdowski",
+      "initials": "AB",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "weinhaus",
+      "gender": "M",
+      "notes": "Son of Isaac and Rita Berdowski, named with wife Joelle in Isaac's 2009 obituary. Director of Apex Garment 2000 Inc. / Les Confections Apex 2000 Inc. No dates were given."
+    },
+    "joelle_berdowski": {
+      "name": "Joelle Berdowski",
+      "initials": "JB",
+      "rel": "RELATIVE",
+      "branch": "weinhaus",
+      "gender": "F",
+      "notes": "Wife of Andy Berdowski. No dates were given."
+    },
+    "berdowski_u": {
+      "name": "(parent not stated) Berdowski",
+      "initials": "B",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "weinhaus",
+      "notes": "Child of Isaac and Rita Berdowski. Isaac's January 27, 2009 Montreal Gazette notice names grandchildren Hannah, Noah, Sarah, Ethan, Gary, Bailey, and Ashley, and does not say whether Max, Alan, or Andy is the parent. This unnamed parent keeps those grandchildren connected without assigning them to one of the three sons. They may not all be siblings."
+    },
+    "hannah_berdowski": {
+      "name": "Hannah Berdowski",
+      "initials": "HB",
+      "rel": "3RD COUSIN",
+      "branch": "weinhaus",
+      "gender": "F",
+      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+    },
+    "noah_berdowski": {
+      "name": "Noah Berdowski",
+      "initials": "NB",
+      "rel": "3RD COUSIN",
+      "branch": "weinhaus",
+      "gender": "M",
+      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+    },
+    "sarah_berdowski": {
+      "name": "Sarah Berdowski",
+      "initials": "SB",
+      "rel": "3RD COUSIN",
+      "branch": "weinhaus",
+      "gender": "F",
+      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+    },
+    "ethan_berdowski": {
+      "name": "Ethan Berdowski",
+      "initials": "EB",
+      "rel": "3RD COUSIN",
+      "branch": "weinhaus",
+      "gender": "M",
+      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+    },
+    "gary_berdowski": {
+      "name": "Gary Berdowski",
+      "initials": "GB",
+      "rel": "3RD COUSIN",
+      "branch": "weinhaus",
+      "gender": "M",
+      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+    },
+    "bailey_berdowski": {
+      "name": "Bailey Berdowski",
+      "initials": "BB",
+      "rel": "3RD COUSIN",
+      "branch": "weinhaus",
+      "gender": "F",
+      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+    },
+    "ashley_berdowski": {
+      "name": "Ashley Berdowski",
+      "initials": "AB",
+      "rel": "3RD COUSIN",
+      "branch": "weinhaus",
+      "gender": "F",
+      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+    },
     "harold_k": {
       "name": "Harold Kapstein",
       "initials": "HK",
@@ -1325,7 +1521,7 @@
       "gender": "F",
       "born": "1875, Berezyna",
       "died": "May 20, 1934, St. Louis, Missouri",
-      "notes": "Wife of Gedalyah Weinhaus and mother of Leah. Born in Berezyna. She did not sail on the 1922 Aquitania with Gedalyah. She followed six years later aboard the Franconia, arriving November 27, 1928, and left a daughter, Bejla Berdowska, in Lida, Poland. Bejla is not a separate person in the tree. The 1930 census lists the household at 4441 Evans Ave, St. Louis, with mother tongue Yiddish. The 1934 Missouri death certificate, number 18601, indexed as Sossia Weinhaus, gives death on May 20, 1934, in St. Louis City, of ovarian cancer. BillionGraves lists Sosia Weinhaus, 1875 to 1934, on the shared stone with Gdalia Weinhaus at Chesed Shel Emeth Cemetery, University City, Missouri. The Hebrew inscription reads סאשע בת ר' חיים הירשל / נפטרה ג' סיון תרצ\"ד, Soshe, daughter of Reb Chaim Hershel, died 3 Sivan 5694, May 17, 1934. The tree keeps the civil death date May 20, 1934. The tree already lists her father as Chaim Tzvi. David Weinhaus's 2007 notice names his parents as Gdalia and Sosia Weinhaus.",
+      "notes": "Wife of Gedalyah Weinhaus and mother of Leah. Born in Berezyna. She did not sail on the 1922 Aquitania with Gedalyah. She followed six years later aboard the Franconia, arriving November 27, 1928, and left a daughter, Bejla Berdowska, in Lida, Poland. Bejla is in the tree as Bela (Weinhaus) Berdowska. The 1930 census lists the household at 4441 Evans Ave, St. Louis, with mother tongue Yiddish. The 1934 Missouri death certificate, number 18601, indexed as Sossia Weinhaus, gives death on May 20, 1934, in St. Louis City, of ovarian cancer. BillionGraves lists Sosia Weinhaus, 1875 to 1934, on the shared stone with Gdalia Weinhaus at Chesed Shel Emeth Cemetery, University City, Missouri. The Hebrew inscription reads סאשע בת ר' חיים הירשל / נפטרה ג' סיון תרצ\"ד, Soshe, daughter of Reb Chaim Hershel, died 3 Sivan 5694, May 17, 1934. The tree keeps the civil death date May 20, 1934. The tree already lists her father as Chaim Tzvi. David Weinhaus's 2007 notice names his parents as Gdalia and Sosia Weinhaus.",
       "sources": [
         "Missouri death certificate, 1934",
         "New York passenger lists, 1928",
@@ -4662,6 +4858,7 @@
       "gedalyah_w",
       "sonya_k",
       [
+        "bela_berdowski",
         "chaika_goldberg",
         "leah_w",
         "esther_handsher",
@@ -5480,6 +5677,46 @@
       "larry_weinhaus",
       "carolyn_weinhaus",
       []
+    ],
+    [
+      "bela_berdowski",
+      "gesiel_berdowski",
+      [
+        "isaac_berdowski"
+      ]
+    ],
+    [
+      "isaac_berdowski",
+      "rita_berdowski",
+      [
+        "max_berdowski",
+        "alan_berdowski",
+        "andy_berdowski",
+        "berdowski_u"
+      ]
+    ],
+    [
+      "alan_berdowski",
+      "alane_berdowski",
+      []
+    ],
+    [
+      "andy_berdowski",
+      "joelle_berdowski",
+      []
+    ],
+    [
+      "berdowski_u",
+      null,
+      [
+        "hannah_berdowski",
+        "noah_berdowski",
+        "sarah_berdowski",
+        "ethan_berdowski",
+        "gary_berdowski",
+        "bailey_berdowski",
+        "ashley_berdowski"
+      ]
     ],
     [
       "bendet_tok",

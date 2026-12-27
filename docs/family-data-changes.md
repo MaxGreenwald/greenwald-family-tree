@@ -384,7 +384,7 @@ Verified primary records from the December 26, 2026 Ancestry.com All Access swee
 
 ### Weinhaus / Greenwald
 - Gedalia Weinhaus sailed alone on the Aquitania, arriving August 18, 1922. Died August 31, 1934 of lung cancer.
-- Sosia Weinhaus followed on the Franconia, arriving November 27, 1928, and left daughter Bejla Berdowska in Lida. Bejla is named in the note only. Died May 20, 1934 of ovarian cancer. 1930 census: 4441 Evans Ave.
+- Sosia Weinhaus followed on the Franconia, arriving November 27, 1928, and left daughter Bejla Berdowska in Lida. Died May 20, 1934 of ovarian cancer. 1930 census: 4441 Evans Ave. Bejla is now in the tree as Bela (Weinhaus) Berdowska.
 - Dave Weinhaus: born May 16, 1916, Lida, Poland. 1940 Cates Ave; 1950 Berick Dr with Faye, Frederick, and Harold.
 - Frank Greenwald: 1940 draft card and census at 6431 Cates Ave; 1950 widowed with Samuel and Ray at 7335 W Park Edge. The 1990 obituary siblings were already on the note.
 
@@ -409,3 +409,14 @@ Verified Ancestry.com scans from the December 26, 2026 Wave 4 sweep, plus firsth
 - **Charles Kapstein / Reeves**: 1917 draft card reads Charles Reeves Kapstein. 1942 draft card reads Charles Manes Reeves. Honey says Reeves was already his middle name, Manes became the new middle name, and the family put Reeves out front around 1938 while building Oceanside Village in Old Orchard Beach, Maine, for business reasons because of antisemitism. She still has a town hall property paper with the Kapstein name.
 - **Minna Cahners**: Honey says Minna was born at sea on a ship sailing from America back to Europe that landed in Liverpool, which is why the obituary says Liverpool and the 1900 census says Russia.
 - **Marriage year**: the Massachusetts marriage index lists Kapstein, Charles R, Boston, 1921, volume 1, page 123, on a page headed Index to Marriages in Massachusetts 1921-1925. Honey also remembers 1921. Earlier notes that said 1919 for this marriage are corrected to 1921.
+
+## Bela (Weinhaus) Berdowska and the Montreal Berdowski branch, Dec 27 2026
+
+Bela is Gedalyah and Soszia Weinhaus's daughter, left in Lida when Soszia sailed in 1928. She is now a full profile, with husband Gesiel and the Montreal descendants named in Isaac Berdowski's January 27, 2009 Montreal Gazette notice. The snapshot was regenerated on purpose. These people are on Jerry and Gigi's side, so they show on the main tree and on the Jerry and Gigi tree. They are not on Honey's. Living people have names only. No phone numbers or living street addresses were added.
+
+- **Bela (Beila, Bejla) (Weinhaus) Berdowska**: daughter of Gedalyah and Soszia. Died April 8, 1969, Montreal. Buried April 11, 1969 at Baron de Hirsch Cemetery, line 62, grave 1933. The tree keeps 1906 as the birth year, and the note records the other dates on the 1927 petition, 1945 Lodz list, and 1951 IRO roll.
+- **Gesiel Berdowski**: Bela's husband. Died May 6, 1974, Montreal. Buried beside Bela, grave 1934.
+- **Isaac (Ajzyk) Berdowski**: son of Bela and Gesiel, Gerald Greenwald's first cousin. Born August 1, 1928. Died January 25, 2009. Buried at Kehal Israel Memorial Park, Beth Ora section, line 16, grave 60.
+- **Rita (Wapia) Berdowski**: Isaac's wife. Born July 3, 1935. Died November 21, 2020. Buried beside Isaac, grave 58.
+- **Max, Alan, and Andy Berdowski**: Isaac and Rita's sons. Alan's wife Alane and Andy's wife Joelle are added. Max has no spouse in the notice.
+- **Grandchildren Hannah, Noah, Sarah, Ethan, Gary, Bailey, and Ashley**: named in Isaac's notice. The notice does not say which son is the parent. They hang from an unnamed parent, `(parent not stated) Berdowski`, so they stay connected without being assigned to Max, Alan, or Andy. They may not all be siblings.
