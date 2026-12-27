@@ -673,3 +673,53 @@ test('Emma Hoffman LinkedIn profile details', () => {
   assert.doesNotMatch(blob, /\u2014/);
   assert.doesNotMatch(blob, /unconfirmed/i);
 });
+
+test('Dec 27 WWI military records for Tokarsky and Greenwald', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const has = (id, url) => PEOPLE[id].links.some(l => l.url === url);
+  assert.match(PEOPLE.harry_t.notes, /Harry Goldie Tokarsky/);
+  assert.match(PEOPLE.harry_t.notes, /February 13, 1918/);
+  assert.match(PEOPLE.harry_t.notes, /Mare Island Navy Yard/);
+  assert.match(PEOPLE.harry_t.notes, /Cavite Naval Station/);
+  assert.match(PEOPLE.harry_t.notes, /American Legation, Peking/);
+  assert.match(PEOPLE.harry_t.notes, /39th Company, Marine Detachment/);
+  assert.match(PEOPLE.harry_t.notes, /Mountain Reserve Division/);
+  assert.match(PEOPLE.harry_t.notes, /1026 17th Street, Denver/);
+  assert.match(PEOPLE.harry_t.notes, /confirm Murray Hoffman's 2004 memoir/);
+  assert.doesNotMatch(PEOPLE.harry_t.notes, /Official service records have not yet been located/);
+  assert.ok(has('harry_t', 'https://www.ancestry.com/search/collections/5442/records/38859'));
+  assert.ok(has('harry_t', 'https://www.ancestry.com/search/collections/1089/records/1227582'));
+  assert.strictEqual(PEOPLE.sam_t.born, 'Aug 1, 1892, New York');
+  assert.match(PEOPLE.sam_t.notes, /Seaman 2d Class, U.S. Navy/);
+  assert.match(PEOPLE.sam_t.notes, /August 1, 1892 in New York/);
+  assert.match(PEOPLE.sam_t.notes, /2523 Curtis St., Denver/);
+  assert.match(PEOPLE.sam_t.notes, /Samuel to Karsky/);
+  assert.match(PEOPLE.sam_t.notes, /Mrs. Shirley Bloom/);
+  assert.doesNotMatch(PEOPLE.sam_t.notes, /Official service records have not yet been located/);
+  assert.ok(has('sam_t', 'https://www.ancestry.com/search/collections/5442/records/38826'));
+  assert.ok(has('sam_t', 'https://www.ancestry.com/search/collections/6482/records/18755125'));
+  assert.ok(has('sam_t', 'https://www.ancestry.com/search/collections/1002/records/17603841'));
+  assert.strictEqual(PEOPLE.samuel_gw.born, 'Nov 28, 1896, Russia');
+  assert.strictEqual(PEOPLE.samuel_gw.died, 'Jul 23, 1959');
+  assert.match(PEOPLE.samuel_gw.notes, /November 28, 1896 in Russia/);
+  assert.match(PEOPLE.samuel_gw.notes, /January 3, 1919/);
+  assert.match(PEOPLE.samuel_gw.notes, /2724 Stoddard/);
+  assert.match(PEOPLE.samuel_gw.notes, /Beckie Greenwald/);
+  assert.match(PEOPLE.samuel_gw.notes, /Ever in U.S. Armed Forces as Yes, for WWI/);
+  assert.ok(has('samuel_gw', 'https://www.ancestry.com/search/collections/61861/records/2595064'));
+  assert.ok(has('samuel_gw', 'https://www.ancestry.com/search/collections/6482/records/32346075'));
+  assert.ok(has('samuel_gw', 'https://www.ancestry.com/search/collections/6061/records/109183295'));
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  assert.ok(honey.people.harry_t && honey.people.sam_t);
+  assert.ok(!jerry.people.harry_t && !jerry.people.sam_t);
+  assert.ok(jerry.people.samuel_gw);
+  assert.ok(!honey.people.samuel_gw);
+  assert.strictEqual(F.describe(G, PEOPLE, 'max', 'harry_t').term, '2nd great-uncle');
+  assert.strictEqual(F.describe(G, PEOPLE, 'max', 'sam_t').term, '2nd great-uncle');
+  const blob = JSON.stringify({
+    harry: PEOPLE.harry_t, sam: PEOPLE.sam_t, samuel: PEOPLE.samuel_gw
+  });
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(blob, /unconfirmed/i);
+});

@@ -846,12 +846,15 @@
       "rel": "2ND GREAT AUNT/UNCLE",
       "branch": "greenwald",
       "gender": "M",
+      "born": "Nov 28, 1896, Russia",
       "died": "Jul 23, 1959",
-      "notes": "Died July 23, 1959, at age 62, of a heart ailment at Jewish Hospital. The July 23 notice prints that date, and the same day's obituary says he died today. Lived at 5904 Enright Ave. Husband of the late Ray. Bought Schaeffer Produce Co. about 1924 and later ran it with his brother Frank. Daughters Dorothy (Mrs. Jules S. Levison) and Marion (Mrs. Norman Kling). Member of Jerome L. Goldman Post No. 96 American Legion and Missouri Lodge No. 22 B'nai B'rith. Buried at Chesed Shel Emeth Cemetery. His 1959 Missouri death certificate, number 26699, marks Ever in U.S. Armed Forces as Yes, for WWI. The 1959 death notice lists him as a member of Jerome L. Goldman Post No. 96 of the American Legion. He bought Schaeffer Produce Co. around 1924 and later partnered with brother Frank. The 1920 census lists Samuel Greenwald, 22, an egg candler, and Bertha, 24, a neckwear worker, as roomers at 2945 Dickson Street, St. Louis, with the Goodman family. That is the Dickson address Boruch named on the 1921 Lapland manifest.",
+      "notes": "Died July 23, 1959, at age 62, of a heart ailment at Jewish Hospital. The July 23 notice prints that date, and the same day's obituary says he died today. Lived at 5904 Enright Ave. Husband of the late Ray. Bought Schaeffer Produce Co. about 1924 and later ran it with his brother Frank. Daughters Dorothy (Mrs. Jules S. Levison) and Marion (Mrs. Norman Kling). Member of Jerome L. Goldman Post No. 96 American Legion and Missouri Lodge No. 22 B'nai B'rith. Buried at Chesed Shel Emeth Cemetery. His 1959 Missouri death certificate, number 26699, marks Ever in U.S. Armed Forces as Yes, for WWI. The 1959 death notice lists him as a member of Jerome L. Goldman Post No. 96 of the American Legion. He bought Schaeffer Produce Co. around 1924 and later partnered with brother Frank. The 1920 census lists Samuel Greenwald, 22, an egg candler, and Bertha, 24, a neckwear worker, as roomers at 2945 Dickson Street, St. Louis, with the Goodman family. That is the Dickson address Boruch named on the 1921 Lapland manifest. The U.S. Veterans Administration Master Index, 1917 to 1940, lists Samuel Greenwald, born November 28, 1896 in Russia, of St. Louis. The record type is Military Service, with military date January 3, 1919, and death on July 23, 1959. The WWI draft registration card lists him at 2724 Stoddard, St. Louis, with relative Beckie Greenwald.",
       "sources": [
         "Missouri death certificate, 1959",
         "St. Louis Post-Dispatch",
-        "1920 United States Federal Census"
+        "1920 United States Federal Census",
+        "U.S. Veterans Administration Master Index, 1917-1940",
+        "U.S. WWI draft registration"
       ],
       "links": [
         {
@@ -869,6 +872,14 @@
         {
           "label": "Obituary, St. Louis Post-Dispatch, Jul 23, 1959 (Newspapers.com)",
           "url": "https://www.newspapers.com/image/140478790/"
+        },
+        {
+          "label": "U.S. Veterans Administration Master Index, Samuel Greenwald, military service Jan 3, 1919",
+          "url": "https://www.ancestry.com/search/collections/61861/records/2595064"
+        },
+        {
+          "label": "WWI draft card, Samuel Greenwald, 2724 Stoddard, St. Louis",
+          "url": "https://www.ancestry.com/search/collections/6482/records/32346075"
         }
       ]
     },
@@ -1371,10 +1382,26 @@
       "rel": "2ND GREAT UNCLE",
       "branch": "tolarsky",
       "gender": "M",
-      "notes": "PTSD soldier. Not named on the MyHeritage family-site list of Benjamin's children. Kept from the earlier tree. Murray Hoffman's memoir says Harry joined the U.S. Marines in WWI and was sent to Peking. Official service records have not yet been located. The 1910 census lists Harry, age 11, in the Arapahoe Street household. The 1920 Denver census and the 1923 city directory list Harry at 2523 Curtis Street with Benjamin and Esther.",
+      "notes": "PTSD soldier. Not named on the MyHeritage family-site list of Benjamin's children. Kept from the earlier tree. Murray Hoffman's memoir says Harry joined the U.S. Marines in WWI and was sent to Peking. The Colorado WWI Roster lists Harry Goldie Tokarsky, Private, Marine Corps, Denver County. U.S. Marine Corps Muster Rolls record enlistment on February 13, 1918. From February to September 1918 he was a Private at Marine Barracks, Mare Island Navy Yard, California, in Company B, Company D, and the Supply Detachment. In October and November 1918 he was at Cavite Naval Station, Philippines. From December 1918 through September 1919 he was at the American Legation, Peking, China, and in September 1919 the rolls list him with the 39th Company, Marine Detachment, American Legation. In October and November 1919 he returned via Cavite Naval Station, Philippines. In December 1919 he was with the Mare Island casual detachment. From December 1919 to March 1920 he was with the Mountain Reserve Division at 1026 17th Street, Denver. These official muster rolls confirm Murray Hoffman's 2004 memoir account of Harry guarding the American Embassy in Peking. The 1910 census lists Harry, age 11, in the Arapahoe Street household. The 1920 Denver census and the 1923 city directory list Harry at 2523 Curtis Street with Benjamin and Esther.",
       "sources": [
         "Murray Hoffman memoir, 2004",
-        "1910 United States Federal Census"
+        "1910 United States Federal Census",
+        "Colorado Soldiers in WWI, 1917-1918",
+        "U.S. Marine Corps Muster Rolls, 1893-1958"
+      ],
+      "links": [
+        {
+          "label": "Colorado WWI Roster, Harry Goldie Tokarsky, Private, Marine Corps, Denver County",
+          "url": "https://www.ancestry.com/search/collections/5442/records/38859"
+        },
+        {
+          "label": "U.S. Marine Corps Muster Rolls, Harry Tokarsky",
+          "url": "https://www.ancestry.com/search/collections/1089?name=Harry_Tokarsky&count=50&name_x=1_1"
+        },
+        {
+          "label": "U.S. Marine Corps Muster Roll, Harry Tokarsky enlisted February 13, 1918",
+          "url": "https://www.ancestry.com/search/collections/1089/records/1227582"
+        }
       ]
     },
     "sam_t": {
@@ -1383,12 +1410,30 @@
       "rel": "2ND GREAT UNCLE",
       "branch": "tolarsky",
       "gender": "M",
-      "notes": "Unmarried on the earlier tree. The Apr 19, 1940 Intermountain Jewish News names Sam Tokarsky together with Benjamin's daughters. The family-site profile itself lists daughters only. The September 9, 1926, Intermountain Jewish News says Mr. Sam Tokarsky of the Manhattan Athletic Club, of Salt Lake City, is visiting in Denver with his parents. The item does not name the parents. Murray Hoffman's memoir says Sam served about 2 years in the U.S. Navy in WWI. Official service records have not yet been located. The 1910 census lists Samuel, age 17, in the Arapahoe Street household. The 1923 Denver directory lists Saml Tokarsky at 2523 Curtis Street.",
+      "born": "Aug 1, 1892, New York",
+      "notes": "Unmarried on the earlier tree. The Apr 19, 1940 Intermountain Jewish News names Sam Tokarsky together with Benjamin's daughters. The family-site profile itself lists daughters only. The September 9, 1926, Intermountain Jewish News says Mr. Sam Tokarsky of the Manhattan Athletic Club, of Salt Lake City, is visiting in Denver with his parents. The item does not name the parents. Murray Hoffman's memoir says Sam served about 2 years in the U.S. Navy in WWI. The Colorado WWI Roster lists Samuel Tokarsky, Seaman 2d Class, U.S. Navy, Denver County. The WWI draft registration card gives birth on August 1, 1892 in New York, and residence at 2523 Curtis St., Denver. Ancestry indexes that card as Samuel to Karsky. The 1942 WWII draft registration card lists him in Denver, with contact Mrs. Shirley Bloom. The 1910 census lists Samuel, age 17, in the Arapahoe Street household. The 1923 Denver directory lists Saml Tokarsky at 2523 Curtis Street.",
       "sources": [
         "Murray Hoffman memoir, 2004",
         "United States Newspapers from OldNews.com",
         "Intermountain Jewish News",
-        "1910 United States Federal Census"
+        "1910 United States Federal Census",
+        "Colorado Soldiers in WWI, 1917-1918",
+        "U.S. WWI draft registration",
+        "U.S. WWII draft registration"
+      ],
+      "links": [
+        {
+          "label": "Colorado WWI Roster, Samuel Tokarsky, Seaman 2d Class, U.S. Navy, Denver County",
+          "url": "https://www.ancestry.com/search/collections/5442/records/38826"
+        },
+        {
+          "label": "WWI draft card, Samuel Tokarsky, born August 1, 1892, 2523 Curtis St., Denver",
+          "url": "https://www.ancestry.com/search/collections/6482/records/18755125"
+        },
+        {
+          "label": "WWII draft card, Samuel Tokarsky, Denver, contact Mrs. Shirley Bloom",
+          "url": "https://www.ancestry.com/search/collections/1002/records/17603841"
+        }
       ]
     },
     "minnie_t": {
