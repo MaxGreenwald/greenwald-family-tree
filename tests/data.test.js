@@ -102,7 +102,7 @@ test('relationship labels follow the focused person', () => {
   assert.strictEqual(PEOPLE.e_reeves.name, 'Elizabeth Reeves');
   assert.deepStrictEqual(G.parents.e_reeves, ['andy_r']);
   assert.strictEqual(PEOPLE.andy_r.name, 'Abbott Reeves');
-  assert.strictEqual(PEOPLE.pamela_r.name, 'Pamela Reeves');
+  assert.strictEqual(PEOPLE.pamela_r.name, 'Pamela Ress Reeves');
   assert.ok(!PEOPLE.pamela_r.born && !PEOPLE.naomi_gw.born && !PEOPLE.jonah_gw.born && !PEOPLE.e_reeves.born);
   const william = COUPLES.find(c => c[0] === 'william_r' && c[1] === 'ann_r');
   assert.deepStrictEqual(william[2], ['ellen_reeves', 'caroline_r2', 'pamela_r']);
@@ -719,6 +719,117 @@ test('Dec 27 WWI military records for Tokarsky and Greenwald', () => {
   assert.strictEqual(F.describe(G, PEOPLE, 'max', 'sam_t').term, '2nd great-uncle');
   const blob = JSON.stringify({
     harry: PEOPLE.harry_t, sam: PEOPLE.sam_t, samuel: PEOPLE.samuel_gw
+  });
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(blob, /unconfirmed/i);
+});
+
+test('Dec 27 Wave 1 Reeves descendant findings', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const term = id => F.describe(G, PEOPLE, 'max', id).term;
+  const has = (id, url) => PEOPLE[id].links.some(l => l.url === url);
+  const normaUrl = 'https://www.legacy.com/us/obituaries/thewesterlysun/name/norma-rachlin-obituary?id=8285675';
+  const bruceUrl = 'https://www.centralmaine.com/2024/09/24/obituarybruce-manning-reeves-2/';
+  const bruceNotice = 'https://www.centralmaine.com/2024/10/23/obituarybruce-m-reeves/';
+  const williamUrl = 'https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf';
+  const shirleyUrl = 'https://www.legacy.com/us/obituaries/hollandsentinel/name/shirley-reeves-obituary?id=10477290';
+  const edwardUrl = 'https://brezniakfuneraldirectors.com/obituary-archive/edward-m-berger/';
+
+  assert.strictEqual(PEOPLE.polly_reeves_wife.name, 'Polly Reeves');
+  assert.strictEqual(PEOPLE.polly_reeves.name, 'Phoebe Reeves');
+  assert.deepStrictEqual([...G.spouses.bruce_r], ['polly_reeves_wife']);
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'bruce_r')[2], ['polly_reeves', 'charlie_reeves']);
+  assert.match(PEOPLE.polly_reeves_wife.notes, /Phoebe Reeves is a separate person/);
+  assert.doesNotMatch(PEOPLE.polly_reeves_wife.notes, /polly_reeves/);
+  assert.ok(has('polly_reeves_wife', bruceUrl));
+  assert.match(PEOPLE.polly_reeves_wife.notes, /https:\/\/www\.centralmaine\.com\/2024\/09\/24\/obituarybruce-manning-reeves-2\//);
+
+  assert.strictEqual(PEOPLE.jenny_rachlin.name, 'Jenny Rachlin');
+  assert.deepStrictEqual([...G.spouses.michael_baptista], ['jenny_rachlin']);
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'michael_baptista' && c[1] === 'jenny_rachlin')[2], []);
+  assert.match(PEOPLE.jenny_rachlin.notes, /Michael Rachlin \(Jenny\)/);
+  assert.ok(has('jenny_rachlin', normaUrl));
+
+  assert.strictEqual(PEOPLE.john_chapman.name, 'John Chapman');
+  assert.deepStrictEqual([...G.spouses.susan_baptista], ['john_chapman']);
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'susan_baptista' && c[1] === 'john_chapman')[2], []);
+  assert.match(PEOPLE.john_chapman.notes, /Susan Chapman \(John\)/);
+  assert.ok(has('john_chapman', normaUrl));
+
+  assert.strictEqual(PEOPLE.susan_baptista.name, 'Susan Chapman');
+  assert.match(PEOPLE.susan_baptista.notes, /Maiden name Rachlin/);
+  assert.match(PEOPLE.susan_baptista.notes, /born about 1952/);
+  assert.match(PEOPLE.susan_baptista.notes, /John Chapman/);
+  assert.ok(has('susan_baptista', normaUrl));
+  assert.strictEqual(term('susan_baptista'), '1st cousin once removed');
+
+  assert.match(PEOPLE.michael_baptista.notes, /born about 1952/);
+  assert.match(PEOPLE.michael_baptista.notes, /married David Rachlin in 1950/);
+  assert.match(PEOPLE.michael_baptista.notes, /Spouse Jenny/);
+  assert.ok(has('michael_baptista', normaUrl));
+
+  assert.match(PEOPLE.norma_r.notes, /four grandchildren/);
+  assert.match(PEOPLE.norma_r.notes, /six great-granddaughters/);
+  assert.ok(has('norma_r', normaUrl));
+
+  assert.strictEqual(PEOPLE.ellen_reeves.name, 'Ellen Gordon Reeves');
+  assert.match(PEOPLE.ellen_reeves.notes, /New York City in 1998/);
+  assert.ok(has('ellen_reeves', williamUrl));
+  assert.strictEqual(PEOPLE.caroline_r2.name, 'Caroline Beth Reeves');
+  assert.match(PEOPLE.caroline_r2.notes, /Boston in 1998/);
+  assert.ok(has('caroline_r2', williamUrl));
+  assert.strictEqual(PEOPLE.pamela_r.name, 'Pamela Ress Reeves');
+  assert.match(PEOPLE.pamela_r.notes, /Washington, DC in 1998/);
+  assert.ok(has('pamela_r', williamUrl));
+
+  assert.strictEqual(PEOPLE.shirley_roberts.born, 'Feb 8, 1922, Providence, Rhode Island');
+  assert.strictEqual(PEOPLE.shirley_roberts.died, 'Aug 14, 2018');
+  assert.match(PEOPLE.shirley_roberts.notes, /Oldest of eleven/);
+  assert.match(PEOPLE.shirley_roberts.notes, /Brown University/);
+  assert.match(PEOPLE.shirley_roberts.notes, /Saugatuck and Douglas, Michigan/);
+  assert.match(PEOPLE.shirley_roberts.notes, /names no spouse or children/);
+  assert.ok(has('shirley_roberts', shirleyUrl));
+  assert.deepStrictEqual([...G.spouses.shirley_roberts], []);
+
+  assert.strictEqual(PEOPLE.bruce_r.died, 'Sep 15, 2024, Pittston, Maine');
+  assert.match(PEOPLE.bruce_r.notes, /age 88/);
+  assert.match(PEOPLE.bruce_r.notes, /Elliott Reeves Eliopoulos/);
+  assert.match(PEOPLE.bruce_r.notes, /Nicholas, and Tessa/);
+  assert.ok(has('bruce_r', bruceUrl));
+  assert.ok(has('bruce_r', bruceNotice));
+  assert.ok(!PEOPLE.elliott_reeves && !PEOPLE.nicholas_reeves && !PEOPLE.tessa_reeves);
+
+  assert.match(PEOPLE.doris_r.notes, /Isaac Nemhauser/);
+  assert.match(PEOPLE.doris_r.notes, /Nathaniel Nemhauser/);
+  assert.match(PEOPLE.doris_r.notes, /Russell Berger/);
+  assert.match(PEOPLE.doris_r.notes, /Cora Berger/);
+  assert.ok(has('doris_r', edwardUrl));
+  assert.ok(!PEOPLE.isaac_nemhauser && !PEOPLE.nathaniel_nemhauser && !PEOPLE.russell_berger && !PEOPLE.cora_berger);
+
+  assert.match(PEOPLE.william_r.notes, /James M. Lee/);
+  assert.match(PEOPLE.william_r.notes, /Jeffrey Goldberg/);
+  assert.match(PEOPLE.william_r.notes, /Talia Ress Goldberg/);
+  assert.ok(has('william_r', williamUrl));
+  assert.ok(!PEOPLE.james_lee && !PEOPLE.jeffrey_goldberg && !PEOPLE.talia_goldberg);
+
+  assert.ok(!PEOPLE.mitchell_helfer && !PEOPLE.jeffrey_helfer);
+  assert.match(PEOPLE.sally_gerstein.notes, /Those stepchildren are not separate people in the tree/);
+
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  assert.ok(honey.people.polly_reeves_wife && honey.people.jenny_rachlin && honey.people.john_chapman);
+  assert.ok(honey.people.susan_baptista && honey.people.michael_baptista && honey.people.shirley_roberts);
+  assert.ok(!jerry.people.polly_reeves_wife && !jerry.people.jenny_rachlin && !jerry.people.john_chapman);
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'max', 'polly_reeves_wife'), 'great-aunt by marriage');
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'max', 'jenny_rachlin'), "1st cousin once removed's wife");
+  assert.strictEqual(F.relLabel(G, PEOPLE, 'max', 'john_chapman'), "1st cousin once removed's husband");
+
+  const blob = JSON.stringify({
+    shirley: PEOPLE.shirley_roberts, norma: PEOPLE.norma_r, william: PEOPLE.william_r,
+    doris: PEOPLE.doris_r, bruce: PEOPLE.bruce_r, susan: PEOPLE.susan_baptista,
+    michael: PEOPLE.michael_baptista, ellen: PEOPLE.ellen_reeves, caroline: PEOPLE.caroline_r2,
+    pamela: PEOPLE.pamela_r, polly: PEOPLE.polly_reeves_wife, jenny: PEOPLE.jenny_rachlin,
+    john: PEOPLE.john_chapman
   });
   assert.doesNotMatch(blob, /\u2014/);
   assert.doesNotMatch(blob, /unconfirmed/i);
