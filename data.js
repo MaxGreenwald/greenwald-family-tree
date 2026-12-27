@@ -30,7 +30,7 @@ const PEOPLE = {
   brandon_gw: { name: 'Brandon Greenwald', initials: 'BG', rel: '1ST COUSIN', branch: 'gerald', gender: 'M' },
   carlyn_gw: { name: 'Carlyn Greenwald', initials: 'CG', rel: '1ST COUSIN', branch: 'gerald', gender: 'F' },
   isabella_gw: { name: 'Isabella Greenwald', initials: 'IG', rel: '1ST COUSIN', branch: 'gerald', gender: 'F' },
-  emma_h: { name: 'Emma Hoffman', initials: 'EH', rel: '1ST COUSIN', branch: 'hoffman', gender: 'F' },
+  emma_h: { name: 'Emma Hoffman', initials: 'EH', rel: '1ST COUSIN', branch: 'hoffman', gender: 'F', notes: 'Daughter of Hugh Hoffman. Marketing Creative Lead at NetJets Europe in London, February 2026 to present. Earlier roles at NetJets, American Airlines, Textron Aviation, and Bell Flight. Miami University, BA in Emerging Technology in Business and Design, Arts Management co-major, Communication Design minor, 2016 to 2020. Orono Senior High School, Minnesota, 2012 to 2016. LinkedIn mutual connections include Brad Greenwald and Rachel Greenwald.', sources: ['LinkedIn'], links: [{ label: 'LinkedIn: Emma Hoffman', url: 'https://www.linkedin.com/in/emma-hoffman21/' }] },
   greta_h: { name: 'Greta Hoffman', initials: 'GH', rel: '1ST COUSIN', branch: 'hoffman', gender: 'F' },
   isabella_h: { name: 'Isabella Hoffman', initials: 'IH', rel: '1ST COUSIN', branch: 'hoffman', gender: 'F' },
   elana_h: { name: 'Elana Hoffman', initials: 'EH', rel: 'HALF 1ST COUSIN', branch: 'hoffman', gender: 'F' },

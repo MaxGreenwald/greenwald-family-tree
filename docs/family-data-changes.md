@@ -452,3 +452,9 @@ Verified scans, screenshots, and database findings from the December 26, 2026 Wa
 - **Rose**: born February 5, 1896, Brooklyn. The tree no longer says Russia. Father Benjamin founded the old 24th Street Shul, later Beth Joseph.
 - **Harry W. Hoffman**: Intermountain Jewish News, January 3, 1964, age 71, 5035 East Severn Place. The tree keeps the petition birth date, March 21, 1891. JewishGen's closest Volhynia hit is Goykhrakh Borukh son of Ios in Rovno, beside Berezne.
 - **Lomza**: JewishGen Yizkor index, Tokarski, see Toker.
+
+## Emma Hoffman LinkedIn profile, Dec 27 2026
+
+Emma Hoffman was already in the tree as `emma_h`, a first cousin and a daughter of Hugh Hoffman. Her parent link is unchanged: Hugh remains her parent, with Greta and Isabella as her sisters. No birth date was added. The snapshot was regenerated on purpose. She is on Honey's side, so she shows on the main tree and on the Honey tree. She is not on Jerry and Gigi's.
+
+- **Emma Hoffman**: LinkedIn profile `https://www.linkedin.com/in/emma-hoffman21/`. Mutual connections include Brad Greenwald and Rachel Greenwald. Current role is Marketing Creative Lead at NetJets Europe in London, February 2026 to present. Earlier roles at NetJets, American Airlines, Textron Aviation, and Bell Flight. Miami University, BA in Emerging Technology in Business and Design, Arts Management co-major, Communication Design minor, 2016 to 2020. Orono Senior High School, Minnesota, 2012 to 2016.
