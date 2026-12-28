@@ -956,3 +956,118 @@ test('Dec 27 Wave 2 Handsher, Cahners, and Gardenswartz descendants', () => {
   assert.doesNotMatch(blob, /\u2014/);
   assert.doesNotMatch(blob, /unconfirmed/i);
 });
+
+test('Dec 28 Wave 1 LinkedIn profiles for seven living relatives', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const has = (id, url) => PEOPLE[id].links.some(l => l.url === url);
+  const williamUrl = 'https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf';
+
+  assert.strictEqual(PEOPLE.ellen_reeves.name, 'Ellen Gordon Reeves');
+  assert.deepStrictEqual([...G.parents.ellen_reeves].sort(), ['ann_r', 'william_r']);
+  assert.ok(!PEOPLE.ellen_reeves.born);
+  assert.match(PEOPLE.ellen_reeves.notes, /New York City in 1998/);
+  assert.match(PEOPLE.ellen_reeves.notes, /Institutions and Individuals/);
+  assert.match(PEOPLE.ellen_reeves.notes, /1994 to present/);
+  assert.match(PEOPLE.ellen_reeves.notes, /Can I Wear My Nosering to the Interview/);
+  assert.match(PEOPLE.ellen_reeves.notes, /The Hours After Project/);
+  assert.match(PEOPLE.ellen_reeves.notes, /The New Press/);
+  assert.match(PEOPLE.ellen_reeves.notes, /NYU adjunct/);
+  assert.match(PEOPLE.ellen_reeves.notes, /Lincoln School, 1965 to 1979/);
+  assert.match(PEOPLE.ellen_reeves.notes, /Harvard College, AB 1983/);
+  assert.match(PEOPLE.ellen_reeves.notes, /Harvard Graduate School of Education, EdM 1986/);
+  assert.match(PEOPLE.ellen_reeves.notes, /Northeastern University, MA/);
+  assert.ok(has('ellen_reeves', williamUrl));
+  assert.ok(has('ellen_reeves', 'https://www.linkedin.com/in/ellengordonreeves/'));
+  assert.deepStrictEqual(PEOPLE.ellen_reeves.sources, ['Rhode Island Jewish Historical Association', 'LinkedIn']);
+
+  assert.strictEqual(PEOPLE.caroline_r2.name, 'Caroline Beth Reeves');
+  assert.deepStrictEqual([...G.parents.caroline_r2].sort(), ['ann_r', 'william_r']);
+  assert.ok(!PEOPLE.caroline_r2.born);
+  assert.match(PEOPLE.caroline_r2.notes, /Boston in 1998/);
+  assert.match(PEOPLE.caroline_r2.notes, /Of Boston, MA/);
+  assert.match(PEOPLE.caroline_r2.notes, /Harvard Fairbank Center/);
+  assert.match(PEOPLE.caroline_r2.notes, /2011 to present/);
+  assert.match(PEOPLE.caroline_r2.notes, /Chinese philanthropy/);
+  assert.match(PEOPLE.caroline_r2.notes, /Lincoln School/);
+  assert.match(PEOPLE.caroline_r2.notes, /Harvard College, BA 1984/);
+  assert.match(PEOPLE.caroline_r2.notes, /Université de Paris III, 1985/);
+  assert.match(PEOPLE.caroline_r2.notes, /Harvard University, PhD 1998/);
+  assert.ok(has('caroline_r2', williamUrl));
+  assert.ok(has('caroline_r2', 'https://www.linkedin.com/in/carolinereeves/'));
+  assert.deepStrictEqual(PEOPLE.caroline_r2.sources, ['Rhode Island Jewish Historical Association', 'LinkedIn']);
+
+  assert.strictEqual(PEOPLE.pamela_r.name, 'Pamela Ress Reeves');
+  assert.deepStrictEqual([...G.parents.pamela_r].sort(), ['ann_r', 'william_r']);
+  assert.ok(!PEOPLE.pamela_r.born);
+  assert.match(PEOPLE.pamela_r.notes, /Washington, DC in 1998/);
+  assert.match(PEOPLE.pamela_r.notes, /Of Washington, DC/);
+  assert.match(PEOPLE.pamela_r.notes, /Brown University Vice Chair and Vice Chancellor/);
+  assert.match(PEOPLE.pamela_r.notes, /Reeves Advisory/);
+  assert.match(PEOPLE.pamela_r.notes, /2012 to present/);
+  assert.match(PEOPLE.pamela_r.notes, /Brown University, BA/);
+  assert.match(PEOPLE.pamela_r.notes, /Yale University, MA in International Relations/);
+  assert.ok(has('pamela_r', williamUrl));
+  assert.ok(has('pamela_r', 'https://www.linkedin.com/in/pamela-reeves-64092a5/'));
+  assert.deepStrictEqual(PEOPLE.pamela_r.sources, ['Rhode Island Jewish Historical Association', 'LinkedIn']);
+
+  assert.strictEqual(PEOPLE.kent_pasternak.name, 'Kent Patashnick');
+  assert.deepStrictEqual([...G.parents.kent_pasternak].sort(), ['edward_p', 'ruth_robie']);
+  assert.ok(!PEOPLE.kent_pasternak.born);
+  assert.match(PEOPLE.kent_pasternak.notes, /Cheshire, CT/);
+  assert.match(PEOPLE.kent_pasternak.notes, /Software Developer/);
+  assert.match(PEOPLE.kent_pasternak.notes, /Skidmore College, BA in Bio-Chemistry/);
+  assert.match(PEOPLE.kent_pasternak.notes, /University of New Hampshire School of Law, JD in IP Law/);
+  assert.ok(has('kent_pasternak', 'https://www.linkedin.com/in/kent-patashnick-35375056/'));
+  assert.deepStrictEqual(PEOPLE.kent_pasternak.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.scott_pasternak.name, 'Scott Patashnick');
+  assert.deepStrictEqual([...G.parents.scott_pasternak].sort(), ['edward_p', 'ruth_robie']);
+  assert.ok(!PEOPLE.scott_pasternak.born);
+  assert.match(PEOPLE.scott_pasternak.notes, /Scott L. Patashnick/);
+  assert.match(PEOPLE.scott_pasternak.notes, /Pittsfield, MA/);
+  assert.match(PEOPLE.scott_pasternak.notes, /Cabot Scott USA/);
+  assert.match(PEOPLE.scott_pasternak.notes, /University of Denver, BSBA in Accounting/);
+  assert.match(PEOPLE.scott_pasternak.notes, /University of New Hampshire School of Law, JD in Business and IP/);
+  assert.ok(has('scott_pasternak', 'https://www.linkedin.com/in/scott-l-patashnick-58b4576/'));
+  assert.deepStrictEqual(PEOPLE.scott_pasternak.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.garrett_barter.name, 'Garrett Barter');
+  assert.deepStrictEqual([...G.parents.garrett_barter].sort(), ['mark_hoffman', 'susan_barter']);
+  assert.deepStrictEqual([...G.spouses.garrett_barter], ['elke_barter']);
+  assert.ok(!PEOPLE.garrett_barter.born);
+  assert.match(PEOPLE.garrett_barter.notes, /Garrett \(Elke\) Barter/);
+  assert.match(PEOPLE.garrett_barter.notes, /Denver, CO/);
+  assert.match(PEOPLE.garrett_barter.notes, /Wind Energy Science/);
+  assert.match(PEOPLE.garrett_barter.notes, /National Laboratory of the Rockies/);
+  assert.match(PEOPLE.garrett_barter.notes, /MIT/);
+  assert.ok(has('garrett_barter', 'https://www.linkedin.com/in/garrettbarter/'));
+  assert.deepStrictEqual(PEOPLE.garrett_barter.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.devra_barter.name, 'Devra Barter');
+  assert.deepStrictEqual([...G.parents.devra_barter].sort(), ['mark_hoffman', 'susan_barter']);
+  assert.deepStrictEqual([...G.spouses.devra_barter], ['justin_neustadter']);
+  assert.ok(!PEOPLE.devra_barter.born);
+  assert.match(PEOPLE.devra_barter.notes, /Devra \(Justin Neustadter\) Barter/);
+  assert.match(PEOPLE.devra_barter.notes, /Denver, CO/);
+  assert.match(PEOPLE.devra_barter.notes, /Public health professional at CSTE/);
+  assert.match(PEOPLE.devra_barter.notes, /Harvard T.H. Chan School of Public Health/);
+  assert.ok(has('devra_barter', 'https://www.linkedin.com/in/devra-barter-aab49b76/'));
+  assert.deepStrictEqual(PEOPLE.devra_barter.sources, ['LinkedIn']);
+
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  ['ellen_reeves', 'caroline_r2', 'pamela_r', 'kent_pasternak', 'scott_pasternak', 'garrett_barter', 'devra_barter'].forEach(id => {
+    assert.ok(honey.people[id], `${id} on Honey tree`);
+    assert.ok(!jerry.people[id], `${id} not on Jerry tree`);
+  });
+  assert.strictEqual(F.describe(G, PEOPLE, 'max', 'ellen_reeves').term, '1st cousin once removed');
+  assert.strictEqual(F.describe(G, PEOPLE, 'max', 'garrett_barter').term, '2nd cousin');
+
+  const blob = JSON.stringify({
+    ellen: PEOPLE.ellen_reeves, caroline: PEOPLE.caroline_r2, pamela: PEOPLE.pamela_r,
+    kent: PEOPLE.kent_pasternak, scott: PEOPLE.scott_pasternak,
+    garrett: PEOPLE.garrett_barter, devra: PEOPLE.devra_barter
+  });
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(blob, /unconfirmed/i);
+});

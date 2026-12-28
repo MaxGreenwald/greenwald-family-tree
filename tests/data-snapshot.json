@@ -2500,14 +2500,19 @@
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "F",
-      "notes": "Daughter of William and Joan Reeves. Of New York City in 1998. Source: https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf",
+      "notes": "Daughter of William and Joan Reeves. Of New York City in 1998. Source: https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf Consultant at Institutions and Individuals, 1994 to present. Author of Can I Wear My Nosering to the Interview? Playwright and producer at The Hours After Project. Previously Executive Editor at The New Press and an NYU adjunct. Education: Lincoln School, 1965 to 1979; Harvard College, AB 1983, 1979 to 1983; Harvard Graduate School of Education, EdM 1986; Northeastern University, MA, 1986 to 1992. No birth date is recorded here.",
       "sources": [
-        "Rhode Island Jewish Historical Association"
+        "Rhode Island Jewish Historical Association",
+        "LinkedIn"
       ],
       "links": [
         {
           "label": "Obituary of father William E. Reeves, 1998 (Rhode Island Jewish Historical Association)",
           "url": "https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf"
+        },
+        {
+          "label": "LinkedIn: Ellen Gordon Reeves",
+          "url": "https://www.linkedin.com/in/ellengordonreeves/"
         }
       ]
     },
@@ -2517,14 +2522,19 @@
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "F",
-      "notes": "Daughter of William and Joan Reeves. Of Boston in 1998. Source: https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf",
+      "notes": "Daughter of William and Joan Reeves. Of Boston in 1998. Source: https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf Of Boston, MA. Associate in Research at the Harvard Fairbank Center, 2011 to present. Historian of Chinese philanthropy. Education: Lincoln School; Harvard College, BA 1984; Université de Paris III, 1985; Harvard University, PhD 1998. No birth date is recorded here.",
       "sources": [
-        "Rhode Island Jewish Historical Association"
+        "Rhode Island Jewish Historical Association",
+        "LinkedIn"
       ],
       "links": [
         {
           "label": "Obituary of father William E. Reeves, 1998 (Rhode Island Jewish Historical Association)",
           "url": "https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf"
+        },
+        {
+          "label": "LinkedIn: Caroline Beth Reeves",
+          "url": "https://www.linkedin.com/in/carolinereeves/"
         }
       ]
     },
@@ -2556,14 +2566,34 @@
       "initials": "KP",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Son of Ruth Olive Reeves and Edward Patashnick. Of Cheshire, CT. Software Developer. Education: Skidmore College, BA in Bio-Chemistry; University of New Hampshire School of Law, JD in IP Law. No birth date is recorded here.",
+      "sources": [
+        "LinkedIn"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn: Kent Patashnick",
+          "url": "https://www.linkedin.com/in/kent-patashnick-35375056/"
+        }
+      ]
     },
     "scott_pasternak": {
       "name": "Scott Patashnick",
       "initials": "SP",
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Son of Ruth Olive Reeves and Edward Patashnick. LinkedIn lists him as Scott L. Patashnick. Of Pittsfield, MA. Director at Cabot Scott USA. Education: University of Denver, BSBA in Accounting; University of New Hampshire School of Law, JD in Business and IP. No birth date is recorded here.",
+      "sources": [
+        "LinkedIn"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn: Scott L. Patashnick",
+          "url": "https://www.linkedin.com/in/scott-l-patashnick-58b4576/"
+        }
+      ]
     },
     "polly_reeves": {
       "name": "Phoebe Reeves",
@@ -2634,14 +2664,19 @@
       "rel": "1ST COUSIN ONCE REMOVED",
       "branch": "reeves",
       "gender": "F",
-      "notes": "Daughter of William and Joan Reeves. Of Washington, DC in 1998. Source: https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf",
+      "notes": "Daughter of William and Joan Reeves. Of Washington, DC in 1998. Source: https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf Of Washington, DC. Brown University Vice Chair and Vice Chancellor. President of Reeves Advisory, 2012 to present. Education: Brown University, BA; Yale University, MA in International Relations. No birth date is recorded here.",
       "sources": [
-        "Rhode Island Jewish Historical Association"
+        "Rhode Island Jewish Historical Association",
+        "LinkedIn"
       ],
       "links": [
         {
           "label": "Obituary of father William E. Reeves, 1998 (Rhode Island Jewish Historical Association)",
           "url": "https://rijha.org/wp-content/uploads/Obituaries/R/Reeves,%20William%20E..pdf"
+        },
+        {
+          "label": "LinkedIn: Pamela Ress Reeves",
+          "url": "https://www.linkedin.com/in/pamela-reeves-64092a5/"
         }
       ]
     },
@@ -5044,7 +5079,16 @@
       "rel": "2ND COUSIN",
       "branch": "hoffman",
       "gender": "M",
-      "notes": "Son of Mark and Susan Barter. Mark's 2026 notice names him Garrett (Elke) Barter. No dates were given."
+      "notes": "Son of Mark and Susan Barter. Mark's 2026 notice names him Garrett (Elke) Barter. No dates were given. Of Denver, CO. Group Manager, Wind Energy Science, National Laboratory of the Rockies. Education: MIT. No birth date is recorded here.",
+      "sources": [
+        "LinkedIn"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn: Garrett Barter",
+          "url": "https://www.linkedin.com/in/garrettbarter/"
+        }
+      ]
     },
     "elke_barter": {
       "name": "Elke Barter",
@@ -5060,7 +5104,16 @@
       "rel": "2ND COUSIN",
       "branch": "hoffman",
       "gender": "F",
-      "notes": "Daughter of Mark and Susan Barter. Mark's 2026 notice names her Devra (Justin Neustadter) Barter. No dates were given."
+      "notes": "Daughter of Mark and Susan Barter. Mark's 2026 notice names her Devra (Justin Neustadter) Barter. No dates were given. Of Denver, CO. Public health professional at CSTE. Education: Harvard T.H. Chan School of Public Health. No birth date is recorded here.",
+      "sources": [
+        "LinkedIn"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn: Devra Barter",
+          "url": "https://www.linkedin.com/in/devra-barter-aab49b76/"
+        }
+      ]
     },
     "justin_neustadter": {
       "name": "Justin Neustadter",
