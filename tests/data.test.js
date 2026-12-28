@@ -1071,3 +1071,209 @@ test('Dec 28 Wave 1 LinkedIn profiles for seven living relatives', () => {
   assert.doesNotMatch(blob, /\u2014/);
   assert.doesNotMatch(blob, /unconfirmed/i);
 });
+
+test('Dec 28 Wave 2 LinkedIn profiles for living relatives', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const has = (id, url) => PEOPLE[id].links.some(l => l.url === url);
+
+  assert.strictEqual(PEOPLE.harold_weinhaus.name, 'Harold Weinhaus');
+  assert.deepStrictEqual([...G.parents.harold_weinhaus].sort(), ['david_weinhaus', 'faye_weinhaus']);
+  assert.deepStrictEqual([...G.spouses.harold_weinhaus], ['margi_weinhaus']);
+  assert.ok(!PEOPLE.harold_weinhaus.born);
+  assert.match(PEOPLE.harold_weinhaus.notes, /Harold \(Margi\) Weinhaus/);
+  assert.match(PEOPLE.harold_weinhaus.notes, /Harry Weinhaus/);
+  assert.match(PEOPLE.harold_weinhaus.notes, /Farmington Hills \/ Farmington, MI/);
+  assert.match(PEOPLE.harold_weinhaus.notes, /ASC Inc\.\/SVAC/);
+  assert.match(PEOPLE.harold_weinhaus.notes, /2003 to present/);
+  assert.match(PEOPLE.harold_weinhaus.notes, /Unified Systems/);
+  assert.match(PEOPLE.harold_weinhaus.notes, /Engineered Tooling Services/);
+  assert.match(PEOPLE.harold_weinhaus.notes, /Lord Corporation/);
+  assert.match(PEOPLE.harold_weinhaus.notes, /Budd Company Plastics Division/);
+  assert.match(PEOPLE.harold_weinhaus.notes, /Michigan State University/);
+  assert.match(PEOPLE.harold_weinhaus.notes, /Joshua Greenwald and Gary Berdowski/);
+  assert.ok(has('harold_weinhaus', 'https://www.linkedin.com/in/harry-weinhaus-36229411/'));
+  assert.deepStrictEqual(PEOPLE.harold_weinhaus.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.larry_weinhaus.name, 'Larry H. Weinhaus');
+  assert.deepStrictEqual([...G.parents.larry_weinhaus].sort(), ['david_weinhaus', 'faye_weinhaus']);
+  assert.deepStrictEqual([...G.spouses.larry_weinhaus], ['carolyn_weinhaus']);
+  assert.ok(!PEOPLE.larry_weinhaus.born);
+  assert.match(PEOPLE.larry_weinhaus.notes, /Pediatric cardiologist/);
+  assert.match(PEOPLE.larry_weinhaus.notes, /Verona \/ Madison area, WI/);
+  assert.match(PEOPLE.larry_weinhaus.notes, /SSM Health/);
+  assert.match(PEOPLE.larry_weinhaus.notes, /retired 2017/);
+  assert.ok(has('larry_weinhaus', 'https://health.usnews.com/doctors/larry-weinhaus-387949'));
+  assert.ok(has('larry_weinhaus', 'https://www.linkedin.com/in/larry-weinhaus-606b55319/'));
+  assert.deepStrictEqual(PEOPLE.larry_weinhaus.sources, ['St. Louis Jewish Light', 'LinkedIn']);
+
+  assert.strictEqual(PEOPLE.fred_weinhaus.name, 'Fred Weinhaus');
+  assert.deepStrictEqual([...G.parents.fred_weinhaus].sort(), ['david_weinhaus', 'faye_weinhaus']);
+  assert.ok(!PEOPLE.fred_weinhaus.born);
+  assert.match(PEOPLE.fred_weinhaus.notes, /Son of David Weinhaus and the late Faye Weinhaus/);
+  assert.match(PEOPLE.fred_weinhaus.notes, /Sunnyvale, CA/);
+  assert.ok(!PEOPLE.fred_weinhaus.notes.includes('ImageMagick'));
+  assert.ok(has('fred_weinhaus', 'https://www.linkedin.com/in/fred-weinhaus-ba4311344/'));
+  assert.deepStrictEqual(PEOPLE.fred_weinhaus.sources, ['LinkedIn']);
+
+  assert.ok(!PEOPLE.jaime_weinhaus && !PEOPLE.jaime_wilensky && !PEOPLE.jaime_weinhaus_wilensky);
+  assert.match(PEOPLE.david_weinhaus.notes, /Jaime Weinhaus Wilensky/);
+  assert.match(PEOPLE.david_weinhaus.notes, /Charlotte, NC/);
+  assert.match(PEOPLE.david_weinhaus.notes, /Digital Creator and UX Leader/);
+  assert.match(PEOPLE.david_weinhaus.notes, /Southern Company/);
+  assert.match(PEOPLE.david_weinhaus.notes, /Michigan State University/);
+  assert.match(PEOPLE.david_weinhaus.notes, /not separate people here/);
+  assert.ok(has('david_weinhaus', 'https://www.linkedin.com/in/jwilensky/'));
+  assert.ok(PEOPLE.david_weinhaus.sources.includes('LinkedIn'));
+
+  assert.strictEqual(PEOPLE.andy_berdowski.name, 'Andy (Andrew) Berdowski');
+  assert.deepStrictEqual([...G.parents.andy_berdowski].sort(), ['isaac_berdowski', 'rita_berdowski']);
+  assert.deepStrictEqual([...G.spouses.andy_berdowski], ['joelle_berdowski']);
+  assert.ok(!PEOPLE.andy_berdowski.born);
+  assert.match(PEOPLE.andy_berdowski.notes, /Apex Garment 2000/);
+  assert.match(PEOPLE.andy_berdowski.notes, /Andrew Berdowski/);
+  assert.match(PEOPLE.andy_berdowski.notes, /Greater Montreal, QC/);
+  assert.match(PEOPLE.andy_berdowski.notes, /Traxide Global/);
+  assert.match(PEOPLE.andy_berdowski.notes, /November 2011 to present/);
+  assert.match(PEOPLE.andy_berdowski.notes, /Garita Enterprises/);
+  assert.match(PEOPLE.andy_berdowski.notes, /Beyond the Rack/);
+  assert.match(PEOPLE.andy_berdowski.notes, /McGill University/);
+  assert.match(PEOPLE.andy_berdowski.notes, /Gary Berdowski/);
+  assert.ok(has('andy_berdowski', 'https://www.linkedin.com/in/andrew-berdowski-7823b26/'));
+  assert.deepStrictEqual(PEOPLE.andy_berdowski.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.sarah_berdowski.name, 'Sarah Berdowski');
+  assert.deepStrictEqual([...G.parents.sarah_berdowski], ['berdowski_u']);
+  assert.ok(!PEOPLE.sarah_berdowski.born);
+  assert.match(PEOPLE.sarah_berdowski.notes, /Parent among Max, Alan, and Andy is not stated/);
+  assert.match(PEOPLE.sarah_berdowski.notes, /Of Canada/);
+  assert.match(PEOPLE.sarah_berdowski.notes, /University of Toronto/);
+  assert.match(PEOPLE.sarah_berdowski.notes, /Ontario Teachers' Pension Plan/);
+  assert.match(PEOPLE.sarah_berdowski.notes, /Gary Berdowski/);
+  assert.ok(has('sarah_berdowski', 'https://www.linkedin.com/in/s-berdowski/'));
+  assert.deepStrictEqual(PEOPLE.sarah_berdowski.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.matthew_levison.name, 'Matthew Levison');
+  assert.deepStrictEqual([...G.parents.matthew_levison].sort(), ['marilyn_levison', 'marty_levison']);
+  assert.deepStrictEqual([...G.spouses.matthew_levison], ['april_levison']);
+  assert.ok(!PEOPLE.matthew_levison.born);
+  assert.match(PEOPLE.matthew_levison.notes, /Matthew \(April\) Levison/);
+  assert.match(PEOPLE.matthew_levison.notes, /President, Delmar Mortgage, St. Louis, MO/);
+  assert.deepStrictEqual(PEOPLE.matthew_levison.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.henry_levison.name, 'Henry Levison');
+  assert.deepStrictEqual([...G.parents.henry_levison].sort(), ['marilyn_levison', 'marty_levison']);
+  assert.deepStrictEqual([...G.spouses.henry_levison], ['jamie_levison']);
+  assert.ok(!PEOPLE.henry_levison.born);
+  assert.match(PEOPLE.henry_levison.notes, /Henry \(Jamie\) Levison/);
+  assert.match(PEOPLE.henry_levison.notes, /EVP and Loan Officer, Delmar Mortgage, Chesterfield, MO/);
+  assert.deepStrictEqual(PEOPLE.henry_levison.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.samantha_levison.name, 'Samantha Levison');
+  assert.deepStrictEqual([...G.parents.samantha_levison].sort(), ['cheryl_levison', 'mark_levison']);
+  assert.ok(!PEOPLE.samantha_levison.born);
+  assert.match(PEOPLE.samantha_levison.notes, /Librarian, Brentwood Public Library, St. Louis, MO/);
+  assert.ok(has('samantha_levison', 'https://www.linkedin.com/in/samantha-levison-b36159198/'));
+  assert.deepStrictEqual(PEOPLE.samantha_levison.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.rivkah_reichler.name, 'Rivkah (Rosenberg) Reichler');
+  assert.deepStrictEqual([...G.parents.rivkah_reichler].sort(), ['david_rosenberg', 'marci_rosenberg']);
+  assert.deepStrictEqual([...G.spouses.rivkah_reichler], ['yehudah_reichler']);
+  assert.ok(!PEOPLE.rivkah_reichler.born);
+  assert.match(PEOPLE.rivkah_reichler.notes, /Rivkah \(Yehudah\) Reichler/);
+  assert.match(PEOPLE.rivkah_reichler.notes, /Student at Saint Louis University/);
+  assert.ok(has('rivkah_reichler', 'https://www.linkedin.com/in/rivkah-reichler-91942949/'));
+  assert.deepStrictEqual(PEOPLE.rivkah_reichler.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.nancy_cahners.name, 'Nancy L. Cahners');
+  assert.deepStrictEqual([...G.parents.nancy_cahners].sort(), ['helene_cahners', 'norman_c']);
+  assert.deepStrictEqual([...G.spouses.nancy_cahners], ['arthur_hindman']);
+  assert.ok(!PEOPLE.nancy_cahners.born);
+  assert.match(PEOPLE.nancy_cahners.notes, /of Brookline/);
+  assert.match(PEOPLE.nancy_cahners.notes, /Brookline, MA/);
+  assert.match(PEOPLE.nancy_cahners.notes, /Healthcare chaplain/);
+  assert.match(PEOPLE.nancy_cahners.notes, /Harvard Medical School/);
+  assert.ok(has('nancy_cahners', 'https://www.linkedin.com/in/nancy-cahners-3727187/'));
+  assert.deepStrictEqual(PEOPLE.nancy_cahners.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.arthur_hindman.name, 'Arthur Hindman');
+  assert.deepStrictEqual([...G.spouses.arthur_hindman], ['nancy_cahners']);
+  assert.ok(!PEOPLE.arthur_hindman.born);
+  assert.match(PEOPLE.arthur_hindman.notes, /Chestnut Hill \/ Brookline area, MA/);
+  assert.match(PEOPLE.arthur_hindman.notes, /Sexton International/);
+  assert.match(PEOPLE.arthur_hindman.notes, /July 2010 to present/);
+  assert.match(PEOPLE.arthur_hindman.notes, /Cambridge Viscosity/);
+  assert.match(PEOPLE.arthur_hindman.notes, /Instron/);
+  assert.match(PEOPLE.arthur_hindman.notes, /Harvard Business School, 1997 to 1998/);
+  assert.ok(has('arthur_hindman', 'https://www.linkedin.com/in/arthur-hindman-685701/'));
+  assert.deepStrictEqual(PEOPLE.arthur_hindman.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.lee_gard.name, 'Lee Gardenswartz');
+  assert.deepStrictEqual([...G.parents.lee_gard].sort(), ['nathan_gardenswartz', 'rosyne_g']);
+  assert.ok(!PEOPLE.lee_gard.born);
+  assert.match(PEOPLE.lee_gard.notes, /Leah Ellen/);
+  assert.match(PEOPLE.lee_gard.notes, /Los Angeles, CA/);
+  assert.match(PEOPLE.lee_gard.notes, /Emotional Intelligence and Diversity Institute/);
+  assert.ok(has('lee_gard', 'https://www.linkedin.com/in/leegardenswartz/'));
+  assert.deepStrictEqual(PEOPLE.lee_gard.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.beth_gard.name, 'Beth (Gardenswartz) Ojena');
+  assert.deepStrictEqual([...G.parents.beth_gard].sort(), ['nathan_gardenswartz', 'rosyne_g']);
+  assert.deepStrictEqual([...G.spouses.beth_gard], ['arthur_ojena']);
+  assert.ok(!PEOPLE.beth_gard.born);
+  assert.match(PEOPLE.beth_gard.notes, /Beth \(Arthur\) Ojena/);
+  assert.match(PEOPLE.beth_gard.notes, /Los Angeles, CA/);
+  assert.match(PEOPLE.beth_gard.notes, /Independent Educational Consultant/);
+  assert.ok(has('beth_gard', 'https://www.linkedin.com/in/beth-ojena-64a96011/'));
+  assert.deepStrictEqual(PEOPLE.beth_gard.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.mary_gard.name, 'Mark Gardenswartz');
+  assert.deepStrictEqual([...G.parents.mary_gard].sort(), ['nathan_gardenswartz', 'rosyne_g']);
+  assert.deepStrictEqual([...G.spouses.mary_gard], ['brenda_gard']);
+  assert.ok(!PEOPLE.mary_gard.born);
+  assert.match(PEOPLE.mary_gard.notes, /Mark \(Brenda\) Gardenswartz/);
+  assert.match(PEOPLE.mary_gard.notes, /New York, NY/);
+  assert.match(PEOPLE.mary_gard.notes, /Physician/);
+  assert.ok(has('mary_gard', 'https://www.linkedin.com/in/mark-gardenswartz-76a56911/'));
+  assert.deepStrictEqual(PEOPLE.mary_gard.sources, ['LinkedIn']);
+
+  assert.strictEqual(PEOPLE.jill_gard.name, 'Jill (Gardenswartz) Ebstein');
+  assert.deepStrictEqual([...G.parents.jill_gard].sort(), ['nathan_gardenswartz', 'rosyne_g']);
+  assert.deepStrictEqual([...G.spouses.jill_gard], ['steve_ebstein']);
+  assert.ok(!PEOPLE.jill_gard.born);
+  assert.match(PEOPLE.jill_gard.notes, /Newton resident/);
+  assert.match(PEOPLE.jill_gard.notes, /Boston, MA/);
+  assert.match(PEOPLE.jill_gard.notes, /InsideSources/);
+  assert.match(PEOPLE.jill_gard.notes, /SizedRight Marketing/);
+  assert.match(PEOPLE.jill_gard.notes, /Wharton MBA/);
+  assert.ok(has('jill_gard', 'https://www.jewishboston.com/jill-ebsteins-new-at-my-pace-collection-celebrates-mothers/'));
+  assert.ok(has('jill_gard', 'https://www.linkedin.com/in/jill-ebstein-9097161/'));
+  assert.deepStrictEqual(PEOPLE.jill_gard.sources, ['JewishBoston', 'Jill Ebstein', 'LinkedIn']);
+
+  assert.ok(!PEOPLE.rachel_cahners_coveney && !PEOPLE.phil_cahners && !PEOPLE.phillip_cahners && !PEOPLE.grace_cahners);
+  assert.match(PEOPLE.helene_cahners.notes, /Phillip, Rachel/);
+  assert.match(PEOPLE.helene_cahners.notes, /does not say which child is the parent of the other grandchildren/);
+
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  ['harold_weinhaus', 'larry_weinhaus', 'fred_weinhaus', 'andy_berdowski', 'sarah_berdowski', 'matthew_levison', 'henry_levison', 'samantha_levison', 'rivkah_reichler'].forEach(id => {
+    assert.ok(jerry.people[id], `${id} on Jerry tree`);
+    assert.ok(!honey.people[id], `${id} not on Honey tree`);
+  });
+  ['nancy_cahners', 'arthur_hindman', 'lee_gard', 'beth_gard', 'mary_gard', 'jill_gard'].forEach(id => {
+    assert.ok(honey.people[id], `${id} on Honey tree`);
+    assert.ok(!jerry.people[id], `${id} not on Jerry tree`);
+  });
+  assert.strictEqual(F.describe(G, PEOPLE, 'max', 'harold_weinhaus').term, '1st cousin twice removed');
+  assert.strictEqual(F.describe(G, PEOPLE, 'max', 'nancy_cahners').term, '2nd cousin once removed');
+  assert.strictEqual(F.describe(G, PEOPLE, 'max', 'matthew_levison').term, '3rd cousin');
+
+  const blob = JSON.stringify({
+    harold: PEOPLE.harold_weinhaus, larry: PEOPLE.larry_weinhaus, fred: PEOPLE.fred_weinhaus,
+    david: PEOPLE.david_weinhaus, andy: PEOPLE.andy_berdowski, sarah: PEOPLE.sarah_berdowski,
+    matthew: PEOPLE.matthew_levison, henry: PEOPLE.henry_levison, samantha: PEOPLE.samantha_levison,
+    rivkah: PEOPLE.rivkah_reichler, nancy: PEOPLE.nancy_cahners, arthur: PEOPLE.arthur_hindman,
+    lee: PEOPLE.lee_gard, beth: PEOPLE.beth_gard, mark: PEOPLE.mary_gard, jill: PEOPLE.jill_gard
+  });
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(blob, /unconfirmed/i);
+});
