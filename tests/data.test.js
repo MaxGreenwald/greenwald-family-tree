@@ -1386,3 +1386,108 @@ test('Dec 29 verified death dates, career bios, and LinkedIn links', () => {
   assert.doesNotMatch(blob, /\u2014/);
   assert.doesNotMatch(blob, /unconfirmed/i);
 });
+
+test('Dec 29 high-confidence LinkedIn profiles for eight living relatives', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const has = (id, url) => (PEOPLE[id].links || []).some(l => l.url === url);
+
+  assert.strictEqual(PEOPLE.maya_glovinsky.name, 'Maya Glovinsky');
+  assert.deepStrictEqual([...G.parents.maya_glovinsky].sort(), ['ben_glovinsky', 'miriam_steinberg']);
+  assert.deepStrictEqual([...G.spouses.maya_glovinsky], ['jeff_maley']);
+  assert.strictEqual(PEOPLE.maya_glovinsky.born, 'Dec 29, 1979, Carmichael/Sacramento, CA');
+  assert.match(PEOPLE.maya_glovinsky.notes, /Husband Jeff Maley/);
+  assert.match(PEOPLE.maya_glovinsky.notes, /Greater Sacramento \/ Roseville, CA/);
+  assert.match(PEOPLE.maya_glovinsky.notes, /Assistant Store Leader at Crate and Barrel/);
+  assert.match(PEOPLE.maya_glovinsky.notes, /Mills College/);
+  assert.ok(has('maya_glovinsky', 'https://www.linkedin.com/in/maya-glovinsky/'));
+  assert.deepStrictEqual(PEOPLE.maya_glovinsky.sources, ['Ivy Steinberg family chart, 2021', 'Baruch Greenwald family list, 2021', 'LinkedIn']);
+
+  assert.strictEqual(PEOPLE.ivy_steinberg.name, 'Ivy Rachel Steinberg');
+  assert.deepStrictEqual([...G.parents.ivy_steinberg].sort(), ['donna_moody', 'phillip_steinberg']);
+  assert.deepStrictEqual([...G.spouses.ivy_steinberg], ['jamin_bogi']);
+  assert.strictEqual(PEOPLE.ivy_steinberg.born, 'Jan 7, 1980, St. Louis');
+  assert.match(PEOPLE.ivy_steinberg.notes, /Husband Jamin Bogi/);
+  assert.match(PEOPLE.ivy_steinberg.notes, /2021 Descendants of Boruch Greenwald chart/);
+  assert.match(PEOPLE.ivy_steinberg.notes, /Pittsburgh, PA/);
+  assert.match(PEOPLE.ivy_steinberg.notes, /Data & Client Support Specialist at MedCom Solutions/);
+  assert.match(PEOPLE.ivy_steinberg.notes, /Central Methodist University \(MO\), BA Theater & Music, 1998 to 2002/);
+  assert.ok(has('ivy_steinberg', 'https://www.linkedin.com/in/ivy-steinberg-bb017059/'));
+  assert.deepStrictEqual(PEOPLE.ivy_steinberg.sources, ['Ivy Steinberg family chart, 2021', 'Baruch Greenwald family list, 2021', 'LinkedIn']);
+
+  assert.strictEqual(PEOPLE.tara_steinberg.name, 'Tara Elizabeth Steinberg');
+  assert.deepStrictEqual([...G.parents.tara_steinberg].sort(), ['donna_moody', 'phillip_steinberg']);
+  assert.strictEqual(PEOPLE.tara_steinberg.born, 'Jun 15, 1987, Chicago');
+  assert.match(PEOPLE.tara_steinberg.notes, /Actor in Brooklyn, NY/);
+  assert.match(PEOPLE.tara_steinberg.notes, /New York City Metro Area/);
+  assert.match(PEOPLE.tara_steinberg.notes, /Manager of Individual Giving & Donor Communications at Services for the UnderServed/);
+  assert.match(PEOPLE.tara_steinberg.notes, /Principal at Tara Steinberg Communications/);
+  assert.match(PEOPLE.tara_steinberg.notes, /Rockford University, BA, 2005 to 2009/);
+  assert.ok(has('tara_steinberg', 'https://www.linkedin.com/in/tara-steinberg/'));
+  assert.deepStrictEqual(PEOPLE.tara_steinberg.sources, ['Ivy Steinberg family chart, 2021', 'Baruch Greenwald family list, 2021', 'LinkedIn']);
+
+  assert.strictEqual(PEOPLE.zachary_fuhrman.name, 'Zachary Charles Fuhrman');
+  assert.deepStrictEqual([...G.parents.zachary_fuhrman].sort(), ['laura_julius', 'mark_fuhrman']);
+  assert.strictEqual(PEOPLE.zachary_fuhrman.born, 'Mar 13, 2001');
+  assert.match(PEOPLE.zachary_fuhrman.notes, /Chicago, IL/);
+  assert.match(PEOPLE.zachary_fuhrman.notes, /General Operations Manager at Turin Bicycle Chicago/);
+  assert.match(PEOPLE.zachary_fuhrman.notes, /DePaul University, BA, 2019 to 2023/);
+  assert.match(PEOPLE.zachary_fuhrman.notes, /MEd, 2024/);
+  assert.ok(has('zachary_fuhrman', 'https://www.linkedin.com/in/zacharycfuhrman/'));
+  assert.deepStrictEqual(PEOPLE.zachary_fuhrman.sources, ['Ivy Steinberg family chart, 2021', 'LinkedIn']);
+
+  assert.strictEqual(PEOPLE.elana_freedman.name, 'Elana Freedman');
+  assert.deepStrictEqual([...G.parents.elana_freedman].sort(), ['anne_rosen', 'stanley_freedman']);
+  assert.deepStrictEqual([...G.spouses.elana_freedman], ['andy_margolis']);
+  assert.strictEqual(PEOPLE.elana_freedman.born, 'Jul 22, 1973');
+  assert.match(PEOPLE.elana_freedman.notes, /Husband Andy Margolis/);
+  assert.match(PEOPLE.elana_freedman.notes, /Ilana Friedman/);
+  assert.match(PEOPLE.elana_freedman.notes, /Elana Margolis/);
+  assert.match(PEOPLE.elana_freedman.notes, /Northbrook, IL/);
+  assert.match(PEOPLE.elana_freedman.notes, /VP of Outreach and Community Engagement at Plena Mind Center/);
+  assert.ok(has('elana_freedman', 'https://www.linkedin.com/in/elanamargolis/'));
+  assert.deepStrictEqual(PEOPLE.elana_freedman.sources, ['Ivy Steinberg family chart, 2021', 'Baruch Greenwald family list, 2021', 'LinkedIn']);
+
+  assert.strictEqual(PEOPLE.abbi_sandweiss.name, 'Abbi Sandweiss');
+  assert.deepStrictEqual([...G.parents.abbi_sandweiss].sort(), ['david_sandweiss', 'lana_tuck']);
+  assert.ok(!PEOPLE.abbi_sandweiss.born);
+  assert.match(PEOPLE.abbi_sandweiss.notes, /Austin, TX/);
+  assert.match(PEOPLE.abbi_sandweiss.notes, /Director of School Partnerships at Toddle/);
+  assert.match(PEOPLE.abbi_sandweiss.notes, /Director of Sales & Business Development since May 2024/);
+  assert.match(PEOPLE.abbi_sandweiss.notes, /University of Missouri-Columbia/);
+  assert.ok(has('abbi_sandweiss', 'https://www.linkedin.com/in/abbi-sandweiss-99778a1a9/'));
+  assert.deepStrictEqual(PEOPLE.abbi_sandweiss.sources, ['Ivy Steinberg family chart, 2021', 'Baruch Greenwald family list, 2021', 'LinkedIn']);
+
+  assert.strictEqual(PEOPLE.carli_sandweiss.name, 'Carli Sandweiss');
+  assert.deepStrictEqual([...G.parents.carli_sandweiss].sort(), ['david_sandweiss', 'lana_tuck']);
+  assert.ok(!PEOPLE.carli_sandweiss.born);
+  assert.match(PEOPLE.carli_sandweiss.notes, /Los Angeles, CA/);
+  assert.match(PEOPLE.carli_sandweiss.notes, /Post Producer at Clockwork Post Production since March 2025/);
+  assert.ok(has('carli_sandweiss', 'https://www.linkedin.com/in/csandweiss/'));
+  assert.deepStrictEqual(PEOPLE.carli_sandweiss.sources, ['Ivy Steinberg family chart, 2021', 'Baruch Greenwald family list, 2021', 'LinkedIn']);
+
+  assert.strictEqual(PEOPLE.ethan_sandweiss.name, 'Ethan Mathew Sandweiss');
+  assert.deepStrictEqual([...G.parents.ethan_sandweiss].sort(), ['barry_sandweiss', 'dana_friedman']);
+  assert.ok(!PEOPLE.ethan_sandweiss.born);
+  assert.match(PEOPLE.ethan_sandweiss.notes, /Public-radio journalist in Bloomington, IN/);
+  assert.match(PEOPLE.ethan_sandweiss.notes, /Senior News Multimedia Journalist at Indiana Public Media \/ WTIU \/ WFIU/);
+  assert.ok(has('ethan_sandweiss', 'https://www.ipm.org/people/ethasand'));
+  assert.ok(has('ethan_sandweiss', 'https://www.linkedin.com/in/ethan-sandweiss/'));
+  assert.deepStrictEqual(PEOPLE.ethan_sandweiss.sources, ['Ivy Steinberg family chart, 2021', 'Baruch Greenwald family list, 2021', 'Indiana Public Media', 'LinkedIn']);
+
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  ['maya_glovinsky', 'ivy_steinberg', 'tara_steinberg', 'zachary_fuhrman', 'elana_freedman', 'abbi_sandweiss', 'carli_sandweiss', 'ethan_sandweiss'].forEach(id => {
+    assert.ok(jerry.people[id], `${id} on Jerry tree`);
+    assert.ok(!honey.people[id], `${id} not on Honey tree`);
+  });
+  assert.strictEqual(F.describe(G, PEOPLE, 'max', 'maya_glovinsky').term, '3rd cousin');
+  assert.strictEqual(F.describe(G, PEOPLE, 'max', 'zachary_fuhrman').term, '3rd cousin once removed');
+
+  const blob = JSON.stringify({
+    maya: PEOPLE.maya_glovinsky, ivy: PEOPLE.ivy_steinberg, tara: PEOPLE.tara_steinberg,
+    zachary: PEOPLE.zachary_fuhrman, elana: PEOPLE.elana_freedman, abbi: PEOPLE.abbi_sandweiss,
+    carli: PEOPLE.carli_sandweiss, ethan: PEOPLE.ethan_sandweiss
+  });
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(blob, /unconfirmed/i);
+});
