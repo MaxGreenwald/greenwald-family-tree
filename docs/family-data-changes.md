@@ -565,3 +565,16 @@ Verified obituaries, public career pages, and LinkedIn profiles for people alrea
 - **Ethan Mathew Sandweiss** (`ethan_sandweiss`): Public-radio journalist in Bloomington, IN
 - **Tara Elizabeth Steinberg** (`tara_steinberg`): Actor in Brooklyn, NY
 - **Barbara Walts** (`barbara_walts`): Licensed clinical social worker in Columbia, MO
+
+## High-confidence LinkedIn profiles, Dec 29 2026
+
+Verified LinkedIn career, education, location, and profile URL details from Max's signed-in LinkedIn lookup on Dec 29, 2026, for eight living people already in the tree. Person ids stay the same. Existing notes, sources, links, birth dates, and relationships stay. No new people were added. Probable and unconfirmed matches were not added. The print posters were not changed. The snapshot was regenerated on purpose. These people are on Jerry and Gigi's side.
+
+- **Maya Glovinsky** (`maya_glovinsky`): LinkedIn `https://www.linkedin.com/in/maya-glovinsky/`. Of Greater Sacramento / Roseville, CA. Assistant Store Leader at Crate and Barrel. Education: Mills College. Husband Jeff Maley stays. The chart birth place, Carmichael/Sacramento, CA, stays.
+- **Ivy Rachel Steinberg** (`ivy_steinberg`): LinkedIn `https://www.linkedin.com/in/ivy-steinberg-bb017059/`. Of Pittsburgh, PA. Data & Client Support Specialist at MedCom Solutions. Education: Central Methodist University (MO), BA Theater & Music, 1998 to 2002. Husband Jamin Bogi stays. The note that she drew the 2021 chart stays.
+- **Tara Elizabeth Steinberg** (`tara_steinberg`): LinkedIn `https://www.linkedin.com/in/tara-steinberg/`. Of New York City Metro Area. Manager of Individual Giving & Donor Communications at Services for the UnderServed. Principal at Tara Steinberg Communications. Education: Rockford University, BA, 2005 to 2009. The existing actor note, Brooklyn, NY, stays.
+- **Zachary Charles Fuhrman** (`zachary_fuhrman`): LinkedIn `https://www.linkedin.com/in/zacharycfuhrman/`. Of Chicago, IL. General Operations Manager at Turin Bicycle Chicago. Education: DePaul University, BA, 2019 to 2023; MEd, 2024.
+- **Elana Freedman** (`elana_freedman`): LinkedIn `https://www.linkedin.com/in/elanamargolis/`. The tree keeps Elana Freedman. LinkedIn lists her as Elana Margolis. Of Northbrook, IL. VP of Outreach and Community Engagement at Plena Mind Center. Husband Andy Margolis stays. Baruch's list spelling Ilana Friedman stays.
+- **Abbi Sandweiss** (`abbi_sandweiss`): LinkedIn `https://www.linkedin.com/in/abbi-sandweiss-99778a1a9/`. Of Austin, TX. Director of School Partnerships at Toddle. Also Director of Sales & Business Development since May 2024. Education: University of Missouri-Columbia.
+- **Carli Sandweiss** (`carli_sandweiss`): LinkedIn `https://www.linkedin.com/in/csandweiss/`. Of Los Angeles, CA. Post Producer at Clockwork Post Production since March 2025.
+- **Ethan Mathew Sandweiss** (`ethan_sandweiss`): LinkedIn `https://www.linkedin.com/in/ethan-sandweiss/`. Senior News Multimedia Journalist at Indiana Public Media / WTIU / WFIU. The existing public-radio journalist note, Bloomington, IN, and the Indiana Public Media profile stay.
