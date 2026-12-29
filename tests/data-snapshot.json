@@ -66,11 +66,15 @@
       "gender": "M"
     },
     "julie_gw": {
-      "name": "Julie Greenwald",
+      "name": "Julie Ann (DeBlasi) Greenwald",
       "initials": "JG",
       "rel": "RELATIVE",
       "branch": "gerald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Wife of Scott Greenwald and mother of Brandon, Carlyn, and Isabella. Maiden name DeBlasi. Baruch Greenwald's 2021 family list names her Julie Ann De Blasi.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "holly_gw": {
       "name": "Holly Ash",
@@ -231,14 +235,15 @@
       "rel": "GRANDMOTHER",
       "branch": "gerald",
       "gender": "F",
-      "born": "1933, USA",
-      "notes": "MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are Sidney Gerstein and Sarah Eisenberg. The January 5, 1958 engagement notice gives her full name as Glenda Lee Gerstein, a University City High School graduate and a sophomore at Smith College. The engagement was announced at a cocktail party at 7427 Chamberlain Ave, University City, on December 28, 1957. The notice names her grandparents Mrs. Joseph Eisenberg, Mr. Eisenberg, Mrs. Sol Hoffman, and the late Sam Gerstein. Her sister Sally Ann Gerstein was maid of honor at the June 1958 wedding. The 1940 census lists her as Glendo, age 2, in Sidney and Sarah Gerstein's household at 5791 Kingsbury Ave, St. Louis. The 1950 census lists the family in University City at 7421 Chamberlain Ave, indexed as Cham Herlain. The July 13, 1958 Post-Dispatch printed her bridal portrait as Mrs. Gerald Greenwald, the former Miss Glenda Lee Gerstein.",
+      "born": "Feb 18, 1938",
+      "notes": "MyHeritage gives her maiden name as Gerstein. Gigi is the name used on the earlier tree (Gigi Greenwald). Prabook and NNDB add a middle name, Lee, and her marriage to Gerald on June 29, 1958. Her parents are Sidney Gerstein and Sarah Eisenberg. The January 5, 1958 engagement notice gives her full name as Glenda Lee Gerstein, a University City High School graduate and a sophomore at Smith College. The engagement was announced at a cocktail party at 7427 Chamberlain Ave, University City, on December 28, 1957. The notice names her grandparents Mrs. Joseph Eisenberg, Mr. Eisenberg, Mrs. Sol Hoffman, and the late Sam Gerstein. Her sister Sally Ann Gerstein was maid of honor at the June 1958 wedding. Born February 18, 1938. The 1940 census lists her as Glendo, age 2, in Sidney and Sarah Gerstein's household at 5791 Kingsbury Ave, St. Louis, which fits that birth date. The 1950 census lists the family in University City at 7421 Chamberlain Ave, indexed as Cham Herlain. The July 13, 1958 Post-Dispatch printed her bridal portrait as Mrs. Gerald Greenwald, the former Miss Glenda Lee Gerstein.",
       "sources": [
         "MyHeritage family site",
         "Prabook",
         "St. Louis Post-Dispatch",
         "1940 United States Federal Census",
-        "1950 United States Federal Census"
+        "1950 United States Federal Census",
+        "Ivy Steinberg family chart, 2021"
       ],
       "links": [
         {
@@ -433,11 +438,16 @@
       ]
     },
     "bertha_ketay": {
-      "name": "Bertha Ketay",
+      "name": "Bertha Rose Ketay",
       "initials": "BK",
       "rel": "RELATIVE",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "born": "Mar 26, 1912, Peoria, IL",
+      "notes": "Mother of Baruch Greenwald. Born March 26, 1912, in Peoria, Illinois. Ivy Steinberg's 2021 family chart gives the full name Bertha Rose Ketay.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
     },
     "frank_gw": {
       "name": "Frank Greenwald",
@@ -508,11 +518,13 @@
       "rel": "GREAT-GRANDMOTHER",
       "branch": "weinhaus",
       "gender": "F",
+      "born": "1911",
       "died": "Apr 20, 1949, University City, Missouri",
-      "notes": "Wife of Frank Greenwald and mother of Gerald and Suzann. Sister of Mrs. Esther Handsher and Dave Weinhaus. Esther is in the tree as Esther (Weinhaus) Handsher. Funeral from Berger Memorial. Buried at Chesed Shel Emeth Cemetery. Marriage license June 3, 1933, address 4639A Page. Missouri death certificate 17973, Ancestry record 60382/1236489, gives death on April 20, 1949, at home at 515 N. North & South Rd., University City, Missouri. The certificate lists age 38, printed a038, and names her parents as Gdalia Weinhaus and Sosia Kazdan. Cause of death is recurrent ovarian cancer, printed as Carcinoma of Ovary, duration 1 year 2 months, with intestinal obstruction. That is the same cancer recorded for her mother Soszia Kazdan Weinhaus in 1934.",
+      "notes": "Wife of Frank Greenwald and mother of Gerald and Suzann. Sister of Mrs. Esther Handsher and Dave Weinhaus. Esther is in the tree as Esther (Weinhaus) Handsher. Funeral from Berger Memorial. Buried at Chesed Shel Emeth Cemetery. Marriage license June 3, 1933, address 4639A Page. Missouri death certificate 17973, Ancestry record 60382/1236489, gives death on April 20, 1949, at home at 515 N. North & South Rd., University City, Missouri. The certificate lists age 38, printed a038, and names her parents as Gdalia Weinhaus and Sosia Kazdan. Cause of death is recurrent ovarian cancer, printed as Carcinoma of Ovary, duration 1 year 2 months, with intestinal obstruction. That is the same cancer recorded for her mother Soszia Kazdan Weinhaus in 1934. Born in 1911. The 1949 death certificate age of 38 fits that year.",
       "sources": [
         "St. Louis Post-Dispatch",
-        "Missouri death certificate, 1949"
+        "Missouri death certificate, 1949",
+        "Ivy Steinberg family chart, 2021"
       ],
       "links": [
         {
@@ -859,7 +871,7 @@
       "gender": "M",
       "born": "Nov 28, 1896, Russia",
       "died": "Jul 23, 1959",
-      "notes": "Died July 23, 1959, at age 62, of a heart ailment at Jewish Hospital. The July 23 notice prints that date, and the same day's obituary says he died today. Lived at 5904 Enright Ave. Husband of the late Ray. Bought Schaeffer Produce Co. about 1924 and later ran it with his brother Frank. Daughters Dorothy (Mrs. Jules S. Levison) and Marion (Mrs. Norman Kling). Member of Jerome L. Goldman Post No. 96 American Legion and Missouri Lodge No. 22 B'nai B'rith. Buried at Chesed Shel Emeth Cemetery. His 1959 Missouri death certificate, number 26699, marks Ever in U.S. Armed Forces as Yes, for WWI. The 1959 death notice lists him as a member of Jerome L. Goldman Post No. 96 of the American Legion. He bought Schaeffer Produce Co. around 1924 and later partnered with brother Frank. The 1920 census lists Samuel Greenwald, 22, an egg candler, and Bertha, 24, a neckwear worker, as roomers at 2945 Dickson Street, St. Louis, with the Goodman family. That is the Dickson address Boruch named on the 1921 Lapland manifest. The U.S. Veterans Administration Master Index, 1917 to 1940, lists Samuel Greenwald, born November 28, 1896 in Russia, of St. Louis. The record type is Military Service, with military date January 3, 1919, and death on July 23, 1959. The WWI draft registration card lists him at 2724 Stoddard, St. Louis, with relative Beckie Greenwald.",
+      "notes": "Died July 23, 1959, at age 62, of a heart ailment at Jewish Hospital. The July 23 notice prints that date, and the same day's obituary says he died today. Lived at 5904 Enright Ave. Husband of Ray Appleman, named as the late Ray in the 1959 notices. Bought Schaeffer Produce Co. about 1924 and later ran it with his brother Frank. Daughters Dorothy (Mrs. Jules S. Levison) and Marion (Mrs. Norman Kling). Member of Jerome L. Goldman Post No. 96 American Legion and Missouri Lodge No. 22 B'nai B'rith. Buried at Chesed Shel Emeth Cemetery. His 1959 Missouri death certificate, number 26699, marks Ever in U.S. Armed Forces as Yes, for WWI. The 1959 death notice lists him as a member of Jerome L. Goldman Post No. 96 of the American Legion. He bought Schaeffer Produce Co. around 1924 and later partnered with brother Frank. The 1920 census lists Samuel Greenwald, 22, an egg candler, and Bertha, 24, a neckwear worker, as roomers at 2945 Dickson Street, St. Louis, with the Goodman family. That is the Dickson address Boruch named on the 1921 Lapland manifest. The U.S. Veterans Administration Master Index, 1917 to 1940, lists Samuel Greenwald, born November 28, 1896 in Russia, of St. Louis. The record type is Military Service, with military date January 3, 1919, and death on July 23, 1959. The WWI draft registration card lists him at 2724 Stoddard, St. Louis, with relative Beckie Greenwald.",
       "sources": [
         "Missouri death certificate, 1959",
         "St. Louis Post-Dispatch",
@@ -900,11 +912,14 @@
       "rel": "2ND GREAT UNCLE",
       "branch": "greenwald",
       "gender": "M",
+      "born": "Feb 25, 1901",
+      "died": "1986",
       "former": "Grinwald",
-      "notes": "Grinwald was the family name before Ellis Island. His surname is Greenwald. Frank Greenwald's December 1990 obituary names him as a late brother. No death date is recorded here. The 1930 census lists Morris, age 28, in Ben and Kala's household at 5205 Gilmore Ave, St. Louis. The 1930 and 1931 St. Louis city directories list Morris at 5205 Gilmore Avenue with Ben and Keila.",
+      "notes": "Grinwald was the family name before Ellis Island. His surname is Greenwald. Born February 25, 1901. Died in 1986. Frank Greenwald's December 1990 obituary names him as a late brother. The 1930 census lists Morris, age 28, in Ben and Kala's household at 5205 Gilmore Ave, St. Louis. The 1930 and 1931 St. Louis city directories list Morris at 5205 Gilmore Avenue with Ben and Keila.",
       "sources": [
         "1930 United States Federal Census",
-        "St. Louis city directories, 1930-1931"
+        "St. Louis city directories, 1930-1931",
+        "Ivy Steinberg family chart, 2021"
       ]
     },
     "belle_erlich": {
@@ -913,7 +928,12 @@
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Maiden name Ehrlich. Morris Greenwald's wife, and the mother of Kay and Betty. Baruch names her Belle. An earlier reading called her Bertha Kantor; that name belongs to Boruch and Keila's daughter."
+      "born": "1908",
+      "died": "1967",
+      "notes": "Maiden name Ehrlich, also written Erlich. Morris Greenwald's wife, and the mother of Kay and Betty. Born in 1908. Died in 1967. Baruch names her Belle. An earlier reading called her Bertha Kantor; that name belongs to Boruch and Keila's daughter.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
     },
     "hyman_kantor": {
       "name": "Hyman Kantor",
@@ -955,20 +975,31 @@
       ]
     },
     "abe_steinberg": {
-      "name": "Abe Steinberg",
+      "name": "Abraham Steinberg",
       "initials": "AS",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Husband of Chaika (Greenwald) Steinberg. No dates were given."
+      "born": "Aug 22, 1885",
+      "died": "1974",
+      "notes": "Husband of Ida (Chaika) (Greenwald) Steinberg and father of Meyer, Sol, and Esther. Born August 22, 1885. Died in 1974.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
     },
     "chaika_steinberg": {
-      "name": "Chaika (Greenwald) Steinberg",
-      "initials": "CS",
+      "name": "Ida (Chaika) (Greenwald) Steinberg",
+      "initials": "IS",
       "rel": "2ND GREAT AUNT/UNCLE",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Boruch and Keila's daughter, and Frank's sister. Baruch names her husband as Abe Steinberg. The 1936 and 1959 notices print this sister as Mrs. Ida Steinberg. Her name in the tree stays Chaika, as Baruch gives it. Frank Greenwald's December 1990 obituary names Chaika Steinberg as a late sister. No death date is recorded here."
+      "born": "abt. 1887",
+      "died": "1972",
+      "notes": "Boruch and Keila's daughter, and Frank's sister. Born about 1887. Died in 1972. Baruch names her husband as Abe Steinberg. The 1936 and 1959 notices print this sister as Mrs. Ida Steinberg. Frank Greenwald's December 1990 obituary names Chaika Steinberg as a late sister. Daughter Ida's 1972 Missouri death certificate is already cited on Keila's card.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "St. Louis Post-Dispatch"
+      ]
     },
     "bluma_gw": {
       "name": "Bluma Greenwald",
@@ -976,9 +1007,12 @@
       "rel": "2ND GREAT AUNT",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "never wed. Frank Greenwald's December 1990 obituary names her as a late sister. No death date is recorded here. The 1930 census lists Blume, age 35 and single, in Ben and Kala's household at 5205 Gilmore Ave, St. Louis. The SS Lapland manifest lists Bluma Grinwald, 22, arriving in New York on March 28, 1921, with father Boruch and brother Froim.",
+      "born": "1897",
+      "died": "1983",
+      "notes": "Never wed. Born in 1897. Died in 1983. Frank Greenwald's December 1990 obituary names her as a late sister. The 1930 census lists Blume, age 35 and single, in Ben and Kala's household at 5205 Gilmore Ave, St. Louis. The SS Lapland manifest lists Bluma Grinwald, 22, arriving in New York on March 28, 1921, with father Boruch and brother Froim.",
       "sources": [
-        "SS Lapland passenger manifest, 1921"
+        "SS Lapland passenger manifest, 1921",
+        "Ivy Steinberg family chart, 2021"
       ]
     },
     "chaika_goldberg": {
@@ -1646,13 +1680,14 @@
       "branch": "greenwald",
       "gender": "F",
       "died": "Jan 30, 1933",
-      "notes": "Nickname Kala. The 1933 Missouri death certificate, number 4089, gives death on January 30, 1933. It names her father as Pinchos Furer. Daughter Ida Steinberg's 1972 Missouri death certificate, number 72-302371, spells the name Kaila Fuhrer. The certificate lists 13 years in the U.S., which puts Ben and Kala's arrival around 1920. The 1930 census lists her as Kaller, age 63, wife of Ben, at 5205 Gilmore Ave, St. Louis. Leah Weinhaus was Frank's wife. Ben's wife was Kala. The 1930 and 1931 St. Louis city directories list Ben and Keila Greenwald at 5205 Gilmore Avenue. Yad Vashem records the Furer surname in Shepetovka: Moishe Brondman of Shepetovka was married to Dora Furer.",
+      "notes": "Nickname Kala. The 1933 Missouri death certificate, number 4089, gives death on January 30, 1933. It names her father as Pinchos Furer. Daughter Ida Steinberg's 1972 Missouri death certificate, number 72-302371, spells the name Kaila Fuhrer. The certificate lists 13 years in the U.S., which puts Ben and Kala's arrival around 1920. The 1930 census lists her as Kaller, age 63, wife of Ben, at 5205 Gilmore Ave, St. Louis. Leah Weinhaus was Frank's wife. Ben's wife was Kala. The 1930 and 1931 St. Louis city directories list Ben and Keila Greenwald at 5205 Gilmore Avenue. Yad Vashem records the Furer surname in Shepetovka: Moishe Brondman of Shepetovka was married to Dora Furer. The surname is also written Forer.",
       "sources": [
         "Missouri death certificate, 1933",
         "Missouri death certificate, 1972",
         "1930 United States Federal Census",
         "St. Louis city directories, 1930-1931",
-        "Yad Vashem"
+        "Yad Vashem",
+        "Ivy Steinberg family chart, 2021"
       ],
       "links": [
         {
@@ -2913,7 +2948,7 @@
       "gender": "F",
       "born": "Sep 19, 1925",
       "died": "Feb 21, 2016, St. Louis, Missouri",
-      "notes": "Samuel Greenwald's daughter. Baruch names her husband as Jules Levison. The 1959 notice prints Mrs. Dorothy Levison. Died February 21, 2016. Former president of the B'nai El Sisterhood. Children Mark, Marci, and Marty. The 2016 notice names grandchildren Mariah, Samantha, Lila, Rivkah, Daniel, Matthew, Michelle, and Henry, and great-grandchildren Soren, Shayah, Aria, Asher, Cole, David, Spencer, Aiden, Davin, Laya, T.J., and Scarlett. The notice does not say which grandchild is the parent of each great-grandchild, so the great-grandchildren are not separate people here.",
+      "notes": "Samuel Greenwald's daughter. Baruch names her husband as Jules Levison. The 1959 notice prints Mrs. Dorothy Levison. Died February 21, 2016. Former president of the B'nai El Sisterhood. Children Mark, Marci, and Marty. The 2016 notice names grandchildren Mariah, Samantha, Lila, Rivkah, Daniel, Matthew, Michelle, and Henry, and great-grandchildren Soren, Shayah, Aria, Asher, Cole, David, Spencer, Aiden, Davin, Laya, T.J., and Scarlett. Baruch's 2021 list places Shaya as the child of Rivkah and Yehudah Reichler, and Aria Honey Rosenberg and Asher Levi Rosenberg as the children of Daniel Scott Rosenberg and Jessica Honey Rosenberg. The other great-grandchildren named in the notice stay in this note because the list does not assign their parents.",
       "sources": [
         "St. Louis Jewish Light"
       ],
@@ -2950,7 +2985,7 @@
       "gender": "F",
       "born": "Nov 10, 1929",
       "died": "Sep 14, 2021, Arlington, Virginia",
-      "notes": "Samuel Greenwald's daughter. Baruch spells her Marion and names her husband as Norman Kling. The 1959 notice prints Mrs. Marian Kling. The 2021 notice prints Marian Greenwald Kling. Born November 10, 1929. Died September 14, 2021, in Arlington, Virginia. Jewish Hospital School of Nursing graduate. Missouri state nursing home inspector and administrator. Children Barry, Susan, and Ruth. The notice names grandchildren Rebecca, Sara, Adam, and Jason, and great-grandchildren Benjamin, Jacob, Rachel, Trevor, and Abigail. The notice does not say which child is the parent of each grandchild, so those later generations are not separate people here.",
+      "notes": "Samuel Greenwald's daughter. Baruch spells her Marion and names her husband as Norman Kling. The 1959 notice prints Mrs. Marian Kling. The 2021 notice prints Marian Greenwald Kling. Born November 10, 1929. Died September 14, 2021, in Arlington, Virginia. Jewish Hospital School of Nursing graduate. Missouri state nursing home inspector and administrator. Children Barry, Susan, and Ruth. Baruch's 2021 list places Rebecca Ellen Kling and Sara Ann Kling with Barry, and Adam Paul Reardon and Jason Samuel Reardon with Susan and Kevin. Trevor James Reardon is Adam and Michelle's son. Benjamin, Jacob, Rachel, and Abigail stay in this note because the list does not assign their parents.",
       "sources": [
         "Berger Memorial Chapel"
       ],
@@ -2971,37 +3006,50 @@
       "notes": "Husband of Marion (Greenwald) Kling and father of Barry, Susan, and Ruth. Marian's September 2021 notice names him as deceased. No death date was given."
     },
     "kay_sandeles": {
-      "name": "Kay (Greenwald) Sandweiss",
+      "name": "Kay Sue (Greenwald) Sandweiss",
       "initials": "KS",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Morris and Belle Greenwald's daughter. Baruch names her husband as Jerry Sandweiss and their daughter as Ellen Sandweiss. Connie Siegel Simon calls her Kay Sue and names four more children with Jerry: Charla, David, Brent, and Barry Sandweiss. The name in the tree stays Kay."
+      "notes": "Morris and Belle Greenwald's daughter. Baruch's 2021 list names her Kay Sue Greenwald. Husband Gerald Morton Sandweiss. Children Charla, David, Brent, Ellen, and Barry.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "jerry_sandweiss": {
-      "name": "Jerry Sandweiss",
-      "initials": "JS",
+      "name": "Gerald Morton (Jerry) Sandweiss",
+      "initials": "GS",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Husband of Kay (Greenwald) Sandweiss and father of Charla, David, Brent, Ellen, and Barry. Connie Siegel Simon calls him Gerald. The name in the tree stays Jerry, as Baruch gave it. No dates were given."
+      "notes": "Husband of Kay Sue (Greenwald) Sandweiss and father of Charla, David, Brent, Ellen, and Barry. Connie Siegel Simon calls him Gerald. Baruch gave the name Jerry.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "charla_sandweiss": {
-      "name": "Charla Sandweiss",
+      "name": "Charla Norlene Sandweiss",
       "initials": "CS",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of Kay (Greenwald) Sandweiss and Jerry Sandweiss, and Ellen's sister. Connie Siegel Simon named her. No dates were given."
+      "notes": "Daughter of Kay Sue and Gerald Sandweiss. Husband Robert Hutkins. Children Anna Beth and Jacob Harry Hutkins.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "david_sandweiss": {
-      "name": "David Sandweiss",
+      "name": "David Lawrence Sandweiss",
       "initials": "DS",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "M",
       "died": "Date unknown",
-      "notes": "Son of Kay (Greenwald) Sandweiss and Jerry Sandweiss, and Ellen's brother. Connie Siegel Simon names him of blessed memory. No death date was given."
+      "notes": "Son of Kay Sue and Gerald Sandweiss. Connie Siegel Simon names him of blessed memory. No death date was given. Wife Lana Blackburn Tuck. Children Abbi and Carli Sandweiss.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "brent_sandweiss": {
       "name": "Brent Sandweiss",
@@ -3009,23 +3057,33 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Son of Kay (Greenwald) Sandweiss and Jerry Sandweiss, and Ellen's brother. Connie Siegel Simon named him. No dates were given."
+      "notes": "Son of Kay Sue and Gerald Sandweiss. Wife Wendy Roemer. Children Samuel Gene and Sophie Belle Sandweiss.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "ellen_sandweiss": {
-      "name": "Ellen Sandweiss",
+      "name": "Ellen Joy Sandweiss",
       "initials": "ES",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of Kay (Greenwald) Sandweiss and Jerry Sandweiss, and sister of Charla, David, Brent, and Barry. No dates were given."
+      "notes": "Daughter of Kay Sue and Gerald Sandweiss. Husband John Riegerix.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "barry_sandweiss": {
-      "name": "Barry Sandweiss",
+      "name": "Barry Owen Sandweiss",
       "initials": "BS",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Son of Kay (Greenwald) Sandweiss and Jerry Sandweiss, and Ellen's brother. Connie Siegel Simon named him. No dates were given."
+      "notes": "Son of Kay Sue and Gerald Sandweiss. Wife Dana Friedman. Children Ethan Mathew and Levi Alan Sandweiss.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "donald_siegel": {
       "name": "Donald Siegel",
@@ -3052,25 +3110,42 @@
       "notes": "early death by accident. The 1930 census lists grandson Nathan Kenter, age 4, in Ben and Kala Greenwald's household at 5205 Gilmore Ave, St. Louis, on the same lines as his mother Bertha. The index reads him as a son of the household head."
     },
     "meyer_gw": {
-      "name": "Meyer Steinberg",
+      "name": "Meyer S. Steinberg",
       "initials": "MS",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
-      "gender": "M"
+      "gender": "M",
+      "born": "Apr 5, 1911, Shepetivka",
+      "died": "2004",
+      "notes": "Son of Ida (Chaika) and Abraham Steinberg. Called Munya. Also known as Mejer Sztejnberg. Born April 5, 1911, in Shepetivka. Died in 2004. Wife Edna Wool. Children David, Bernard, and Miriam.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
     },
     "sid_steinberg": {
       "name": "Sol Steinberg",
       "initials": "SS",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
-      "gender": "M"
+      "gender": "M",
+      "born": "Nov 20, 1913, Shepetivka",
+      "died": "1979",
+      "notes": "Son of Ida (Chaika) and Abraham Steinberg. Called Syoma. Also known as Simcha Sztejnberg and Salomon. Born November 20, 1913, in Shepetivka. Died in 1979. Wife Leah Duggan. Children Risa and Phillip.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
     },
     "esther_rosen": {
-      "name": "Esther Rosen",
+      "name": "Esther (Steinberg) Rosen",
       "initials": "ER",
       "rel": "1ST COUSIN TWICE REMOVED",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "born": "Dec 28, 1918, Shepetivka",
+      "notes": "Daughter of Ida (Chaika) and Abraham Steinberg. Also known as Ester Steinberg. Born December 28, 1918, in Shepetivka. Husband Irvin Rosen. Children Anne and Miriam.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
     },
     "david_monasch": {
       "name": "David Mosenkis",
@@ -3302,12 +3377,15 @@
       "notes": "Wife of Alan Farkas. No surname or dates were given. Aimee Weitz stays Alan's wife and the mother of Amanda and Andrew."
     },
     "leif_gw": {
-      "name": "Leif",
-      "initials": "L",
+      "name": "Leif Johnson",
+      "initials": "LJ",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Husband of Suzanne Greenwald. No surname or dates were given. Bruce Farkas stays Suzanne's husband and the father of David, Alan, and Debra."
+      "notes": "Husband of Suzanne Greenwald. Baruch Greenwald's 2021 family list names him Lief Johnson and places him in Rehovot, Israel. Bruce Farkas stays Suzanne's husband and the father of David, Alan, and Debra.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "avraham_st": {
       "name": "Avraham Steinmetz",
@@ -4442,15 +4520,16 @@
       "notes": "Wife of Larry Weinhaus. No dates were given."
     },
     "mark_levison": {
-      "name": "Mark H. Levison",
+      "name": "Mark Howard Levison",
       "initials": "ML",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Son of Dorothy and Jules Levison. Married Cheryl. Father of Mariah, Samantha, and Lila. Dorothy's 2016 notice names Mark (Cheryl) Levison and, among the grandchildren, Mariah, Samantha, and Lila Levison. A 2010 column by Mark Levison calls Mariah and Lila two of his three girls. Attorney at Lashly and Baer in St. Louis. No dates were given.",
+      "notes": "Son of Dorothy and Jules Levison. Baruch's 2021 list names him Mark Howard Levison. Married Cheryl Levison. Christina Usher is the mother of Mariah, Samantha, and Lila. Dorothy's 2016 notice names Mark (Cheryl) Levison and, among the grandchildren, Mariah, Samantha, and Lila Levison. A 2010 column by Mark Levison calls Mariah and Lila two of his three girls. Attorney at Lashly and Baer in St. Louis.",
       "sources": [
         "St. Louis Jewish Light",
-        "Lashly and Baer"
+        "Lashly and Baer",
+        "Baruch Greenwald family list, 2021"
       ],
       "links": [
         {
@@ -4465,7 +4544,10 @@
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Wife of Mark Levison and mother of Mariah, Samantha, and Lila. No dates were given."
+      "notes": "Wife of Mark Howard Levison. Christina Usher is the mother of Mariah, Samantha, and Lila.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "marci_rosenberg": {
       "name": "Marci (Levison) Rosenberg",
@@ -4492,12 +4574,15 @@
       "notes": "Son of Dorothy and Jules Levison. Married Marilyn. Dorothy's notice names Matthew (April) Levison, Michelle (Mike) Rosch, and Henry (Jamie) Levison after Marci's children. Mark Levison's children are the three daughters named above, so Matthew, Michelle, and Henry are Marty and Marilyn's children. No dates were given."
     },
     "marilyn_levison": {
-      "name": "Marilyn Levison",
+      "name": "Marilyn (Mirowitz) Levison",
       "initials": "ML",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Wife of Marty Levison. No dates were given."
+      "notes": "Wife of Marty Levison. Maiden name Mirowitz. Baruch's 2021 list names her Marilyn Mirowitz.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "mariah_levison": {
       "name": "Mariah Levison",
@@ -4505,7 +4590,7 @@
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of Mark and Cheryl Levison. Dorothy's notice names her Mariah (Kyle Onan). No dates were given."
+      "notes": "Daughter of Mark Howard Levison and Christina Usher. Dorothy's notice names her Mariah (Kyle Onan)."
     },
     "kyle_onan": {
       "name": "Kyle Onan",
@@ -4521,7 +4606,7 @@
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of Mark and Cheryl Levison. No dates were given. Librarian, Brentwood Public Library, St. Louis, MO. No birth date is recorded here.",
+      "notes": "Daughter of Mark Howard Levison and Christina Usher. Librarian, Brentwood Public Library, St. Louis, MO.",
       "sources": [
         "LinkedIn"
       ],
@@ -4538,7 +4623,7 @@
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of Mark and Cheryl Levison. No dates were given."
+      "notes": "Daughter of Mark Howard Levison and Christina Usher."
     },
     "rivkah_reichler": {
       "name": "Rivkah (Rosenberg) Reichler",
@@ -4566,20 +4651,27 @@
       "notes": "Husband of Rivkah Reichler. No dates were given."
     },
     "daniel_rosenberg": {
-      "name": "Daniel Rosenberg",
+      "name": "Daniel Scott Rosenberg",
       "initials": "DR",
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Son of Marci and David Rosenberg. Dorothy's notice names him Daniel (Jessica) Rosenberg. No dates were given."
+      "notes": "Son of Marci and David Rosenberg. Dorothy's notice names him Daniel (Jessica) Rosenberg. Baruch's 2021 list names him Daniel Scott Rosenberg. Children Aria Honey Rosenberg and Asher Levi Rosenberg.",
+      "sources": [
+        "St. Louis Jewish Light",
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "jessica_rosenberg": {
-      "name": "Jessica Rosenberg",
+      "name": "Jessica Honey Rosenberg",
       "initials": "JR",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Wife of Daniel Rosenberg. No dates were given."
+      "notes": "Wife of Daniel Scott Rosenberg and mother of Aria Honey Rosenberg and Asher Levi Rosenberg.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "matthew_levison": {
       "name": "Matthew Levison",
@@ -4636,20 +4728,27 @@
       "notes": "Wife of Henry Levison. No dates were given."
     },
     "barry_kling": {
-      "name": "Barry Kling",
+      "name": "Barry Warren Kling",
       "initials": "BK",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Son of Marion and Norman Kling. Marian's 2021 notice names him Barry (Lynne). No dates were given."
+      "notes": "Son of Marion and Norman Kling. Marian's 2021 notice names him Barry (Lynne). First wife Barbara Walts, mother of Rebecca Ellen Kling and Sara Ann Kling. Second wife Lynne Kottmeier.",
+      "sources": [
+        "Berger Memorial Chapel",
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "lynne_kling": {
-      "name": "Lynne Kling",
+      "name": "Lynne (Kottmeier) Kling",
       "initials": "LK",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Wife of Barry Kling. No dates were given."
+      "notes": "Second wife of Barry Warren Kling. Maiden name Kottmeier. Baruch's 2021 list names her Lynne Kottmeier.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "susan_reardon": {
       "name": "Susan (Kling) Reardon",
@@ -4657,23 +4756,33 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of Marion and Norman Kling. Marian's 2021 notice names her Susan Reardon (Kevin). No dates were given."
+      "notes": "Daughter of Marion and Norman Kling. Marian's 2021 notice names her Susan Reardon (Kevin). Husband Kevin Michael Reardon. Sons Adam Paul Reardon and Jason Samuel Reardon.",
+      "sources": [
+        "Berger Memorial Chapel",
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "kevin_reardon": {
-      "name": "Kevin Reardon",
+      "name": "Kevin Michael Reardon",
       "initials": "KR",
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Husband of Susan Kling Reardon. No dates were given."
+      "notes": "Husband of Susan Kling Reardon and father of Adam Paul Reardon and Jason Samuel Reardon.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "ruth_kling": {
-      "name": "Ruth Kling",
+      "name": "Ruth Sharon Kling",
       "initials": "RK",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of Marion and Norman Kling. No dates were given."
+      "notes": "Daughter of Marion and Norman Kling. Baruch's 2021 list names her Ruth Sharon Kling.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     },
     "sue_cahners": {
       "name": "Sue (Schwartz) Cahners",
@@ -5464,6 +5573,871 @@
       "branch": "tolarsky",
       "gender": "F",
       "notes": "Daughter of Stephen and Jane Diamond. No dates were given."
+    },
+    "ray_appleman": {
+      "name": "Ray Appleman",
+      "initials": "RA",
+      "rel": "2ND GREAT-AUNT BY MARRIAGE",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "1901, Bilohorodka, Ukraine",
+      "died": "1958",
+      "notes": "Wife of Samuel Greenwald and mother of Dorothy and Marion. Born in 1901 in Bilohorodka, Ukraine. Died in 1958. Samuel's 1959 notices call him the husband of the late Ray.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "edna_wool": {
+      "name": "Edna Wool",
+      "initials": "EW",
+      "rel": "1ST COUSIN TWICE REMOVED'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Dec 8, 1913, Kupel, Ukraine",
+      "died": "2002",
+      "notes": "Wife of Meyer S. Steinberg and mother of David, Bernard, and Miriam Steinberg. Born December 8, 1913, in Kupel, Ukraine. Died in 2002.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "david_steinberg": {
+      "name": "David Steinberg",
+      "initials": "DS",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Jul 18, 1942",
+      "notes": "Son of Meyer S. Steinberg and Edna Wool. Wife Dale Katz. Children Marc and Reuven.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "dale_katz": {
+      "name": "Dale Katz",
+      "initials": "DK",
+      "rel": "2ND COUSIN ONCE REMOVED'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "May 26, 1944",
+      "notes": "Wife of David Steinberg and mother of Marc and Reuven. Baruch's list names her Dale Katz Steinberg.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "marc_steinberg": {
+      "name": "Marc Steinberg",
+      "initials": "MS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Jun 27, 1971",
+      "notes": "Son of David Steinberg and Dale Katz. Wife Linda Hsu. Children Hannah and Elia.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "linda_hsu": {
+      "name": "Linda Hsu",
+      "initials": "LH",
+      "rel": "3RD COUSIN'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Jul 26, 1968",
+      "notes": "Wife of Marc Steinberg and mother of Hannah and Elia. Baruch's list names her Linda Hsu Steinberg.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "hannah_steinberg": {
+      "name": "Hannah Steinberg",
+      "initials": "HS",
+      "rel": "3RD COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Oct 9, 2001",
+      "notes": "Daughter of Marc Steinberg and Linda Hsu. Baruch's list spells the name Hanna.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "elia_steinberg": {
+      "name": "Elia Steinberg",
+      "initials": "ES",
+      "rel": "3RD COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "born": "Jun 9, 2004",
+      "notes": "Child of Marc Steinberg and Linda Hsu.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "reuven_steinberg": {
+      "name": "Reuven Steinberg",
+      "initials": "RS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Nov 29, 1974",
+      "notes": "Son of David Steinberg and Dale Katz.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "bernie_steinberg": {
+      "name": "Bernard (Bernie) Steinberg",
+      "initials": "BS",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Mar 10, 1945, St. Louis",
+      "notes": "Son of Meyer S. Steinberg and Edna Wool. Wife Roslyn Snider. Children Adena Rachel and Avraham Simcha.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "roslyn_snider": {
+      "name": "Roslyn (Roselyn) Snider",
+      "initials": "RS",
+      "rel": "2ND COUSIN ONCE REMOVED'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Jul 19, 1945",
+      "notes": "Wife of Bernard Steinberg and mother of Adena Rachel and Avraham Simcha. Baruch's list spells her Rosalyn Snider Steinberg.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "adena_steinberg": {
+      "name": "Adena Rachel (Adina) Steinberg",
+      "initials": "AS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Jan 18, 1975, Jerusalem",
+      "notes": "Daughter of Bernard Steinberg and Roslyn Snider. Born January 18, 1975, in Jerusalem.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "avi_steinberg": {
+      "name": "Avraham Simcha (Avi) Steinberg",
+      "initials": "AS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Aug 25, 1979, Jerusalem",
+      "notes": "Son of Bernard Steinberg and Roslyn Snider. Born August 25, 1979, in Jerusalem.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "miriam_steinberg": {
+      "name": "Miriam Steinberg",
+      "initials": "MS",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Apr 22, 1950, St. Louis",
+      "notes": "Daughter of Meyer S. Steinberg and Edna Wool. Husband Ben Glovinsky. Children Maya and Marnie.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "ben_glovinsky": {
+      "name": "Ben Glovinsky",
+      "initials": "BG",
+      "rel": "2ND COUSIN ONCE REMOVED'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Oct 28, 1942, St. Louis",
+      "notes": "Husband of Miriam Steinberg and father of Maya and Marnie Glovinsky.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "maya_glovinsky": {
+      "name": "Maya Glovinsky",
+      "initials": "MG",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Dec 29, 1979, Carmichael/Sacramento, CA",
+      "notes": "Daughter of Miriam Steinberg and Ben Glovinsky. Husband Jeff Maley.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "jeff_maley": {
+      "name": "Jeff (Geoffrey) Maley",
+      "initials": "JM",
+      "rel": "3RD COUSIN'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Jan 18, 1975, Red Bank, NJ",
+      "notes": "Husband of Maya Glovinsky.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "marnie_glovinsky": {
+      "name": "Marnie Glovinsky",
+      "initials": "MG",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Nov 12, 1982, Carmichael/Sacramento, CA",
+      "notes": "Daughter of Miriam Steinberg and Ben Glovinsky. Husband Jon Davis. Children Leo Davis and Julia Eden Davis. Baruch's list spells her Marni Glovinsky.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "jon_davis": {
+      "name": "Jon Davis",
+      "initials": "JD",
+      "rel": "3RD COUSIN'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Marnie Glovinsky and father of Leo Davis and Julia Eden Davis.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "leo_davis": {
+      "name": "Leo Davis",
+      "initials": "LD",
+      "rel": "3RD COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Marnie Glovinsky and Jon Davis.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "julia_davis": {
+      "name": "Julia Eden Davis",
+      "initials": "JD",
+      "rel": "3RD COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Marnie Glovinsky and Jon Davis.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "leah_duggan": {
+      "name": "Leah Duggan",
+      "initials": "LD",
+      "rel": "1ST COUSIN TWICE REMOVED'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Nov 29, 1914, Texas",
+      "died": "1980",
+      "notes": "Wife of Sol Steinberg and mother of Risa and Phillip. Also known as Lena Duggin. Born November 29, 1914, in Texas. Died in 1980.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "risa_steinberg": {
+      "name": "Risa Steinberg",
+      "initials": "RS",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Dec 11, 1942, Missouri",
+      "notes": "Daughter of Sol Steinberg and Leah Duggan. Husband Stephen Fuhrman. Children Mark Charles and Amy Beth.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "steve_fuhrman": {
+      "name": "Stephen (Steve) Fuhrman",
+      "initials": "SF",
+      "rel": "2ND COUSIN ONCE REMOVED'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Jul 21, 1942",
+      "notes": "Husband of Risa Steinberg and father of Mark Charles and Amy Beth Fuhrman.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "mark_fuhrman": {
+      "name": "Mark Charles Fuhrman",
+      "initials": "MF",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Jan 15, 1969",
+      "notes": "Son of Risa Steinberg and Stephen Fuhrman. Wife Laura Lee Julius. Children Trevor Alexander, Bennett Jacob, and Zachary Charles.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "laura_julius": {
+      "name": "Laura Lee Julius",
+      "initials": "LJ",
+      "rel": "3RD COUSIN'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Dec 6, 1967",
+      "notes": "Wife of Mark Charles Fuhrman and mother of Trevor, Bennett, and Zachary Fuhrman.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "trevor_fuhrman": {
+      "name": "Trevor Alexander Fuhrman",
+      "initials": "TF",
+      "rel": "3RD COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Apr 9, 1995",
+      "notes": "Son of Mark Charles Fuhrman and Laura Lee Julius.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "bennett_fuhrman": {
+      "name": "Bennett Jacob Fuhrman",
+      "initials": "BF",
+      "rel": "3RD COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Jan 30, 1998",
+      "notes": "Son of Mark Charles Fuhrman and Laura Lee Julius.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "zachary_fuhrman": {
+      "name": "Zachary Charles Fuhrman",
+      "initials": "ZF",
+      "rel": "3RD COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Mar 13, 2001",
+      "notes": "Son of Mark Charles Fuhrman and Laura Lee Julius.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "amy_fuhrman": {
+      "name": "Amy Beth Fuhrman",
+      "initials": "AF",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "May 7, 1971",
+      "notes": "Daughter of Risa Steinberg and Stephen Fuhrman. Husband Louis Anthony Zucaro. Son Lorenzo Zucaro.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "louis_zucaro": {
+      "name": "Louis Anthony Zucaro",
+      "initials": "LZ",
+      "rel": "3RD COUSIN'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Amy Beth Fuhrman and father of Lorenzo Zucaro.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "lorenzo_zucaro": {
+      "name": "Lorenzo Zucaro",
+      "initials": "LZ",
+      "rel": "3RD COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Amy Beth Fuhrman and Louis Anthony Zucaro.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "phillip_steinberg": {
+      "name": "Phillip Nathan Steinberg",
+      "initials": "PS",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Mar 1, 1947, St. Louis",
+      "notes": "Son of Sol Steinberg and Leah Duggan. Wife Donna Jean Moody. Children Ivy Rachel, Lena Joy, and Tara Elizabeth.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "donna_moody": {
+      "name": "Donna Jean Moody",
+      "initials": "DM",
+      "rel": "2ND COUSIN ONCE REMOVED'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Sep 13, 1954, St. Louis",
+      "notes": "Wife of Phillip Nathan Steinberg and mother of Ivy, Lena, and Tara Steinberg.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "ivy_steinberg": {
+      "name": "Ivy Rachel Steinberg",
+      "initials": "IS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Jan 7, 1980, St. Louis",
+      "notes": "Daughter of Phillip Nathan Steinberg and Donna Jean Moody. Husband Jamin Bogi. She drew the 2021 Descendants of Boruch Greenwald chart.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "jamin_bogi": {
+      "name": "Jamin Bogi",
+      "initials": "JB",
+      "rel": "3RD COUSIN'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Jul 29, 1976, Greensburg, PA",
+      "notes": "Husband of Ivy Rachel Steinberg.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "lena_steinberg": {
+      "name": "Lena Joy Steinberg",
+      "initials": "LS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Jan 20, 1985, Chicago",
+      "notes": "Daughter of Phillip Nathan Steinberg and Donna Jean Moody.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "tara_steinberg": {
+      "name": "Tara Elizabeth Steinberg",
+      "initials": "TS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Jun 15, 1987, Chicago",
+      "notes": "Daughter of Phillip Nathan Steinberg and Donna Jean Moody.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "irvin_rosen": {
+      "name": "Irvin Rosen",
+      "initials": "IR",
+      "rel": "1ST COUSIN TWICE REMOVED'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Jul 6, 1914",
+      "died": "2004",
+      "notes": "Husband of Esther (Steinberg) Rosen and father of Anne and Miriam Rosen. Born July 6, 1914. Died in 2004.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "anne_rosen": {
+      "name": "Anne Rosen",
+      "initials": "AR",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Apr 1, 1943",
+      "notes": "Daughter of Esther and Irvin Rosen. Husbands Stanley Freedman and Dick Joseph. Daughter Elana Freedman with Stanley Freedman. Baruch's list spells her Ann Rosen.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "stanley_freedman": {
+      "name": "Stanley Freedman",
+      "initials": "SF",
+      "rel": "2ND COUSIN ONCE REMOVED'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Oct 16, 1938",
+      "died": "1974",
+      "notes": "Husband of Anne Rosen and father of Elana Freedman. Born October 16, 1938. Died in 1974.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "dick_joseph": {
+      "name": "Dick Joseph",
+      "initials": "DJ",
+      "rel": "2ND COUSIN ONCE REMOVED'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "Jan 2, 1937",
+      "notes": "Husband of Anne Rosen.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "elana_freedman": {
+      "name": "Elana Freedman",
+      "initials": "EF",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Jul 22, 1973",
+      "notes": "Daughter of Anne Rosen and Stanley Freedman. Husband Andy Margolis. Baruch's list spells her Ilana Friedman.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "andy_margolis": {
+      "name": "Andy Margolis",
+      "initials": "AM",
+      "rel": "3RD COUSIN'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "May 29, 1970",
+      "notes": "Husband of Elana Freedman.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "mimi_rosen": {
+      "name": "Miriam (Mimi) Rosen",
+      "initials": "MR",
+      "rel": "2ND COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Mar 23, 1948",
+      "notes": "Daughter of Esther and Irvin Rosen. Husband Robert Cohan. Daughter Lisa Cohan.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "robert_cohan": {
+      "name": "Robert Cohan",
+      "initials": "RC",
+      "rel": "2ND COUSIN ONCE REMOVED'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "born": "May 25, 1954",
+      "notes": "Husband of Miriam Rosen and father of Lisa Cohan.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "lisa_cohan": {
+      "name": "Lisa Cohan",
+      "initials": "LC",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "born": "Dec 13, 1979",
+      "notes": "Daughter of Miriam Rosen and Robert Cohan.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "christina_usher": {
+      "name": "Christina Usher",
+      "initials": "CU",
+      "rel": "2ND COUSIN ONCE REMOVED'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Mother of Mariah, Samantha, and Lila Levison with Mark Howard Levison. Cheryl Levison stays Mark's wife.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "shaya_reichler": {
+      "name": "Shaya Reichler",
+      "initials": "SR",
+      "rel": "3RD COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Rivkah (Rosenberg) Reichler and Yehudah Reichler. Dorothy Levison's 2016 notice spells the name Shayah.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "aria_rosenberg": {
+      "name": "Aria Honey Rosenberg",
+      "initials": "AR",
+      "rel": "3RD COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Daniel Scott Rosenberg and Jessica Honey Rosenberg.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "asher_rosenberg": {
+      "name": "Asher Levi Rosenberg",
+      "initials": "AR",
+      "rel": "3RD COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Daniel Scott Rosenberg and Jessica Honey Rosenberg.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "barbara_walts": {
+      "name": "Barbara Walts",
+      "initials": "BW",
+      "rel": "2ND COUSIN ONCE REMOVED'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "First wife of Barry Warren Kling and mother of Rebecca Ellen Kling and Sara Ann Kling.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "rebecca_kling": {
+      "name": "Rebecca Ellen Kling",
+      "initials": "RK",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Barry Warren Kling and Barbara Walts.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "sara_kling": {
+      "name": "Sara Ann Kling",
+      "initials": "SK",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Barry Warren Kling and Barbara Walts.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "adam_reardon": {
+      "name": "Adam Paul Reardon",
+      "initials": "AR",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Susan (Kling) Reardon and Kevin Michael Reardon. Wife Michelle LaCaria Reardon. Son Trevor James Reardon.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "michelle_reardon": {
+      "name": "Michelle LaCaria Reardon",
+      "initials": "MR",
+      "rel": "3RD COUSIN'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Wife of Adam Paul Reardon and mother of Trevor James Reardon.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "trevor_reardon": {
+      "name": "Trevor James Reardon",
+      "initials": "TR",
+      "rel": "3RD COUSIN ONCE REMOVED",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Adam Paul Reardon and Michelle LaCaria Reardon.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "jason_reardon": {
+      "name": "Jason Samuel Reardon",
+      "initials": "JR",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Susan (Kling) Reardon and Kevin Michael Reardon.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "robert_hutkins": {
+      "name": "Robert Hutkins",
+      "initials": "RH",
+      "rel": "2ND COUSIN ONCE REMOVED'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Charla Norlene Sandweiss and father of Anna Beth and Jacob Harry Hutkins.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "anna_hutkins": {
+      "name": "Anna Beth Hutkins",
+      "initials": "AH",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Charla Norlene Sandweiss and Robert Hutkins.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "jacob_hutkins": {
+      "name": "Jacob Harry Hutkins",
+      "initials": "JH",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Charla Norlene Sandweiss and Robert Hutkins.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "john_riegerix": {
+      "name": "John Riegerix",
+      "initials": "JR",
+      "rel": "2ND COUSIN ONCE REMOVED'S HUSBAND",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Husband of Ellen Joy Sandweiss.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "lana_tuck": {
+      "name": "Lana Blackburn Tuck",
+      "initials": "LT",
+      "rel": "2ND COUSIN ONCE REMOVED'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Wife of David Lawrence Sandweiss and mother of Abbi and Carli Sandweiss.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "abbi_sandweiss": {
+      "name": "Abbi Sandweiss",
+      "initials": "AS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of David Lawrence Sandweiss and Lana Blackburn Tuck.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "carli_sandweiss": {
+      "name": "Carli Sandweiss",
+      "initials": "CS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of David Lawrence Sandweiss and Lana Blackburn Tuck.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "dana_friedman": {
+      "name": "Dana Friedman",
+      "initials": "DF",
+      "rel": "2ND COUSIN ONCE REMOVED'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Wife of Barry Owen Sandweiss and mother of Ethan Mathew and Levi Alan Sandweiss.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "ethan_sandweiss": {
+      "name": "Ethan Mathew Sandweiss",
+      "initials": "ES",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Barry Owen Sandweiss and Dana Friedman.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021",
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "levi_sandweiss": {
+      "name": "Levi Alan Sandweiss",
+      "initials": "LS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Barry Owen Sandweiss and Dana Friedman.",
+      "sources": [
+        "Ivy Steinberg family chart, 2021"
+      ]
+    },
+    "wendy_roemer": {
+      "name": "Wendy Roemer",
+      "initials": "WR",
+      "rel": "2ND COUSIN ONCE REMOVED'S WIFE",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Wife of Brent Sandweiss and mother of Samuel Gene and Sophie Belle Sandweiss.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "samuel_sandweiss": {
+      "name": "Samuel Gene Sandweiss",
+      "initials": "SS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "M",
+      "notes": "Son of Brent Sandweiss and Wendy Roemer.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
+    },
+    "sophie_sandweiss": {
+      "name": "Sophie Belle Sandweiss",
+      "initials": "SS",
+      "rel": "3RD COUSIN",
+      "branch": "greenwald",
+      "gender": "F",
+      "notes": "Daughter of Brent Sandweiss and Wendy Roemer.",
+      "sources": [
+        "Baruch Greenwald family list, 2021"
+      ]
     }
   },
   "COUPLES": [
@@ -5801,7 +6775,7 @@
     ],
     [
       "samuel_gw",
-      null,
+      "ray_appleman",
       [
         "dorothy_leitman",
         "marian_king"
@@ -5818,12 +6792,17 @@
     ],
     [
       "mark_levison",
-      "cheryl_levison",
+      "christina_usher",
       [
         "mariah_levison",
         "samantha_levison",
         "lila_levison"
       ]
+    ],
+    [
+      "mark_levison",
+      "cheryl_levison",
+      []
     ],
     [
       "mariah_levison",
@@ -5841,12 +6820,17 @@
     [
       "rivkah_reichler",
       "yehudah_reichler",
-      []
+      [
+        "shaya_reichler"
+      ]
     ],
     [
       "daniel_rosenberg",
       "jessica_rosenberg",
-      []
+      [
+        "aria_rosenberg",
+        "asher_rosenberg"
+      ]
     ],
     [
       "marty_levison",
@@ -5883,13 +6867,31 @@
     ],
     [
       "barry_kling",
+      "barbara_walts",
+      [
+        "rebecca_kling",
+        "sara_kling"
+      ]
+    ],
+    [
+      "barry_kling",
       "lynne_kling",
       []
     ],
     [
       "susan_reardon",
       "kevin_reardon",
-      []
+      [
+        "adam_reardon",
+        "jason_reardon"
+      ]
+    ],
+    [
+      "adam_reardon",
+      "michelle_reardon",
+      [
+        "trevor_reardon"
+      ]
     ],
     [
       "morris_gw",
@@ -5911,6 +6913,43 @@
       ]
     ],
     [
+      "charla_sandweiss",
+      "robert_hutkins",
+      [
+        "anna_hutkins",
+        "jacob_hutkins"
+      ]
+    ],
+    [
+      "david_sandweiss",
+      "lana_tuck",
+      [
+        "abbi_sandweiss",
+        "carli_sandweiss"
+      ]
+    ],
+    [
+      "brent_sandweiss",
+      "wendy_roemer",
+      [
+        "samuel_sandweiss",
+        "sophie_sandweiss"
+      ]
+    ],
+    [
+      "ellen_sandweiss",
+      "john_riegerix",
+      []
+    ],
+    [
+      "barry_sandweiss",
+      "dana_friedman",
+      [
+        "ethan_sandweiss",
+        "levi_sandweiss"
+      ]
+    ],
+    [
       "bertha_kutep",
       "hyman_kantor",
       [
@@ -5924,6 +6963,138 @@
         "meyer_gw",
         "sid_steinberg",
         "esther_rosen"
+      ]
+    ],
+    [
+      "meyer_gw",
+      "edna_wool",
+      [
+        "david_steinberg",
+        "bernie_steinberg",
+        "miriam_steinberg"
+      ]
+    ],
+    [
+      "david_steinberg",
+      "dale_katz",
+      [
+        "marc_steinberg",
+        "reuven_steinberg"
+      ]
+    ],
+    [
+      "marc_steinberg",
+      "linda_hsu",
+      [
+        "hannah_steinberg",
+        "elia_steinberg"
+      ]
+    ],
+    [
+      "bernie_steinberg",
+      "roslyn_snider",
+      [
+        "adena_steinberg",
+        "avi_steinberg"
+      ]
+    ],
+    [
+      "miriam_steinberg",
+      "ben_glovinsky",
+      [
+        "maya_glovinsky",
+        "marnie_glovinsky"
+      ]
+    ],
+    [
+      "maya_glovinsky",
+      "jeff_maley",
+      []
+    ],
+    [
+      "marnie_glovinsky",
+      "jon_davis",
+      [
+        "leo_davis",
+        "julia_davis"
+      ]
+    ],
+    [
+      "sid_steinberg",
+      "leah_duggan",
+      [
+        "risa_steinberg",
+        "phillip_steinberg"
+      ]
+    ],
+    [
+      "risa_steinberg",
+      "steve_fuhrman",
+      [
+        "mark_fuhrman",
+        "amy_fuhrman"
+      ]
+    ],
+    [
+      "mark_fuhrman",
+      "laura_julius",
+      [
+        "trevor_fuhrman",
+        "bennett_fuhrman",
+        "zachary_fuhrman"
+      ]
+    ],
+    [
+      "amy_fuhrman",
+      "louis_zucaro",
+      [
+        "lorenzo_zucaro"
+      ]
+    ],
+    [
+      "phillip_steinberg",
+      "donna_moody",
+      [
+        "ivy_steinberg",
+        "lena_steinberg",
+        "tara_steinberg"
+      ]
+    ],
+    [
+      "ivy_steinberg",
+      "jamin_bogi",
+      []
+    ],
+    [
+      "esther_rosen",
+      "irvin_rosen",
+      [
+        "anne_rosen",
+        "mimi_rosen"
+      ]
+    ],
+    [
+      "anne_rosen",
+      "stanley_freedman",
+      [
+        "elana_freedman"
+      ]
+    ],
+    [
+      "anne_rosen",
+      "dick_joseph",
+      []
+    ],
+    [
+      "elana_freedman",
+      "andy_margolis",
+      []
+    ],
+    [
+      "mimi_rosen",
+      "robert_cohan",
+      [
+        "lisa_cohan"
       ]
     ],
     [

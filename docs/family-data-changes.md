@@ -535,3 +535,17 @@ Verified LinkedIn career, education, location, and profile URL details for livin
 - **Mark Gardenswartz** (`mary_gard`): LinkedIn `https://www.linkedin.com/in/mark-gardenswartz-76a56911/`. Of New York, NY. Physician. Wife Brenda stays.
 - **Jill (Gardenswartz) Ebstein** (`jill_gard`): LinkedIn `https://www.linkedin.com/in/jill-ebstein-9097161/`. Of Boston, MA. Freelance writer at InsideSources, June 2018 to present, and Principal at SizedRight Marketing, May 2001 to present. Earlier roles at Grant Thornton, Citicorp, HP, Hologic, and SafeScience. Education: Wharton MBA. The existing Newton and marketing-firm notes stay. Husband Steve Ebstein stays.
 - **Rachel Cahners-Coveney**, **Phil Cahners**, and **Grace Cahners**: not separate people in the tree. Helene Cahners's notice names Phillip and Rachel among grandchildren and does not say which child is the parent. Grace Cahners is not named in the repo notes.
+
+## Steinberg chart and Baruch family list, Dec 29 2026
+
+Sources: Ivy Steinberg's 2021 "Descendants of Boruch Greenwald" chart, and Baruch Greenwald's 2021 family list (`the tree.xlsx`). Blood relatives and spouses only. Abe Steinberg's father and sister are not added. The snapshot was regenerated on purpose. These people are on Jerry and Gigi's side.
+
+- Ida (Chaika) Steinberg: about 1887 to 1972. Abraham Steinberg: August 22, 1885 to 1974. Meyer S. Steinberg: April 5, 1911, Shepetivka, to 2004. Sol Steinberg: November 20, 1913, Shepetivka, to 1979. Esther (Steinberg) Rosen: born December 28, 1918, Shepetivka.
+- Meyer's wife Edna Wool and their descendants through David, Bernard, and Miriam are added, including spouses and the next generations named on the chart and the list.
+- Sol's wife Leah Duggan and their descendants through Risa and Phillip are added.
+- Esther's husband Irvin Rosen and their descendants through Anne and Miriam are added. Anne's husbands are Stanley Freedman and Dick Joseph. Elana is Anne and Stanley's daughter.
+- Ray Appleman is Samuel Greenwald's wife and the mother of Dorothy and Marion.
+- Shaya Reichler is the child of Rivkah and Yehudah Reichler. Aria Honey Rosenberg and Asher Levi Rosenberg are the children of Daniel Scott Rosenberg and Jessica Honey Rosenberg. Marilyn Levison's maiden name is Mirowitz. Christina Usher is the mother of Mariah, Samantha, and Lila. Cheryl Levison stays Mark Howard Levison's wife.
+- Barry Warren Kling's first wife is Barbara Walts, mother of Rebecca Ellen Kling and Sara Ann Kling. His second wife is Lynne Kottmeier. Susan and Kevin Michael Reardon's sons are Adam Paul Reardon and Jason Samuel Reardon. Adam's wife is Michelle LaCaria Reardon, and their son is Trevor James Reardon.
+- Kay Sue and Gerald Morton Sandweiss's five children now have the spouses and children named on the chart and the list: Charla and Robert Hutkins; Ellen and John Riegerix; David and Lana Blackburn Tuck; Barry and Dana Friedman; Brent and Wendy Roemer.
+- Glenda Gerstein's birth date is February 18, 1938. Leif is Leif Johnson. Julie Ann DeBlasi, Bluma Greenwald (1897 to 1983), Morris Greenwald (February 25, 1901 to 1986), Belle Erlich (1908 to 1967), Leah Weinhaus (born 1911), Bertha Rose Ketay (born March 26, 1912, Peoria), and Keila Furer, also Forer, are updated. Boruch Greenwald's death date stays September 30, 1936.
