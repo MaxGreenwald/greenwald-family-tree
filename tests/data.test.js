@@ -153,8 +153,8 @@ test('gift views keep one grandparent side', () => {
   assert.match(PEOPLE.lori_seigel.notes, /never married/);
   assert.match(PEOPLE.kay_sandeles.notes, /Kay Sue/);
   assert.match(PEOPLE.jerry_sandweiss.notes, /Gerald/);
-  assert.strictEqual(PEOPLE.kay_sandeles.name, 'Kay (Greenwald) Sandweiss');
-  assert.strictEqual(PEOPLE.jerry_sandweiss.name, 'Jerry Sandweiss');
+  assert.strictEqual(PEOPLE.kay_sandeles.name, 'Kay Sue (Greenwald) Sandweiss');
+  assert.strictEqual(PEOPLE.jerry_sandweiss.name, 'Gerald Morton (Jerry) Sandweiss');
   assert.strictEqual(PEOPLE.sara_monasch.name, 'Sarah Mosenkis');
   assert.match(PEOPLE.sara_monasch.notes, /Sara/);
   assert.strictEqual(PEOPLE.joel.partner, true);
@@ -386,7 +386,7 @@ test('Dec 26 primary records and verified downward relatives', () => {
   assert.deepStrictEqual([...G.parents.larry_weinhaus].sort(), ['david_weinhaus', 'faye_weinhaus']);
   assert.ok(!PEOPLE.fred_weinhaus.notes.includes('ImageMagick'));
   assert.deepStrictEqual([...G.parents.mark_levison].sort(), ['dorothy_leitman', 'jules_levison']);
-  assert.deepStrictEqual([...G.parents.mariah_levison].sort(), ['cheryl_levison', 'mark_levison']);
+  assert.deepStrictEqual([...G.parents.mariah_levison].sort(), ['christina_usher', 'mark_levison']);
   assert.deepStrictEqual([...G.parents.matthew_levison].sort(), ['marilyn_levison', 'marty_levison']);
   assert.deepStrictEqual([...G.parents.barry_kling].sort(), ['marian_king', 'norman_kling']);
   assert.strictEqual(PEOPLE.marian_king.died, 'Sep 14, 2021, Arlington, Virginia');
@@ -1169,7 +1169,7 @@ test('Dec 28 Wave 2 LinkedIn profiles for living relatives', () => {
   assert.deepStrictEqual(PEOPLE.henry_levison.sources, ['LinkedIn']);
 
   assert.strictEqual(PEOPLE.samantha_levison.name, 'Samantha Levison');
-  assert.deepStrictEqual([...G.parents.samantha_levison].sort(), ['cheryl_levison', 'mark_levison']);
+  assert.deepStrictEqual([...G.parents.samantha_levison].sort(), ['christina_usher', 'mark_levison']);
   assert.ok(!PEOPLE.samantha_levison.born);
   assert.match(PEOPLE.samantha_levison.notes, /Librarian, Brentwood Public Library, St. Louis, MO/);
   assert.ok(has('samantha_levison', 'https://www.linkedin.com/in/samantha-levison-b36159198/'));
@@ -1276,4 +1276,75 @@ test('Dec 28 Wave 2 LinkedIn profiles for living relatives', () => {
   });
   assert.doesNotMatch(blob, /\u2014/);
   assert.doesNotMatch(blob, /unconfirmed/i);
+});
+
+test('Dec 29 Steinberg chart and Baruch family list', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const term = id => F.describe(G, PEOPLE, 'max', id).term;
+  assert.strictEqual(Object.keys(PEOPLE).length, 477);
+  assert.strictEqual(PEOPLE.chaika_steinberg.name, 'Ida (Chaika) (Greenwald) Steinberg');
+  assert.strictEqual(PEOPLE.chaika_steinberg.born, 'abt. 1887');
+  assert.strictEqual(PEOPLE.chaika_steinberg.died, '1972');
+  assert.strictEqual(PEOPLE.abe_steinberg.name, 'Abraham Steinberg');
+  assert.strictEqual(PEOPLE.abe_steinberg.born, 'Aug 22, 1885');
+  assert.strictEqual(PEOPLE.abe_steinberg.died, '1974');
+  assert.strictEqual(PEOPLE.meyer_gw.born, 'Apr 5, 1911, Shepetivka');
+  assert.strictEqual(PEOPLE.meyer_gw.died, '2004');
+  assert.strictEqual(PEOPLE.sid_steinberg.born, 'Nov 20, 1913, Shepetivka');
+  assert.strictEqual(PEOPLE.esther_rosen.born, 'Dec 28, 1918, Shepetivka');
+  assert.deepStrictEqual([...G.parents.hannah_steinberg].sort(), ['linda_hsu', 'marc_steinberg']);
+  assert.deepStrictEqual([...G.parents.leo_davis].sort(), ['jon_davis', 'marnie_glovinsky']);
+  assert.deepStrictEqual([...G.parents.zachary_fuhrman].sort(), ['laura_julius', 'mark_fuhrman']);
+  assert.deepStrictEqual([...G.parents.lorenzo_zucaro].sort(), ['amy_fuhrman', 'louis_zucaro']);
+  assert.deepStrictEqual([...G.spouses.anne_rosen].sort(), ['dick_joseph', 'stanley_freedman']);
+  assert.deepStrictEqual([...G.parents.elana_freedman].sort(), ['anne_rosen', 'stanley_freedman']);
+  assert.deepStrictEqual([...G.parents.lisa_cohan].sort(), ['mimi_rosen', 'robert_cohan']);
+  assert.deepStrictEqual([...G.spouses.samuel_gw], ['ray_appleman']);
+  assert.deepStrictEqual([...G.parents.dorothy_leitman].sort(), ['ray_appleman', 'samuel_gw']);
+  assert.deepStrictEqual([...G.parents.shaya_reichler].sort(), ['rivkah_reichler', 'yehudah_reichler']);
+  assert.deepStrictEqual([...G.parents.aria_rosenberg].sort(), ['daniel_rosenberg', 'jessica_rosenberg']);
+  assert.deepStrictEqual([...G.parents.asher_rosenberg].sort(), ['daniel_rosenberg', 'jessica_rosenberg']);
+  assert.strictEqual(PEOPLE.marilyn_levison.name, 'Marilyn (Mirowitz) Levison');
+  assert.deepStrictEqual([...G.spouses.mark_levison].sort(), ['cheryl_levison', 'christina_usher']);
+  assert.deepStrictEqual([...G.parents.lila_levison].sort(), ['christina_usher', 'mark_levison']);
+  assert.deepStrictEqual([...G.parents.rebecca_kling].sort(), ['barbara_walts', 'barry_kling']);
+  assert.deepStrictEqual([...G.parents.sara_kling].sort(), ['barbara_walts', 'barry_kling']);
+  assert.deepStrictEqual([...G.spouses.barry_kling].sort(), ['barbara_walts', 'lynne_kling']);
+  assert.strictEqual(PEOPLE.lynne_kling.name, 'Lynne (Kottmeier) Kling');
+  assert.deepStrictEqual([...G.parents.trevor_reardon].sort(), ['adam_reardon', 'michelle_reardon']);
+  assert.deepStrictEqual([...G.parents.jason_reardon].sort(), ['kevin_reardon', 'susan_reardon']);
+  assert.deepStrictEqual([...G.parents.anna_hutkins].sort(), ['charla_sandweiss', 'robert_hutkins']);
+  assert.deepStrictEqual([...G.spouses.ellen_sandweiss], ['john_riegerix']);
+  assert.deepStrictEqual([...G.parents.abbi_sandweiss].sort(), ['david_sandweiss', 'lana_tuck']);
+  assert.deepStrictEqual([...G.parents.carli_sandweiss].sort(), ['david_sandweiss', 'lana_tuck']);
+  assert.deepStrictEqual([...G.parents.levi_sandweiss].sort(), ['barry_sandweiss', 'dana_friedman']);
+  assert.deepStrictEqual([...G.parents.sophie_sandweiss].sort(), ['brent_sandweiss', 'wendy_roemer']);
+  assert.strictEqual(PEOPLE.gerrie.born, 'Feb 18, 1938');
+  assert.strictEqual(PEOPLE.leif_gw.name, 'Leif Johnson');
+  assert.strictEqual(PEOPLE.julie_gw.name, 'Julie Ann (DeBlasi) Greenwald');
+  assert.strictEqual(PEOPLE.bluma_gw.born, '1897');
+  assert.strictEqual(PEOPLE.bluma_gw.died, '1983');
+  assert.strictEqual(PEOPLE.morris_gw.born, 'Feb 25, 1901');
+  assert.strictEqual(PEOPLE.morris_gw.died, '1986');
+  assert.strictEqual(PEOPLE.belle_erlich.born, '1908');
+  assert.strictEqual(PEOPLE.belle_erlich.died, '1967');
+  assert.strictEqual(PEOPLE.leah_w.born, '1911');
+  assert.strictEqual(PEOPLE.bertha_ketay.born, 'Mar 26, 1912, Peoria, IL');
+  assert.match(PEOPLE.keila_f.notes, /Forer/);
+  assert.strictEqual(PEOPLE.boruch_gw.died, 'Sep 30, 1936');
+  assert.ok(!PEOPLE.boruch_steinberg && !PEOPLE.chana_markman);
+  assert.strictEqual(term('hannah_steinberg'), '3rd cousin once removed');
+  assert.strictEqual(term('shaya_reichler'), '3rd cousin once removed');
+  assert.strictEqual(term('abbi_sandweiss'), '3rd cousin');
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  assert.ok(jerry.people.ivy_steinberg && jerry.people.ray_appleman && jerry.people.trevor_reardon);
+  assert.ok(!honey.people.ivy_steinberg && !honey.people.ray_appleman);
+  const added = JSON.stringify({
+    chaika: PEOPLE.chaika_steinberg, meyer: PEOPLE.meyer_gw, hannah: PEOPLE.hannah_steinberg,
+    ray: PEOPLE.ray_appleman, shaya: PEOPLE.shaya_reichler, rebecca: PEOPLE.rebecca_kling,
+    abbi: PEOPLE.abbi_sandweiss, gerrieBorn: PEOPLE.gerrie.born, leif: PEOPLE.leif_gw
+  });
+  assert.doesNotMatch(added, /\u2014/);
+  assert.doesNotMatch(added, /unconfirmed/i);
 });
