@@ -163,7 +163,7 @@ test('gift views keep one grandparent side', () => {
   assert.strictEqual(PEOPLE.samuel_herman.name, 'Samuel Herman');
   assert.match(PEOPLE.eliana_simon.notes, /August 2026/);
   assert.match(PEOPLE.benjamin_simon.notes, /not married/);
-  assert.strictEqual(PEOPLE.david_sandweiss.died, 'Date unknown');
+  assert.strictEqual(PEOPLE.david_sandweiss.died, 'May 2005');
   assert.ok(!PEOPLE.david_sandweiss.born);
   const sandweiss = COUPLES.find(c => c[0] === 'kay_sandeles' && c[1] === 'jerry_sandweiss');
   assert.deepStrictEqual(sandweiss[2], ['charla_sandweiss', 'david_sandweiss', 'brent_sandweiss', 'ellen_sandweiss', 'barry_sandweiss']);
@@ -1347,4 +1347,42 @@ test('Dec 29 Steinberg chart and Baruch family list', () => {
   });
   assert.doesNotMatch(added, /\u2014/);
   assert.doesNotMatch(added, /unconfirmed/i);
+});
+
+test('Dec 29 verified death dates, career bios, and LinkedIn links', () => {
+  const has = (id, url) => (PEOPLE[id].links || []).some(l => l.url === url);
+  assert.strictEqual(PEOPLE.bernie_steinberg.died, 'Jan 14, 2024');
+  assert.match(PEOPLE.bernie_steinberg.notes, /Harvard Hillel/);
+  assert.match(PEOPLE.bernie_steinberg.notes, /Zoya/);
+  assert.match(PEOPLE.bernie_steinberg.notes, /Adena or Avi/);
+  assert.ok(!PEOPLE.zoya && !PEOPLE.zoya_steinberg);
+  assert.ok(has('bernie_steinberg', 'https://www.dignitymemorial.com/obituaries/st-louis-mo/bernard-steinberg-11630070'));
+  assert.ok(has('bernie_steinberg', 'https://www.jta.org/2024/01/16/obituaries/bernie-steinberg-78-a-harvard-hillel-director-who-promoted-pluralism-and-courted-controversy-to-the-end'));
+  assert.ok(has('bernie_steinberg', 'https://www.thecrimson.com/article/2024/2/7/bernie-steinberg-obituary/'));
+  assert.strictEqual(PEOPLE.david_sandweiss.died, 'May 2005');
+  assert.match(PEOPLE.david_sandweiss.notes, /age 49/);
+  assert.match(PEOPLE.david_sandweiss.notes, /Liberty, Missouri/);
+  assert.ok(has('david_sandweiss', 'https://www.legacy.com/us/obituaries/kansascity/name/david-sandweiss-obituary?id=4127376'));
+  assert.strictEqual(PEOPLE.edna_wool.died, 'Feb 28, 2002');
+  assert.ok(has('edna_wool', 'https://www.wikitree.com/wiki/Wool-222'));
+  assert.match(PEOPLE.andy_margolis.notes, /Draper and Kramer, Northbrook, IL/);
+  assert.ok(has('andy_margolis', 'https://www.linkedin.com/in/andymargolis'));
+  assert.match(PEOPLE.anna_hutkins.notes, /Union Bank & Trust, Lincoln, NE/);
+  assert.match(PEOPLE.anna_hutkins.notes, /University of Nebraska-Lincoln/);
+  assert.ok(has('anna_hutkins', 'https://www.linkedin.com/in/anna-hutkins-57053693'));
+  assert.match(PEOPLE.avi_steinberg.notes, /Nonfiction lecturer at the University of Chicago/);
+  assert.ok(has('avi_steinberg', 'https://creativewriting.uchicago.edu/people/avi-steinberg'));
+  assert.match(PEOPLE.adena_steinberg.notes, /Clinical psychologist in Brooklyn, NY/);
+  assert.match(PEOPLE.robert_hutkins.notes, /Emeritus food science professor at the University of Nebraska-Lincoln/);
+  assert.match(PEOPLE.ethan_sandweiss.notes, /Public-radio journalist in Bloomington, IN/);
+  assert.match(PEOPLE.tara_steinberg.notes, /Actor in Brooklyn, NY/);
+  assert.match(PEOPLE.barbara_walts.notes, /Licensed clinical social worker in Columbia, MO/);
+  const blob = JSON.stringify({
+    bernie: PEOPLE.bernie_steinberg, david: PEOPLE.david_sandweiss, edna: PEOPLE.edna_wool,
+    andy: PEOPLE.andy_margolis, anna: PEOPLE.anna_hutkins, avi: PEOPLE.avi_steinberg,
+    adena: PEOPLE.adena_steinberg, robert: PEOPLE.robert_hutkins, ethan: PEOPLE.ethan_sandweiss,
+    tara: PEOPLE.tara_steinberg, barbara: PEOPLE.barbara_walts
+  });
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(blob, /unconfirmed/i);
 });

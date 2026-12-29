@@ -3044,11 +3044,22 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "M",
-      "died": "Date unknown",
-      "notes": "Son of Kay Sue and Gerald Sandweiss. Connie Siegel Simon names him of blessed memory. No death date was given. Wife Lana Blackburn Tuck. Children Abbi and Carli Sandweiss.",
+      "died": "May 2005",
+      "notes": "Son of Kay Sue and Gerald Sandweiss. Connie Siegel Simon names him of blessed memory. Died in May 2005, age 49, of Liberty, Missouri. The Kansas City Star family notice gives May 9, 2005. Wife Lana Blackburn Tuck. Children Abbi and Carli Sandweiss.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "Kansas City Star"
+      ],
+      "links": [
+        {
+          "label": "Obituary: David Sandweiss, 2005 (Kansas City Star / Legacy)",
+          "url": "https://www.legacy.com/us/obituaries/kansascity/name/david-sandweiss-obituary?id=4127376"
+        },
+        {
+          "label": "Family notice: David Lawrence Sandweiss, 2005 (Kansas City Star / Legacy)",
+          "url": "https://www.legacy.com/us/obituaries/kansascity/name/david-sandweiss-obituary?id=4127377"
+        }
       ]
     },
     "brent_sandweiss": {
@@ -5594,10 +5605,22 @@
       "branch": "greenwald",
       "gender": "F",
       "born": "Dec 8, 1913, Kupel, Ukraine",
-      "died": "2002",
-      "notes": "Wife of Meyer S. Steinberg and mother of David, Bernard, and Miriam Steinberg. Born December 8, 1913, in Kupel, Ukraine. Died in 2002.",
+      "died": "Feb 28, 2002",
+      "notes": "Wife of Meyer S. Steinberg and mother of David, Bernard, and Miriam Steinberg. Born December 8, 1913, in Kupel, Ukraine. Died February 28, 2002. WikiTree and Find a Grave give birth December 8, 1914. The tree keeps December 8, 1913, from Ivy Steinberg's 2021 chart.",
       "sources": [
-        "Ivy Steinberg family chart, 2021"
+        "Ivy Steinberg family chart, 2021",
+        "WikiTree",
+        "Find a Grave"
+      ],
+      "links": [
+        {
+          "label": "WikiTree: Edna (Wool) Steinberg",
+          "url": "https://www.wikitree.com/wiki/Wool-222"
+        },
+        {
+          "label": "Find a Grave: Edna Wool Steinberg",
+          "url": "https://www.findagrave.com/memorial/6232322/edna-wool-steinberg"
+        }
       ]
     },
     "david_steinberg": {
@@ -5696,10 +5719,28 @@
       "branch": "greenwald",
       "gender": "M",
       "born": "Mar 10, 1945, St. Louis",
-      "notes": "Son of Meyer S. Steinberg and Edna Wool. Wife Roslyn Snider. Children Adena Rachel and Avraham Simcha.",
+      "died": "Jan 14, 2024",
+      "notes": "Son of Meyer S. Steinberg and Edna Wool. Wife Roslyn Snider. Children Adena Rachel and Avraham Simcha. Died January 14, 2024, age 78. Former longtime executive director of Harvard Hillel. The Berger Memorial Chapel notice names a granddaughter, Zoya. Whether Adena or Avi is Zoya's parent is still to be confirmed, so Zoya is not a separate person in the tree.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "Berger Memorial Chapel",
+        "Jewish Telegraphic Agency",
+        "The Harvard Crimson"
+      ],
+      "links": [
+        {
+          "label": "Obituary: Bernard Steinberg (Dignity Memorial / Berger Memorial Chapel)",
+          "url": "https://www.dignitymemorial.com/obituaries/st-louis-mo/bernard-steinberg-11630070"
+        },
+        {
+          "label": "Obituary: Bernie Steinberg, 78 (Jewish Telegraphic Agency)",
+          "url": "https://www.jta.org/2024/01/16/obituaries/bernie-steinberg-78-a-harvard-hillel-director-who-promoted-pluralism-and-courted-controversy-to-the-end"
+        },
+        {
+          "label": "Obituary: Bernie Steinberg (The Harvard Crimson)",
+          "url": "https://www.thecrimson.com/article/2024/2/7/bernie-steinberg-obituary/"
+        }
       ]
     },
     "roslyn_snider": {
@@ -5722,10 +5763,12 @@
       "branch": "greenwald",
       "gender": "F",
       "born": "Jan 18, 1975, Jerusalem",
-      "notes": "Daughter of Bernard Steinberg and Roslyn Snider. Born January 18, 1975, in Jerusalem.",
+      "notes": "Daughter of Bernard Steinberg and Roslyn Snider. Born January 18, 1975, in Jerusalem. Clinical psychologist in Brooklyn, NY.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "Jewish Telegraphic Agency",
+        "Healthgrades"
       ]
     },
     "avi_steinberg": {
@@ -5735,10 +5778,17 @@
       "branch": "greenwald",
       "gender": "M",
       "born": "Aug 25, 1979, Jerusalem",
-      "notes": "Son of Bernard Steinberg and Roslyn Snider. Born August 25, 1979, in Jerusalem.",
+      "notes": "Son of Bernard Steinberg and Roslyn Snider. Born August 25, 1979, in Jerusalem. Nonfiction lecturer at the University of Chicago.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "University of Chicago"
+      ],
+      "links": [
+        {
+          "label": "University of Chicago Creative Writing: Avi Steinberg",
+          "url": "https://creativewriting.uchicago.edu/people/avi-steinberg"
+        }
       ]
     },
     "miriam_steinberg": {
@@ -6043,7 +6093,7 @@
       "branch": "greenwald",
       "gender": "F",
       "born": "Jun 15, 1987, Chicago",
-      "notes": "Daughter of Phillip Nathan Steinberg and Donna Jean Moody.",
+      "notes": "Daughter of Phillip Nathan Steinberg and Donna Jean Moody. Actor in Brooklyn, NY.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
         "Baruch Greenwald family list, 2021"
@@ -6120,9 +6170,21 @@
       "branch": "greenwald",
       "gender": "M",
       "born": "May 29, 1970",
-      "notes": "Husband of Elana Freedman.",
+      "notes": "Husband of Elana Freedman. Draper and Kramer, Northbrook, IL.",
       "sources": [
-        "Ivy Steinberg family chart, 2021"
+        "Ivy Steinberg family chart, 2021",
+        "LinkedIn",
+        "Draper and Kramer"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn: Andy Margolis",
+          "url": "https://www.linkedin.com/in/andymargolis"
+        },
+        {
+          "label": "Draper and Kramer: Andy Margolis",
+          "url": "https://draperandkramer.com/commercial-mortgage-production/andy-margolis/"
+        }
       ]
     },
     "mimi_rosen": {
@@ -6216,9 +6278,10 @@
       "rel": "2ND COUSIN ONCE REMOVED'S WIFE",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "First wife of Barry Warren Kling and mother of Rebecca Ellen Kling and Sara Ann Kling.",
+      "notes": "First wife of Barry Warren Kling and mother of Rebecca Ellen Kling and Sara Ann Kling. Licensed clinical social worker in Columbia, MO. The NPI registry lists her former name as Barbara Kling.",
       "sources": [
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "NPPES NPI Registry"
       ]
     },
     "rebecca_kling": {
@@ -6298,9 +6361,16 @@
       "rel": "2ND COUSIN ONCE REMOVED'S HUSBAND",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Husband of Charla Norlene Sandweiss and father of Anna Beth and Jacob Harry Hutkins.",
+      "notes": "Husband of Charla Norlene Sandweiss and father of Anna Beth and Jacob Harry Hutkins. Emeritus food science professor at the University of Nebraska-Lincoln.",
       "sources": [
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "University of Nebraska-Lincoln"
+      ],
+      "links": [
+        {
+          "label": "University of Nebraska-Lincoln: Dr. Robert Hutkins",
+          "url": "https://foodscience.unl.edu/person/dr-robert-hutkins/"
+        }
       ]
     },
     "anna_hutkins": {
@@ -6309,9 +6379,16 @@
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of Charla Norlene Sandweiss and Robert Hutkins.",
+      "notes": "Daughter of Charla Norlene Sandweiss and Robert Hutkins. Union Bank & Trust, Lincoln, NE. University of Nebraska-Lincoln.",
       "sources": [
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "LinkedIn"
+      ],
+      "links": [
+        {
+          "label": "LinkedIn: Anna Hutkins",
+          "url": "https://www.linkedin.com/in/anna-hutkins-57053693"
+        }
       ]
     },
     "jacob_hutkins": {
@@ -6389,10 +6466,17 @@
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Son of Barry Owen Sandweiss and Dana Friedman.",
+      "notes": "Son of Barry Owen Sandweiss and Dana Friedman. Public-radio journalist in Bloomington, IN.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "Indiana Public Media"
+      ],
+      "links": [
+        {
+          "label": "Indiana Public Media: Ethan Sandweiss",
+          "url": "https://www.ipm.org/people/ethasand"
+        }
       ]
     },
     "levi_sandweiss": {

@@ -549,3 +549,19 @@ Sources: Ivy Steinberg's 2021 "Descendants of Boruch Greenwald" chart, and Baruc
 - Barry Warren Kling's first wife is Barbara Walts, mother of Rebecca Ellen Kling and Sara Ann Kling. His second wife is Lynne Kottmeier. Susan and Kevin Michael Reardon's sons are Adam Paul Reardon and Jason Samuel Reardon. Adam's wife is Michelle LaCaria Reardon, and their son is Trevor James Reardon.
 - Kay Sue and Gerald Morton Sandweiss's five children now have the spouses and children named on the chart and the list: Charla and Robert Hutkins; Ellen and John Riegerix; David and Lana Blackburn Tuck; Barry and Dana Friedman; Brent and Wendy Roemer.
 - Glenda Gerstein's birth date is February 18, 1938. Leif is Leif Johnson. Julie Ann DeBlasi, Bluma Greenwald (1897 to 1983), Morris Greenwald (February 25, 1901 to 1986), Belle Erlich (1908 to 1967), Leah Weinhaus (born 1911), Bertha Rose Ketay (born March 26, 1912, Peoria), and Keila Furer, also Forer, are updated. Boruch Greenwald's death date stays September 30, 1936.
+
+## Verified death dates, career bios, and LinkedIn links, Dec 29 2026
+
+Verified obituaries, public career pages, and LinkedIn profiles for people already added from the 2021 Steinberg chart and Baruch family list. Person ids stay the same. No new people were added. The print posters were not changed. The snapshot was regenerated on purpose. These people are on Jerry and Gigi's side.
+
+- **Bernard (Bernie) Steinberg** (`bernie_steinberg`): died January 14, 2024, age 78. Former longtime executive director of Harvard Hillel. The Berger Memorial Chapel notice names a granddaughter, Zoya. Whether Adena or Avi is Zoya's parent is still to be confirmed, so Zoya is not a separate person. Sources: https://www.dignitymemorial.com/obituaries/st-louis-mo/bernard-steinberg-11630070 , https://www.jta.org/2024/01/16/obituaries/bernie-steinberg-78-a-harvard-hillel-director-who-promoted-pluralism-and-courted-controversy-to-the-end , https://www.thecrimson.com/article/2024/2/7/bernie-steinberg-obituary/
+- **David Lawrence Sandweiss** (`david_sandweiss`): died May 2005, age 49, of Liberty, Missouri. The earlier "Date unknown" died line is replaced. The Kansas City Star family notice gives May 9, 2005, and names wife Lana and twin daughters Abbi and Carli. Source: https://www.legacy.com/us/obituaries/kansascity/name/david-sandweiss-obituary?id=4127376
+- **Edna Wool** (`edna_wool`): died February 28, 2002. WikiTree and Find a Grave give that date. The tree keeps the chart birth date, December 8, 1913. Source: https://www.wikitree.com/wiki/Wool-222
+- **Andy Margolis** (`andy_margolis`): Draper and Kramer, Northbrook, IL. LinkedIn `https://www.linkedin.com/in/andymargolis`
+- **Anna Beth Hutkins** (`anna_hutkins`): Union Bank & Trust, Lincoln, NE; University of Nebraska-Lincoln. LinkedIn `https://www.linkedin.com/in/anna-hutkins-57053693`
+- **Avraham Simcha (Avi) Steinberg** (`avi_steinberg`): Nonfiction lecturer at the University of Chicago. https://creativewriting.uchicago.edu/people/avi-steinberg
+- **Adena Rachel (Adina) Steinberg** (`adena_steinberg`): Clinical psychologist in Brooklyn, NY
+- **Robert Hutkins** (`robert_hutkins`): Emeritus food science professor at the University of Nebraska-Lincoln
+- **Ethan Mathew Sandweiss** (`ethan_sandweiss`): Public-radio journalist in Bloomington, IN
+- **Tara Elizabeth Steinberg** (`tara_steinberg`): Actor in Brooklyn, NY
+- **Barbara Walts** (`barbara_walts`): Licensed clinical social worker in Columbia, MO
