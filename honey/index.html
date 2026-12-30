@@ -69,7 +69,58 @@
     <p class="muted small">Tap a branch to highlight it.</p>
     <div id="legendItems"></div>
   </details>
+
+  <section id="fanStage" class="fan-stage" hidden aria-label="Ancestor fan chart">
+    <svg id="fanSvg" role="img" aria-label="Ancestor fan chart"></svg>
+    <div id="fanLegend" class="fan-legend"></div>
+    <p id="fanRootLabel" class="fan-root-label"></p>
+  </section>
+  <section id="artifactsView" class="mode-view" hidden aria-label="Artifacts"></section>
+  <section id="timelineView" class="mode-view" hidden aria-label="Timeline"></section>
+  <section id="placesView" class="mode-view places-view" hidden aria-label="Places"></section>
+  <section id="summaryView" class="mode-view summary-view" hidden aria-label="Summary"></section>
 </main>
+
+<nav id="modeNav" class="mode-nav" aria-label="Family views">
+  <button type="button" data-mode="tree" class="on" aria-pressed="true">Tree</button>
+  <button type="button" data-mode="artifacts" aria-pressed="false">Artifacts</button>
+  <button type="button" data-mode="timeline" aria-pressed="false">Timeline</button>
+  <button type="button" data-mode="places" aria-pressed="false">Places</button>
+  <button type="button" data-mode="summary" aria-pressed="false">Summary</button>
+</nav>
+
+<div id="layoutSwitch" class="layout-switch" role="group" aria-label="Tree layout">
+  <button type="button" data-layout="tree" class="on">Tree</button>
+  <button type="button" data-layout="fan">Fan chart</button>
+</div>
+<div id="fanControls" class="fan-controls" hidden>
+  <button type="button" id="fanBack" class="btn small">Back</button>
+  <button type="button" id="fanHome" class="btn small">Root</button>
+  <button type="button" class="btn small fan-to-tree" data-layout="tree">Tree</button>
+  <label>Depth <input id="fanDepth" type="range" min="2" max="6" value="5"> <span id="fanDepthLabel">5 generations</span></label>
+  <div class="fan-zoom">
+    <button type="button" id="fanZoomOut" aria-label="Zoom fan out">−</button>
+    <span id="fanZoomLabel">100%</span>
+    <button type="button" id="fanZoomIn" aria-label="Zoom fan in">+</button>
+  </div>
+</div>
+<div id="fanTip" class="fan-tip" hidden></div>
+
+<div id="docViewer" class="doc-viewer" hidden>
+  <div class="doc-bar">
+    <button type="button" id="docClose" aria-label="Close viewer">&times;</button>
+    <span id="docCount"></span>
+    <div class="doc-tools">
+      <button type="button" id="docZoomOut" aria-label="Zoom out">−</button>
+      <button type="button" id="docZoomIn" aria-label="Zoom in">+</button>
+      <button type="button" id="docInfoBtn" aria-label="Document info">i</button>
+    </div>
+  </div>
+  <button type="button" id="docPrev" class="doc-nav prev" aria-label="Previous artifact">‹</button>
+  <div id="docStage" class="doc-stage"></div>
+  <button type="button" id="docNext" class="doc-nav next" aria-label="Next artifact">›</button>
+  <aside id="docInfo" class="doc-info"></aside>
+</div>
 
 <aside id="card" class="card" hidden aria-live="polite" aria-label="Person details">
   <div class="grip" aria-hidden="true"></div>
@@ -108,6 +159,8 @@
 <script>window.TREE_VIEW = 'honey';</script>
 <script src="../data.js"></script>
 <script src="../family.js"></script>
+<script src="../atlas.js"></script>
 <script src="../app.js"></script>
+<script src="../views.js"></script>
 </body>
 </html>

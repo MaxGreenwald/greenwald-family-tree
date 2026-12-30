@@ -351,17 +351,41 @@
     facts.push(['Generation', GEN_NAMES[pos[id].gen] || pos[id].gen]);
     if (label === 'not linked') facts.push(['Relationship', 'Not linked to ' + focusName() + ' yet']);
     const photo = photoSrc(p);
+    const extras = (window.Views && Views.profileExtras) ? Views.profileExtras(id) : { path: [], arts: [], life: [] };
+    const pathHtml = extras.path.length ? `<details class="path-box"><summary>Relationship path to ${esc(focusName())}</summary><ol>${extras.path.map(step => `<li><button class="chip" data-go="${esc(step.id)}">${esc(step.name)}</button></li>`).join('')}</ol></details>` : '';
+    const artHtml = extras.arts.length ? `<h3>Artifacts</h3><div class="art-strip">${extras.arts.map(a => `<button type="button" data-art-open="${esc(a.id)}" title="${esc(a.publication || a.title)}"><img src="${esc(assetSrc(a.image))}" alt=""></button>`).join('')}</div>` : '';
+    const lifeHtml = extras.life.length ? `<h3>Life events</h3><ul class="life-list">${extras.life.map(ev => `<li><b>${esc(ev.title)}</b><div class="muted small">${esc(ev.date || ev.year || '')}${ev.place ? ' · ' + esc(ev.place) : ''}</div>${ev.image ? `<img class="life-preview" src="${esc(assetSrc(ev.image))}" alt="">` : ''}</li>`).join('')}</ul>` : '';
+    const years = [born, p.died].filter(Boolean).join(' – ');
     cardBody.innerHTML = `
       <div class="hero"><div class="avatar" style="background:${color(id)}">${photo ? `<img src="${esc(photo)}" alt="">` : esc(p.initials)}</div>
-      <div><h2>${esc(p.name)}</h2><span class="tag rel-label">${esc(isYou(id) ? 'YOU' : titleCase(label))}</span></div></div>
+      <div><h2>${esc(p.name)}</h2><span class="tag rel-label">${esc(isYou(id) ? 'YOU' : titleCase(label))}</span>${years ? `<div class="muted small">${esc(years)}</div>` : ''}</div></div>
       ${photoCreditHtml(p)}
-      ${storiesSection(id, p)}
-      ${p.notes ? `<div class="note">${esc(p.notes)}</div>` : ''}
-      <dl class="facts">${facts.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
-      ${group('Parents', G.parents[id])}${group(G.spouses[id].length > 1 ? 'Partners' : 'Partner', G.spouses[id])}
-      ${group('Siblings', G.siblings[id])}${group('Children', G.children[id])}
-      ${linksSection(p)}
-      ${!G.parents[id].length && !G.children[id].length && !G.spouses[id].length && !G.siblings[id].length ? '<p class="muted small">Not yet connected to anyone else in the tree.</p>' : ''}
+      ${pathHtml}
+      <div class="card-tabs" role="tablist">
+        <button type="button" class="on" data-tab="story" role="tab" aria-selected="true">Story</button>
+        <button type="button" data-tab="family" role="tab" aria-selected="false">Family</button>
+        <button type="button" data-tab="sources" role="tab" aria-selected="false">Sources</button>
+        <button type="button" data-tab="notes" role="tab" aria-selected="false">Notes</button>
+      </div>
+      <div class="card-pane" data-pane="story">
+        ${p.notes ? `<div class="note">${esc(p.notes)}</div>` : '<p class="muted small">No story note is stored for this person.</p>'}
+        ${artHtml}${lifeHtml}
+        <dl class="facts">${facts.filter(([k]) => k === 'Born' || k === 'Died' || k === 'Né').map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
+      </div>
+      <div class="card-pane" data-pane="family" hidden>
+        ${group('Parents', G.parents[id])}${group(G.spouses[id].length > 1 ? 'Partners' : 'Partner', G.spouses[id])}
+        ${group('Siblings', G.siblings[id])}${group('Children', G.children[id])}
+        ${!G.parents[id].length && !G.children[id].length && !G.spouses[id].length && !G.siblings[id].length ? '<p class="muted small">Not yet connected to anyone else in the tree.</p>' : ''}
+      </div>
+      <div class="card-pane" data-pane="sources" hidden>
+        ${storiesSection(id, p)}
+        ${linksSection(p)}
+        ${p.sources && p.sources.length ? `<h3>Sources</h3><ul class="links">${p.sources.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : '<p class="muted small">No source list is stored for this person.</p>'}
+      </div>
+      <div class="card-pane" data-pane="notes" hidden>
+        ${p.notes ? `<div class="note">${esc(p.notes)}</div>` : '<p class="muted small">No notes yet.</p>'}
+        <dl class="facts">${facts.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
+      </div>
       <div class="row">${!isYou(id) ? `<button class="btn primary small" data-rel="${id}">How is ${esc(p.name.split(' ')[0])} related to ${esc(focusName())}?</button><button class="btn small" data-root="${id}">Center on this person</button>` : ''}<button class="btn small" data-share="${id}">Share</button></div>`;
   }
   function select(id, { fly = true, push = true } = {}) {
@@ -377,6 +401,19 @@
   function closeCard() { card.hidden = true; document.body.classList.remove('card-open'); current = null; clearHL(); history.replaceState(null, '', location.pathname + location.search); }
   $('#cardClose').onclick = closeCard;
   card.addEventListener('click', e => {
+    const tab = e.target.closest('[data-tab]');
+    if (tab) {
+      cardBody.querySelectorAll('[data-tab]').forEach(b => { const on = b === tab; b.classList.toggle('on', on); b.setAttribute('aria-selected', String(on)); });
+      cardBody.querySelectorAll('[data-pane]').forEach(p => { p.hidden = p.dataset.pane !== tab.dataset.tab; });
+      return;
+    }
+    const art = e.target.closest('[data-art-open]');
+    if (art && window.__views) {
+      const catalog = Atlas.artifactsCatalog(FAM, typeof CLIPPINGS === 'undefined' ? [] : CLIPPINGS);
+      const idx = catalog.findIndex(a => a.id === art.dataset.artOpen);
+      if (idx >= 0) { __views.showMode('artifacts'); __views.openViewer(idx); }
+      return;
+    }
     const go = e.target.closest('[data-go]'); if (go) { if (!$('#list').hidden) setView('tree'); select(go.dataset.go); }
     const r = e.target.closest('[data-rel]'); if (r) openRel(ME, r.dataset.rel);
     const as = e.target.closest('[data-root]'); if (as) viewAs(as.dataset.root);
@@ -404,7 +441,7 @@
     results.innerHTML = hits.length ? hits.map((r, i) => `<li role="option" id="opt${i}" data-id="${r.id}" aria-selected="${i === hi}"><span class="dot" style="background:${color(r.id)}">${esc(FAM[r.id].initials)}</span><span><div class="r1">${esc(displayName(r.id))}</div><div class="r2"><span class="rel-label">${esc(titleCase(relOf(r.id)))}</span>${FAM[r.id].notes ? ' · ' + esc(FAM[r.id].notes) : ''}</div></span></li>`).join('') : '<li class="muted">No one by that name yet</li>';
     results.hidden = false; input.setAttribute('aria-expanded', 'true');
   };
-  const pick = id => { input.value = ''; results.hidden = true; input.blur(); if (!$('#list').hidden) setView('tree'); select(id, { fly: true }); };
+  const pick = id => { input.value = ''; results.hidden = true; input.blur(); if (window.__views && __views.state.mode !== 'tree') __views.showMode('tree'); if (!$('#list').hidden) setView('tree'); select(id, { fly: true }); };
   input.addEventListener('input', showResults);
   input.addEventListener('keydown', e => {
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); hi = (hi + (e.key === 'ArrowDown' ? 1 : -1) + hits.length) % Math.max(1, hits.length); [...results.children].forEach((li, i) => li.setAttribute('aria-selected', i === hi)); input.setAttribute('aria-activedescendant', 'opt' + hi); }
@@ -412,6 +449,7 @@
     else if (e.key === 'Escape') { input.value = ''; showResults(); input.blur(); }
   });
   results.addEventListener('pointerdown', e => { const li = e.target.closest('li[data-id]'); if (li) { e.preventDefault(); pick(li.dataset.id); } });
+  results.addEventListener('click', e => { const li = e.target.closest('li[data-id]'); if (li) pick(li.dataset.id); });
   input.addEventListener('blur', () => setTimeout(() => { results.hidden = true; }, 150));
 
   // ---------- Legend / branch filter ----------
@@ -445,6 +483,7 @@
     $('#viewTree').classList.toggle('on', tree); $('#viewList').classList.toggle('on', !tree);
     $('#viewTree').setAttribute('aria-pressed', tree); $('#viewList').setAttribute('aria-pressed', !tree);
     document.querySelector('.zoom').style.display = tree ? '' : 'none'; $('#legend').style.display = tree ? '' : 'none';
+    if (window.__views) __views.showMode(tree ? 'tree' : 'list');
     if (tree && current) select(current);
   }
   $('#viewTree').onclick = () => setView('tree'); $('#viewList').onclick = () => setView('list');
@@ -576,7 +615,7 @@
       case 'ArrowRight': view.x -= step; apply(); break;
       case 'ArrowUp': if (!e.target.closest('.node')) { view.y += step; apply(); e.preventDefault(); } break;
       case 'ArrowDown': if (!e.target.closest('.node')) { view.y -= step; apply(); e.preventDefault(); } break;
-      case 'Escape': if (!card.hidden) closeCard(); else clearHL(); break;
+      case 'Escape': if ($('#docViewer') && !$('#docViewer').hidden) $('#docClose').click(); else if (!card.hidden) closeCard(); else clearHL(); break;
       case '?': $('#helpDialog').showModal(); break;
     }
   });
@@ -587,5 +626,5 @@
   if (initial) { select(initial, { fly: false, push: false }); flyTo(pos[initial].x, pos[initial].y, 0.9, 0); }
   else homeView(0);
   addEventListener('hashchange', () => { const id = fromHash(); if (id && id !== current) select(id); });
-  window.__tree = { view, pos, select, fitAll, homeView, openRel, G }; // for tests
+  window.__tree = { view, pos, select, fitAll, homeView, openRel, G, FAM, LINKS, ME, FOCUS, setView }; // for tests
 })();
