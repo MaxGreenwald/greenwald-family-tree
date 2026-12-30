@@ -419,7 +419,7 @@ Bela is Gedalyah and Soszia Weinhaus's daughter, left in Lida when Soszia sailed
 - **Isaac (Ajzyk) Berdowski**: son of Bela and Gesiel, Gerald Greenwald's first cousin. Born August 1, 1928. Died January 25, 2009. Buried at Kehal Israel Memorial Park, Beth Ora section, line 16, grave 60.
 - **Rita (Wapia) Berdowski**: Isaac's wife. Born July 3, 1935. Died November 21, 2020. Buried beside Isaac, grave 58.
 - **Max, Alan, and Andy Berdowski**: Isaac and Rita's sons. Alan's wife Alane and Andy's wife Joelle are added. Max has no spouse in the notice.
-- **Grandchildren Hannah, Noah, Sarah, Ethan, Gary, Bailey, and Ashley**: named in Isaac's notice. The notice does not say which son is the parent. They hang from an unnamed parent, `(parent not stated) Berdowski`, so they stay connected without being assigned to Max, Alan, or Andy. They may not all be siblings.
+- **Grandchildren Hannah, Noah, Sarah, Ethan, Gary, Bailey, and Ashley**: named in Isaac's notice. The notice does not say which son is the parent. They first hung from an unnamed parent so they stayed connected without being assigned to Max, Alan, or Andy. Aunt Suzanne Greenwald later identified the parents; see the Dec 30, 2026 section.
 
 ## Waves 5, 6, and 7 primary records, Dec 27 2026
 
@@ -523,7 +523,7 @@ Verified LinkedIn career, education, location, and profile URL details for livin
 - **Fred Weinhaus** (`fred_weinhaus`): LinkedIn `https://www.linkedin.com/in/fred-weinhaus-ba4311344/`. Of Sunnyvale, CA. Existing notes stay. No physicist identification was added.
 - **Jaime (Weinhaus) Wilensky**: named in David Weinhaus's note as a grandchild. The notices do not say which son is her parent, so she is not a separate person. Of Charlotte, NC. Digital Creator and UX Leader. Southern Company, 22+ years: HR Solutions Support Supervisor, December 2024 to present; previously HR Web/UX Analyst in Atlanta, 2004 to 2025; earlier contract web developer at Georgia Power, 2002 to 2004. Education: Michigan State University. LinkedIn `https://www.linkedin.com/in/jwilensky/`.
 - **Andy (Andrew) Berdowski** (`andy_berdowski`): LinkedIn `https://www.linkedin.com/in/andrew-berdowski-7823b26/`. Of Greater Montreal, QC. President at Traxide Global, an importer, November 2011 to present. Earlier Montreal roles at Garita Enterprises, 2009 to 2015; Beyond the Rack, 2013 to 2014; and Apex Garment, 1998 to 2012. Education: McGill University. The existing Apex Garment 2000 note stays. Wife Joelle stays. LinkedIn mutual connections include Gary Berdowski.
-- **Sarah Berdowski** (`sarah_berdowski`): LinkedIn `https://www.linkedin.com/in/s-berdowski/`. Of Canada. University of Toronto, sustainability. Associated with Ontario Teachers' Pension Plan. Parent among Max, Alan, and Andy stays unstated. LinkedIn mutual connections include Gary Berdowski.
+- **Sarah Berdowski** (`sarah_berdowski`): LinkedIn `https://www.linkedin.com/in/s-berdowski/`. Of Canada. University of Toronto, sustainability. Associated with Ontario Teachers' Pension Plan. LinkedIn mutual connections include Gary Berdowski. Parentage was still unstated at this LinkedIn pass; Aunt Suzanne Greenwald later named Alan as the parent.
 - **Matthew Levison** (`matthew_levison`): President, Delmar Mortgage, St. Louis, MO. The tree keeps Matthew Levison. Wife April stays.
 - **Henry Levison** (`henry_levison`): EVP and Loan Officer, Delmar Mortgage, Chesterfield, MO. Wife Jamie stays.
 - **Samantha Levison** (`samantha_levison`): LinkedIn `https://www.linkedin.com/in/samantha-levison-b36159198/`. Librarian, Brentwood Public Library, St. Louis, MO.
@@ -578,3 +578,12 @@ Verified LinkedIn career, education, location, and profile URL details from Max'
 - **Abbi Sandweiss** (`abbi_sandweiss`): LinkedIn `https://www.linkedin.com/in/abbi-sandweiss-99778a1a9/`. Of Austin, TX. Director of School Partnerships at Toddle. Also Director of Sales & Business Development since May 2024. Education: University of Missouri-Columbia.
 - **Carli Sandweiss** (`carli_sandweiss`): LinkedIn `https://www.linkedin.com/in/csandweiss/`. Of Los Angeles, CA. Post Producer at Clockwork Post Production since March 2025.
 - **Ethan Mathew Sandweiss** (`ethan_sandweiss`): LinkedIn `https://www.linkedin.com/in/ethan-sandweiss/`. Senior News Multimedia Journalist at Indiana Public Media / WTIU / WFIU. The existing public-radio journalist note, Bloomington, IN, and the Indiana Public Media profile stay.
+
+## Berdowski grandchildren re-parented, Dec 30 2026
+
+Aunt Suzanne Greenwald replied on December 30, 2026, and named the parent of each of Isaac and Rita Berdowski's seven grandchildren. This is a re-parenting of people already on the tree. No duplicate people were added. The placeholder parent `berdowski_u`, `(parent not stated) Berdowski`, is removed. Person count is 476. The snapshot was regenerated on purpose. These people are on Jerry and Gigi's side. The tree keeps the spelling Sarah, matching Isaac Berdowski's 2009 obituary. Aunt Suzanne's email printed Saran.
+
+- **Hannah Berdowski** and **Noah Berdowski**: children of Max (Maxwell) Berdowski. Max has no spouse on the tree, so the couple is `['max_berdowski', null, ['hannah_berdowski', 'noah_berdowski']]`.
+- **Sarah Berdowski** and **Ethan Berdowski**: children of Alan Berdowski. They sit on Alan and Alane's existing couple.
+- **Gary Berdowski**, **Bailey Berdowski**, and **Ashley Berdowski**: children of Andy (Andrew) Berdowski. They sit on Andy and Joelle's existing couple.
+- Notes on the seven grandchildren, and on Isaac, Max, Alan, and Andy, cite Aunt Suzanne Greenwald (Dec 2026). Isaac's 2009 notice still does not name the parents; the family identification is Suzanne's.

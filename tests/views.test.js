@@ -9,8 +9,8 @@ const A = require('../atlas.js');
 
 const G = F.buildGraph(PEOPLE, COUPLES);
 
-test('family data still has 477 people', () => {
-  assert.strictEqual(Object.keys(PEOPLE).length, 477);
+test('family data still has 476 people', () => {
+  assert.strictEqual(Object.keys(PEOPLE).length, 476);
 });
 
 test('fan chart roots on Max and colors the four grandparent quadrants', () => {
@@ -97,7 +97,7 @@ test('artifacts catalog includes scans, photos, and citations without inventing 
 
 test('summary chapters stay tied to stored notes', () => {
   const model = A.summaryModel(PEOPLE, CLIPPINGS);
-  assert.strictEqual(model.people, 477);
+  assert.strictEqual(model.people, 476);
   assert.match(model.title, /Greenwald, Gerstein, Hoffman/);
   const jerry = model.chapters.find(c => c.id === 'gerald');
   assert.strictEqual(jerry.body, PEOPLE.gerald.notes);
