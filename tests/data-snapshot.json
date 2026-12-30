@@ -1186,11 +1186,12 @@
       "gender": "M",
       "born": "Aug 1, 1928 (stone & cemetery index; Aug 1, 1929 on 1951 IRO roll), Bialystok",
       "died": "Jan 25, 2009, Montreal, Quebec",
-      "notes": "Son of Bela and Gesiel. Gerald Greenwald's first cousin. Knitter on the 1951 IRO roll. Later a Montreal garment executive at Maxray Clothes Manufacturing Ltd. and president of Les Confections Apex Inc. Died January 25, 2009. The January 27, 2009 Montreal Gazette notice names wife Rita Wapia, sons Max, Alan (Alane), and Andy (Joelle), and grandchildren Hannah, Noah, Sarah, Ethan, Gary, Bailey, and Ashley. The notice does not say which son is the parent of each grandchild. Buried January 27, 2009 at Kehal Israel Memorial Park, Dollard-des-Ormeaux, Beth Ora section, line 16, grave 60. Hebrew stone: Yitzchak bar R. Getzel. JRI-Poland's Lodz Survivors list names Ajzyk Berdowski, born 1929, with a Lida address. Yad Vashem survivor register id 6125912 lists Ajzyk Berdowski in Lodz in 1945.",
+      "notes": "Son of Bela and Gesiel. Gerald Greenwald's first cousin. Knitter on the 1951 IRO roll. Later a Montreal garment executive at Maxray Clothes Manufacturing Ltd. and president of Les Confections Apex Inc. Died January 25, 2009. The January 27, 2009 Montreal Gazette notice names wife Rita Wapia, sons Max, Alan (Alane), and Andy (Joelle), and grandchildren Hannah, Noah, Sarah, Ethan, Gary, Bailey, and Ashley. The notice does not say which son is the parent of each grandchild. Aunt Suzanne Greenwald (Dec 2026) identified the parents: Hannah and Noah are Max's children; Sarah and Ethan are Alan's; Gary, Bailey, and Ashley are Andy's. Buried January 27, 2009 at Kehal Israel Memorial Park, Dollard-des-Ormeaux, Beth Ora section, line 16, grave 60. Hebrew stone: Yitzchak bar R. Getzel. JRI-Poland's Lodz Survivors list names Ajzyk Berdowski, born 1929, with a Lida address. Yad Vashem survivor register id 6125912 lists Ajzyk Berdowski in Lodz in 1945.",
       "sources": [
         "Montreal Gazette",
         "Kehal Israel cemetery index",
-        "JRI-Poland"
+        "JRI-Poland",
+        "Aunt Suzanne Greenwald"
       ],
       "links": [
         {
@@ -1229,7 +1230,10 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "weinhaus",
       "gender": "M",
-      "notes": "Son of Isaac and Rita Berdowski, named in Isaac's 2009 Montreal Gazette obituary. No dates were given."
+      "notes": "Son of Isaac and Rita Berdowski, named in Isaac's 2009 Montreal Gazette obituary. Father of Hannah and Noah Berdowski, per Aunt Suzanne Greenwald (Dec 2026). No dates were given.",
+      "sources": [
+        "Aunt Suzanne Greenwald"
+      ]
     },
     "alan_berdowski": {
       "name": "Alan Berdowski",
@@ -1237,7 +1241,10 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "weinhaus",
       "gender": "M",
-      "notes": "Son of Isaac and Rita Berdowski, named with wife Alane in Isaac's 2009 obituary. No dates were given."
+      "notes": "Son of Isaac and Rita Berdowski, named with wife Alane in Isaac's 2009 obituary. Father of Sarah and Ethan Berdowski, per Aunt Suzanne Greenwald (Dec 2026). No dates were given.",
+      "sources": [
+        "Aunt Suzanne Greenwald"
+      ]
     },
     "alane_berdowski": {
       "name": "Alane Berdowski",
@@ -1253,9 +1260,10 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "weinhaus",
       "gender": "M",
-      "notes": "Son of Isaac and Rita Berdowski, named with wife Joelle in Isaac's 2009 obituary. Director of Apex Garment 2000 Inc. / Les Confections Apex 2000 Inc. No dates were given. LinkedIn lists him as Andrew Berdowski. Of Greater Montreal, QC. President at Traxide Global, an importer, November 2011 to present. Earlier Montreal roles at Garita Enterprises, 2009 to 2015; Beyond the Rack, 2013 to 2014; and Apex Garment, 1998 to 2012. Education: McGill University. LinkedIn mutual connections include Gary Berdowski. No birth date is recorded here.",
+      "notes": "Son of Isaac and Rita Berdowski, named with wife Joelle in Isaac's 2009 obituary. Father of Gary, Bailey, and Ashley Berdowski, per Aunt Suzanne Greenwald (Dec 2026). Director of Apex Garment 2000 Inc. / Les Confections Apex 2000 Inc. No dates were given. LinkedIn lists him as Andrew Berdowski. Of Greater Montreal, QC. President at Traxide Global, an importer, November 2011 to present. Earlier Montreal roles at Garita Enterprises, 2009 to 2015; Beyond the Rack, 2013 to 2014; and Apex Garment, 1998 to 2012. Education: McGill University. LinkedIn mutual connections include Gary Berdowski. No birth date is recorded here.",
       "sources": [
-        "LinkedIn"
+        "LinkedIn",
+        "Aunt Suzanne Greenwald"
       ],
       "links": [
         {
@@ -1272,20 +1280,16 @@
       "gender": "F",
       "notes": "Wife of Andy Berdowski. No dates were given."
     },
-    "berdowski_u": {
-      "name": "(parent not stated) Berdowski",
-      "initials": "B",
-      "rel": "2ND COUSIN ONCE REMOVED",
-      "branch": "weinhaus",
-      "notes": "Child of Isaac and Rita Berdowski. Isaac's January 27, 2009 Montreal Gazette notice names grandchildren Hannah, Noah, Sarah, Ethan, Gary, Bailey, and Ashley, and does not say whether Max, Alan, or Andy is the parent. This unnamed parent keeps those grandchildren connected without assigning them to one of the three sons. They may not all be siblings."
-    },
     "hannah_berdowski": {
       "name": "Hannah Berdowski",
       "initials": "HB",
       "rel": "3RD COUSIN",
       "branch": "weinhaus",
       "gender": "F",
-      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+      "notes": "Daughter of Max (Maxwell) Berdowski and grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Aunt Suzanne Greenwald (Dec 2026) identified Max as the parent.",
+      "sources": [
+        "Aunt Suzanne Greenwald"
+      ]
     },
     "noah_berdowski": {
       "name": "Noah Berdowski",
@@ -1293,7 +1297,10 @@
       "rel": "3RD COUSIN",
       "branch": "weinhaus",
       "gender": "M",
-      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+      "notes": "Son of Max (Maxwell) Berdowski and grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Aunt Suzanne Greenwald (Dec 2026) identified Max as the parent.",
+      "sources": [
+        "Aunt Suzanne Greenwald"
+      ]
     },
     "sarah_berdowski": {
       "name": "Sarah Berdowski",
@@ -1301,9 +1308,10 @@
       "rel": "3RD COUSIN",
       "branch": "weinhaus",
       "gender": "F",
-      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated. Of Canada. University of Toronto, sustainability. Associated with Ontario Teachers' Pension Plan. LinkedIn mutual connections include Gary Berdowski. No birth date is recorded here.",
+      "notes": "Daughter of Alan Berdowski and grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. The tree keeps the spelling Sarah, matching that notice. Aunt Suzanne Greenwald (Dec 2026) identified Alan as the parent. Of Canada. University of Toronto, sustainability. Associated with Ontario Teachers' Pension Plan. LinkedIn mutual connections include Gary Berdowski. No birth date is recorded here.",
       "sources": [
-        "LinkedIn"
+        "LinkedIn",
+        "Aunt Suzanne Greenwald"
       ],
       "links": [
         {
@@ -1318,7 +1326,10 @@
       "rel": "3RD COUSIN",
       "branch": "weinhaus",
       "gender": "M",
-      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+      "notes": "Son of Alan Berdowski and grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Aunt Suzanne Greenwald (Dec 2026) identified Alan as the parent.",
+      "sources": [
+        "Aunt Suzanne Greenwald"
+      ]
     },
     "gary_berdowski": {
       "name": "Gary Berdowski",
@@ -1326,7 +1337,10 @@
       "rel": "3RD COUSIN",
       "branch": "weinhaus",
       "gender": "M",
-      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+      "notes": "Son of Andy (Andrew) Berdowski and grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Aunt Suzanne Greenwald (Dec 2026) identified Andy as the parent.",
+      "sources": [
+        "Aunt Suzanne Greenwald"
+      ]
     },
     "bailey_berdowski": {
       "name": "Bailey Berdowski",
@@ -1334,7 +1348,10 @@
       "rel": "3RD COUSIN",
       "branch": "weinhaus",
       "gender": "F",
-      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+      "notes": "Daughter of Andy (Andrew) Berdowski and grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Aunt Suzanne Greenwald (Dec 2026) identified Andy as the parent.",
+      "sources": [
+        "Aunt Suzanne Greenwald"
+      ]
     },
     "ashley_berdowski": {
       "name": "Ashley Berdowski",
@@ -1342,7 +1359,10 @@
       "rel": "3RD COUSIN",
       "branch": "weinhaus",
       "gender": "F",
-      "notes": "Grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Parent among Max, Alan, and Andy is not stated."
+      "notes": "Daughter of Andy (Andrew) Berdowski and grandchild of Isaac and Rita Berdowski, named in Isaac's January 27, 2009 Montreal Gazette obituary. Aunt Suzanne Greenwald (Dec 2026) identified Andy as the parent.",
+      "sources": [
+        "Aunt Suzanne Greenwald"
+      ]
     },
     "harold_k": {
       "name": "Harold Kapstein",
@@ -7792,28 +7812,29 @@
       [
         "max_berdowski",
         "alan_berdowski",
-        "andy_berdowski",
-        "berdowski_u"
+        "andy_berdowski"
+      ]
+    ],
+    [
+      "max_berdowski",
+      null,
+      [
+        "hannah_berdowski",
+        "noah_berdowski"
       ]
     ],
     [
       "alan_berdowski",
       "alane_berdowski",
-      []
+      [
+        "sarah_berdowski",
+        "ethan_berdowski"
+      ]
     ],
     [
       "andy_berdowski",
       "joelle_berdowski",
-      []
-    ],
-    [
-      "berdowski_u",
-      null,
       [
-        "hannah_berdowski",
-        "noah_berdowski",
-        "sarah_berdowski",
-        "ethan_berdowski",
         "gary_berdowski",
         "bailey_berdowski",
         "ashley_berdowski"

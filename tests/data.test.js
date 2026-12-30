@@ -1139,18 +1139,19 @@ test('Dec 28 Wave 2 LinkedIn profiles for living relatives', () => {
   assert.match(PEOPLE.andy_berdowski.notes, /McGill University/);
   assert.match(PEOPLE.andy_berdowski.notes, /Gary Berdowski/);
   assert.ok(has('andy_berdowski', 'https://www.linkedin.com/in/andrew-berdowski-7823b26/'));
-  assert.deepStrictEqual(PEOPLE.andy_berdowski.sources, ['LinkedIn']);
+  assert.deepStrictEqual(PEOPLE.andy_berdowski.sources, ['LinkedIn', 'Aunt Suzanne Greenwald']);
 
   assert.strictEqual(PEOPLE.sarah_berdowski.name, 'Sarah Berdowski');
-  assert.deepStrictEqual([...G.parents.sarah_berdowski], ['berdowski_u']);
+  assert.deepStrictEqual([...G.parents.sarah_berdowski].sort(), ['alan_berdowski', 'alane_berdowski']);
   assert.ok(!PEOPLE.sarah_berdowski.born);
-  assert.match(PEOPLE.sarah_berdowski.notes, /Parent among Max, Alan, and Andy is not stated/);
+  assert.match(PEOPLE.sarah_berdowski.notes, /Daughter of Alan Berdowski/);
+  assert.match(PEOPLE.sarah_berdowski.notes, /Aunt Suzanne Greenwald \(Dec 2026\)/);
   assert.match(PEOPLE.sarah_berdowski.notes, /Of Canada/);
   assert.match(PEOPLE.sarah_berdowski.notes, /University of Toronto/);
   assert.match(PEOPLE.sarah_berdowski.notes, /Ontario Teachers' Pension Plan/);
   assert.match(PEOPLE.sarah_berdowski.notes, /Gary Berdowski/);
   assert.ok(has('sarah_berdowski', 'https://www.linkedin.com/in/s-berdowski/'));
-  assert.deepStrictEqual(PEOPLE.sarah_berdowski.sources, ['LinkedIn']);
+  assert.deepStrictEqual(PEOPLE.sarah_berdowski.sources, ['LinkedIn', 'Aunt Suzanne Greenwald']);
 
   assert.strictEqual(PEOPLE.matthew_levison.name, 'Matthew Levison');
   assert.deepStrictEqual([...G.parents.matthew_levison].sort(), ['marilyn_levison', 'marty_levison']);
@@ -1281,7 +1282,7 @@ test('Dec 28 Wave 2 LinkedIn profiles for living relatives', () => {
 test('Dec 29 Steinberg chart and Baruch family list', () => {
   const G = F.buildGraph(PEOPLE, COUPLES);
   const term = id => F.describe(G, PEOPLE, 'max', id).term;
-  assert.strictEqual(Object.keys(PEOPLE).length, 477);
+  assert.strictEqual(Object.keys(PEOPLE).length, 476);
   assert.strictEqual(PEOPLE.chaika_steinberg.name, 'Ida (Chaika) (Greenwald) Steinberg');
   assert.strictEqual(PEOPLE.chaika_steinberg.born, 'abt. 1887');
   assert.strictEqual(PEOPLE.chaika_steinberg.died, '1972');
@@ -1490,4 +1491,47 @@ test('Dec 29 high-confidence LinkedIn profiles for eight living relatives', () =
   });
   assert.doesNotMatch(blob, /\u2014/);
   assert.doesNotMatch(blob, /unconfirmed/i);
+});
+
+test('Dec 30 Berdowski grandchildren re-parented from Aunt Suzanne', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const term = id => F.describe(G, PEOPLE, 'max', id).term;
+  assert.ok(!PEOPLE.berdowski_u);
+  assert.strictEqual(Object.keys(PEOPLE).length, 476);
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'isaac_berdowski' && c[1] === 'rita_berdowski')[2], ['max_berdowski', 'alan_berdowski', 'andy_berdowski']);
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'max_berdowski' && c[1] === null)[2], ['hannah_berdowski', 'noah_berdowski']);
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'alan_berdowski' && c[1] === 'alane_berdowski')[2], ['sarah_berdowski', 'ethan_berdowski']);
+  assert.deepStrictEqual(COUPLES.find(c => c[0] === 'andy_berdowski' && c[1] === 'joelle_berdowski')[2], ['gary_berdowski', 'bailey_berdowski', 'ashley_berdowski']);
+  assert.deepStrictEqual([...G.parents.hannah_berdowski], ['max_berdowski']);
+  assert.deepStrictEqual([...G.parents.noah_berdowski], ['max_berdowski']);
+  assert.deepStrictEqual([...G.parents.sarah_berdowski].sort(), ['alan_berdowski', 'alane_berdowski']);
+  assert.deepStrictEqual([...G.parents.ethan_berdowski].sort(), ['alan_berdowski', 'alane_berdowski']);
+  assert.deepStrictEqual([...G.parents.gary_berdowski].sort(), ['andy_berdowski', 'joelle_berdowski']);
+  assert.deepStrictEqual([...G.parents.bailey_berdowski].sort(), ['andy_berdowski', 'joelle_berdowski']);
+  assert.deepStrictEqual([...G.parents.ashley_berdowski].sort(), ['andy_berdowski', 'joelle_berdowski']);
+  ['hannah_berdowski', 'noah_berdowski', 'sarah_berdowski', 'ethan_berdowski', 'gary_berdowski', 'bailey_berdowski', 'ashley_berdowski'].forEach(id => {
+    assert.strictEqual(term(id), '3rd cousin');
+    assert.match(PEOPLE[id].notes, /Aunt Suzanne Greenwald \(Dec 2026\)/);
+    assert.doesNotMatch(PEOPLE[id].notes, /Parent among Max, Alan, and Andy is not stated/);
+    assert.ok(!PEOPLE[id].born);
+  });
+  assert.strictEqual(PEOPLE.sarah_berdowski.name, 'Sarah Berdowski');
+  assert.match(PEOPLE.isaac_berdowski.notes, /Aunt Suzanne Greenwald \(Dec 2026\) identified the parents/);
+  assert.match(PEOPLE.max_berdowski.notes, /Father of Hannah and Noah Berdowski/);
+  assert.match(PEOPLE.alan_berdowski.notes, /Father of Sarah and Ethan Berdowski/);
+  assert.match(PEOPLE.andy_berdowski.notes, /Father of Gary, Bailey, and Ashley Berdowski/);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  ['max_berdowski', 'alan_berdowski', 'andy_berdowski', 'hannah_berdowski', 'sarah_berdowski', 'gary_berdowski'].forEach(id => {
+    assert.ok(jerry.people[id], `${id} on Jerry tree`);
+    assert.ok(!honey.people[id], `${id} not on Honey tree`);
+  });
+  const blob = JSON.stringify({
+    isaac: PEOPLE.isaac_berdowski, max: PEOPLE.max_berdowski, alan: PEOPLE.alan_berdowski, andy: PEOPLE.andy_berdowski,
+    hannah: PEOPLE.hannah_berdowski, noah: PEOPLE.noah_berdowski, sarah: PEOPLE.sarah_berdowski, ethan: PEOPLE.ethan_berdowski,
+    gary: PEOPLE.gary_berdowski, bailey: PEOPLE.bailey_berdowski, ashley: PEOPLE.ashley_berdowski
+  });
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(blob, /unconfirmed/i);
+  assert.doesNotMatch(JSON.stringify({ PEOPLE, COUPLES }), /berdowski_u/);
 });
