@@ -620,3 +620,9 @@ High-confidence names, nicknames, school, and career details from the 2008 Green
 Person id `max_shamep` stays the same. No birth date was added. The print posters were not changed. The snapshot was regenerated on purpose. He is on Jerry and Gigi's side.
 
 - **Meir Zelig Shapiro** (`max_shamep`): family oral history, per Uncle Baruch Greenwald, that he changed the surname from Shapiro/Shapira to Greenwald to avoid drafting into the Czar's army. The note adds the historical context that this likely refers to Czar Nicholas I's Cantonist draft (1827 to 1856), when Jewish boys in the Pale of Settlement were conscripted as young as 12 to 18 for 25-year terms, and that quotas spiked during the Crimean War (1853 to 1856). That timing aligns with an estimated 1830s or early 1840s birth, based on his son Boruch's 1863 to 1868 birth window. The existing Shepetovka origin and wartime town history notes stay.
+
+## Frank Greenwald 1957 Shepetovker banquet greeting, Dec 31 2026
+
+Person id `frank_gw` stays the same. No new people were added. The print posters were not changed. The snapshot was regenerated on purpose. He is on Jerry and Gigi's side.
+
+- **Frank Greenwald** (`frank_gw`): on December 31, 1957, he placed a greeting in the New York Shepetovker Young Men's Association 45th Anniversary Banquet booklet, PDF page 12: "Compliments of Mr. and Mrs. FRANK GREENWALD, 7020 AMHERST AVENUE, St. Louis 5, Mo." The same page carries St. Louis greetings from Mr. and Mrs. H. Kanter, Mr. and Mrs. Saul Hoffman, and Rev. and Mrs. S. Schor. The banquet was held Tuesday evening at the Hotel Empire, Broadway at 63rd Street, New York City. The greeting does not name Mrs. Greenwald. Source: New York Shepetovker Young Men's Association 45th Anniversary Banquet Booklet (Dec 31, 1957), via Shepetovka Descendants, https://drive.google.com/file/d/1U-hLRgZR7OppQyeITAlZFdadUGVV3VGi/view

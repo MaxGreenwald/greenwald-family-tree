@@ -1644,3 +1644,23 @@ test('Dec 31 Meir Zelig Shapiro oral history and Cantonist draft context', () =>
   assert.ok(jerry.people.max_shamep);
   assert.ok(!honey.people.max_shamep);
 });
+
+test('Frank Greenwald 1957 Shepetovker banquet greeting', () => {
+  const url = 'https://drive.google.com/file/d/1U-hLRgZR7OppQyeITAlZFdadUGVV3VGi/view';
+  assert.match(PEOPLE.frank_gw.notes, /December 31, 1957/);
+  assert.match(PEOPLE.frank_gw.notes, /Shepetovker Young Men's Association 45th Anniversary Banquet booklet/);
+  assert.match(PEOPLE.frank_gw.notes, /Compliments of Mr\. and Mrs\. FRANK GREENWALD, 7020 AMHERST AVENUE, St\. Louis 5, Mo\./);
+  assert.match(PEOPLE.frank_gw.notes, /Mr\. and Mrs\. H\. Kanter/);
+  assert.match(PEOPLE.frank_gw.notes, /Mr\. and Mrs\. Saul Hoffman/);
+  assert.match(PEOPLE.frank_gw.notes, /Rev\. and Mrs\. S\. Schor/);
+  assert.match(PEOPLE.frank_gw.notes, /does not name Mrs\. Greenwald/);
+  assert.ok(PEOPLE.frank_gw.sources.includes('Shepetovker Young Men\'s Association 45th Anniversary Banquet booklet, 1957'));
+  assert.ok(PEOPLE.frank_gw.links.some(l => l.url === url));
+  assert.ok(CLIPPINGS.some(c => c.person_id === 'frank_gw' && c.image_file === 'clippings/frank-greenwald-shepetovker-banquet-1957-12-31-p12.png' && c.source_url === url));
+  assert.doesNotMatch(PEOPLE.frank_gw.notes, /\u2014/);
+  assert.strictEqual(Object.keys(PEOPLE).length, 476);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  assert.ok(jerry.people.frank_gw);
+  assert.ok(!honey.people.frank_gw);
+});
