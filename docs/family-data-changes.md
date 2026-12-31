@@ -587,3 +587,12 @@ Aunt Suzanne Greenwald replied on December 30, 2026, and named the parent of eac
 - **Sarah Berdowski** and **Ethan Berdowski**: children of Alan Berdowski. They sit on Alan and Alane's existing couple.
 - **Gary Berdowski**, **Bailey Berdowski**, and **Ashley Berdowski**: children of Andy (Andrew) Berdowski. They sit on Andy and Joelle's existing couple.
 - Notes on the seven grandchildren, and on Isaac, Max, Alan, and Andy, cite Aunt Suzanne Greenwald (Dec 2026). Isaac's 2009 notice still does not name the parents; the family identification is Suzanne's.
+
+## Deborah Shapira, Dec 31 2026
+
+Max asked on December 31, 2026, to use Deborah as the first name in place of "S". Person id `s_shapira` stays the same, so the couple and parent links stay clean. The print posters were not changed. The snapshot was regenerated on purpose. She is on Jerry and Gigi's side.
+
+- **Deborah Shapira** (`s_shapira`): display name is now Deborah Shapira. Initials are DS. The older family chart listed her as "S. Shapira". The surname Shapira/Shapiro is from family oral history. Maiden name unknown.
+- Boruch Greenwald's 1936 Missouri death certificate, number 36292, informant daughter Mrs. Bertha Kanter, lists his mother's first name as Deborah. Source: https://www.sos.mo.gov/images/archives/deathcerts/1936/1936_00037375.PDF
+- Boruch's note now lists his parents as Meir Zelig Shapiro and Deborah Shapira, and records that the older family chart listed her as "S. Shapira".
+- Earlier changelog entries that describe the chart name "S. Shapira" are left as the historical record of those dates.
