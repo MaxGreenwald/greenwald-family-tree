@@ -77,12 +77,15 @@
       ]
     },
     "holly_gw": {
-      "name": "Holly Ash",
-      "initials": "HA",
+      "name": "Holly (Ash) Greenwald",
+      "initials": "HG",
       "rel": "AUNT BY MARRIAGE",
       "branch": "gerald",
       "gender": "F",
-      "notes": "Max calls her Aunt Holly. Her name is Holly Ash. No dates were given."
+      "notes": "Max calls her Aunt Holly. Maiden name Ash. The 2008 Greenwald/Steinberg family roots-trip list names her Holly Greenwald. No dates were given.",
+      "sources": [
+        "2008 Greenwald/Steinberg family roots-trip list"
+      ]
     },
     "hugh_h": {
       "name": "Hugh Hoffman",
@@ -2177,9 +2180,10 @@
       "rel": "3RD GREAT-GRANDPARENT",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Family origin Shepetovka, Ukraine (originally Shapira / Shapiro), per Max Greenwald (Dec 2026). Wartime Town History (Community Context): Shepetovka had about 4,844 Jewish residents in 1939. German forces entered on July 5, 1941, carried out the first mass shooting on July 28, 1941 (more than 800 Jews), formed a ghetto by December 1941, and destroyed it in mass shootings on September 6 and 10, 1942. More than 6,000 Jews of Shepetovka were killed during the occupation.",
+      "notes": "Father of Boruch Greenwald (Grinwald). Family oral history, per Uncle Baruch Greenwald: Meir Zelig Shapiro changed the surname from Shapiro/Shapira to Greenwald to avoid drafting into the Czar's army. This likely refers to Czar Nicholas I's Cantonist draft (1827 to 1856), when Jewish boys in the Pale of Settlement were conscripted as young as 12 to 18 for 25-year terms. Quotas spiked during the Crimean War (1853 to 1856). That timing aligns with an estimated 1830s or early 1840s birth, based on his son Boruch's 1863 to 1868 birth window. Family origin Shepetovka, Ukraine (originally Shapira / Shapiro), per Max Greenwald (Dec 2026). Wartime Town History (Community Context): Shepetovka had about 4,844 Jewish residents in 1939. German forces entered on July 5, 1941, carried out the first mass shooting on July 28, 1941 (more than 800 Jews), formed a ghetto by December 1941, and destroyed it in mass shootings on September 6 and 10, 1942. More than 6,000 Jews of Shepetovka were killed during the occupation.",
       "sources": [
-        "Max Greenwald"
+        "Max Greenwald",
+        "Uncle Baruch Greenwald"
       ]
     },
     "s_shapira": {
@@ -3055,14 +3059,15 @@
       ]
     },
     "charla_sandweiss": {
-      "name": "Charla Norlene Sandweiss",
-      "initials": "CS",
+      "name": "Charla Norlene (Sandweiss) Hutkins",
+      "initials": "CH",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of Kay Sue and Gerald Sandweiss. Husband Robert Hutkins. Children Anna Beth and Jacob Harry Hutkins.",
+      "notes": "Daughter of Kay Sue and Gerald Sandweiss. Husband Robert (Bob) Hutkins. Children Anna Beth and Jacob Harry Hutkins. Maiden name Sandweiss. The 2008 Greenwald/Steinberg family roots-trip list names her Charla Hutkins.",
       "sources": [
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "2008 Greenwald/Steinberg family roots-trip list"
       ]
     },
     "david_sandweiss": {
@@ -3072,7 +3077,7 @@
       "branch": "greenwald",
       "gender": "M",
       "died": "May 2005",
-      "notes": "Son of Kay Sue and Gerald Sandweiss. Connie Siegel Simon names him of blessed memory. Died in May 2005, age 49, of Liberty, Missouri. The Kansas City Star family notice gives May 9, 2005. Wife Lana Blackburn Tuck. Children Abbi and Carli Sandweiss.",
+      "notes": "Son of Kay Sue and Gerald Sandweiss. Connie Siegel Simon names him of blessed memory. Died in May 2005, age 49, of Liberty, Missouri. The Kansas City Star family notice gives May 9, 2005. Wife Lana Blackburn (Tuck) Sandweiss. Children Abbi and Carli Sandweiss.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
         "Baruch Greenwald family list, 2021",
@@ -3117,10 +3122,11 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Son of Kay Sue and Gerald Sandweiss. Wife Dana Friedman. Children Ethan Mathew and Levi Alan Sandweiss.",
+      "notes": "Son of Kay Sue and Gerald Sandweiss. Wife Dana Friedman. Children Ethan Mathew and Levi Alan Sandweiss. The 2008 Greenwald/Steinberg family roots-trip list names Lenders One.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "2008 Greenwald/Steinberg family roots-trip list"
       ]
     },
     "donald_siegel": {
@@ -3400,11 +3406,15 @@
       "gender": "F"
     },
     "aimee_weitz": {
-      "name": "Aimee Weitz",
-      "initials": "AW",
+      "name": "Aimee (Weitz) Farkas",
+      "initials": "AF",
       "rel": "RELATIVE",
       "branch": "greenwald",
-      "gender": "F"
+      "gender": "F",
+      "notes": "Wife of Alan Farkas and mother of Amanda and Andrew. Maiden name Weitz. The 2008 Greenwald/Steinberg family roots-trip list names her Aimee Farkas.",
+      "sources": [
+        "2008 Greenwald/Steinberg family roots-trip list"
+      ]
     },
     "ariel_farkas": {
       "name": "Ariel",
@@ -3412,7 +3422,7 @@
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Wife of Alan Farkas. No surname or dates were given. Aimee Weitz stays Alan's wife and the mother of Amanda and Andrew."
+      "notes": "Wife of Alan Farkas. No surname or dates were given. Aimee (Weitz) Farkas stays Alan's wife and the mother of Amanda and Andrew."
     },
     "leif_gw": {
       "name": "Leif Johnson",
@@ -3426,11 +3436,15 @@
       ]
     },
     "avraham_st": {
-      "name": "Avraham Steinmetz",
+      "name": "Avraham (Avi) Steinmetz",
       "initials": "AS",
       "rel": "RELATIVE",
       "branch": "greenwald",
-      "gender": "M"
+      "gender": "M",
+      "notes": "Husband of Esther Greenwald and father of Tair, Adi, Matanya, and Shir. Called Avi. The 2008 Greenwald/Steinberg family roots-trip list names him Avi.",
+      "sources": [
+        "2008 Greenwald/Steinberg family roots-trip list"
+      ]
     },
     "esther_gw2": {
       "name": "Esther Greenwald",
@@ -3503,7 +3517,7 @@
       "rel": "HALF 2ND COUSIN",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Esther Greenwald's first daughter, with Avraham Steinmetz. Married to Yam Levene. The earlier tree called her Tair Steinmetz."
+      "notes": "Esther Greenwald's first daughter, with Avraham (Avi) Steinmetz. Married to Yam Levene. The earlier tree called her Tair Steinmetz."
     },
     "yam_levene": {
       "name": "Yam Levene",
@@ -4563,11 +4577,12 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Son of Dorothy and Jules Levison. Baruch's 2021 list names him Mark Howard Levison. Married Cheryl Levison. Christina Usher is the mother of Mariah, Samantha, and Lila. Dorothy's 2016 notice names Mark (Cheryl) Levison and, among the grandchildren, Mariah, Samantha, and Lila Levison. A 2010 column by Mark Levison calls Mariah and Lila two of his three girls. Attorney at Lashly and Baer in St. Louis.",
+      "notes": "Son of Dorothy and Jules Levison. Baruch's 2021 list names him Mark Howard Levison. Married Cheryl Levison. Christina Usher is the mother of Mariah, Samantha, and Lila. Dorothy's 2016 notice names Mark (Cheryl) Levison and, among the grandchildren, Mariah, Samantha, and Lila Levison. A 2010 column by Mark Levison calls Mariah and Lila two of his three girls. Attorney at Lashly and Baer in St. Louis. The 2008 Greenwald/Steinberg family roots-trip list also names Lathrop Gage.",
       "sources": [
         "St. Louis Jewish Light",
         "Lashly and Baer",
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "2008 Greenwald/Steinberg family roots-trip list"
       ],
       "links": [
         {
@@ -4617,9 +4632,10 @@
       "rel": "RELATIVE",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Wife of Marty Levison. Maiden name Mirowitz. Baruch's 2021 list names her Marilyn Mirowitz.",
+      "notes": "Wife of Marty Levison. Maiden name Mirowitz. Baruch's 2021 list names her Marilyn Mirowitz. The 2008 Greenwald/Steinberg family roots-trip list names Parkway Schools in St. Louis.",
       "sources": [
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "2008 Greenwald/Steinberg family roots-trip list"
       ]
     },
     "mariah_levison": {
@@ -4752,9 +4768,10 @@
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Son of Marty and Marilyn Levison. Dorothy's notice names him Henry (Jamie) Levison. No dates were given. EVP and Loan Officer, Delmar Mortgage, Chesterfield, MO. No birth date is recorded here.",
+      "notes": "Son of Marty and Marilyn Levison. Dorothy's notice names him Henry (Jamie) Levison. No dates were given. EVP and Loan Officer, Delmar Mortgage, Chesterfield, MO. Education: Indiana University. No birth date is recorded here.",
       "sources": [
-        "LinkedIn"
+        "LinkedIn",
+        "2008 Greenwald/Steinberg family roots-trip list"
       ]
     },
     "jamie_levison": {
@@ -4771,7 +4788,7 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Son of Marion and Norman Kling. Marian's 2021 notice names him Barry (Lynne). First wife Barbara Walts, mother of Rebecca Ellen Kling and Sara Ann Kling. Second wife Lynne Kottmeier.",
+      "notes": "Son of Marion and Norman Kling. Marian's 2021 notice names him Barry (Lynne). First wife Barbara Walts, mother of Rebecca Ellen (Kling) Kling-Shmukler and Sara Ann Kling. Second wife Lynne Kottmeier.",
       "sources": [
         "Berger Memorial Chapel",
         "Baruch Greenwald family list, 2021"
@@ -4794,10 +4811,11 @@
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of Marion and Norman Kling. Marian's 2021 notice names her Susan Reardon (Kevin). Husband Kevin Michael Reardon. Sons Adam Paul Reardon and Jason Samuel Reardon.",
+      "notes": "Daughter of Marion and Norman Kling. Marian's 2021 notice names her Susan Reardon (Kevin). Husband Kevin Michael Reardon. Sons Adam Paul Reardon and Jason Samuel Reardon. The 2008 Greenwald/Steinberg family roots-trip list names the U.S. Chamber of Commerce.",
       "sources": [
         "Berger Memorial Chapel",
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "2008 Greenwald/Steinberg family roots-trip list"
       ]
     },
     "kevin_reardon": {
@@ -5936,16 +5954,17 @@
       ]
     },
     "risa_steinberg": {
-      "name": "Risa Steinberg",
-      "initials": "RS",
+      "name": "Risa (Steinberg) Fuhrman",
+      "initials": "RF",
       "rel": "2ND COUSIN ONCE REMOVED",
       "branch": "greenwald",
       "gender": "F",
       "born": "Dec 11, 1942, Missouri",
-      "notes": "Daughter of Sol Steinberg and Leah Duggan. Husband Stephen Fuhrman. Children Mark Charles and Amy Beth.",
+      "notes": "Daughter of Sol Steinberg and Leah Duggan. Husband Stephen Fuhrman. Children Mark Charles and Amy Beth. Maiden name Steinberg. The 2008 Greenwald/Steinberg family roots-trip list names her Risa Fuhrman.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "2008 Greenwald/Steinberg family roots-trip list"
       ]
     },
     "steve_fuhrman": {
@@ -5955,7 +5974,7 @@
       "branch": "greenwald",
       "gender": "M",
       "born": "Jul 21, 1942",
-      "notes": "Husband of Risa Steinberg and father of Mark Charles and Amy Beth Fuhrman.",
+      "notes": "Husband of Risa (Steinberg) Fuhrman and father of Mark Charles and Amy Beth Fuhrman.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
         "Baruch Greenwald family list, 2021"
@@ -5968,7 +5987,7 @@
       "branch": "greenwald",
       "gender": "M",
       "born": "Jan 15, 1969",
-      "notes": "Son of Risa Steinberg and Stephen Fuhrman. Wife Laura Lee Julius. Children Trevor Alexander, Bennett Jacob, and Zachary Charles.",
+      "notes": "Son of Risa (Steinberg) Fuhrman and Stephen Fuhrman. Wife Laura Lee Julius. Children Trevor Alexander, Bennett Jacob, and Zachary Charles.",
       "sources": [
         "Ivy Steinberg family chart, 2021"
       ]
@@ -6035,7 +6054,7 @@
       "branch": "greenwald",
       "gender": "F",
       "born": "May 7, 1971",
-      "notes": "Daughter of Risa Steinberg and Stephen Fuhrman. Husband Louis Anthony Zucaro. Son Lorenzo Zucaro.",
+      "notes": "Daughter of Risa (Steinberg) Fuhrman and Stephen Fuhrman. Husband Louis Anthony Zucaro. Son Lorenzo Zucaro.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
         "Baruch Greenwald family list, 2021"
@@ -6340,22 +6359,23 @@
       "rel": "2ND COUSIN ONCE REMOVED'S WIFE",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "First wife of Barry Warren Kling and mother of Rebecca Ellen Kling and Sara Ann Kling. Licensed clinical social worker in Columbia, MO. The NPI registry lists her former name as Barbara Kling.",
+      "notes": "First wife of Barry Warren Kling and mother of Rebecca Ellen (Kling) Kling-Shmukler and Sara Ann Kling. Licensed clinical social worker in Columbia, MO. The NPI registry lists her former name as Barbara Kling.",
       "sources": [
         "Baruch Greenwald family list, 2021",
         "NPPES NPI Registry"
       ]
     },
     "rebecca_kling": {
-      "name": "Rebecca Ellen Kling",
+      "name": "Rebecca Ellen (Kling) Kling-Shmukler",
       "initials": "RK",
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of Barry Warren Kling and Barbara Walts.",
+      "notes": "Daughter of Barry Warren Kling and Barbara Walts. Maiden name Kling. The 2008 Greenwald/Steinberg family roots-trip list names her Rebecca Ellen Kling-Shmukler.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
-        "Baruch Greenwald family list, 2021"
+        "Baruch Greenwald family list, 2021",
+        "2008 Greenwald/Steinberg family roots-trip list"
       ]
     },
     "sara_kling": {
@@ -6418,15 +6438,16 @@
       ]
     },
     "robert_hutkins": {
-      "name": "Robert Hutkins",
+      "name": "Robert (Bob) Hutkins",
       "initials": "RH",
       "rel": "2ND COUSIN ONCE REMOVED'S HUSBAND",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Husband of Charla Norlene Sandweiss and father of Anna Beth and Jacob Harry Hutkins. Emeritus food science professor at the University of Nebraska-Lincoln.",
+      "notes": "Husband of Charla Norlene (Sandweiss) Hutkins and father of Anna Beth and Jacob Harry Hutkins. Called Bob. Emeritus food science professor at the University of Nebraska-Lincoln. The 2008 Greenwald/Steinberg family roots-trip list names him Bob.",
       "sources": [
         "Baruch Greenwald family list, 2021",
-        "University of Nebraska-Lincoln"
+        "University of Nebraska-Lincoln",
+        "2008 Greenwald/Steinberg family roots-trip list"
       ],
       "links": [
         {
@@ -6441,7 +6462,7 @@
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of Charla Norlene Sandweiss and Robert Hutkins. Union Bank & Trust, Lincoln, NE. University of Nebraska-Lincoln.",
+      "notes": "Daughter of Charla Norlene (Sandweiss) Hutkins and Robert (Bob) Hutkins. Union Bank & Trust, Lincoln, NE. University of Nebraska-Lincoln.",
       "sources": [
         "Baruch Greenwald family list, 2021",
         "LinkedIn"
@@ -6459,7 +6480,7 @@
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "M",
-      "notes": "Son of Charla Norlene Sandweiss and Robert Hutkins.",
+      "notes": "Son of Charla Norlene (Sandweiss) Hutkins and Robert (Bob) Hutkins.",
       "sources": [
         "Baruch Greenwald family list, 2021"
       ]
@@ -6476,14 +6497,15 @@
       ]
     },
     "lana_tuck": {
-      "name": "Lana Blackburn Tuck",
-      "initials": "LT",
+      "name": "Lana Blackburn (Tuck) Sandweiss",
+      "initials": "LS",
       "rel": "2ND COUSIN ONCE REMOVED'S WIFE",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Wife of David Lawrence Sandweiss and mother of Abbi and Carli Sandweiss.",
+      "notes": "Wife of David Lawrence Sandweiss and mother of Abbi and Carli Sandweiss. The earlier tree listed her as Lana Blackburn Tuck. The 2008 Greenwald/Steinberg family roots-trip list names her Lana Sandweiss.",
       "sources": [
-        "Ivy Steinberg family chart, 2021"
+        "Ivy Steinberg family chart, 2021",
+        "2008 Greenwald/Steinberg family roots-trip list"
       ]
     },
     "abbi_sandweiss": {
@@ -6492,7 +6514,7 @@
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of David Lawrence Sandweiss and Lana Blackburn Tuck. Of Austin, TX. Director of School Partnerships at Toddle. Also Director of Sales & Business Development since May 2024. Education: University of Missouri-Columbia.",
+      "notes": "Daughter of David Lawrence Sandweiss and Lana Blackburn (Tuck) Sandweiss. Of Austin, TX. Director of School Partnerships at Toddle. Also Director of Sales & Business Development since May 2024. Education: University of Missouri-Columbia.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
         "Baruch Greenwald family list, 2021",
@@ -6511,7 +6533,7 @@
       "rel": "3RD COUSIN",
       "branch": "greenwald",
       "gender": "F",
-      "notes": "Daughter of David Lawrence Sandweiss and Lana Blackburn Tuck. Of Los Angeles, CA. Post Producer at Clockwork Post Production since March 2025.",
+      "notes": "Daughter of David Lawrence Sandweiss and Lana Blackburn (Tuck) Sandweiss. Of Los Angeles, CA. Post Producer at Clockwork Post Production since March 2025.",
       "sources": [
         "Ivy Steinberg family chart, 2021",
         "Baruch Greenwald family list, 2021",
