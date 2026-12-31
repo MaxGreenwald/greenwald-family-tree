@@ -1174,7 +1174,7 @@ test('Dec 28 Wave 2 LinkedIn profiles for living relatives', () => {
   assert.ok(!PEOPLE.henry_levison.born);
   assert.match(PEOPLE.henry_levison.notes, /Henry \(Jamie\) Levison/);
   assert.match(PEOPLE.henry_levison.notes, /EVP and Loan Officer, Delmar Mortgage, Chesterfield, MO/);
-  assert.deepStrictEqual(PEOPLE.henry_levison.sources, ['LinkedIn']);
+  assert.deepStrictEqual(PEOPLE.henry_levison.sources, ['LinkedIn', '2008 Greenwald/Steinberg family roots-trip list']);
 
   assert.strictEqual(PEOPLE.samantha_levison.name, 'Samantha Levison');
   assert.deepStrictEqual([...G.parents.samantha_levison].sort(), ['christina_usher', 'mark_levison']);
@@ -1541,4 +1541,85 @@ test('Dec 30 Berdowski grandchildren re-parented from Aunt Suzanne', () => {
   assert.doesNotMatch(blob, /\u2014/);
   assert.doesNotMatch(blob, /unconfirmed/i);
   assert.doesNotMatch(JSON.stringify({ PEOPLE, COUPLES }), /berdowski_u/);
+});
+
+test('Dec 31 high-confidence 2008 roots-trip profile updates', () => {
+  const G = F.buildGraph(PEOPLE, COUPLES);
+  const src = '2008 Greenwald/Steinberg family roots-trip list';
+  assert.strictEqual(Object.keys(PEOPLE).length, 476);
+  assert.ok(!PEOPLE.randi_rosenberg && !PEOPLE.gadi_zeitlin && !PEOPLE.dahlia_eve_white && !PEOPLE.dave_white && !PEOPLE.ann_friedman);
+
+  assert.strictEqual(PEOPLE.rebecca_kling.name, 'Rebecca Ellen (Kling) Kling-Shmukler');
+  assert.strictEqual(PEOPLE.rebecca_kling.initials, 'RK');
+  assert.deepStrictEqual([...G.parents.rebecca_kling].sort(), ['barbara_walts', 'barry_kling']);
+  assert.match(PEOPLE.rebecca_kling.notes, /Kling-Shmukler/);
+  assert.ok(PEOPLE.rebecca_kling.sources.includes(src));
+
+  assert.strictEqual(PEOPLE.avraham_st.name, 'Avraham (Avi) Steinmetz');
+  assert.strictEqual(PEOPLE.avraham_st.initials, 'AS');
+  assert.match(PEOPLE.avraham_st.notes, /Called Avi/);
+  assert.ok(PEOPLE.avraham_st.sources.includes(src));
+
+  assert.strictEqual(PEOPLE.robert_hutkins.name, 'Robert (Bob) Hutkins');
+  assert.strictEqual(PEOPLE.robert_hutkins.initials, 'RH');
+  assert.match(PEOPLE.robert_hutkins.notes, /Called Bob/);
+  assert.match(PEOPLE.robert_hutkins.notes, /Emeritus food science professor at the University of Nebraska-Lincoln/);
+  assert.ok(PEOPLE.robert_hutkins.sources.includes(src));
+
+  assert.strictEqual(PEOPLE.holly_gw.name, 'Holly (Ash) Greenwald');
+  assert.strictEqual(PEOPLE.holly_gw.initials, 'HG');
+  assert.match(PEOPLE.holly_gw.notes, /Maiden name Ash/);
+  assert.match(PEOPLE.holly_gw.notes, /Holly Greenwald/);
+  assert.deepStrictEqual([...G.spouses.holly_gw], ['joshua_gw']);
+  assert.ok(PEOPLE.holly_gw.sources.includes(src));
+
+  assert.strictEqual(PEOPLE.aimee_weitz.name, 'Aimee (Weitz) Farkas');
+  assert.strictEqual(PEOPLE.aimee_weitz.initials, 'AF');
+  assert.match(PEOPLE.aimee_weitz.notes, /Maiden name Weitz/);
+  assert.deepStrictEqual([...G.spouses.aimee_weitz], ['alan_farkas']);
+  assert.ok(PEOPLE.aimee_weitz.sources.includes(src));
+
+  assert.strictEqual(PEOPLE.lana_tuck.name, 'Lana Blackburn (Tuck) Sandweiss');
+  assert.strictEqual(PEOPLE.lana_tuck.initials, 'LS');
+  assert.match(PEOPLE.lana_tuck.notes, /Lana Blackburn Tuck/);
+  assert.match(PEOPLE.lana_tuck.notes, /Lana Sandweiss/);
+  assert.ok(PEOPLE.lana_tuck.sources.includes(src));
+
+  assert.strictEqual(PEOPLE.charla_sandweiss.name, 'Charla Norlene (Sandweiss) Hutkins');
+  assert.strictEqual(PEOPLE.charla_sandweiss.initials, 'CH');
+  assert.match(PEOPLE.charla_sandweiss.notes, /Maiden name Sandweiss/);
+  assert.ok(PEOPLE.charla_sandweiss.sources.includes(src));
+
+  assert.strictEqual(PEOPLE.risa_steinberg.name, 'Risa (Steinberg) Fuhrman');
+  assert.strictEqual(PEOPLE.risa_steinberg.initials, 'RF');
+  assert.strictEqual(PEOPLE.risa_steinberg.born, 'Dec 11, 1942, Missouri');
+  assert.match(PEOPLE.risa_steinberg.notes, /Maiden name Steinberg/);
+  assert.ok(PEOPLE.risa_steinberg.sources.includes(src));
+
+  assert.match(PEOPLE.henry_levison.notes, /Education: Indiana University/);
+  assert.match(PEOPLE.henry_levison.notes, /EVP and Loan Officer, Delmar Mortgage, Chesterfield, MO/);
+  assert.match(PEOPLE.marilyn_levison.notes, /Parkway Schools in St. Louis/);
+  assert.match(PEOPLE.mark_levison.notes, /Attorney at Lashly and Baer in St. Louis/);
+  assert.match(PEOPLE.mark_levison.notes, /Lathrop Gage/);
+  assert.match(PEOPLE.susan_reardon.notes, /U.S. Chamber of Commerce/);
+  assert.match(PEOPLE.barry_sandweiss.notes, /Lenders One/);
+
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  ['rebecca_kling', 'avraham_st', 'robert_hutkins', 'holly_gw', 'aimee_weitz', 'lana_tuck', 'charla_sandweiss', 'risa_steinberg', 'henry_levison', 'marilyn_levison', 'mark_levison', 'susan_reardon', 'barry_sandweiss'].forEach(id => {
+    assert.ok(jerry.people[id], `${id} on Jerry tree`);
+    assert.ok(!honey.people[id], `${id} not on Honey tree`);
+  });
+
+  const blob = JSON.stringify({
+    rebecca: PEOPLE.rebecca_kling, avi: PEOPLE.avraham_st, bob: PEOPLE.robert_hutkins,
+    holly: PEOPLE.holly_gw, aimee: PEOPLE.aimee_weitz, lana: PEOPLE.lana_tuck,
+    charla: PEOPLE.charla_sandweiss, risa: PEOPLE.risa_steinberg, henry: PEOPLE.henry_levison,
+    marilyn: PEOPLE.marilyn_levison, mark: PEOPLE.mark_levison, susan: PEOPLE.susan_reardon,
+    barry: PEOPLE.barry_sandweiss
+  });
+  assert.doesNotMatch(blob, /\u2014/);
+  assert.doesNotMatch(blob, /@/);
+  assert.doesNotMatch(blob, /unconfirmed/i);
+  assert.doesNotMatch(JSON.stringify({ PEOPLE, COUPLES }), /@/);
 });

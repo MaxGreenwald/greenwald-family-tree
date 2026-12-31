@@ -596,3 +596,21 @@ Max asked on December 31, 2026, to use Deborah as the first name in place of "S"
 - Boruch Greenwald's 1936 Missouri death certificate, number 36292, informant daughter Mrs. Bertha Kanter, lists his mother's first name as Deborah. Source: https://www.sos.mo.gov/images/archives/deathcerts/1936/1936_00037375.PDF
 - Boruch's note now lists his parents as Meir Zelig Shapiro and Deborah Shapira, and records that the older family chart listed her as "S. Shapira".
 - Earlier changelog entries that describe the chart name "S. Shapira" are left as the historical record of those dates.
+
+## High-confidence 2008 roots-trip profile updates, Dec 31 2026
+
+High-confidence names, nicknames, school, and career details from the 2008 Greenwald/Steinberg family roots-trip list, added only to people already in the tree. Person ids stay the same. No new people were added. Randi Rosenberg, Gadi Zeitlin, Dahlia Eve White, Dave White, and Ann Friedman were not added. No email addresses or other contact details were added. The print posters were not changed. The snapshot was regenerated on purpose. These people are on Jerry and Gigi's side. Married names and nicknames follow the existing display pattern: maiden or earlier surname in parentheses, nickname in parentheses.
+
+- **Rebecca Ellen Kling** (`rebecca_kling`): now Rebecca Ellen (Kling) Kling-Shmukler. Maiden name Kling. Person id unchanged.
+- **Avraham Steinmetz** (`avraham_st`): now Avraham (Avi) Steinmetz.
+- **Robert Hutkins** (`robert_hutkins`): now Robert (Bob) Hutkins. The University of Nebraska-Lincoln emeritus note stays.
+- **Holly Ash** (`holly_gw`): now Holly (Ash) Greenwald. Maiden name Ash. The earlier Dec 9 note that her surname is Ash, not Greenwald, is replaced by this married name.
+- **Aimee Weitz** (`aimee_weitz`): now Aimee (Weitz) Farkas. She stays Alan Farkas's wife and the mother of Amanda and Andrew.
+- **Lana Blackburn Tuck** (`lana_tuck`): now Lana Blackburn (Tuck) Sandweiss. The earlier name stays in her note.
+- **Charla Norlene Sandweiss** (`charla_sandweiss`): now Charla Norlene (Sandweiss) Hutkins.
+- **Risa Steinberg** (`risa_steinberg`): now Risa (Steinberg) Fuhrman. Birth date stays December 11, 1942, Missouri.
+- **Henry Levison** (`henry_levison`): Education: Indiana University. The Delmar Mortgage career note stays.
+- **Marilyn (Mirowitz) Levison** (`marilyn_levison`): Parkway Schools in St. Louis.
+- **Mark Howard Levison** (`mark_levison`): also practiced at Lathrop Gage. The Lashly and Baer note and biography link stay.
+- **Susan (Kling) Reardon** (`susan_reardon`): U.S. Chamber of Commerce.
+- **Barry Owen Sandweiss** (`barry_sandweiss`): Lenders One.
