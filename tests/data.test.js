@@ -136,9 +136,16 @@ test('gift views keep one grandparent side', () => {
   assert.ok(jerry.people.boruch_gw && jerry.people.max_shamep && jerry.people.judith_siegel);
   assert.ok(!honey.people.judith_siegel && !honey.people.max_shamep);
   assert.strictEqual(PEOPLE.max_shamep.name, 'Meir Zelig Shapiro');
+  assert.strictEqual(PEOPLE.s_shapira.name, 'Deborah Shapira');
+  assert.strictEqual(PEOPLE.s_shapira.initials, 'DS');
   assert.deepStrictEqual([...G.parents.boruch_gw].sort(), ['max_shamep', 's_shapira']);
   assert.strictEqual(PEOPLE.boruch_gw.former, 'Shapiro');
   assert.match(PEOPLE.boruch_gw.notes, /Czar/);
+  assert.match(PEOPLE.boruch_gw.notes, /Deborah Shapira/);
+  assert.match(PEOPLE.s_shapira.notes, /36292/);
+  assert.match(PEOPLE.s_shapira.notes, /Mrs\. Bertha Kanter/);
+  assert.match(PEOPLE.s_shapira.notes, /S\. Shapira/);
+  assert.ok(PEOPLE.s_shapira.links.some(l => l.url === 'https://www.sos.mo.gov/images/archives/deathcerts/1936/1936_00037375.PDF'));
   assert.deepStrictEqual([...G.parents.baruch_gw2].sort(), ['bertha_ketay', 'frank_gw']);
   assert.strictEqual(PEOPLE.baruch_gw2.name, 'Baruch Greenwald');
   assert.strictEqual(PEOPLE.judith_siegel.name, 'Nahariya (Judith Lynn) Siegel');
