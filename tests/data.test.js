@@ -1623,3 +1623,24 @@ test('Dec 31 high-confidence 2008 roots-trip profile updates', () => {
   assert.doesNotMatch(blob, /unconfirmed/i);
   assert.doesNotMatch(JSON.stringify({ PEOPLE, COUPLES }), /@/);
 });
+
+test('Dec 31 Meir Zelig Shapiro oral history and Cantonist draft context', () => {
+  assert.strictEqual(PEOPLE.max_shamep.name, 'Meir Zelig Shapiro');
+  assert.match(PEOPLE.max_shamep.notes, /Uncle Baruch Greenwald/);
+  assert.match(PEOPLE.max_shamep.notes, /changed the surname from Shapiro\/Shapira to Greenwald/);
+  assert.match(PEOPLE.max_shamep.notes, /Czar's army/);
+  assert.match(PEOPLE.max_shamep.notes, /Cantonist draft \(1827 to 1856\)/);
+  assert.match(PEOPLE.max_shamep.notes, /Pale of Settlement/);
+  assert.match(PEOPLE.max_shamep.notes, /as young as 12 to 18 for 25-year terms/);
+  assert.match(PEOPLE.max_shamep.notes, /Crimean War \(1853 to 1856\)/);
+  assert.match(PEOPLE.max_shamep.notes, /1830s or early 1840s birth/);
+  assert.match(PEOPLE.max_shamep.notes, /Boruch's 1863 to 1868 birth window/);
+  assert.match(PEOPLE.max_shamep.notes, /Family origin Shepetovka, Ukraine/);
+  assert.ok(!PEOPLE.max_shamep.born);
+  assert.deepStrictEqual(PEOPLE.max_shamep.sources, ['Max Greenwald', 'Uncle Baruch Greenwald']);
+  assert.doesNotMatch(PEOPLE.max_shamep.notes, /\u2014/);
+  const jerry = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.jerry.filterRoots);
+  const honey = F.sideOf(PEOPLE, COUPLES, F.GIFT_VIEWS.honey.filterRoots);
+  assert.ok(jerry.people.max_shamep);
+  assert.ok(!honey.people.max_shamep);
+});

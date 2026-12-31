@@ -614,3 +614,9 @@ High-confidence names, nicknames, school, and career details from the 2008 Green
 - **Mark Howard Levison** (`mark_levison`): also practiced at Lathrop Gage. The Lashly and Baer note and biography link stay.
 - **Susan (Kling) Reardon** (`susan_reardon`): U.S. Chamber of Commerce.
 - **Barry Owen Sandweiss** (`barry_sandweiss`): Lenders One.
+
+## Meir Zelig Shapiro oral history, Dec 31 2026
+
+Person id `max_shamep` stays the same. No birth date was added. The print posters were not changed. The snapshot was regenerated on purpose. He is on Jerry and Gigi's side.
+
+- **Meir Zelig Shapiro** (`max_shamep`): family oral history, per Uncle Baruch Greenwald, that he changed the surname from Shapiro/Shapira to Greenwald to avoid drafting into the Czar's army. The note adds the historical context that this likely refers to Czar Nicholas I's Cantonist draft (1827 to 1856), when Jewish boys in the Pale of Settlement were conscripted as young as 12 to 18 for 25-year terms, and that quotas spiked during the Crimean War (1853 to 1856). That timing aligns with an estimated 1830s or early 1840s birth, based on his son Boruch's 1863 to 1868 birth window. The existing Shepetovka origin and wartime town history notes stay.
